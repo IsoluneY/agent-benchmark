@@ -80,7 +80,7 @@ CLI 退出码 `0` 表示检查或评分通过，`1` 表示有效的未通过结�
 
 ## 3. 编写与提交新题
 
-1. 从小组确认的 `main` 建分支，选用小写字母、数字和连字符组成的题目 ID，将 `templates/task/` 整个复制到 `tasks/<题目ID>/`。
+1. 每位成员从 `main` 建立一个个人出题分支，例如 `members/alex`，在该分支中完成自己负责的约 10 道题。每道题选用小写字母、数字和连字符组成唯一 ID，将 `templates/task/` 整个复制到 `tasks/<题目ID>/`。
 2. 填写 `README.md` 的动机与材料来源、`task.json` 的元数据、`prompt.md` 的任务说明，以及 `inputs/` 的必要资源。题面明确环境、交付路径、约束和验收条件。
 3. 在 `evaluation/` 编写参考解、独立评分器和关键反例。评分器应接受不同的正确实现。反例违反的验收项 ID 填入 `task.json` 的 `negative_check`。
 4. 执行下面两条命令，将结果登记进题目说明和 PR。发现题目或评分器缺陷后提高 revision，保留旧记录并复测。
@@ -90,7 +90,7 @@ python -X utf8 bench.py check TASK_ID
 python -X utf8 bench.py baseline TASK_ID
 ```
 
-将 `TASK_ID` 替换为题目 ID。提交前检查 `git diff` 和暂存内容。PR 包含题目文件、动机、参考解与反例结果、真实基线的配置、状态、得分和证据索引。Key、原始日志、运行目录和依赖目录留在本机。脚本输出格式等细节见[出题与验证规范](CONTRIBUTING.md)。
+将 `TASK_ID` 替换为题目 ID。个人分支可随着进度多次提交，完成自己负责的全部题目后，统一向 `main` 提交 PR。PR 列出各题的 ID、revision、动机、参考解与反例结果、真实基线的配置、状态、得分和证据索引。提交前检查 `git diff` 和暂存内容。Key、原始日志、运行目录和依赖目录留在本机。脚本输出格式等细节见[出题与验证规范](CONTRIBUTING.md)。
 
 ## 4. 项目结构
 
