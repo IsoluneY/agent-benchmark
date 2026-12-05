@@ -4,8 +4,8 @@
   "api_model": "deepseek-flash",
   "context_window": 1000000,
   "thinking": "high",
-  "max_output_tokens": 4096,
-  "max_requests": 12,
+  "max_output_tokens": 65536,
+  "max_requests": 128,
   "timeout_seconds": 300,
   "tools": ["read", "bash", "edit", "write"],
   "windows_shell_tool": "powershell"
