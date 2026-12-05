@@ -116,7 +116,7 @@ agent-benchmark/
 │       ├── prompt.md           Agent 收到的任务说明
 │       ├── inputs/             Agent 的初始资源
 │       └── evaluation/         reference.py、negative.py、grade.py 等
-├── docs/design.md              完整研究设计与小组讨论事项
+├── docs/design.md              Benchmark 完整研究设计
 ├── tests/                      评测工程的回归检查
 ├── .github/                    PR 模板
 ├── package.json                Pi 版本与包管理器要求
