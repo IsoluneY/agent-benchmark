@@ -4,19 +4,23 @@ import subprocess
 import sys
 from pathlib import Path
 
-from scripts.tasks import SAMPLE, check, grade, load_task
+from benchmark.tasks import SAMPLE, check, grade, load_task
 
 
 def main():
     parser = argparse.ArgumentParser(description="作业三题目验证与 Pi 基线")
     commands = parser.add_subparsers(dest="command", required=True)
-    for name in ("check", "grade", "smoke", "baseline"):
-        command = commands.add_parser(name)
+    descriptions = {
+        "check": "运行参考解和反例，验证评分器",
+        "grade": "对已有工作目录重新评分",
+        "smoke": "用本地模拟接口跑通 Pi 流程",
+        "baseline": "用真实模型运行 Pi，需要 API Key",
+    }
+    for name, description in descriptions.items():
+        command = commands.add_parser(name, help=description)
         command.add_argument("task_id")
         if name == "grade":
             command.add_argument("--workspace", type=Path, required=True)
-        if name == "baseline":
-            command.add_argument("--allow-paid", action="store_true")
     args = parser.parse_args()
 
     try:
@@ -29,12 +33,12 @@ def main():
             return 0 if report["passed"] else 1
         if args.command == "smoke" and args.task_id != SAMPLE:
             raise ValueError(f"模拟模型只支持 {SAMPLE}。新题请使用 check。")
-        if args.command == "baseline" and not args.allow_paid:
-            raise ValueError("真实模型会计费。确认供应商账单条件后使用 --allow-paid。")
-
-        from scripts.baseline import run_baseline
+        from benchmark.runner import run_baseline
 
         return run_baseline(task, spec, mock=args.command == "smoke")
+    except KeyboardInterrupt:
+        print("运行已取消。", file=sys.stderr)
+        return 2
     except (OSError, ValueError, KeyError, subprocess.SubprocessError) as error:
         print(f"工程检查失败：{error}", file=sys.stderr)
         return 2

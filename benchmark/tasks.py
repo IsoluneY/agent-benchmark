@@ -32,7 +32,7 @@ def tool_env():
 
 def component(task, script, workspace):
     return subprocess.run(
-        [sys.executable, "-B", str(task / script), str(workspace.resolve())],
+        [sys.executable, "-B", str(task / "evaluation" / script), str(workspace.resolve())],
         cwd=workspace, env=tool_env(), capture_output=True, encoding="utf-8",
         errors="replace", timeout=45, check=False,
     )
@@ -75,7 +75,7 @@ def load_task(task_id):
         isinstance(tag, str) and tag.strip() for tag in spec["tags"]
     ):
         raise ValueError("至少填写一个有效能力标签。")
-    for name in ("prompt.md", "reference.py", "negative.py", "grade.py"):
+    for name in ("prompt.md", "evaluation/reference.py", "evaluation/negative.py", "evaluation/grade.py"):
         if not (task / name).read_text(encoding="utf-8").strip():
             raise ValueError(f"{name} 不能为空。")
     if not (task / "inputs").is_dir():

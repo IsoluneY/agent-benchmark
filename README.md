@@ -1,29 +1,32 @@
-# 工作任务 Agent Benchmark
+# 真实工作任务 Agent Benchmark
 
-这是《智能推理与规划》作业三的五人协作试点。我们评测 Agent 能否从工作材料中识别有效要求，使用工具交付符合验收标准的产物。当前仓库包含一道演示题和一条可运行的暂定基线。演示题是否计入最终 50 题，由小组审核后决定。
+> **Agent 能否在真实工作任务中正确理解要求、使用工具，并交付符合验收条件的结果？**
 
-- [讨论方案](docs/benchmark-plan.md)涵盖题型取舍、差异化、分工与实验设计。
-- [出题与交叉审核](CONTRIBUTING.md)说明如何复制模板、编写验证器、提交 PR 和复测。
-- [发运对账题](tasks/demo-dispatch-reconciliation/prompt.md)从结算规则、后续备忘和两份 CSV 生成对账表与交接汇总。
-- [`configs/baseline.json`](configs/baseline.json)固定原版 Pi 1.5.0、`deepseek-v4.1-flash-1017` 和试点运行预算。
+这是《智能推理与规划》作业三的五人协作项目，目标是共同设计、交叉审核并评测 **50 道原创、可复现的工作任务**。每道题提供任务描述、必要输入和独立验收方式，并保存基线轨迹，便于分析 Agent 在需求理解、工具执行或结果验证中遇到的问题。
 
-## 1. 验证参考解和评分器
+| 候选方向 | 任务与验收示例 |
+| --- | --- |
+| 代码开发 | 修改多个文件以修复兼容性问题，运行回归测试 |
+| 终端操作 | 处理文件、配置环境或生成产物，核对输出与实际状态 |
+| 文档处理 | 根据多份材料生成结构化交付物，核对字段、覆盖和来源 |
+| 数据分析 | 清洗、汇总并计算指标，核对缺失值、边界与结果 |
+| 网页或浏览器 | 实现页面功能或完成浏览器操作，核对可重放的页面状态或产物 |
 
-在仓库根目录运行。需要 Python 3.12 或更高版本，Python 脚本只用标准库。若系统将 Python 安装为 `python3` 或 `py -3`，用相应命令替换 `python`。
+这些是开放的候选方向。一道题可以跨方向。覆盖比例、环境和题目分工由小组讨论。当前的[发运对账题](tasks/demo-dispatch-reconciliation/prompt.md)用于演示如何从题面和输入走到基线与独立评分。
+
+## 快速开始
+
+克隆后，在包含 `bench.py` 的仓库根目录执行以下命令。需要 Python 3.12+、Node.js 22.19+ 和 pnpm 11.25.0。Linux、macOS 或 WSL 若只有 `python3`，用 `python3` 替换下文的 `python`。
+
+### 1. 运行样例的参考解和评分器
 
 ```sh
 python -X utf8 bench.py check demo-dispatch-reconciliation
 ```
 
-命令在两个独立的临时工作目录运行参考解和错误解，分别交给同一个独立评分器。成功时输出 `verified: true`，参考解 3/3，错误解 1/3。只给已有产物评分时，使用以下命令，目录需同时包含 `inputs/` 和候选产物 `out/`。
+这一步只用 Python 标准库。预期看到 `verified: true`、参考解 **3/3**，以及误用旧版西仓结算规则的反例 **1/3**。
 
-```sh
-python -X utf8 bench.py grade demo-dispatch-reconciliation --workspace PATH_TO_WORKSPACE
-```
-
-## 2. 安装 Pi，运行免费模拟检查
-
-从 [Node.js 官网](https://nodejs.org/en/download)安装 Node.js 22.19 或更新版本，然后安装锁定的依赖。安装需要网络访问 npm registry。环境若已有 pnpm 11.25.0，可以直接执行第二条命令。
+### 2. 安装 Pi，跑一次本地模拟
 
 ```sh
 npm install --global pnpm@11.25.0
@@ -31,50 +34,59 @@ pnpm install --frozen-lockfile --ignore-scripts
 python -X utf8 bench.py smoke demo-dispatch-reconciliation
 ```
 
-Windows 使用原生 PowerShell 工具，Linux、macOS 和 WSL 使用 Bash 工具。`smoke` 实际启动 Pi，通过本地 OpenAI 兼容流式模拟接口让 Pi 执行读取、列出输入、写入交付物等操作。模拟服务根据已验证的参考产物返回固定工具调用，成功时评分 3/3，模型供应商调用数为零。模拟轨迹用于验证工程流程。
+已有指定版 pnpm 的组员可直接从第二条命令开始。`smoke` 使用原版 Pi 1.5.0 和本地模拟接口，执行读取、终端命令和写入，再独立评分。预期状态 `completed`，评分 **3/3**。
 
-## 3. 用自己的账号运行真实基线
+### 3. 用自己的 DeepSeek API Key 跑真实基线
 
-每次运行一题。真实模型会产生费用，请先在供应商控制台确认模型权限、计费方式和额度。本试点限制每题 300 秒、至多 12 次请求、每次最多 4096 输出 token。输入 token 也会计费，运行预算不能换算成固定金额。首次只跑一道样例。课程通知如指定供应商或替代配置，以课程通知为准。模型版本固定，接入地址要对应自己的地区和业务空间。可参考[百炼 DeepSeek API 文档](https://help.aliyun.com/zh/model-studio/deepseek-api)。
+在 DeepSeek 开放平台创建 API Key，然后在本机终端运行。终端提示 `API Key（隐藏输入）` 时粘贴并回车。也可以在本机设置 `DEEPSEEK_API_KEY`。[创建 API Key](https://platform.deepseek.com/api_keys)
 
-`HW3_API_BASE_URL` 填供应商给出的 OpenAI 兼容 HTTPS 基础地址，通常以 `/compatible-mode/v1` 结尾。`HW3_API_KEY` 在本机终端隐藏输入。`HW3_ROUTE_LABEL` 可选，填如 `bailian-cn-beijing` 的公共标签，供小组归并实验条件。示例变量见 [`.env.example`](.env.example)。
-
-Windows PowerShell
-
-```powershell
-$env:HW3_API_BASE_URL = Read-Host 'OpenAI 兼容基础地址（以 /v1 结尾）'
-$hw3Secret = Read-Host 'API Key' -AsSecureString
-$env:HW3_API_KEY = [System.Net.NetworkCredential]::new('', $hw3Secret).Password
-Remove-Variable hw3Secret
-python -X utf8 bench.py baseline demo-dispatch-reconciliation --allow-paid
-Remove-Item Env:HW3_API_KEY
+```sh
+python -X utf8 bench.py baseline demo-dispatch-reconciliation
 ```
 
-Linux、macOS 和 WSL，在 Bash 中运行
+暂定基线为 **原版 Pi 1.5.0 + DeepSeek-V4.1-Flash-1017**。运行器直连 DeepSeek 官方 API。官方调用名 `deepseek-flash` 目前指向 1017，供应商可以在以后更新该别名。记录会注明实际请求名和运行时间。[DeepSeek 官方调用说明](https://api-docs.deepseek.com/)
 
-```bash
-read -r -p 'OpenAI 兼容基础地址（以 /v1 结尾）: ' HW3_API_BASE_URL
-read -r -s -p 'API Key: ' HW3_API_KEY
-printf '\n'
-export HW3_API_BASE_URL HW3_API_KEY
-python -X utf8 bench.py baseline demo-dispatch-reconciliation --allow-paid
-unset HW3_API_KEY
-```
+试点每题限制 300 秒、最多 12 次请求，每次最多 4096 个输出 token。上限和工具配置见 [`configs/baseline.json`](configs/baseline.json)。API Key 留在本机。
 
-Pi 只接收临时本地网关地址和占位凭据。网关在转发请求时加入真实密钥，记录请求序号、状态和单次输出预算。Pi 以临时工作目录启动，初始材料只有 `inputs/` 和题面内容。评分器随后检查留存的产物副本。终端工具拥有运行账号的普通文件权限，真实实验宜在只含合成任务材料的专用账号、容器或虚拟机中运行，统一实验系统和工具权限。
+### 4. 看运行结果
 
-## 4. 查看结果与提交新题
+终端会打印这次运行的 `runs/<运行目录>`。从 `result.json` 看运行状态和得分，再用其他文件定位结果。
 
-`smoke` 和 `baseline` 将每次记录写到独立的 `runs/` 子目录。真实运行和模拟运行在 `config.json` 中分别标为 `paid` 和 `mock`。
-
-| 文件 | 内容 |
+| 文件 | 用途 |
 | --- | --- |
-| `config.json` | Git 提交及工作树状态、题目版本及摘要、Pi/Node/Python 版本、平台、工具、模型和预算 |
-| `prompt.md`、`trace.jsonl`、`stderr.log` | 题面、原版 Pi 事件轨迹及诊断信息 |
-| `requests.json` | 请求计数、状态和输出上限 |
-| `workspace/` | 原始输入与候选产物的留存副本，跳过链接并限制为 32 MiB 和 2000 个文件 |
-| `score.json`、`result.json` | 核验项、总分、运行状态、耗时、工具调用次数和可用的 token 统计 |
+| `config.json` | 核对 Git 提交、题目版本、Pi、供应商、上游模型名、平台和预算 |
+| `trace.jsonl`、`requests.json` | 回看工具操作、模型请求次数和供应商状态码 |
+| `workspace/out/` | 查看本题交付的对账 CSV 和汇总 JSON |
+| `score.json`、`result.json` | 查看各项验收、分数、耗时和运行状态 |
 
-退出码 `0` 表示通过，`1` 表示已评分且未通过（`check` 中表示正负检查组合失败），`2` 表示配置、执行、预算、产物或评测工程问题。正式统计只汇总同一冻结条件下 `mode=paid` 且 `status=completed` 的评测结果，并单列超时、预算耗尽和外部故障。Pi token 统计供分析，实际费用看供应商账单。原始运行记录只留在本地，课程所需证据应审阅脱敏后另行提交。
+`completed` 表示执行并完成评分，满分才算解题成功。`provider_error` 时先看 `requests.json` 中的 HTTP 状态。`request_limit` 表示达到本次运行的请求上限。`mock` 是流程自检，正式评测使用 `live` 记录。原始轨迹留在本地，报告使用审阅过的证据。
 
-复制 [`templates/task/`](templates/task/) 到 `tasks/<题目ID>/`，填写题面、输入、参考解、独立验收及关键规则反例。运行 `python -X utf8 bench.py check <题目ID>` 后提交 PR，由另一位成员按照[审核规范](CONTRIBUTING.md)复跑并审查。
+## 项目结构
+
+```text
+bench.py                  命令入口：check / smoke / baseline / grade
+benchmark/                验证与评测代码
+  tasks.py                 装载题目、运行参考解与评分器
+  runner.py                启动 Pi，保存轨迹和产物，调用评分器
+  gateway.py               接入 DeepSeek、执行预算并记录请求状态
+  smoke.py                 本地模拟接口的响应
+configs/baseline.json      基线版本、工具、模型接入和预算
+tasks/                    正式题目的存放位置，也包含当前演示题
+  demo-dispatch-reconciliation/
+    task.json              题目元数据
+    prompt.md              Agent 收到的题面
+    inputs/                Agent 开始时拿到的输入
+    evaluation/            组员评审用的参考解、反例和独立评分器
+templates/task/            可复制的空白题目
+runs/                     每次运行的本机输出，由 Git 忽略
+```
+
+基线将 `inputs/` 复制到临时工作目录，向 Pi 提供 `prompt.md`，最后对保存的产物副本独立评分。Windows 使用 PowerShell 工具，Linux、macOS 和 WSL 使用 Bash。命令工具具有运行账号的普通文件权限，正式实验应使用专用环境和可分享的题目材料。
+
+## 贡献一道题
+
+1. 将 `templates/task/` 复制到 `tasks/<题目ID>/`，填写 `task.json`、`prompt.md`、`inputs/` 和 `evaluation/`。
+2. 在仓库根目录运行 `python -X utf8 bench.py check <题目ID>`，确认参考解通过且反例在指定的关键验收项上失败。
+3. 提交 PR，写明任务来源、测什么、如何验收和复跑。由另一位成员独立检查并复跑。
+
+出题和审核细节见[协作规范](CONTRIBUTING.md)。题型、分工和实验讨论事项见[小组讨论稿](docs/benchmark-plan.md)。

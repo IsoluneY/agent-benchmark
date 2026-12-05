@@ -65,7 +65,7 @@ def grade(workspace, original_inputs):
 
 
 if __name__ == "__main__":
-    checks = grade(Path(sys.argv[1]), Path(__file__).parent / "inputs")
+    checks = grade(Path(sys.argv[1]), Path(__file__).resolve().parents[1] / "inputs")
     passed = all(check["passed"] for check in checks)
     print(json.dumps({"passed": passed, "checks": checks}, ensure_ascii=True))
     sys.exit(0 if passed else 1)

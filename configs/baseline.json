@@ -1,14 +1,10 @@
 {
   "pi_version": "1.5.0",
   "model": "deepseek-v4.1-flash-1017",
-  "api": "openai-completions",
-  "context_window": 262144,
+  "api_model": "deepseek-flash",
+  "context_window": 1000000,
   "thinking": "high",
-  "request_overrides": {
-    "enable_thinking": true,
-    "reasoning_effort": "high"
-  },
-  "max_completion_tokens": 4096,
+  "max_output_tokens": 4096,
   "max_requests": 12,
   "timeout_seconds": 300,
   "tools": ["read", "bash", "edit", "write"],

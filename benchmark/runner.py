@@ -2,44 +2,22 @@ import hashlib
 import json
 import os
 import platform
-import re
 import shutil
 import signal
 import subprocess
 import tempfile
 import time
+from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import urlsplit
 
-from scripts.gateway import model_gateway
-from scripts.mock_model import make_mock
-from scripts.tasks import ROOT, component, grade, new_run, prepare, read_json, tool_env, write_json
+from benchmark.gateway import DEEPSEEK_URL, model_gateway, read_api_key
+from benchmark.smoke import make_mock
+from benchmark.tasks import ROOT, component, grade, new_run, prepare, read_json, tool_env, write_json
 
 
 PI = ROOT / "node_modules/@earendil-works/pi-coding-agent/dist/bundle/cli.js"
 SWITCHES = ["--print", "--mode", "json", "--no-session", "--no-extensions", "--no-mcp",
             "--no-skills", "--no-prompt-templates", "--no-context-files", "--no-approve", "--offline"]
-
-
-def provider(mock):
-    if mock:
-        return None, None, "local-mock"
-    key = os.getenv("HW3_API_KEY", "").strip()
-    base = os.getenv("HW3_API_BASE_URL", "").strip().rstrip("/")
-    if not key or not base:
-        raise ValueError("请在当前 shell 设置 HW3_API_KEY 和 HW3_API_BASE_URL。")
-    try:
-        url = urlsplit(base)
-        valid = (url.scheme == "https" and url.hostname and not url.username and not url.password
-                 and not url.query and not url.fragment and url.path.endswith("/v1"))
-    except ValueError:
-        valid = False
-    if not valid:
-        raise ValueError("HW3_API_BASE_URL 须为 HTTPS 的 OpenAI 兼容 /v1 基础地址。")
-    route = os.getenv("HW3_ROUTE_LABEL", "course-compatible").strip()
-    if not re.fullmatch(r"[a-z][a-z0-9-]{0,39}", route):
-        raise ValueError("HW3_ROUTE_LABEL 须为简短的公共标签，只用小写英文字母、数字和连字符。")
-    return base + "/chat/completions", key, route
 
 
 def task_digest(task):
@@ -68,13 +46,14 @@ def repository_revision():
 def pi_arguments(agent_dir, base, config, tools):
     model = {
         "id": config["model"], "name": config["model"], "reasoning": True, "input": ["text"],
-        "contextWindow": config["context_window"], "maxTokens": config["max_completion_tokens"],
-        "compat": {"thinkingFormat": "qwen", "supportsDeveloperRole": False,
-                   "maxTokensField": "max_completion_tokens", "supportsStore": False,
+        "contextWindow": config["context_window"], "maxTokens": config["max_output_tokens"],
+        "compat": {"thinkingFormat": "deepseek", "supportsDeveloperRole": False,
+                   "requiresReasoningContentOnAssistantMessages": True,
+                   "maxTokensField": "max_tokens", "supportsStore": False,
                    "supportsStrictMode": False},
     }
     write_json(agent_dir / "models.json", {"providers": {"hw3": {
-        "baseUrl": base, "apiKey": "local-pi", "api": config["api"], "models": [model],
+        "baseUrl": base, "apiKey": "local-pi", "api": "openai-completions", "models": [model],
     }}})
     write_json(agent_dir / "settings.json", {
         "quietStartup": True, "retry": {"enabled": False}, "compaction": {"enabled": False},
@@ -181,12 +160,13 @@ def result_status(evidence, trace, returncode, interrupted, omitted, mock):
 
 
 def run_baseline(task, spec, mock):
-    upstream, key, route = provider(mock)
     node = shutil.which("node")
     if not node or not PI.is_file():
         raise ValueError("请安装 Node.js，并在仓库根目录按 README 安装锁定的 Pi 依赖。")
     config = read_json(ROOT / "configs/baseline.json")
+    key = None if mock else read_api_key()
     run = new_run(spec["id"])
+    started_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
     started = time.monotonic()
     shell_tool = config["windows_shell_tool"] if os.name == "nt" else "bash"
     tools = [shell_tool if tool == "bash" else tool for tool in config["tools"]]
@@ -218,10 +198,13 @@ def run_baseline(task, spec, mock):
                 fixture = {file.name: file.read_text(encoding="utf-8") for file in (fixture_path / "out").iterdir()}
                 mock_reply = make_mock(config, shell_tool, fixture)
 
-            with model_gateway(config, upstream, key, mock_reply) as (base, evidence):
+            with model_gateway(config, key, mock_reply) as (base, evidence):
                 switches, model = pi_arguments(agent_dir, base, config, tools)
                 write_json(run / "config.json", {
-                    "mode": "mock" if mock else "paid", "route_label": route, "task": spec,
+                    "mode": "mock" if mock else "live", "task": spec,
+                    "started_at_utc": started_at,
+                    "provider": "local-mock" if mock else "deepseek", "api_model": config["api_model"],
+                    "api_endpoint": None if mock else DEEPSEEK_URL, "model_resolution": "provider_alias",
                     "task_sha256": task_digest(task), "pi_observed_version": observed, "node": node_version,
                     "python": platform.python_version(), "platform": platform.system(),
                     "machine_architecture": platform.machine(), "baseline": config, "cli_flags": switches,
