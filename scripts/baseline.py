@@ -51,6 +51,20 @@ def task_digest(task):
     return digest.hexdigest()
 
 
+def repository_revision():
+    git = shutil.which("git")
+    if git is None:
+        return None
+    try:
+        commit = subprocess.check_output([git, "rev-parse", "HEAD"], cwd=ROOT,
+                                         stderr=subprocess.DEVNULL, text=True, timeout=5).strip()
+        changes = subprocess.check_output([git, "status", "--porcelain"], cwd=ROOT,
+                                          stderr=subprocess.DEVNULL, timeout=5)
+    except (OSError, subprocess.SubprocessError):
+        return None
+    return {"commit": commit, "working_tree_changed": bool(changes)}
+
+
 def pi_arguments(agent_dir, base, config, tools):
     model = {
         "id": config["model"], "name": config["model"], "reasoning": True, "input": ["text"],
@@ -211,7 +225,7 @@ def run_baseline(task, spec, mock):
                     "task_sha256": task_digest(task), "pi_observed_version": observed, "node": node_version,
                     "python": platform.python_version(), "platform": platform.system(),
                     "machine_architecture": platform.machine(), "baseline": config, "cli_flags": switches,
-                    "pi_model": model,
+                    "revision": repository_revision(), "pi_model": model,
                     "settings": read_json(agent_dir / "settings.json"),
                 })
                 args = [node, str(PI), *switches, (task / "prompt.md").read_text(encoding="utf-8")]

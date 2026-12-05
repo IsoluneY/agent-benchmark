@@ -4,6 +4,11 @@
 /.pi/
 /.cache/
 /.local/
+/cache/
+/logs/
+/secrets/
+/.secrets/
+/.credentials/
 /datasets/
 /models/
 /submissions/
@@ -11,12 +16,14 @@ __pycache__/
 .pytest_cache/
 *.py[cod]
 *.log
+*.log.*
 *.err
 *.jsonl
 *.har
 *.local.*
 .env
 .env.*
+*.env
 !.env.example
 .npmrc
 .netrc

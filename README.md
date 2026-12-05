@@ -69,7 +69,7 @@ Pi 只接收临时本地网关地址和占位凭据。网关在转发请求时�
 
 | 文件 | 内容 |
 | --- | --- |
-| `config.json` | 题目版本及摘要、Pi/Node/Python 版本、平台、工具、模型和预算 |
+| `config.json` | Git 提交及工作树状态、题目版本及摘要、Pi/Node/Python 版本、平台、工具、模型和预算 |
 | `prompt.md`、`trace.jsonl`、`stderr.log` | 题面、原版 Pi 事件轨迹及诊断信息 |
 | `requests.json` | 请求计数、状态和输出上限 |
 | `workspace/` | 原始输入与候选产物的留存副本，跳过链接并限制为 32 MiB 和 2000 个文件 |
