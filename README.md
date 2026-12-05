@@ -68,7 +68,7 @@ python -X utf8 bench.py baseline demo-dispatch-reconciliation
 | `requests.json` | 模型请求次数、状态和输出上限 |
 | `workspace/`、`prompt.md` | 保存的工作目录和任务说明 |
 
-`completed` 表示运行正常结束并完成评分，全部验收通过表示产物合格。`timeout`、`request_limit`、`provider_error` 等状态应结合分项评分记录。原始轨迹保留在本机，共享经过审阅的实验摘要，记录方式见[实验记录](docs/experiments.md)。
+`completed` 表示运行正常结束并完成评分，全部验收通过表示产物合格。`timeout`、`request_limit`、`provider_error` 等状态应结合分项评分记录。原始轨迹保留在本机，实验摘要写入各题的 `README.md`，记录要求见[提交规范](CONTRIBUTING.md)。
 
 重新评分时，将 `RUN_ID` 换成真实目录名。
 
@@ -116,9 +116,7 @@ agent-benchmark/
 │       ├── prompt.md           Agent 收到的任务说明
 │       ├── inputs/             Agent 的初始资源
 │       └── evaluation/         reference.py、negative.py、grade.py 等
-├── docs/
-│   ├── design.md               完整研究设计与小组讨论事项
-│   └── experiments.md          实验记录格式与汇总方法
+├── docs/design.md              完整研究设计与小组讨论事项
 ├── tests/                      评测工程的回归检查
 ├── .github/                    PR 模板
 ├── package.json                Pi 版本与包管理器要求
