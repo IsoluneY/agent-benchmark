@@ -43,3 +43,11 @@ secrets.json
 *.pt
 Thumbs.db
 .DS_Store
+
+# Reviewed run evidence is committed under results/ with its original artifacts.
+!/results/**/*.jsonl
+!/results/**/*.log
+!/results/**/*.err
+!/results/**/*.zip
+!/results/**/*.tar
+!/results/**/*.tar.gz

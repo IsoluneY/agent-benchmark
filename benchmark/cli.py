@@ -12,6 +12,8 @@ def main():
     commands = parser.add_subparsers(dest="command", required=True)
     auth = commands.add_parser("auth", help="保存、查看状态或清除本机 DeepSeek 凭据")
     auth.add_argument("action", choices=("set", "status", "clear"))
+    export = commands.add_parser("export", help="将本机运行结果整理到 results/，随题目提交")
+    export.add_argument("run_directory", type=Path)
     descriptions = {
         "check": "运行参考解和反例，验证评分器",
         "grade": "对已有工作目录重新评分",
@@ -30,6 +32,10 @@ def main():
             from benchmark.credentials import manage_credentials
 
             return manage_credentials(args.action)
+        if args.command == "export":
+            from benchmark.results import export_run
+
+            return export_run(args.run_directory)
         task, spec = load_task(args.task_id)
         if args.command == "check":
             return check(task, spec)

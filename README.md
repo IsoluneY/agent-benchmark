@@ -68,7 +68,13 @@ python -X utf8 bench.py baseline demo-dispatch-reconciliation
 | `requests.json` | 模型请求次数、状态和输出上限 |
 | `workspace/`、`prompt.md` | 保存的工作目录和任务说明 |
 
-`completed` 表示运行正常结束并完成评分，全部验收通过表示产物合格。`timeout`、`request_limit`、`provider_error` 等状态应结合分项评分记录。原始轨迹保留在本机，实验摘要写入各题的 `README.md`，记录要求见[提交规范](CONTRIBUTING.md)。
+`completed` 表示运行正常结束并完成评分，全部验收通过表示产物合格。`timeout`、`request_limit`、`provider_error` 等状态应结合分项评分记录。运行完成后，导出结果并随题目提交，实验报告从 `results/` 汇总。
+
+```sh
+python -X utf8 bench.py export "runs/RUN_ID"
+```
+
+将 `RUN_ID` 换成实际目录名，得到 `results/<题目ID>/<运行目录>/`，保留配置、评分、请求记录、压缩轨迹和产物。导出会检查常见凭据并隐去日志中的本机用户目录，提交前查看生成内容。目录格式见[评测结果](results/README.md)。
 
 重新评分时，将 `RUN_ID` 换成真实目录名。
 
@@ -83,14 +89,15 @@ CLI 退出码 `0` 表示检查或评分通过，`1` 表示有效的未通过结�
 1. 每位成员从 `main` 建立一个个人出题分支，例如 `members/alex`，在该分支中完成自己负责的约 10 道题。每道题选用小写字母、数字和连字符组成唯一 ID，将 `tasks/_template/` 整个复制到 `tasks/<题目ID>/`。
 2. 填写 `README.md` 的动机与材料来源、`task.json` 的元数据、`prompt.md` 的任务说明，以及 `inputs/` 的必要资源。题面明确环境、交付路径、约束和验收条件。
 3. 在 `evaluation/` 编写参考解、独立评分器和关键反例。评分器应接受不同的正确实现。反例违反的验收项 ID 填入 `task.json` 的 `negative_check`。
-4. 执行下面两条命令，将结果登记进题目说明和 PR。发现题目或评分器缺陷后提高 revision，保留旧记录并复测。
+4. 执行下面的命令，将结果登记进题目说明和 PR。发现题目或评分器缺陷后提高 revision，保留旧记录并复测。
 
 ```sh
 python -X utf8 bench.py check TASK_ID
 python -X utf8 bench.py baseline TASK_ID
+python -X utf8 bench.py export "runs/RUN_ID"
 ```
 
-将 `TASK_ID` 替换为题目 ID。个人分支可随着进度多次提交，完成自己负责的全部题目后，统一向 `main` 提交 PR。PR 列出各题的 ID、revision、动机、参考解与反例结果、真实基线的配置、状态、得分和证据索引。提交前检查 `git diff` 和暂存内容。Key、原始日志、运行目录和依赖目录留在本机。脚本输出格式等细节见[出题与验证规范](CONTRIBUTING.md)。
+将 `TASK_ID` 替换为题目 ID，`RUN_ID` 替换为运行目录名。个人分支可随着进度多次提交，完成自己负责的全部题目后，统一向 `main` 提交 PR，同时提交 `tasks/<题目ID>/` 和 `results/<题目ID>/`。PR 列出各题的 ID、revision、动机、验证结果和结果目录。提交前检查 `git diff` 和暂存内容。Key 和依赖保留在本机。脚本输出格式等细节见[出题与验证规范](CONTRIBUTING.md)。
 
 ## 4. 项目结构
 
@@ -104,6 +111,7 @@ agent-benchmark/
 │   ├── tasks.py                题目装载、工作区准备和独立评分
 │   ├── runner.py               Pi 启动、产物收集与运行记录
 │   ├── gateway.py              DeepSeek 接入和请求预算
+│   ├── results.py              整理可提交的运行结果
 │   ├── credentials.py          本机凭据保存与读取
 │   └── smoke.py                模拟模型响应
 ├── configs/baseline.json        基线配置的统一入口
@@ -118,10 +126,11 @@ agent-benchmark/
 │       └── evaluation/         reference.py、negative.py、grade.py 等
 ├── docs/design.md              Benchmark 完整研究设计
 ├── tests/                      评测工程的回归检查
+├── results/                    随题目共享的配置、轨迹、产物与评分
 ├── .github/                    PR 模板
 ├── package.json                Pi 版本与包管理器要求
 ├── pnpm-lock.yaml              依赖锁定
 └── runs/                       本机轨迹、产物与评分，由 Git 忽略
 ```
 
-题目所需输入和验收脚本随仓库共享。`node_modules/`、缓存和运行记录由 `.gitignore` 排除。修改评测代码后，可运行 `python -X utf8 -m unittest discover -s tests`，并复跑 `check` 和 `smoke` 验证入口。
+题目和 `results/` 随仓库共享。本机 `runs/`、依赖、缓存和凭据由 `.gitignore` 排除。修改评测代码后，可运行 `python -X utf8 -m unittest discover -s tests`，并复跑 `check` 和 `smoke` 验证入口。
