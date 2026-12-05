@@ -1,0 +1,8 @@
+{
+  "id": "demo-dispatch-reconciliation",
+  "revision": 1,
+  "title": "生成仓库发运对账交接包",
+  "deliverable": "资料与数据产物",
+  "tags": ["多源约束", "时点与版本", "金额边界", "产物一致性"],
+  "negative_check": "reconciliation"
+}

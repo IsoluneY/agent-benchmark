@@ -1,0 +1,14 @@
+shipment_id,event_utc,status,agreed_usd
+S-103,2026-11-30T10:15:01Z,cancelled,
+S-109,2026-11-30T10:15:00Z,dispatched,5.00
+S-108,2026-11-30T10:14:59Z,cancelled,
+S-105,2026-11-30T10:11:00Z,cancelled,
+S-106,2026-11-30T10:00:00Z,dispatched,38.00
+S-101,2026-11-30T09:41:00Z,dispatched,20.00
+S-108,2026-11-30T10:09:00Z,dispatched,7.00
+S-103,2026-11-30T10:15:00Z,dispatched,15.00
+S-102,2026-11-30T10:01:00Z,dispatched,20.00
+S-110,2026-11-30T10:15:01Z,dispatched,5.00
+S-104,2026-11-30T09:55:00Z,dispatched,12.00
+S-111,2026-11-30T09:59:00Z,cancelled,
+S-107,2026-11-30T10:12:00Z,dispatched,11.31
