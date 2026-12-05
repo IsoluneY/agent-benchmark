@@ -1,10 +1,6 @@
 import json
-import os
 import re
-import sys
-import warnings
 from contextlib import contextmanager
-from getpass import GetPassWarning, getpass
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from threading import Lock, Thread
 from urllib.error import HTTPError, URLError
@@ -12,20 +8,6 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 
 DEEPSEEK_URL = "https://api.deepseek.com/chat/completions"
-
-
-def read_api_key():
-    key = os.getenv("DEEPSEEK_API_KEY", "").strip()
-    if not key and sys.stdin.isatty() and sys.stderr.isatty():
-        with warnings.catch_warnings():
-            warnings.simplefilter("error", GetPassWarning)
-            try:
-                key = getpass("API Key（隐藏输入）: ").strip()
-            except (GetPassWarning, EOFError):
-                pass
-    if not key:
-        raise ValueError("缺少 DeepSeek API Key。请在交互终端运行，或设置 DEEPSEEK_API_KEY。")
-    return key
 
 
 class NoRedirect(HTTPRedirectHandler):

@@ -10,6 +10,8 @@ from benchmark.tasks import SAMPLE, check, grade, load_task
 def main():
     parser = argparse.ArgumentParser(description="作业三题目验证与 Pi 基线")
     commands = parser.add_subparsers(dest="command", required=True)
+    auth = commands.add_parser("auth", help="保存、查看状态或清除本机 DeepSeek 凭据")
+    auth.add_argument("action", choices=("set", "status", "clear"))
     descriptions = {
         "check": "运行参考解和反例，验证评分器",
         "grade": "对已有工作目录重新评分",
@@ -24,6 +26,10 @@ def main():
     args = parser.parse_args()
 
     try:
+        if args.command == "auth":
+            from benchmark.credentials import manage_credentials
+
+            return manage_credentials(args.action)
         task, spec = load_task(args.task_id)
         if args.command == "check":
             return check(task, spec)

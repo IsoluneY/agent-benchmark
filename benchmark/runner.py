@@ -10,7 +10,8 @@ import time
 from datetime import datetime, timezone
 from pathlib import Path
 
-from benchmark.gateway import DEEPSEEK_URL, model_gateway, read_api_key
+from benchmark.credentials import read_api_key
+from benchmark.gateway import DEEPSEEK_URL, model_gateway
 from benchmark.smoke import make_mock
 from benchmark.tasks import ROOT, component, grade, new_run, prepare, read_json, tool_env, write_json
 

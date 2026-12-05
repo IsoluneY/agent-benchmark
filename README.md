@@ -29,10 +29,15 @@ python -X utf8 bench.py smoke demo-dispatch-reconciliation
 **3. 运行真实基线**
 
 ```sh
+python -X utf8 bench.py auth set
 python -X utf8 bench.py baseline demo-dispatch-reconciliation
 ```
 
-创建自己的 DeepSeek API Key 后，在本机终端提示时隐藏输入，或预先设置 `DEEPSEEK_API_KEY`。暂定基线采用原版 Pi **1.5.0**。官方 API 调用名 `deepseek-flash` 当前指向 DeepSeek-V4.1-Flash-1017，服务端可能更新别名。每次运行都会记录请求模型名、时间和配置。[创建 Key](https://platform.deepseek.com/api_keys) · [DeepSeek 官方文档](https://api-docs.deepseek.com/)
+先创建 DeepSeek API Key，再在 `auth set` 的隐藏提示中粘贴。每台机器的当前用户只需配置一次，以后从新终端直接运行 `baseline`。凭据在仓库之外的用户目录 `~/.agent-benchmark/deepseek.key`，Windows 用当前用户的 DPAPI 加密，macOS、Linux 和 WSL 以仅当前用户可访问的权限保存。脚本可用 `DEEPSEEK_API_KEY` 临时覆盖本机凭据。[创建 Key](https://platform.deepseek.com/api_keys)
+
+运行 `python -X utf8 bench.py auth status` 查看凭据来源，重跑 `auth set` 可更新，`python -X utf8 bench.py auth clear` 可清除本机凭据。
+
+暂定基线采用原版 Pi **1.5.0**。官方调用名 `deepseek-flash` 当前指向 DeepSeek-V4.1-Flash-1017，服务端可能更新别名。每次运行都会记录请求模型名、时间和配置。[DeepSeek 官方文档](https://api-docs.deepseek.com/)
 
 工具和运行预算见 [`configs/baseline.json`](configs/baseline.json)。Windows 使用 PowerShell，Linux、macOS 和 WSL 使用 Bash。正式对比应统一系统和工具，在专用环境中运行。
 
@@ -68,9 +73,12 @@ tasks/<题目ID>/          每道题使用相同布局
   evaluation/           参考解、反例和独立评分器
 templates/task/         空白题目模板
 docs/                   小组讨论稿
+tests/                  本机凭据的回归检查
 runs/                   本机运行结果，由 Git 忽略
 ```
 
 ## 提交新题
 
 从 `main` 建分支，将 [`templates/task/`](templates/task/) 复制到 `tasks/<题目ID>/`，填写题面、输入和验收脚本。运行 `python -X utf8 bench.py check <题目ID>`，通过后提 PR，由另一位成员独立复跑和审核。详见[出题与交叉审核规范](CONTRIBUTING.md)和[小组讨论稿](docs/benchmark-plan.md)。
+
+修改凭据逻辑后，运行 `python -X utf8 -m unittest discover -s tests`。回归检查用临时用户目录和模拟 Key，无需个人凭据。
