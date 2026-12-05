@@ -1,6 +1,6 @@
 # 题目说明
 
-<!-- 复制整个 templates/task/ 到 tasks/<题目ID>/，填写本说明及其他文件。 -->
+<!-- 复制整个 tasks/_template/ 到 tasks/<题目ID>/，填写本说明及其他文件。 -->
 
 ## 出题动机
 

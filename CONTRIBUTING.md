@@ -3,7 +3,7 @@
 ## 编写与提交
 
 1. 在[题库索引](tasks/README.md)或 GitHub Issue 中登记拟测能力、场景和可验证产物。每题用小写 ASCII 和连字符命名。样例前缀 `demo-` 只用于演示。
-2. 每位成员从 `main` 建立一个个人出题分支，例如 `members/alex`，在其中完成自己负责的约 10 道题。每道题复制一份 `templates/task/` 到 `tasks/<题目ID>/`。填写 `task.json` 并保持 ID 与目录一致。`deliverable` 填主要产物类型，`tags` 填有证据可定位的能力。
+2. 每位成员从 `main` 建立一个个人出题分支，例如 `members/alex`，在其中完成自己负责的约 10 道题。每道题复制一份 `tasks/_template/` 到 `tasks/<题目ID>/`。填写 `task.json` 并保持 ID 与目录一致。`deliverable` 填主要产物类型，`tags` 填有证据可定位的能力。
 3. 在题目 `README.md` 中记录动机、材料来源与验证证据。`prompt.md` 写清工作目标、输入、优先级、边界、完成格式和环境。输入用原创合成或已确认可分享的材料。整理可解释的业务难度，避免靠缺失线索、冷知识和随机外部状态制造失败。题面列出的关键规则都应能验收。
 4. 在 `evaluation/` 中编写 `reference.py`、`grade.py`、`negative.py`。参考解走一条合理的工作路径。评分器根据产物和可信固定条件独立评分，允许合理的实现和格式变体。反例应在接近正确的结果中违反一条关键要求，将对应的检查 ID 写进 `task.json` 的 `negative_check`。必要时增加边界和等价输出检查。
 5. 运行 `python -X utf8 bench.py check <题目ID>`，确认参考解通过、关键反例被拒绝。

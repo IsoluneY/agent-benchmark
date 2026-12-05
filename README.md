@@ -80,7 +80,7 @@ CLI 退出码 `0` 表示检查或评分通过，`1` 表示有效的未通过结�
 
 ## 3. 编写与提交新题
 
-1. 每位成员从 `main` 建立一个个人出题分支，例如 `members/alex`，在该分支中完成自己负责的约 10 道题。每道题选用小写字母、数字和连字符组成唯一 ID，将 `templates/task/` 整个复制到 `tasks/<题目ID>/`。
+1. 每位成员从 `main` 建立一个个人出题分支，例如 `members/alex`，在该分支中完成自己负责的约 10 道题。每道题选用小写字母、数字和连字符组成唯一 ID，将 `tasks/_template/` 整个复制到 `tasks/<题目ID>/`。
 2. 填写 `README.md` 的动机与材料来源、`task.json` 的元数据、`prompt.md` 的任务说明，以及 `inputs/` 的必要资源。题面明确环境、交付路径、约束和验收条件。
 3. 在 `evaluation/` 编写参考解、独立评分器和关键反例。评分器应接受不同的正确实现。反例违反的验收项 ID 填入 `task.json` 的 `negative_check`。
 4. 执行下面两条命令，将结果登记进题目说明和 PR。发现题目或评分器缺陷后提高 revision，保留旧记录并复测。
@@ -109,13 +109,13 @@ agent-benchmark/
 ├── configs/baseline.json        基线配置的统一入口
 ├── tasks/
 │   ├── README.md               题库索引与验证状态
+│   ├── _template/              统一的空白题目
 │   └── <题目ID>/
 │       ├── README.md           动机、验收设计和验证记录
 │       ├── task.json           ID、revision、标签与反例检查项
 │       ├── prompt.md           Agent 收到的任务说明
 │       ├── inputs/             Agent 的初始资源
 │       └── evaluation/         reference.py、negative.py、grade.py 等
-├── templates/task/             统一的空白题目
 ├── docs/
 │   ├── design.md               完整研究设计与小组讨论事项
 │   └── experiments.md          实验记录格式与汇总方法
