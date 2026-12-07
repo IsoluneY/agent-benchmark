@@ -1,0 +1,26 @@
+{
+  "requests": [
+    {
+      "number": 1,
+      "status": 200,
+      "api_model": "deepseek-flash",
+      "max_output_tokens": 65536,
+      "response_model": "deepseek-flash"
+    },
+    {
+      "number": 2,
+      "status": 200,
+      "api_model": "deepseek-flash",
+      "max_output_tokens": 65536,
+      "response_model": "deepseek-flash"
+    },
+    {
+      "number": 3,
+      "status": 200,
+      "api_model": "deepseek-flash",
+      "max_output_tokens": 65536,
+      "response_model": "deepseek-flash"
+    }
+  ],
+  "budget_exhausted": false
+}

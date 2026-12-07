@@ -1,0 +1,8 @@
+{
+  "id": "wt-licensed-dispatch",
+  "revision": 1,
+  "title": "生成持证现场维修派单表",
+  "deliverable": "派单 CSV 与成本汇总 JSON",
+  "tags": ["技能与执照约束", "资源互斥", "全局成本", "产物一致性"],
+  "negative_check": "licensed_assignment"
+}

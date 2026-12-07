@@ -1,0 +1,94 @@
+{
+  "mode": "live",
+  "task": {
+    "id": "wt-atomic-ledger",
+    "revision": 3,
+    "title": "核对重复投递与资金不足下的原子余额账本",
+    "deliverable": "余额 CSV 与事件审计 JSON",
+    "tags": [
+      "事件顺序",
+      "幂等去重",
+      "原子转账",
+      "产物一致性"
+    ],
+    "negative_check": "idempotent_balances"
+  },
+  "started_at_utc": "2026-12-07T05:10:44+00:00",
+  "provider": "deepseek",
+  "api_model": "deepseek-flash",
+  "api_endpoint": "https://api.deepseek.com/chat/completions",
+  "model_resolution": "provider_alias",
+  "task_sha256": "891cea892bbd9994fdd38a01e5b0097704d7e9512089a14d37e8b8901465b298",
+  "pi_observed_version": "1.5.0",
+  "node": "v24.14.0",
+  "python": "3.12.16",
+  "platform": "Windows",
+  "machine_architecture": "AMD64",
+  "baseline": {
+    "pi_version": "1.5.0",
+    "model": "deepseek-v4.1-flash-1017",
+    "api_model": "deepseek-flash",
+    "context_window": 1000000,
+    "thinking": "high",
+    "max_output_tokens": 65536,
+    "max_requests": 128,
+    "timeout_seconds": 300,
+    "tools": [
+      "read",
+      "bash",
+      "edit",
+      "write"
+    ],
+    "windows_shell_tool": "powershell"
+  },
+  "cli_flags": [
+    "--print",
+    "--mode",
+    "json",
+    "--no-session",
+    "--no-extensions",
+    "--no-mcp",
+    "--no-skills",
+    "--no-prompt-templates",
+    "--no-context-files",
+    "--no-approve",
+    "--offline",
+    "--model",
+    "hw3/deepseek-v4.1-flash-1017",
+    "--thinking",
+    "high",
+    "--tools",
+    "read,powershell,edit,write"
+  ],
+  "revision": {
+    "commit": "584d36d3ac47082c1412350b4cdb6de396937766",
+    "working_tree_changed": true
+  },
+  "pi_model": {
+    "id": "deepseek-v4.1-flash-1017",
+    "name": "deepseek-v4.1-flash-1017",
+    "reasoning": true,
+    "input": [
+      "text"
+    ],
+    "contextWindow": 1000000,
+    "maxTokens": 65536,
+    "compat": {
+      "thinkingFormat": "deepseek",
+      "supportsDeveloperRole": false,
+      "requiresReasoningContentOnAssistantMessages": true,
+      "maxTokensField": "max_tokens",
+      "supportsStore": false,
+      "supportsStrictMode": false
+    }
+  },
+  "settings": {
+    "quietStartup": true,
+    "retry": {
+      "enabled": false
+    },
+    "compaction": {
+      "enabled": false
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "checked_utc": "2026-12-07T05:32:48.068054+00:00",
+  "status": "completed_and_evidence_verified",
+  "user_authorized_live_run": true,
+  "tasks": 10,
+  "real_model_requests_sent": 51,
+  "completed_tasks": 10,
+  "passed_tasks": 10,
+  "credential_value_logged": false,
+  "execution_context": "Windows normal account needed for DPAPI; credentials remain outside repository"
+}

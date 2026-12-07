@@ -1,0 +1,40 @@
+{
+  "claims": [
+    {
+      "claim": "C01",
+      "pay_cents": 1200,
+      "status": "paid"
+    },
+    {
+      "claim": "C02",
+      "pay_cents": 300,
+      "status": "paid"
+    },
+    {
+      "claim": "C03",
+      "pay_cents": 8000,
+      "status": "paid"
+    },
+    {
+      "claim": "C04",
+      "pay_cents": 0,
+      "status": "excluded"
+    },
+    {
+      "claim": "C05",
+      "pay_cents": 0,
+      "status": "duplicate"
+    },
+    {
+      "claim": "C06",
+      "pay_cents": 0,
+      "status": "unapproved"
+    },
+    {
+      "claim": "C07",
+      "pay_cents": 7200,
+      "status": "paid"
+    }
+  ],
+  "total_cents": 16700
+}

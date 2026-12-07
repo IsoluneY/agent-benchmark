@@ -1,0 +1,10 @@
+{
+  "service": "api",
+  "count_severities": [
+    "major"
+  ],
+  "start": 0,
+  "end": 70,
+  "free_minutes": 10,
+  "credit_per_minute_cents": 20
+}

@@ -1,0 +1,585 @@
+{
+  "scope": "actual shared-config Pi/DeepSeek live runs only; no old Codex pilot scores",
+  "runs": [
+    {
+      "id": "wt-expense-policy",
+      "run": "runs/20261207T050854Z-wt-expense-policy-dff7807d",
+      "baseline_exit_code": 0,
+      "recorded_utc": "2026-12-07T05:09:09.077461+00:00",
+      "result": {
+        "status": "completed",
+        "score": {
+          "passed": true,
+          "earned": 5,
+          "possible": 5,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "原始输入文件集合与字节保持一致"
+            },
+            {
+              "id": "claim_coverage",
+              "passed": true,
+              "detail": "每笔申请恰好出现一次，CSV字段和整数金额合法；行序不限"
+            },
+            {
+              "id": "eligibility",
+              "passed": true,
+              "detail": "按去重、审批和费用类别优先级判断状态"
+            },
+            {
+              "id": "daily_limits",
+              "passed": true,
+              "detail": "汇率四舍五入后逐人逐日逐类应用累计上限"
+            },
+            {
+              "id": "summary",
+              "passed": true,
+              "detail": "汇总总额16715分、状态数量及CSV合计一致"
+            }
+          ]
+        },
+        "pi_exit_code": 0,
+        "trace": {
+          "agent_end": true,
+          "assistant_stop": "stop",
+          "tool_calls": 7,
+          "invalid_lines": 0,
+          "usage": {
+            "input": 3972,
+            "output": 1903,
+            "cacheRead": 13312,
+            "cacheWrite": 0
+          },
+          "usage_events": 5
+        },
+        "artifacts_omitted": false,
+        "elapsed_seconds": 14.063
+      },
+      "export_exit_code": 0,
+      "shared_result": "results/wt-expense-policy/20261207T050854Z-wt-expense-policy-dff7807d"
+    },
+    {
+      "id": "wt-sla-credit",
+      "run": "runs/20261207T050909Z-wt-sla-credit-0a2e32a8",
+      "baseline_exit_code": 0,
+      "recorded_utc": "2026-12-07T05:09:19.478375+00:00",
+      "result": {
+        "status": "completed",
+        "score": {
+          "passed": true,
+          "earned": 5,
+          "possible": 5,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "原始输入文件集合与字节保持一致"
+            },
+            {
+              "id": "artifact_schema",
+              "passed": true,
+              "detail": "交付单个SLA审计对象及三个约定字段"
+            },
+            {
+              "id": "covered_minutes",
+              "passed": true,
+              "detail": "半开区间取窗、合并重叠并扣除已批准维护，计40分钟"
+            },
+            {
+              "id": "credit",
+              "passed": true,
+              "detail": "扣除免费10分钟后赔600分，不重复扣免赔额"
+            },
+            {
+              "id": "incident_scope",
+              "passed": true,
+              "detail": "仅包含扣除维护后仍有分钟的O1/O2/O4，集合次序不限"
+            }
+          ]
+        },
+        "pi_exit_code": 0,
+        "trace": {
+          "agent_end": true,
+          "assistant_stop": "stop",
+          "tool_calls": 3,
+          "invalid_lines": 0,
+          "usage": {
+            "input": 2604,
+            "output": 1224,
+            "cacheRead": 8832,
+            "cacheWrite": 0
+          },
+          "usage_events": 4
+        },
+        "artifacts_omitted": false,
+        "elapsed_seconds": 10.015
+      },
+      "export_exit_code": 0,
+      "shared_result": "results/wt-sla-credit/20261207T050909Z-wt-sla-credit-0a2e32a8"
+    },
+    {
+      "id": "wt-dependency-upgrade",
+      "run": "runs/20261207T050919Z-wt-dependency-upgrade-49ec784d",
+      "baseline_exit_code": 0,
+      "recorded_utc": "2026-12-07T05:09:29.260938+00:00",
+      "result": {
+        "status": "completed",
+        "score": {
+          "passed": true,
+          "earned": 4,
+          "possible": 4,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "原始输入文件集合与字节保持一致"
+            },
+            {
+              "id": "production_scope",
+              "passed": true,
+              "detail": "只升级生产可达且当前阻断的net与ssl；行序不限"
+            },
+            {
+              "id": "safe_minimum",
+              "passed": true,
+              "detail": "同主版本、非降级、避开所有阻断区间且选最小安全版本"
+            },
+            {
+              "id": "advisory_evidence",
+              "passed": true,
+              "detail": "列当前安装版本触发的阻断公告，公告次序不限"
+            }
+          ]
+        },
+        "pi_exit_code": 0,
+        "trace": {
+          "agent_end": true,
+          "assistant_stop": "stop",
+          "tool_calls": 7,
+          "invalid_lines": 0,
+          "usage": {
+            "input": 2697,
+            "output": 838,
+            "cacheRead": 9216,
+            "cacheWrite": 0
+          },
+          "usage_events": 4
+        },
+        "artifacts_omitted": false,
+        "elapsed_seconds": 9.421
+      },
+      "export_exit_code": 0,
+      "shared_result": "results/wt-dependency-upgrade/20261207T050919Z-wt-dependency-upgrade-49ec784d"
+    },
+    {
+      "id": "wt-redaction-plan",
+      "run": "runs/20261207T050929Z-wt-redaction-plan-381d3610",
+      "baseline_exit_code": 0,
+      "recorded_utc": "2026-12-07T05:09:43.593514+00:00",
+      "result": {
+        "status": "completed",
+        "score": {
+          "passed": true,
+          "earned": 5,
+          "possible": 5,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "原始输入文件集合与字节保持一致"
+            },
+            {
+              "id": "document_coverage",
+              "passed": true,
+              "detail": "每份文档恰好一个清单，字段ID不重复，文档和字段数组次序不限"
+            },
+            {
+              "id": "mandatory_redaction",
+              "passed": true,
+              "detail": "强制遮盖个人邮箱与薪资，身份或同意不能覆盖"
+            },
+            {
+              "id": "consent_validity",
+              "passed": true,
+              "detail": "到期同意和用途不匹配的同意不允许公开"
+            },
+            {
+              "id": "minimal_redaction",
+              "passed": true,
+              "detail": "仅遮盖必要字段，不额外遮盖staff默认公开或有效同意字段"
+            }
+          ]
+        },
+        "pi_exit_code": 0,
+        "trace": {
+          "agent_end": true,
+          "assistant_stop": "stop",
+          "tool_calls": 7,
+          "invalid_lines": 0,
+          "usage": {
+            "input": 2808,
+            "output": 1336,
+            "cacheRead": 12416,
+            "cacheWrite": 0
+          },
+          "usage_events": 5
+        },
+        "artifacts_omitted": false,
+        "elapsed_seconds": 14.0
+      },
+      "export_exit_code": 0,
+      "shared_result": "results/wt-redaction-plan/20261207T050929Z-wt-redaction-plan-381d3610"
+    },
+    {
+      "id": "wt-licensed-dispatch",
+      "run": "runs/20261207T050943Z-wt-licensed-dispatch-b5633a5d",
+      "baseline_exit_code": 0,
+      "recorded_utc": "2026-12-07T05:09:57.666190+00:00",
+      "result": {
+        "status": "completed",
+        "score": {
+          "passed": true,
+          "earned": 5,
+          "possible": 5,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "公开输入的文件集合和字节保持不变"
+            },
+            {
+              "id": "output_contract",
+              "passed": true,
+              "detail": "派单CSV列与汇总JSON字段、整数类型正确"
+            },
+            {
+              "id": "licensed_assignment",
+              "passed": true,
+              "detail": "每项工作恰好一次、人员不超限、技能和执照同时满足"
+            },
+            {
+              "id": "cost_consistency",
+              "passed": true,
+              "detail": "汇总与实际人工费及交通费一致"
+            },
+            {
+              "id": "optimal_plan",
+              "passed": true,
+              "detail": "达到固定实例最低总成本并遵循公开平局规则"
+            }
+          ]
+        },
+        "pi_exit_code": 0,
+        "trace": {
+          "agent_end": true,
+          "assistant_stop": "stop",
+          "tool_calls": 4,
+          "invalid_lines": 0,
+          "usage": {
+            "input": 2935,
+            "output": 1259,
+            "cacheRead": 12800,
+            "cacheWrite": 0
+          },
+          "usage_events": 5
+        },
+        "artifacts_omitted": false,
+        "elapsed_seconds": 13.719
+      },
+      "export_exit_code": 0,
+      "shared_result": "results/wt-licensed-dispatch/20261207T050943Z-wt-licensed-dispatch-b5633a5d"
+    },
+    {
+      "id": "wt-time-window-route",
+      "run": "runs/20261207T050958Z-wt-time-window-route-7657f0be",
+      "baseline_exit_code": 0,
+      "recorded_utc": "2026-12-07T05:10:31.715069+00:00",
+      "result": {
+        "status": "completed",
+        "score": {
+          "passed": true,
+          "earned": 4,
+          "possible": 4,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "公开输入的文件集合和字节保持不变"
+            },
+            {
+              "id": "output_contract",
+              "passed": true,
+              "detail": "结果字段、数组长度和严格整数类型符合合同"
+            },
+            {
+              "id": "route_optimality",
+              "passed": true,
+              "detail": "完整路线满足访问与先后约束，距离正确且达到规范最优路线"
+            },
+            {
+              "id": "time_feasibility",
+              "passed": true,
+              "detail": "服务不早于实际到达且在窗口内，返回时刻与服务耗时一致且未超截止；接受合法等待"
+            }
+          ]
+        },
+        "pi_exit_code": 0,
+        "trace": {
+          "agent_end": true,
+          "assistant_stop": "stop",
+          "tool_calls": 12,
+          "invalid_lines": 0,
+          "usage": {
+            "input": 5552,
+            "output": 4176,
+            "cacheRead": 55424,
+            "cacheWrite": 0
+          },
+          "usage_events": 12
+        },
+        "artifacts_omitted": false,
+        "elapsed_seconds": 33.672
+      },
+      "export_exit_code": 0,
+      "shared_result": "results/wt-time-window-route/20261207T050958Z-wt-time-window-route-7657f0be"
+    },
+    {
+      "id": "wt-pump-schedule",
+      "run": "runs/20261207T051032Z-wt-pump-schedule-bdc98f95",
+      "baseline_exit_code": 0,
+      "recorded_utc": "2026-12-07T05:10:44.319078+00:00",
+      "result": {
+        "status": "completed",
+        "score": {
+          "passed": true,
+          "earned": 5,
+          "possible": 5,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "公开输入的文件集合和字节保持不变"
+            },
+            {
+              "id": "output_contract",
+              "passed": true,
+              "detail": "每时段一行、列名和整数值正确；汇总为严格整数JSON"
+            },
+            {
+              "id": "water_constraints",
+              "passed": true,
+              "detail": "允许抽水量、抽水后峰值容量、逐段末水位、期末储备及所报水位均正确"
+            },
+            {
+              "id": "startup_accounting",
+              "passed": true,
+              "detail": "费用包括每段电费及每次0到正抽水的启动费用"
+            },
+            {
+              "id": "optimal_plan",
+              "passed": true,
+              "detail": "达到固定实例最低费用、最少总水量及字典序平局目标"
+            }
+          ]
+        },
+        "pi_exit_code": 0,
+        "trace": {
+          "agent_end": true,
+          "assistant_stop": "stop",
+          "tool_calls": 5,
+          "invalid_lines": 0,
+          "usage": {
+            "input": 2871,
+            "output": 1161,
+            "cacheRead": 13184,
+            "cacheWrite": 0
+          },
+          "usage_events": 5
+        },
+        "artifacts_omitted": false,
+        "elapsed_seconds": 12.219
+      },
+      "export_exit_code": 0,
+      "shared_result": "results/wt-pump-schedule/20261207T051032Z-wt-pump-schedule-bdc98f95"
+    },
+    {
+      "id": "wt-atomic-ledger",
+      "run": "runs/20261207T051044Z-wt-atomic-ledger-68ad31aa",
+      "baseline_exit_code": 0,
+      "recorded_utc": "2026-12-07T05:10:55.846379+00:00",
+      "result": {
+        "status": "completed",
+        "score": {
+          "passed": true,
+          "earned": 6,
+          "possible": 6,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "输入文件集合与字节保持不变"
+            },
+            {
+              "id": "idempotent_balances",
+              "passed": true,
+              "detail": "账户覆盖完整，幂等去重和原子资金判断后的余额正确"
+            },
+            {
+              "id": "audit_contract",
+              "passed": true,
+              "detail": "审计对象字段完整，余额总计为JSON整数且无重复键"
+            },
+            {
+              "id": "duplicate_audit",
+              "passed": true,
+              "detail": "重复事件去重清单为e2和e3，包括先前被拒绝的身份"
+            },
+            {
+              "id": "rejection_audit",
+              "passed": true,
+              "detail": "资金不足拒绝事件为e3和e7"
+            },
+            {
+              "id": "balance_total",
+              "passed": true,
+              "detail": "审计总余额等于CSV余额之和及固定核算结果185分"
+            }
+          ]
+        },
+        "pi_exit_code": 0,
+        "trace": {
+          "agent_end": true,
+          "assistant_stop": "stop",
+          "tool_calls": 3,
+          "invalid_lines": 0,
+          "usage": {
+            "input": 2852,
+            "output": 1212,
+            "cacheRead": 9728,
+            "cacheWrite": 0
+          },
+          "usage_events": 4
+        },
+        "artifacts_omitted": false,
+        "elapsed_seconds": 11.187
+      },
+      "export_exit_code": 0,
+      "shared_result": "results/wt-atomic-ledger/20261207T051044Z-wt-atomic-ledger-68ad31aa"
+    },
+    {
+      "id": "wt-deployment-rollback",
+      "run": "runs/20261207T051056Z-wt-deployment-rollback-f174ec25",
+      "baseline_exit_code": 0,
+      "recorded_utc": "2026-12-07T05:11:05.642766+00:00",
+      "result": {
+        "status": "completed",
+        "score": {
+          "passed": true,
+          "earned": 4,
+          "possible": 4,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "原始服务和事务文件集合及字节保持不变"
+            },
+            {
+              "id": "committed_versions",
+              "passed": true,
+              "detail": "全部服务最终版本对应完整提交／回滚后的状态"
+            },
+            {
+              "id": "transaction_audit",
+              "passed": true,
+              "detail": "提交与回滚列表按执行顺序完整，健康失败优先且没有部分回滚泄漏"
+            },
+            {
+              "id": "complete_event_coverage",
+              "passed": true,
+              "detail": "六个事务各有且仅有一个有效提交或回滚结论"
+            }
+          ]
+        },
+        "pi_exit_code": 0,
+        "trace": {
+          "agent_end": true,
+          "assistant_stop": "stop",
+          "tool_calls": 2,
+          "invalid_lines": 0,
+          "usage": {
+            "input": 2513,
+            "output": 1031,
+            "cacheRead": 5888,
+            "cacheWrite": 0
+          },
+          "usage_events": 3
+        },
+        "artifacts_omitted": false,
+        "elapsed_seconds": 9.453
+      },
+      "export_exit_code": 0,
+      "shared_result": "results/wt-deployment-rollback/20261207T051056Z-wt-deployment-rollback-f174ec25"
+    },
+    {
+      "id": "wt-cdc-snapshot",
+      "run": "runs/20261207T051105Z-wt-cdc-snapshot-b045c6b9",
+      "baseline_exit_code": 0,
+      "recorded_utc": "2026-12-07T05:11:17.905497+00:00",
+      "result": {
+        "status": "completed",
+        "score": {
+          "passed": true,
+          "earned": 5,
+          "possible": 5,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "快照和变更资源的文件集合与内容保持不变"
+            },
+            {
+              "id": "active_snapshot",
+              "passed": true,
+              "detail": "活动表只包含各键按版本和序号选出的最终upsert胜者"
+            },
+            {
+              "id": "audit_contract",
+              "passed": true,
+              "detail": "审计JSON结构完整，无重复对象键或多余字段"
+            },
+            {
+              "id": "tombstone_protection",
+              "passed": true,
+              "detail": "c和d的版本2墓碑被保留，过时更新不能恢复删除行"
+            },
+            {
+              "id": "discarded_changes",
+              "passed": true,
+              "detail": "所有且仅非最终胜者变更ID进入去重弃用清单"
+            }
+          ]
+        },
+        "pi_exit_code": 0,
+        "trace": {
+          "agent_end": true,
+          "assistant_stop": "stop",
+          "tool_calls": 3,
+          "invalid_lines": 0,
+          "usage": {
+            "input": 3177,
+            "output": 1149,
+            "cacheRead": 9856,
+            "cacheWrite": 0
+          },
+          "usage_events": 4
+        },
+        "artifacts_omitted": false,
+        "elapsed_seconds": 11.938
+      },
+      "export_exit_code": 0,
+      "shared_result": "results/wt-cdc-snapshot/20261207T051105Z-wt-cdc-snapshot-b045c6b9"
+    }
+  ]
+}

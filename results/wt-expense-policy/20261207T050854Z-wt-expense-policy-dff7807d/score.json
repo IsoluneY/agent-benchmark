@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "earned": 5,
+  "possible": 5,
+  "checks": [
+    {
+      "id": "inputs_preserved",
+      "passed": true,
+      "detail": "原始输入文件集合与字节保持一致"
+    },
+    {
+      "id": "claim_coverage",
+      "passed": true,
+      "detail": "每笔申请恰好出现一次，CSV字段和整数金额合法；行序不限"
+    },
+    {
+      "id": "eligibility",
+      "passed": true,
+      "detail": "按去重、审批和费用类别优先级判断状态"
+    },
+    {
+      "id": "daily_limits",
+      "passed": true,
+      "detail": "汇率四舍五入后逐人逐日逐类应用累计上限"
+    },
+    {
+      "id": "summary",
+      "passed": true,
+      "detail": "汇总总额16715分、状态数量及CSV合计一致"
+    }
+  ]
+}

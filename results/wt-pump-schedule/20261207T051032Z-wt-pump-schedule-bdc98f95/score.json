@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "earned": 5,
+  "possible": 5,
+  "checks": [
+    {
+      "id": "inputs_preserved",
+      "passed": true,
+      "detail": "公开输入的文件集合和字节保持不变"
+    },
+    {
+      "id": "output_contract",
+      "passed": true,
+      "detail": "每时段一行、列名和整数值正确；汇总为严格整数JSON"
+    },
+    {
+      "id": "water_constraints",
+      "passed": true,
+      "detail": "允许抽水量、抽水后峰值容量、逐段末水位、期末储备及所报水位均正确"
+    },
+    {
+      "id": "startup_accounting",
+      "passed": true,
+      "detail": "费用包括每段电费及每次0到正抽水的启动费用"
+    },
+    {
+      "id": "optimal_plan",
+      "passed": true,
+      "detail": "达到固定实例最低费用、最少总水量及字典序平局目标"
+    }
+  ]
+}

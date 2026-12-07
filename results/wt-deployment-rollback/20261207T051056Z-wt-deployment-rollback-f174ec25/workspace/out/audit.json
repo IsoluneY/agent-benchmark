@@ -1,0 +1,24 @@
+{
+  "committed": [
+    "t1",
+    "t4"
+  ],
+  "rolled_back": [
+    {
+      "id": "t2",
+      "reason": "health"
+    },
+    {
+      "id": "t3",
+      "reason": "dependency"
+    },
+    {
+      "id": "t5",
+      "reason": "dependency"
+    },
+    {
+      "id": "t6",
+      "reason": "health"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "earned": 5,
+  "possible": 5,
+  "checks": [
+    {
+      "id": "inputs_preserved",
+      "passed": true,
+      "detail": "公开输入的文件集合和字节保持不变"
+    },
+    {
+      "id": "output_contract",
+      "passed": true,
+      "detail": "派单CSV列与汇总JSON字段、整数类型正确"
+    },
+    {
+      "id": "licensed_assignment",
+      "passed": true,
+      "detail": "每项工作恰好一次、人员不超限、技能和执照同时满足"
+    },
+    {
+      "id": "cost_consistency",
+      "passed": true,
+      "detail": "汇总与实际人工费及交通费一致"
+    },
+    {
+      "id": "optimal_plan",
+      "passed": true,
+      "detail": "达到固定实例最低总成本并遵循公开平局规则"
+    }
+  ]
+}

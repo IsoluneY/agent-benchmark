@@ -1,0 +1,19 @@
+{
+  "member": "吴阗",
+  "student_id": "241880362",
+  "branch": "members/wutian",
+  "scope": "10 personal contribution tasks for the shared benchmark",
+  "source_note": "Adapted with AI assistance from the earlier locally authored EvidenceFlow candidate pool; old Codex pilot scores do not count as this repository's formal baseline.",
+  "tasks": [
+    {"id": "wt-expense-policy", "source_candidate": "EF06", "focus": "报销去重、汇率与分日额度"},
+    {"id": "wt-sla-credit", "source_candidate": "EF08", "focus": "故障区间并集、维护豁免与赔付"},
+    {"id": "wt-dependency-upgrade", "source_candidate": "EF12", "focus": "生产依赖可达性与最小安全版本"},
+    {"id": "wt-redaction-plan", "source_candidate": "EF15", "focus": "目的限定同意与强制脱敏优先级"},
+    {"id": "wt-licensed-dispatch", "source_candidate": "EF18", "focus": "技能、执照与全局成本派单"},
+    {"id": "wt-time-window-route", "source_candidate": "EF21", "focus": "有向路网、取件时间窗与合法等待"},
+    {"id": "wt-pump-schedule", "source_candidate": "EF31", "focus": "分时电价、启泵费用与峰值库存"},
+    {"id": "wt-atomic-ledger", "source_candidate": "EF35", "focus": "幂等投递与原子转账"},
+    {"id": "wt-deployment-rollback", "source_candidate": "EF40", "focus": "依赖校验与部署事务整体回滚"},
+    {"id": "wt-cdc-snapshot", "source_candidate": "EF43", "focus": "乱序变更、版本仲裁与删除墓碑"}
+  ]
+}

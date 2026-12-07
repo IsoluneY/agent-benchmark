@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "earned": 4,
+  "possible": 4,
+  "checks": [
+    {
+      "id": "inputs_preserved",
+      "passed": true,
+      "detail": "原始输入文件集合与字节保持一致"
+    },
+    {
+      "id": "production_scope",
+      "passed": true,
+      "detail": "只升级生产可达且当前阻断的net与ssl；行序不限"
+    },
+    {
+      "id": "safe_minimum",
+      "passed": true,
+      "detail": "同主版本、非降级、避开所有阻断区间且选最小安全版本"
+    },
+    {
+      "id": "advisory_evidence",
+      "passed": true,
+      "detail": "列当前安装版本触发的阻断公告，公告次序不限"
+    }
+  ]
+}

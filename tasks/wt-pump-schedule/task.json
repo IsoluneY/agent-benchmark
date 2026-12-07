@@ -1,0 +1,8 @@
+{
+  "id": "wt-pump-schedule",
+  "revision": 1,
+  "title": "编制分时电价下的安全抽水计划",
+  "deliverable": "六时段抽水 CSV 与成本 JSON",
+  "tags": ["时序库存", "峰值容量", "启动成本", "多级优化"],
+  "negative_check": "startup_accounting"
+}

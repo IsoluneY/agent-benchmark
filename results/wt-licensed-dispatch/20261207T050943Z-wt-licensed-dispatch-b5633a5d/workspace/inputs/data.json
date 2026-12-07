@@ -1,0 +1,65 @@
+{
+  "workers": [
+    {
+      "id": "A",
+      "skills": [
+        "electrical",
+        "cooling"
+      ],
+      "licenses": [
+        "high"
+      ],
+      "cost": 8
+    },
+    {
+      "id": "B",
+      "skills": [
+        "electrical",
+        "network"
+      ],
+      "licenses": [],
+      "cost": 5
+    },
+    {
+      "id": "C",
+      "skills": [
+        "cooling",
+        "network"
+      ],
+      "licenses": [
+        "high"
+      ],
+      "cost": 7
+    },
+    {
+      "id": "D",
+      "skills": [
+        "network"
+      ],
+      "licenses": [
+        "high"
+      ],
+      "cost": 4
+    }
+  ],
+  "jobs": [
+    {
+      "id": "J1",
+      "skill": "electrical",
+      "license": "high",
+      "hours": 2
+    },
+    {
+      "id": "J2",
+      "skill": "cooling",
+      "license": null,
+      "hours": 3
+    },
+    {
+      "id": "J3",
+      "skill": "network",
+      "license": null,
+      "hours": 2
+    }
+  ]
+}

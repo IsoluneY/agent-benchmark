@@ -1,0 +1,101 @@
+[
+  {
+    "id": "C01",
+    "person": "alice",
+    "day": "2026-11-01",
+    "category": "meal",
+    "receipt": "R1",
+    "currency": "CNY",
+    "amount_minor": 1200
+  },
+  {
+    "id": "C02",
+    "person": "alice",
+    "day": "2026-11-01",
+    "category": "meal",
+    "receipt": "R2",
+    "currency": "USD",
+    "amount_minor": 100
+  },
+  {
+    "id": "C03",
+    "person": "bob",
+    "day": "2026-11-01",
+    "category": "hotel",
+    "receipt": "R3",
+    "currency": "CNY",
+    "amount_minor": 10000
+  },
+  {
+    "id": "C04",
+    "person": "bob",
+    "day": "2026-11-01",
+    "category": "taxi",
+    "receipt": "R4",
+    "currency": "CNY",
+    "amount_minor": 2000
+  },
+  {
+    "id": "C05",
+    "person": "alice",
+    "day": "2026-11-02",
+    "category": "meal",
+    "receipt": "R1",
+    "currency": "CNY",
+    "amount_minor": 1000
+  },
+  {
+    "id": "C06",
+    "person": "bob",
+    "day": "2026-11-02",
+    "category": "hotel",
+    "receipt": "R6",
+    "currency": "CNY",
+    "amount_minor": 500
+  },
+  {
+    "id": "C07",
+    "person": "bob",
+    "day": "2026-11-02",
+    "category": "hotel",
+    "receipt": "R7",
+    "currency": "USD",
+    "amount_minor": 1000
+  },
+  {
+    "id": "C08",
+    "person": "alice",
+    "day": "2026-11-03",
+    "category": "meal",
+    "receipt": "R8",
+    "currency": "CNY",
+    "amount_minor": 600
+  },
+  {
+    "id": "C09",
+    "person": "alice",
+    "day": "2026-11-03",
+    "category": "meal",
+    "receipt": "R8",
+    "currency": "CNY",
+    "amount_minor": 600
+  },
+  {
+    "id": "C10",
+    "person": "alice",
+    "day": "2026-11-01",
+    "category": "meal",
+    "receipt": "R10",
+    "currency": "CNY",
+    "amount_minor": 50
+  },
+  {
+    "id": "C11",
+    "person": "carol",
+    "day": "2026-11-03",
+    "category": "meal",
+    "receipt": "R11",
+    "currency": "EUR",
+    "amount_minor": 2
+  }
+]

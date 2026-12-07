@@ -1,0 +1,13 @@
+{
+  "id": "wt-deployment-rollback",
+  "revision": 2,
+  "title": "审计依赖校验与健康检查下的部署事务回滚",
+  "deliverable": "服务版本 CSV 与事务审计 JSON",
+  "tags": [
+    "依赖约束",
+    "事务原子性",
+    "异常回滚",
+    "状态审计"
+  ],
+  "negative_check": "transaction_audit"
+}

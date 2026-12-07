@@ -1,2 +1,4 @@
 * text=auto eol=lf
 results/**/workspace/** -text -diff
+# Keep byte-verified personal live evidence unchanged across Git checkouts.
+results/wt-*/** -text

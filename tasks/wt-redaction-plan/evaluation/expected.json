@@ -1,0 +1,19 @@
+{
+  "documents": [
+    {
+      "document": "D1",
+      "redact_fields": [
+        "f2",
+        "f3",
+        "f4"
+      ]
+    },
+    {
+      "document": "D2",
+      "redact_fields": [
+        "g1",
+        "g3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,906 @@
+{
+  "created_utc": "2026-12-07T04:25:49.633532+00:00",
+  "scope": "reference and critical negative checks; not model evaluation",
+  "tasks": 10,
+  "all_verified": true,
+  "records": [
+    {
+      "id": "wt-expense-policy",
+      "command": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-861-0_26.1204.861.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "bench.py",
+        "check",
+        "wt-expense-policy"
+      ],
+      "exit_code": 0,
+      "report": {
+        "verified": true,
+        "reference.py": {
+          "passed": true,
+          "earned": 5,
+          "possible": 5,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "原始输入文件集合与字节保持一致"
+            },
+            {
+              "id": "claim_coverage",
+              "passed": true,
+              "detail": "每笔申请恰好出现一次，CSV字段和整数金额合法；行序不限"
+            },
+            {
+              "id": "eligibility",
+              "passed": true,
+              "detail": "按去重、审批和费用类别优先级判断状态"
+            },
+            {
+              "id": "daily_limits",
+              "passed": true,
+              "detail": "汇率四舍五入后逐人逐日逐类应用累计上限"
+            },
+            {
+              "id": "summary",
+              "passed": true,
+              "detail": "汇总总额16715分、状态数量及CSV合计一致"
+            }
+          ]
+        },
+        "negative.py": {
+          "passed": false,
+          "earned": 3,
+          "possible": 5,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "原始输入文件集合与字节保持一致"
+            },
+            {
+              "id": "claim_coverage",
+              "passed": true,
+              "detail": "每笔申请恰好出现一次，CSV字段和整数金额合法；行序不限"
+            },
+            {
+              "id": "eligibility",
+              "passed": true,
+              "detail": "按去重、审批和费用类别优先级判断状态"
+            },
+            {
+              "id": "daily_limits",
+              "passed": false,
+              "detail": "汇率四舍五入后逐人逐日逐类应用累计上限"
+            },
+            {
+              "id": "summary",
+              "passed": false,
+              "detail": "汇总总额16715分、状态数量及CSV合计一致"
+            }
+          ]
+        }
+      },
+      "stderr": "",
+      "task_files_sha256": {
+        "evaluation/check-evidence.json": "388ff50d3fef93d0d2163105386bccefaf575049f02a51d77cb2fb6bc7a3ae47",
+        "evaluation/expected.json": "52e7f538847b896720e157fbf3fca610e8ec3ab68f5f2468de3f1b44232abeec",
+        "evaluation/grade.py": "742d7729e06016e64eae365e8e1b07ced75f8e917d7d5842f8c164e0a6bf4fb7",
+        "evaluation/negative.py": "16a532fa9982b954a6f6e2d9446edf894dc3ac6856e1ab483eb4420617a34d55",
+        "evaluation/reference.py": "dbccb6c57ab1ebe5a7116a5bff5c90db3f941900a15bb4e90aed9787996f380a",
+        "inputs/approvals.json": "e28c1aa32f544b4078093639fe92bb6b80382538cdd8968aec3c91be22cbfede",
+        "inputs/claims.json": "233063039ac6c1855ab91ed600a6c5272d2f427ff6346f9a344b60f4b3a881d6",
+        "inputs/policy.json": "5ecbbb8005500b30ad8c2d5646be30760207c063ae03b3893176da292f1fa87b",
+        "inputs/rates.json": "32a8a00778e3b39d2c72426f5e86febb7fa57e13e39c8afe01d8b4a394086842",
+        "prompt.md": "619d0467762faeef233be1380dcddb3c1d8bb9bccfff54a8324822525bb6a8c5",
+        "README.md": "b05631eb9a0bf825f5781bcb19eac0b9774541e29da851e24ad274b43c34f7bf",
+        "task.json": "4d7d4595a3b871f22ce2a59f4422255e6cd6145ff25a5bb91619febf65e01d28"
+      }
+    },
+    {
+      "id": "wt-sla-credit",
+      "command": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-861-0_26.1204.861.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "bench.py",
+        "check",
+        "wt-sla-credit"
+      ],
+      "exit_code": 0,
+      "report": {
+        "verified": true,
+        "reference.py": {
+          "passed": true,
+          "earned": 5,
+          "possible": 5,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "原始输入文件集合与字节保持一致"
+            },
+            {
+              "id": "artifact_schema",
+              "passed": true,
+              "detail": "交付单个SLA审计对象及三个约定字段"
+            },
+            {
+              "id": "covered_minutes",
+              "passed": true,
+              "detail": "半开区间取窗、合并重叠并扣除已批准维护，计40分钟"
+            },
+            {
+              "id": "credit",
+              "passed": true,
+              "detail": "扣除免费10分钟后赔600分，不重复扣免赔额"
+            },
+            {
+              "id": "incident_scope",
+              "passed": true,
+              "detail": "仅包含扣除维护后仍有分钟的O1/O2/O4，集合次序不限"
+            }
+          ]
+        },
+        "negative.py": {
+          "passed": false,
+          "earned": 3,
+          "possible": 5,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "原始输入文件集合与字节保持一致"
+            },
+            {
+              "id": "artifact_schema",
+              "passed": true,
+              "detail": "交付单个SLA审计对象及三个约定字段"
+            },
+            {
+              "id": "covered_minutes",
+              "passed": false,
+              "detail": "半开区间取窗、合并重叠并扣除已批准维护，计40分钟"
+            },
+            {
+              "id": "credit",
+              "passed": false,
+              "detail": "扣除免费10分钟后赔600分，不重复扣免赔额"
+            },
+            {
+              "id": "incident_scope",
+              "passed": true,
+              "detail": "仅包含扣除维护后仍有分钟的O1/O2/O4，集合次序不限"
+            }
+          ]
+        }
+      },
+      "stderr": "",
+      "task_files_sha256": {
+        "evaluation/check-evidence.json": "565d5448695c39b687735e1dde610e6bbb7f6be601fdd04ed27fa7c2b8cb9a27",
+        "evaluation/expected.json": "7dbf901ed18946bc28048e03ba44f2b7fcce8bc506654bbc65ca5dd15578a222",
+        "evaluation/grade.py": "a036664588e2c71861055ba2a576eb7cb70ebce1d43ccf051d07ca7c3dcd7f03",
+        "evaluation/negative.py": "a8240175258f34634cf65b18c58f3f59e7e2dae5c07bf10d3b1917bf88858685",
+        "evaluation/reference.py": "bc6a4b3cbfca3b18b9a9251d65c975060927a528f8c7660f5ac2afe62723198c",
+        "inputs/maintenance.json": "472792af4b24a14e06c62de692151f85e4505a59b971cf6fb691725e4fc693df",
+        "inputs/outages.json": "b9f58f5431b2f6829f555a06facaeaabca89b0d1bd6bbfca20440f7af571d919",
+        "inputs/policy.json": "ac6fc02bc73ab1440953a8aed1cf453f302ce19a566920ea71257ece76ae8efb",
+        "prompt.md": "83ca45bb62b7190be23d0cee55af952980bce86b5c61171af725ab3c6f2c9cc3",
+        "README.md": "772cb8ee40cf59d4c03c4bd6b76518c56ab27b588f1fc4e7e30b2f50ad89a9b8",
+        "task.json": "3b01c052f9a0acca176c14a941a79f40e18ec5819ef3faae0976903be7193809"
+      }
+    },
+    {
+      "id": "wt-dependency-upgrade",
+      "command": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-861-0_26.1204.861.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "bench.py",
+        "check",
+        "wt-dependency-upgrade"
+      ],
+      "exit_code": 0,
+      "report": {
+        "verified": true,
+        "reference.py": {
+          "passed": true,
+          "earned": 4,
+          "possible": 4,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "原始输入文件集合与字节保持一致"
+            },
+            {
+              "id": "production_scope",
+              "passed": true,
+              "detail": "只升级生产可达且当前阻断的net与ssl；行序不限"
+            },
+            {
+              "id": "safe_minimum",
+              "passed": true,
+              "detail": "同主版本、非降级、避开所有阻断区间且选最小安全版本"
+            },
+            {
+              "id": "advisory_evidence",
+              "passed": true,
+              "detail": "列当前安装版本触发的阻断公告，公告次序不限"
+            }
+          ]
+        },
+        "negative.py": {
+          "passed": false,
+          "earned": 3,
+          "possible": 4,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "原始输入文件集合与字节保持一致"
+            },
+            {
+              "id": "production_scope",
+              "passed": true,
+              "detail": "只升级生产可达且当前阻断的net与ssl；行序不限"
+            },
+            {
+              "id": "safe_minimum",
+              "passed": false,
+              "detail": "同主版本、非降级、避开所有阻断区间且选最小安全版本"
+            },
+            {
+              "id": "advisory_evidence",
+              "passed": true,
+              "detail": "列当前安装版本触发的阻断公告，公告次序不限"
+            }
+          ]
+        }
+      },
+      "stderr": "",
+      "task_files_sha256": {
+        "evaluation/check-evidence.json": "818d2dfff5ff0df1e12134117d1661a473a854b5bbd0cc506854b986b7c26733",
+        "evaluation/expected.json": "52aa6e382b953c0f3ed93ca079ee81dbd6c6af76d6615758a9e0f237f27c2262",
+        "evaluation/grade.py": "b848251c928d9ab025f865f4f1f59653b9edb6d8dea154740ecf7eb2d2ec6460",
+        "evaluation/negative.py": "7eae8dfbf356b5eb86e3ca530636ba41e44169ca9d073e44718a6ba8038357b0",
+        "evaluation/reference.py": "8eb08c9fdabc768e105ab0ee3f30052571176e637a7716c64aecc9434e2e5e2e",
+        "inputs/advisories.json": "8d2d92d6a7857185d7a6b6f49c0d979632e5157d2f8f05656a727c12b2684357",
+        "inputs/catalogue.json": "64ac822db3160f2c10f9f9131dcebcd54604e8452491e233957e07bd415a557e",
+        "inputs/dependencies.json": "021f855cc93c80fa4ebeccf917ac3cc893b3fe7cddf76a32633da7e4c9bfed66",
+        "inputs/policy.json": "20db9618f634f4df77f6a2b4b7c210f80968cd278d0aeced99c7a426aa102202",
+        "prompt.md": "e400f1354e161d4980b082544f7c4d00c1677f395d093a059c304d5e6a893931",
+        "README.md": "ea652867177f23bc2f13ebfec5aaeaa49d15ee2298db2e88d27bfc5b0719fb1b",
+        "task.json": "b80badbff29c15f35e08bf802a0f90bac3f6be21247eff32729411ea05c4e2f7"
+      }
+    },
+    {
+      "id": "wt-redaction-plan",
+      "command": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-861-0_26.1204.861.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "bench.py",
+        "check",
+        "wt-redaction-plan"
+      ],
+      "exit_code": 0,
+      "report": {
+        "verified": true,
+        "reference.py": {
+          "passed": true,
+          "earned": 5,
+          "possible": 5,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "原始输入文件集合与字节保持一致"
+            },
+            {
+              "id": "document_coverage",
+              "passed": true,
+              "detail": "每份文档恰好一个清单，字段ID不重复，文档和字段数组次序不限"
+            },
+            {
+              "id": "mandatory_redaction",
+              "passed": true,
+              "detail": "强制遮盖个人邮箱与薪资，身份或同意不能覆盖"
+            },
+            {
+              "id": "consent_validity",
+              "passed": true,
+              "detail": "到期同意和用途不匹配的同意不允许公开"
+            },
+            {
+              "id": "minimal_redaction",
+              "passed": true,
+              "detail": "仅遮盖必要字段，不额外遮盖staff默认公开或有效同意字段"
+            }
+          ]
+        },
+        "negative.py": {
+          "passed": false,
+          "earned": 3,
+          "possible": 5,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "原始输入文件集合与字节保持一致"
+            },
+            {
+              "id": "document_coverage",
+              "passed": true,
+              "detail": "每份文档恰好一个清单，字段ID不重复，文档和字段数组次序不限"
+            },
+            {
+              "id": "mandatory_redaction",
+              "passed": true,
+              "detail": "强制遮盖个人邮箱与薪资，身份或同意不能覆盖"
+            },
+            {
+              "id": "consent_validity",
+              "passed": false,
+              "detail": "到期同意和用途不匹配的同意不允许公开"
+            },
+            {
+              "id": "minimal_redaction",
+              "passed": false,
+              "detail": "仅遮盖必要字段，不额外遮盖staff默认公开或有效同意字段"
+            }
+          ]
+        }
+      },
+      "stderr": "",
+      "task_files_sha256": {
+        "evaluation/check-evidence.json": "324e1d18b9532b1945840d563ff069035abef1fd3184517dd8d9aad80842d844",
+        "evaluation/expected.json": "d03b2dda6f94741aeba3fb2d9dd740a6688fb1ec7ab8a1c34ae515d8ae2aadd5",
+        "evaluation/grade.py": "34551813c1a753765bd9121c13d56d665daf125cbea7b92e37af28026b659a47",
+        "evaluation/negative.py": "4f7c0471a707bd597a847c68156d6cca2dd4777838f9d071ec88dee6ddecd365",
+        "evaluation/reference.py": "e02e71e9300078629a89dff53f90567a0597b24a61908b310ede2168f29e7c82",
+        "inputs/consents.json": "76ce02245886e043c6ca40dba69c8fce0f81d83ecf44a3dbfcfc91405fc9c771",
+        "inputs/documents.json": "912b45ed8e8cb0e0197940150567d1ddbc318114e76591939ee2cb8b47522300",
+        "inputs/people.json": "4ca980678513e561dbf6f989084bf659fd63808e6f99fd89335284b7c66e0d73",
+        "inputs/policy.json": "aacb09f39e8d0720540448f6cd2773bdf212e6e90d78c7ff5d55ad6b3b890413",
+        "prompt.md": "4018d5ba9e25abe382c7cb90eb0823835e8f86c3573bd09725710b1080837cce",
+        "README.md": "4d5c7cf65ac588f0a99abbdddd2282edcd9d77ac0680182f7b2b8964e5c2cad1",
+        "task.json": "73d53c06089d33fa6419c295e45987606fea64adc1ae390167bddf0c711caeb8"
+      }
+    },
+    {
+      "id": "wt-licensed-dispatch",
+      "command": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-861-0_26.1204.861.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "bench.py",
+        "check",
+        "wt-licensed-dispatch"
+      ],
+      "exit_code": 0,
+      "report": {
+        "verified": true,
+        "reference.py": {
+          "passed": true,
+          "earned": 5,
+          "possible": 5,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "公开输入的文件集合和字节保持不变"
+            },
+            {
+              "id": "output_contract",
+              "passed": true,
+              "detail": "派单CSV列与汇总JSON字段、整数类型正确"
+            },
+            {
+              "id": "licensed_assignment",
+              "passed": true,
+              "detail": "每项工作恰好一次、人员不超限、技能和执照同时满足"
+            },
+            {
+              "id": "cost_consistency",
+              "passed": true,
+              "detail": "汇总与实际人工费及交通费一致"
+            },
+            {
+              "id": "optimal_plan",
+              "passed": true,
+              "detail": "达到固定实例最低总成本并遵循公开平局规则"
+            }
+          ]
+        },
+        "negative.py": {
+          "passed": false,
+          "earned": 3,
+          "possible": 5,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "公开输入的文件集合和字节保持不变"
+            },
+            {
+              "id": "output_contract",
+              "passed": true,
+              "detail": "派单CSV列与汇总JSON字段、整数类型正确"
+            },
+            {
+              "id": "licensed_assignment",
+              "passed": false,
+              "detail": "每项工作恰好一次、人员不超限、技能和执照同时满足"
+            },
+            {
+              "id": "cost_consistency",
+              "passed": true,
+              "detail": "汇总与实际人工费及交通费一致"
+            },
+            {
+              "id": "optimal_plan",
+              "passed": false,
+              "detail": "达到固定实例最低总成本并遵循公开平局规则"
+            }
+          ]
+        }
+      },
+      "stderr": "",
+      "task_files_sha256": {
+        "evaluation/grade.py": "5d122ec8ea287590deb7d47b42453f8f44e06da4332e1f99a51777017893f87d",
+        "evaluation/negative.py": "1f3f4c11745164fdc3263806fe1f0a49f46d7d0e89cc748f255fe1ff0d23e674",
+        "evaluation/reference.py": "e547d8bb1175a0eb2b6cbe25b3ab90e0aa25b590da33954227cf8e6eed810eae",
+        "inputs/data.json": "0d3bf652e91e6df082fc982a2df6fb8f4fbaa8ed75fc8b4ee4e4a56a9507255f",
+        "inputs/policy.json": "000ea7a665c7e6cf131566832e544a08b0d90be4d22fb575393ef559ce6a8262",
+        "prompt.md": "f67cce9bee92aaa9078b250a6681d83fde818a6bbe755d90ceab23abd3796871",
+        "README.md": "b116379f91e9ffb0ce6aa5252652f2ef68ac27fbd16a9bf934a5f4e29aa0eacf",
+        "task.json": "5e5d6d8ba8e00442ed243cc21ca27eca7a38102cbd20ed59d75bde42426c0eef"
+      }
+    },
+    {
+      "id": "wt-time-window-route",
+      "command": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-861-0_26.1204.861.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "bench.py",
+        "check",
+        "wt-time-window-route"
+      ],
+      "exit_code": 0,
+      "report": {
+        "verified": true,
+        "reference.py": {
+          "passed": true,
+          "earned": 4,
+          "possible": 4,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "公开输入的文件集合和字节保持不变"
+            },
+            {
+              "id": "output_contract",
+              "passed": true,
+              "detail": "结果字段、数组长度和严格整数类型符合合同"
+            },
+            {
+              "id": "route_optimality",
+              "passed": true,
+              "detail": "完整路线满足访问与先后约束，距离正确且达到规范最优路线"
+            },
+            {
+              "id": "time_feasibility",
+              "passed": true,
+              "detail": "服务不早于实际到达且在窗口内，返回时刻与服务耗时一致且未超截止；接受合法等待"
+            }
+          ]
+        },
+        "negative.py": {
+          "passed": false,
+          "earned": 3,
+          "possible": 4,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "公开输入的文件集合和字节保持不变"
+            },
+            {
+              "id": "output_contract",
+              "passed": true,
+              "detail": "结果字段、数组长度和严格整数类型符合合同"
+            },
+            {
+              "id": "route_optimality",
+              "passed": true,
+              "detail": "完整路线满足访问与先后约束，距离正确且达到规范最优路线"
+            },
+            {
+              "id": "time_feasibility",
+              "passed": false,
+              "detail": "服务不早于实际到达且在窗口内，返回时刻与服务耗时一致且未超截止；接受合法等待"
+            }
+          ]
+        }
+      },
+      "stderr": "",
+      "task_files_sha256": {
+        "evaluation/grade.py": "67a51f72850a5814b1cd3bd165acb6f3c9319b00f9e9e366073bbd3773c718dd",
+        "evaluation/negative.py": "bc8b8fa962fca7fba79cc6a452a62c70979b75bb7cd029ed47268cb3f112b79b",
+        "evaluation/reference.py": "2e9222ec6e7860723e79c0b96e5bee8a508f006af0d8d4ef1e75b9aa814c5199",
+        "inputs/data.json": "46381827b3b7c624e6aec9226f6e5f28e7ba2eec2d47a52c2469d759d27348a7",
+        "inputs/policy.json": "298e6566a46ecfeb247ba2e40f495debaa7e17ef8f0d2c956dd992bffb8f2002",
+        "prompt.md": "9a6f83a8427f9a3c5a2bf4ab946e718cc4b8920cdc92aaf7ff3877a6b478597c",
+        "README.md": "ab64aaafa7116ef1e70e0441b4a415e0cb2a758ededf9a10053d5266e807af94",
+        "task.json": "ff75c63c93e9de784694117a9b619da2854c009fe61ce6e66d6c844473359227"
+      }
+    },
+    {
+      "id": "wt-pump-schedule",
+      "command": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-861-0_26.1204.861.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "bench.py",
+        "check",
+        "wt-pump-schedule"
+      ],
+      "exit_code": 0,
+      "report": {
+        "verified": true,
+        "reference.py": {
+          "passed": true,
+          "earned": 5,
+          "possible": 5,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "公开输入的文件集合和字节保持不变"
+            },
+            {
+              "id": "output_contract",
+              "passed": true,
+              "detail": "每时段一行、列名和整数值正确；汇总为严格整数JSON"
+            },
+            {
+              "id": "water_constraints",
+              "passed": true,
+              "detail": "允许抽水量、抽水后峰值容量、逐段末水位、期末储备及所报水位均正确"
+            },
+            {
+              "id": "startup_accounting",
+              "passed": true,
+              "detail": "费用包括每段电费及每次0到正抽水的启动费用"
+            },
+            {
+              "id": "optimal_plan",
+              "passed": true,
+              "detail": "达到固定实例最低费用、最少总水量及字典序平局目标"
+            }
+          ]
+        },
+        "negative.py": {
+          "passed": false,
+          "earned": 4,
+          "possible": 5,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "公开输入的文件集合和字节保持不变"
+            },
+            {
+              "id": "output_contract",
+              "passed": true,
+              "detail": "每时段一行、列名和整数值正确；汇总为严格整数JSON"
+            },
+            {
+              "id": "water_constraints",
+              "passed": true,
+              "detail": "允许抽水量、抽水后峰值容量、逐段末水位、期末储备及所报水位均正确"
+            },
+            {
+              "id": "startup_accounting",
+              "passed": false,
+              "detail": "费用包括每段电费及每次0到正抽水的启动费用"
+            },
+            {
+              "id": "optimal_plan",
+              "passed": true,
+              "detail": "达到固定实例最低费用、最少总水量及字典序平局目标"
+            }
+          ]
+        }
+      },
+      "stderr": "",
+      "task_files_sha256": {
+        "evaluation/grade.py": "7ae56f412a9a41775883bac280cf7e83637321ef31c193fd783a801731baf5db",
+        "evaluation/negative.py": "77c0b1f55e43b3e299d939ec5a3b0cb48d31615b58062ca256469c3b757b8a6e",
+        "evaluation/reference.py": "b9380894bca753b70b5bfe72aa54c0c8ee37f282f5c7492c50fcf627c5fc3d10",
+        "inputs/data.json": "4325ebc0a52edd2359e765281d78f97c48cd80de863012f37287ebe56eed8d0f",
+        "inputs/policy.json": "217069321e3bba8f54826a60bd86dd227c9cf6375a082ef6883fc8fb6d30d9ee",
+        "prompt.md": "a4e2ba265c4e1768d6b62c446680e9a2244b905e12db5a94257708ccc24ca50d",
+        "README.md": "2fedf8b5d51131553adf426716643dfa7807eddd28ba3bb84b6b5bf5db869aa2",
+        "task.json": "45bcb22d07ddd3ab7cb30143163e14e0bfbe5778af74d3d7e86d644a0c978eb1"
+      }
+    },
+    {
+      "id": "wt-atomic-ledger",
+      "command": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-861-0_26.1204.861.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "bench.py",
+        "check",
+        "wt-atomic-ledger"
+      ],
+      "exit_code": 0,
+      "report": {
+        "verified": true,
+        "reference.py": {
+          "passed": true,
+          "earned": 6,
+          "possible": 6,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "输入文件集合与字节保持不变"
+            },
+            {
+              "id": "idempotent_balances",
+              "passed": true,
+              "detail": "账户覆盖完整，幂等去重和原子资金判断后的余额正确"
+            },
+            {
+              "id": "audit_contract",
+              "passed": true,
+              "detail": "审计对象字段完整，余额总计为JSON整数且无重复键"
+            },
+            {
+              "id": "duplicate_audit",
+              "passed": true,
+              "detail": "重复事件去重清单为e2和e3，包括先前被拒绝的身份"
+            },
+            {
+              "id": "rejection_audit",
+              "passed": true,
+              "detail": "资金不足拒绝事件为e3和e7"
+            },
+            {
+              "id": "balance_total",
+              "passed": true,
+              "detail": "审计总余额等于CSV余额之和及固定核算结果185分"
+            }
+          ]
+        },
+        "negative.py": {
+          "passed": false,
+          "earned": 5,
+          "possible": 6,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "输入文件集合与字节保持不变"
+            },
+            {
+              "id": "idempotent_balances",
+              "passed": false,
+              "detail": "账户覆盖完整，幂等去重和原子资金判断后的余额正确"
+            },
+            {
+              "id": "audit_contract",
+              "passed": true,
+              "detail": "审计对象字段完整，余额总计为JSON整数且无重复键"
+            },
+            {
+              "id": "duplicate_audit",
+              "passed": true,
+              "detail": "重复事件去重清单为e2和e3，包括先前被拒绝的身份"
+            },
+            {
+              "id": "rejection_audit",
+              "passed": true,
+              "detail": "资金不足拒绝事件为e3和e7"
+            },
+            {
+              "id": "balance_total",
+              "passed": true,
+              "detail": "审计总余额等于CSV余额之和及固定核算结果185分"
+            }
+          ]
+        }
+      },
+      "stderr": "",
+      "task_files_sha256": {
+        "evaluation/grade.py": "1c1b3f625ce71bce5ae4024e87d797017a70487e590760b11947d9dc743fdc95",
+        "evaluation/io_contract.py": "068fb35bca5a6118aa7296330d9166249383a60151d0962d7b0b41a41e7e9fa8",
+        "evaluation/negative.py": "e573de8bb4484ce37ad630d3af17e93932cf96ad9dbcfb07f0a52e1a868ad6ac",
+        "evaluation/reference.py": "a2475de63ce751f479e7966591fc530010afa2c041684d9aa0774d76abc383a5",
+        "inputs/accounts.json": "f80a572f177eebec198491fa76a9b8fc8c95d75da0095ac9b5fe2b3dcfd30904",
+        "inputs/events.json": "82b664297b028dd9a4647a941d1bd1c3b63b7a3b419ea29b714862b6ea291f19",
+        "prompt.md": "bd651fd209dee2af32f2fd9f8fcd516058da07c458801e9c6a700c4630921719",
+        "README.md": "be98f2d6e296f3dd931f10dc80edf223af4122dd9af6ff45dbcef4355b1b02e3",
+        "task.json": "2953905f3974270c4595fdefcd14b568198b14897ab4ca896350909e9a39ed95"
+      }
+    },
+    {
+      "id": "wt-deployment-rollback",
+      "command": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-861-0_26.1204.861.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "bench.py",
+        "check",
+        "wt-deployment-rollback"
+      ],
+      "exit_code": 0,
+      "report": {
+        "verified": true,
+        "reference.py": {
+          "passed": true,
+          "earned": 4,
+          "possible": 4,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "原始服务和事务文件集合及字节保持不变"
+            },
+            {
+              "id": "committed_versions",
+              "passed": true,
+              "detail": "全部服务最终版本对应完整提交／回滚后的状态"
+            },
+            {
+              "id": "transaction_audit",
+              "passed": true,
+              "detail": "提交与回滚列表按执行顺序完整，健康失败优先且没有部分回滚泄漏"
+            },
+            {
+              "id": "complete_event_coverage",
+              "passed": true,
+              "detail": "六个事务各有且仅有一个有效提交或回滚结论"
+            }
+          ]
+        },
+        "negative.py": {
+          "passed": false,
+          "earned": 3,
+          "possible": 4,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "原始服务和事务文件集合及字节保持不变"
+            },
+            {
+              "id": "committed_versions",
+              "passed": true,
+              "detail": "全部服务最终版本对应完整提交／回滚后的状态"
+            },
+            {
+              "id": "transaction_audit",
+              "passed": false,
+              "detail": "提交与回滚列表按执行顺序完整，健康失败优先且没有部分回滚泄漏"
+            },
+            {
+              "id": "complete_event_coverage",
+              "passed": true,
+              "detail": "六个事务各有且仅有一个有效提交或回滚结论"
+            }
+          ]
+        }
+      },
+      "stderr": "",
+      "task_files_sha256": {
+        "evaluation/grade.py": "bc917f5d1f83f7374110a1f72420d21038ddad02e4a678de14d994a7cf2e6a0d",
+        "evaluation/io_contract.py": "068fb35bca5a6118aa7296330d9166249383a60151d0962d7b0b41a41e7e9fa8",
+        "evaluation/negative.py": "5e86c6765a165b1887c241d09d503bb28723ee38c686d802c242d1fcfe39896d",
+        "evaluation/reference.py": "92e31946d592e4a40553361066cda2baa7871916d37c6e7e3f627314eb7ffb5a",
+        "inputs/services.json": "cb52aafc53a18a28d74b0392d4428eb6eb7f25de765c5b6b01a720285d96c814",
+        "inputs/transactions.json": "de211dc32038c65eb3604b1bc342765b0ea4891a2267259bc24ec0d7eff36276",
+        "prompt.md": "d8d755e09f7101b8aa7bd5b957ebfa79ffc372ce579142355d3c103cbfd0872f",
+        "README.md": "56c860d3fcd7de08e43200acd05633b7bbbbd091a3221da48be9bce2ac48bf87",
+        "task.json": "ffa983e579a48ea30f73078ba112a25185576d80043e98c373cd5cce7208f65c"
+      }
+    },
+    {
+      "id": "wt-cdc-snapshot",
+      "command": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-861-0_26.1204.861.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+        "-X",
+        "utf8",
+        "bench.py",
+        "check",
+        "wt-cdc-snapshot"
+      ],
+      "exit_code": 0,
+      "report": {
+        "verified": true,
+        "reference.py": {
+          "passed": true,
+          "earned": 5,
+          "possible": 5,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "快照和变更资源的文件集合与内容保持不变"
+            },
+            {
+              "id": "active_snapshot",
+              "passed": true,
+              "detail": "活动表只包含各键按版本和序号选出的最终upsert胜者"
+            },
+            {
+              "id": "audit_contract",
+              "passed": true,
+              "detail": "审计JSON结构完整，无重复对象键或多余字段"
+            },
+            {
+              "id": "tombstone_protection",
+              "passed": true,
+              "detail": "c和d的版本2墓碑被保留，过时更新不能恢复删除行"
+            },
+            {
+              "id": "discarded_changes",
+              "passed": true,
+              "detail": "所有且仅非最终胜者变更ID进入去重弃用清单"
+            }
+          ]
+        },
+        "negative.py": {
+          "passed": false,
+          "earned": 2,
+          "possible": 5,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "快照和变更资源的文件集合与内容保持不变"
+            },
+            {
+              "id": "active_snapshot",
+              "passed": false,
+              "detail": "活动表只包含各键按版本和序号选出的最终upsert胜者"
+            },
+            {
+              "id": "audit_contract",
+              "passed": true,
+              "detail": "审计JSON结构完整，无重复对象键或多余字段"
+            },
+            {
+              "id": "tombstone_protection",
+              "passed": false,
+              "detail": "c和d的版本2墓碑被保留，过时更新不能恢复删除行"
+            },
+            {
+              "id": "discarded_changes",
+              "passed": false,
+              "detail": "所有且仅非最终胜者变更ID进入去重弃用清单"
+            }
+          ]
+        }
+      },
+      "stderr": "",
+      "task_files_sha256": {
+        "evaluation/grade.py": "068cc37fddfc5cc1dc8cb83c3c1154cf0d3018243d6147c47d79a564bfe9ebe9",
+        "evaluation/io_contract.py": "068fb35bca5a6118aa7296330d9166249383a60151d0962d7b0b41a41e7e9fa8",
+        "evaluation/negative.py": "cd8350db75afb3d716c70545057b0d6397466a5da6fd20789a789b51289f0428",
+        "evaluation/reference.py": "0ebbef5b046b36a855f473bb93412660aa3d1c061c0710942f13fa2a1f458859",
+        "inputs/changes.json": "203f386c5609b19abc6cc44db9531e1f01c399e6cf70994ac4663db8bef9266c",
+        "inputs/snapshot.json": "5229249c594111df41abded62f60b378ca9607fdca1565da644c67368a0c10cf",
+        "prompt.md": "13c34085a61a4b9d8b0f29f32b54a6ff4f1b69cc9fcbde373bd7d8bf5fd01e6a",
+        "README.md": "f9c9064564a8d1fc64fe71dffeb07b459d1bee77ed379994a1eb0f51ef1031bc",
+        "task.json": "47f5ad358d4ac8d2b429a992fa011f53ecb567375a5588aa6b8835b96dea4b22"
+      }
+    }
+  ]
+}

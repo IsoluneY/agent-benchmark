@@ -1,0 +1,12 @@
+{
+  "id": "wt-sla-credit",
+  "revision": 1,
+  "title": "维护豁免后的SLA赔付审计",
+  "deliverable": "SLA审计JSON",
+  "tags": [
+    "区间并集",
+    "维护豁免",
+    "金额边界"
+  ],
+  "negative_check": "covered_minutes"
+}

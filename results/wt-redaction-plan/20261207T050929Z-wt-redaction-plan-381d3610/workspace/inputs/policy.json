@@ -1,0 +1,12 @@
+{
+  "release_day": "2026-11-16",
+  "purpose": "publish",
+  "public_kinds": [
+    "name",
+    "work_email"
+  ],
+  "always_redact": [
+    "salary",
+    "personal_email"
+  ]
+}

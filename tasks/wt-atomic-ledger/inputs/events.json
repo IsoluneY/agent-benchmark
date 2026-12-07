@@ -1,0 +1,77 @@
+[
+  {
+    "seq": 8,
+    "id": "e7",
+    "type": "debit",
+    "account": "C",
+    "amount": 1
+  },
+  {
+    "seq": 3,
+    "id": "e3",
+    "type": "transfer",
+    "amount": 100,
+    "from": "B",
+    "to": "C"
+  },
+  {
+    "seq": 10,
+    "id": "e3",
+    "type": "transfer",
+    "amount": 100,
+    "from": "B",
+    "to": "C"
+  },
+  {
+    "seq": 2,
+    "id": "e2",
+    "type": "transfer",
+    "from": "A",
+    "to": "B",
+    "amount": 30
+  },
+  {
+    "seq": 6,
+    "id": "e5",
+    "type": "transfer",
+    "from": "C",
+    "to": "A",
+    "amount": 25
+  },
+  {
+    "seq": 1,
+    "id": "e1",
+    "type": "debit",
+    "account": "A",
+    "amount": 40
+  },
+  {
+    "seq": 9,
+    "id": "e8",
+    "type": "credit",
+    "account": "B",
+    "amount": 20
+  },
+  {
+    "seq": 7,
+    "id": "e6",
+    "type": "debit",
+    "account": "C",
+    "amount": 10
+  },
+  {
+    "seq": 4,
+    "id": "e4",
+    "type": "credit",
+    "account": "C",
+    "amount": 15
+  },
+  {
+    "seq": 5,
+    "id": "e2",
+    "type": "transfer",
+    "from": "A",
+    "to": "B",
+    "amount": 30
+  }
+]

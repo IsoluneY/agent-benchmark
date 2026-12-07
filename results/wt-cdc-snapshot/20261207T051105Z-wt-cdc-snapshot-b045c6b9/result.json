@@ -1,0 +1,51 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": true,
+    "earned": 5,
+    "possible": 5,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "快照和变更资源的文件集合与内容保持不变"
+      },
+      {
+        "id": "active_snapshot",
+        "passed": true,
+        "detail": "活动表只包含各键按版本和序号选出的最终upsert胜者"
+      },
+      {
+        "id": "audit_contract",
+        "passed": true,
+        "detail": "审计JSON结构完整，无重复对象键或多余字段"
+      },
+      {
+        "id": "tombstone_protection",
+        "passed": true,
+        "detail": "c和d的版本2墓碑被保留，过时更新不能恢复删除行"
+      },
+      {
+        "id": "discarded_changes",
+        "passed": true,
+        "detail": "所有且仅非最终胜者变更ID进入去重弃用清单"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 3,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 3177,
+      "output": 1149,
+      "cacheRead": 9856,
+      "cacheWrite": 0
+    },
+    "usage_events": 4
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 11.938
+}

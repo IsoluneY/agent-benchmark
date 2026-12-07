@@ -1,0 +1,11 @@
+{
+  "rejected": [
+    "e3",
+    "e7"
+  ],
+  "duplicates": [
+    "e2",
+    "e3"
+  ],
+  "total_balance_cents": 185
+}

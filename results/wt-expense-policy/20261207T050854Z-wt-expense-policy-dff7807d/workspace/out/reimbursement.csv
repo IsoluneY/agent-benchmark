@@ -1,0 +1,12 @@
+claim,pay_cents,status
+C01,1200,paid
+C02,300,paid
+C03,8000,paid
+C04,0,excluded
+C05,0,duplicate
+C06,0,unapproved
+C07,7200,paid
+C08,0,unapproved
+C09,0,duplicate
+C10,0,paid
+C11,15,paid

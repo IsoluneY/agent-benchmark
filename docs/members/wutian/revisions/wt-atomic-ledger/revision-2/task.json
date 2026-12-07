@@ -1,0 +1,13 @@
+{
+  "id": "wt-atomic-ledger",
+  "revision": 2,
+  "title": "核对重复投递与资金不足下的原子余额账本",
+  "deliverable": "余额 CSV 与事件审计 JSON",
+  "tags": [
+    "事件顺序",
+    "幂等去重",
+    "原子转账",
+    "产物一致性"
+  ],
+  "negative_check": "idempotent_balances"
+}

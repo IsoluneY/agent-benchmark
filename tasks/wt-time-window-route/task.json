@@ -1,0 +1,8 @@
+{
+  "id": "wt-time-window-route",
+  "revision": 1,
+  "title": "编制取件时间窗配送路线",
+  "deliverable": "路线与可执行服务时刻 JSON",
+  "tags": ["有向路网", "时间窗与等待", "先后依赖", "等价正确输出"],
+  "negative_check": "time_feasibility"
+}

@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "earned": 5,
+  "possible": 5,
+  "checks": [
+    {
+      "id": "inputs_preserved",
+      "passed": true,
+      "detail": "原始输入文件集合与字节保持一致"
+    },
+    {
+      "id": "artifact_schema",
+      "passed": true,
+      "detail": "交付单个SLA审计对象及三个约定字段"
+    },
+    {
+      "id": "covered_minutes",
+      "passed": true,
+      "detail": "半开区间取窗、合并重叠并扣除已批准维护，计40分钟"
+    },
+    {
+      "id": "credit",
+      "passed": true,
+      "detail": "扣除免费10分钟后赔600分，不重复扣免赔额"
+    },
+    {
+      "id": "incident_scope",
+      "passed": true,
+      "detail": "仅包含扣除维护后仍有分钟的O1/O2/O4，集合次序不限"
+    }
+  ]
+}

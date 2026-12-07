@@ -1,0 +1,52 @@
+[
+  {
+    "id": "D1",
+    "fields": [
+      {
+        "field_id": "f1",
+        "person": "P1",
+        "kind": "name"
+      },
+      {
+        "field_id": "f2",
+        "person": "P1",
+        "kind": "personal_email"
+      },
+      {
+        "field_id": "f3",
+        "person": "P2",
+        "kind": "name"
+      },
+      {
+        "field_id": "f4",
+        "person": "P2",
+        "kind": "work_email"
+      },
+      {
+        "field_id": "f5",
+        "person": "P1",
+        "kind": "phone"
+      }
+    ]
+  },
+  {
+    "id": "D2",
+    "fields": [
+      {
+        "field_id": "g1",
+        "person": "P3",
+        "kind": "salary"
+      },
+      {
+        "field_id": "g2",
+        "person": "P3",
+        "kind": "work_email"
+      },
+      {
+        "field_id": "g3",
+        "person": "P3",
+        "kind": "phone"
+      }
+    ]
+  }
+]

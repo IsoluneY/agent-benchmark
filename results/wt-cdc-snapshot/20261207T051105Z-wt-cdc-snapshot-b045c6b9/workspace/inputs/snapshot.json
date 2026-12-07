@@ -1,0 +1,17 @@
+[
+  {
+    "key": "a",
+    "version": 1,
+    "value": 5
+  },
+  {
+    "key": "b",
+    "version": 2,
+    "value": 8
+  },
+  {
+    "key": "c",
+    "version": 1,
+    "value": 4
+  }
+]

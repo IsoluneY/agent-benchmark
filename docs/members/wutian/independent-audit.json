@@ -1,0 +1,2016 @@
+{
+  "review_date": "2026-12-07",
+  "timezone": "Asia/Shanghai",
+  "scope": "10 wutian personal tasks; independent AI-assisted review, not human sign-off",
+  "author_files_modified": false,
+  "formal_baseline": "Explicitly deferred by user; no formal model run required for this delivery; no API called in audit; historical Codex results excluded.",
+  "unit_tests": {
+    "command": "python -B -X utf8 -m unittest discover -s tests -p test_wutian_*.py -v",
+    "tests": 33,
+    "passed": 33,
+    "exit_code": 0,
+    "phase": "final stable snapshot",
+    "elapsed_seconds": 9.524
+  },
+  "task_audits": [
+    {
+      "task": "wt-expense-policy",
+      "revision": 2,
+      "method": "Rational conversion with integer half-up formula, per-claim priority/cap trace; no reference imported.",
+      "computed": {
+        "claims": [
+          {
+            "claim": "C01",
+            "pay_cents": 1200,
+            "status": "paid"
+          },
+          {
+            "claim": "C02",
+            "pay_cents": 300,
+            "status": "paid"
+          },
+          {
+            "claim": "C03",
+            "pay_cents": 8000,
+            "status": "paid"
+          },
+          {
+            "claim": "C04",
+            "pay_cents": 0,
+            "status": "excluded"
+          },
+          {
+            "claim": "C05",
+            "pay_cents": 0,
+            "status": "duplicate"
+          },
+          {
+            "claim": "C06",
+            "pay_cents": 0,
+            "status": "unapproved"
+          },
+          {
+            "claim": "C07",
+            "pay_cents": 7200,
+            "status": "paid"
+          },
+          {
+            "claim": "C08",
+            "pay_cents": 0,
+            "status": "unapproved"
+          },
+          {
+            "claim": "C09",
+            "pay_cents": 0,
+            "status": "duplicate"
+          },
+          {
+            "claim": "C10",
+            "pay_cents": 0,
+            "status": "paid"
+          },
+          {
+            "claim": "C11",
+            "pay_cents": 15,
+            "status": "paid"
+          }
+        ],
+        "total_cents": 16715
+      },
+      "artifacts": {
+        "reimbursement.csv": [
+          [
+            "claim",
+            "pay_cents",
+            "status"
+          ],
+          [
+            {
+              "claim": "C01",
+              "pay_cents": 1200,
+              "status": "paid"
+            },
+            {
+              "claim": "C02",
+              "pay_cents": 300,
+              "status": "paid"
+            },
+            {
+              "claim": "C03",
+              "pay_cents": 8000,
+              "status": "paid"
+            },
+            {
+              "claim": "C04",
+              "pay_cents": 0,
+              "status": "excluded"
+            },
+            {
+              "claim": "C05",
+              "pay_cents": 0,
+              "status": "duplicate"
+            },
+            {
+              "claim": "C06",
+              "pay_cents": 0,
+              "status": "unapproved"
+            },
+            {
+              "claim": "C07",
+              "pay_cents": 7200,
+              "status": "paid"
+            },
+            {
+              "claim": "C08",
+              "pay_cents": 0,
+              "status": "unapproved"
+            },
+            {
+              "claim": "C09",
+              "pay_cents": 0,
+              "status": "duplicate"
+            },
+            {
+              "claim": "C10",
+              "pay_cents": 0,
+              "status": "paid"
+            },
+            {
+              "claim": "C11",
+              "pay_cents": 15,
+              "status": "paid"
+            }
+          ]
+        ],
+        "summary.json": {
+          "total_cents": 16715,
+          "counts": {
+            "paid": 6,
+            "duplicate": 2,
+            "unapproved": 2,
+            "excluded": 1
+          }
+        }
+      },
+      "trace": [
+        {
+          "claim": "C01",
+          "converted": 1200,
+          "pay": 1200,
+          "status": "paid"
+        },
+        {
+          "claim": "C02",
+          "converted": 720,
+          "pay": 300,
+          "status": "paid"
+        },
+        {
+          "claim": "C03",
+          "converted": 10000,
+          "pay": 8000,
+          "status": "paid"
+        },
+        {
+          "claim": "C04",
+          "converted": null,
+          "pay": 0,
+          "status": "excluded"
+        },
+        {
+          "claim": "C05",
+          "converted": null,
+          "pay": 0,
+          "status": "duplicate"
+        },
+        {
+          "claim": "C06",
+          "converted": null,
+          "pay": 0,
+          "status": "unapproved"
+        },
+        {
+          "claim": "C07",
+          "converted": 7200,
+          "pay": 7200,
+          "status": "paid"
+        },
+        {
+          "claim": "C08",
+          "converted": null,
+          "pay": 0,
+          "status": "unapproved"
+        },
+        {
+          "claim": "C09",
+          "converted": null,
+          "pay": 0,
+          "status": "duplicate"
+        },
+        {
+          "claim": "C10",
+          "converted": 50,
+          "pay": 0,
+          "status": "paid"
+        },
+        {
+          "claim": "C11",
+          "converted": 15,
+          "pay": 15,
+          "status": "paid"
+        }
+      ],
+      "fixture_match": true,
+      "independent_artifact_grade": {
+        "exit_code": 0,
+        "report": {
+          "passed": true,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "原始输入文件集合与字节保持一致"
+            },
+            {
+              "id": "claim_coverage",
+              "passed": true,
+              "detail": "每笔申请恰好出现一次，CSV字段和整数金额合法；行序不限"
+            },
+            {
+              "id": "eligibility",
+              "passed": true,
+              "detail": "按去重、审批和费用类别优先级判断状态"
+            },
+            {
+              "id": "daily_limits",
+              "passed": true,
+              "detail": "汇率四舍五入后逐人逐日逐类应用累计上限"
+            },
+            {
+              "id": "summary",
+              "passed": true,
+              "detail": "汇总总额16715分、状态数量及CSV合计一致"
+            }
+          ]
+        },
+        "stderr": ""
+      },
+      "candidate_script_executed": false
+    },
+    {
+      "task": "wt-sla-credit",
+      "revision": 2,
+      "method": "Endpoint sweep of intervals (different from reference minute sets).",
+      "computed": {
+        "downtime_minutes": 40,
+        "credit_cents": 600,
+        "counted_incidents": [
+          "O1",
+          "O2",
+          "O4"
+        ]
+      },
+      "artifacts": {
+        "sla-audit.json": {
+          "downtime_minutes": 40,
+          "credit_cents": 600,
+          "counted_incidents": [
+            "O1",
+            "O2",
+            "O4"
+          ]
+        }
+      },
+      "trace": {
+        "retained_slices": [
+          [
+            5,
+            15
+          ],
+          [
+            15,
+            18
+          ],
+          [
+            23,
+            35
+          ],
+          [
+            55,
+            70
+          ]
+        ],
+        "fully_exempt_O6": [
+          19,
+          22
+        ],
+        "O6_counted": false
+      },
+      "fixture_match": true,
+      "independent_artifact_grade": {
+        "exit_code": 0,
+        "report": {
+          "passed": true,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "原始输入文件集合与字节保持一致"
+            },
+            {
+              "id": "artifact_schema",
+              "passed": true,
+              "detail": "交付单个SLA审计对象及三个约定字段"
+            },
+            {
+              "id": "covered_minutes",
+              "passed": true,
+              "detail": "半开区间取窗、合并重叠并扣除已批准维护，计40分钟"
+            },
+            {
+              "id": "credit",
+              "passed": true,
+              "detail": "扣除免费10分钟后赔600分，不重复扣免赔额"
+            },
+            {
+              "id": "incident_scope",
+              "passed": true,
+              "detail": "仅包含扣除维护后仍有分钟的O1/O2/O4，集合次序不限"
+            }
+          ]
+        },
+        "stderr": ""
+      },
+      "candidate_script_executed": false
+    },
+    {
+      "task": "wt-dependency-upgrade",
+      "revision": 1,
+      "method": "Repeated production graph closure; integer-version safety against every blocking interval.",
+      "computed": {
+        "upgrades": [
+          {
+            "package": "net",
+            "from": "1.2.0",
+            "to": "1.4.0",
+            "advisories": [
+              "N1"
+            ]
+          },
+          {
+            "package": "ssl",
+            "from": "3.0.0",
+            "to": "3.0.2",
+            "advisories": [
+              "S1"
+            ]
+          }
+        ]
+      },
+      "artifacts": {
+        "upgrade-plan.json": {
+          "upgrades": [
+            {
+              "package": "net",
+              "from": "1.2.0",
+              "to": "1.4.0",
+              "advisories": [
+                "N1"
+              ]
+            },
+            {
+              "package": "ssl",
+              "from": "3.0.0",
+              "to": "3.0.2",
+              "advisories": [
+                "S1"
+              ]
+            }
+          ]
+        }
+      },
+      "trace": {
+        "reachable": [
+          "api",
+          "net",
+          "parser",
+          "ssl"
+        ]
+      },
+      "fixture_match": true,
+      "independent_artifact_grade": {
+        "exit_code": 0,
+        "report": {
+          "passed": true,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "原始输入文件集合与字节保持一致"
+            },
+            {
+              "id": "production_scope",
+              "passed": true,
+              "detail": "只升级生产可达且当前阻断的net与ssl；行序不限"
+            },
+            {
+              "id": "safe_minimum",
+              "passed": true,
+              "detail": "同主版本、非降级、避开所有阻断区间且选最小安全版本"
+            },
+            {
+              "id": "advisory_evidence",
+              "passed": true,
+              "detail": "列当前安装版本触发的阻断公告，公告次序不限"
+            }
+          ]
+        },
+        "stderr": ""
+      },
+      "candidate_script_executed": false
+    },
+    {
+      "task": "wt-redaction-plan",
+      "revision": 1,
+      "method": "Independent mandatory/default/consent truth table for every field.",
+      "computed": {
+        "documents": [
+          {
+            "document": "D1",
+            "redact_fields": [
+              "f2",
+              "f3",
+              "f4"
+            ]
+          },
+          {
+            "document": "D2",
+            "redact_fields": [
+              "g1",
+              "g3"
+            ]
+          }
+        ]
+      },
+      "artifacts": {
+        "redaction-plan.json": {
+          "documents": [
+            {
+              "document": "D1",
+              "redact_fields": [
+                "f2",
+                "f3",
+                "f4"
+              ]
+            },
+            {
+              "document": "D2",
+              "redact_fields": [
+                "g1",
+                "g3"
+              ]
+            }
+          ]
+        }
+      },
+      "trace": [
+        {
+          "field": "f1",
+          "mandatory": false,
+          "default_public": true,
+          "consent": false,
+          "redact": false
+        },
+        {
+          "field": "f2",
+          "mandatory": true,
+          "default_public": false,
+          "consent": true,
+          "redact": true
+        },
+        {
+          "field": "f3",
+          "mandatory": false,
+          "default_public": false,
+          "consent": false,
+          "redact": true
+        },
+        {
+          "field": "f4",
+          "mandatory": false,
+          "default_public": false,
+          "consent": false,
+          "redact": true
+        },
+        {
+          "field": "f5",
+          "mandatory": false,
+          "default_public": false,
+          "consent": true,
+          "redact": false
+        },
+        {
+          "field": "g1",
+          "mandatory": true,
+          "default_public": false,
+          "consent": false,
+          "redact": true
+        },
+        {
+          "field": "g2",
+          "mandatory": false,
+          "default_public": true,
+          "consent": false,
+          "redact": false
+        },
+        {
+          "field": "g3",
+          "mandatory": false,
+          "default_public": false,
+          "consent": false,
+          "redact": true
+        }
+      ],
+      "fixture_match": true,
+      "independent_artifact_grade": {
+        "exit_code": 0,
+        "report": {
+          "passed": true,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "原始输入文件集合与字节保持一致"
+            },
+            {
+              "id": "document_coverage",
+              "passed": true,
+              "detail": "每份文档恰好一个清单，字段ID不重复，文档和字段数组次序不限"
+            },
+            {
+              "id": "mandatory_redaction",
+              "passed": true,
+              "detail": "强制遮盖个人邮箱与薪资，身份或同意不能覆盖"
+            },
+            {
+              "id": "consent_validity",
+              "passed": true,
+              "detail": "到期同意和用途不匹配的同意不允许公开"
+            },
+            {
+              "id": "minimal_redaction",
+              "passed": true,
+              "detail": "仅遮盖必要字段，不额外遮盖staff默认公开或有效同意字段"
+            }
+          ]
+        },
+        "stderr": ""
+      },
+      "candidate_script_executed": false
+    },
+    {
+      "task": "wt-licensed-dispatch",
+      "revision": 1,
+      "method": "Eligibility graph and recursive capacity matching, independently costed; J1 forces A, J2 then C, J3 cheapest D.",
+      "computed": {
+        "assignments": [
+          {
+            "job": "J1",
+            "worker": "A"
+          },
+          {
+            "job": "J2",
+            "worker": "C"
+          },
+          {
+            "job": "J3",
+            "worker": "D"
+          }
+        ],
+        "total_cost": 51
+      },
+      "artifacts": {
+        "dispatch.csv": [
+          [
+            "job",
+            "worker"
+          ],
+          [
+            {
+              "job": "J1",
+              "worker": "A"
+            },
+            {
+              "job": "J2",
+              "worker": "C"
+            },
+            {
+              "job": "J3",
+              "worker": "D"
+            }
+          ]
+        ],
+        "summary.json": {
+          "total_cost": 51
+        }
+      },
+      "trace": {
+        "eligible": {
+          "J1": [
+            "A"
+          ],
+          "J2": [
+            "A",
+            "C"
+          ],
+          "J3": [
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        "all_feasible_assignments": [
+          [
+            51,
+            [
+              "A",
+              "C",
+              "D"
+            ]
+          ],
+          [
+            55,
+            [
+              "A",
+              "C",
+              "B"
+            ]
+          ]
+        ]
+      },
+      "fixture_match": true,
+      "independent_artifact_grade": {
+        "exit_code": 0,
+        "report": {
+          "passed": true,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "公开输入的文件集合和字节保持不变"
+            },
+            {
+              "id": "output_contract",
+              "passed": true,
+              "detail": "派单CSV列与汇总JSON字段、整数类型正确"
+            },
+            {
+              "id": "licensed_assignment",
+              "passed": true,
+              "detail": "每项工作恰好一次、人员不超限、技能和执照同时满足"
+            },
+            {
+              "id": "cost_consistency",
+              "passed": true,
+              "detail": "汇总与实际人工费及交通费一致"
+            },
+            {
+              "id": "optimal_plan",
+              "passed": true,
+              "detail": "达到固定实例最低总成本并遵循公开平局规则"
+            }
+          ]
+        },
+        "stderr": ""
+      },
+      "candidate_script_executed": false
+    },
+    {
+      "task": "wt-time-window-route",
+      "revision": 1,
+      "method": "Prefix DFS carrying earliest feasible service state. Delaying cannot rescue a late route. All feasible routes independently compared by (distance,route).",
+      "computed": {
+        "route": [
+          "H",
+          "A",
+          "B",
+          "C",
+          "D",
+          "H"
+        ],
+        "service_starts": [
+          3,
+          6,
+          10,
+          13
+        ],
+        "return_time": 18,
+        "distance": 13
+      },
+      "artifacts": {
+        "route.json": {
+          "route": [
+            "H",
+            "A",
+            "B",
+            "C",
+            "D",
+            "H"
+          ],
+          "service_starts": [
+            3,
+            6,
+            10,
+            13
+          ],
+          "return_time": 18,
+          "distance": 13
+        }
+      },
+      "trace": {
+        "all_feasible_routes": [
+          [
+            13,
+            [
+              "H",
+              "A",
+              "B",
+              "C",
+              "D",
+              "H"
+            ],
+            [
+              3,
+              6,
+              10,
+              13
+            ],
+            18
+          ]
+        ],
+        "waiting_count_method": "Recursive traversal of full input matrix, service duration, opening/closing and deadline; count=70, separately from test hardcoded increments."
+      },
+      "fixture_match": true,
+      "independent_artifact_grade": {
+        "exit_code": 0,
+        "report": {
+          "passed": true,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "公开输入的文件集合和字节保持不变"
+            },
+            {
+              "id": "output_contract",
+              "passed": true,
+              "detail": "结果字段、数组长度和严格整数类型符合合同"
+            },
+            {
+              "id": "route_optimality",
+              "passed": true,
+              "detail": "完整路线满足访问与先后约束，距离正确且达到规范最优路线"
+            },
+            {
+              "id": "time_feasibility",
+              "passed": true,
+              "detail": "服务不早于实际到达且在窗口内，返回时刻与服务耗时一致且未超截止；接受合法等待"
+            }
+          ]
+        },
+        "stderr": ""
+      },
+      "candidate_script_executed": false,
+      "independently_enumerated_legal_waiting_schedules": 70
+    },
+    {
+      "task": "wt-pump-schedule",
+      "revision": 1,
+      "method": "State DP on (end water level,previous on/off) retaining minimal (cost,total pumped,lex prefix), independently of reference product enumeration.",
+      "computed": {
+        "pumps": [
+          3,
+          5,
+          0,
+          3,
+          3,
+          3
+        ],
+        "end_levels": [
+          4,
+          5,
+          2,
+          3,
+          2,
+          4
+        ],
+        "total_cost": 39,
+        "total_pumped": 17
+      },
+      "artifacts": {
+        "schedule.csv": [
+          [
+            "slot",
+            "pump",
+            "end_level"
+          ],
+          [
+            {
+              "slot": 1,
+              "pump": 3,
+              "end_level": 4
+            },
+            {
+              "slot": 2,
+              "pump": 5,
+              "end_level": 5
+            },
+            {
+              "slot": 3,
+              "pump": 0,
+              "end_level": 2
+            },
+            {
+              "slot": 4,
+              "pump": 3,
+              "end_level": 3
+            },
+            {
+              "slot": 5,
+              "pump": 3,
+              "end_level": 2
+            },
+            {
+              "slot": 6,
+              "pump": 3,
+              "end_level": 4
+            }
+          ]
+        ],
+        "summary.json": {
+          "total_cost": 39
+        }
+      },
+      "trace": {
+        "states_by_slot": [
+          2,
+          3,
+          5,
+          7,
+          6,
+          8
+        ]
+      },
+      "fixture_match": true,
+      "independent_artifact_grade": {
+        "exit_code": 0,
+        "report": {
+          "passed": true,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "公开输入的文件集合和字节保持不变"
+            },
+            {
+              "id": "output_contract",
+              "passed": true,
+              "detail": "每时段一行、列名和整数值正确；汇总为严格整数JSON"
+            },
+            {
+              "id": "water_constraints",
+              "passed": true,
+              "detail": "允许抽水量、抽水后峰值容量、逐段末水位、期末储备及所报水位均正确"
+            },
+            {
+              "id": "startup_accounting",
+              "passed": true,
+              "detail": "费用包括每段电费及每次0到正抽水的启动费用"
+            },
+            {
+              "id": "optimal_plan",
+              "passed": true,
+              "detail": "达到固定实例最低费用、最少总水量及字典序平局目标"
+            }
+          ]
+        },
+        "stderr": ""
+      },
+      "candidate_script_executed": false
+    },
+    {
+      "task": "wt-cdc-snapshot",
+      "revision": 1,
+      "method": "Group all initial and change candidates by key, then rank complete lists by (version,seq); distinct from streaming reference state selection.",
+      "computed": {
+        "active": {
+          "a": {
+            "key": "a",
+            "version": 3,
+            "value": 9
+          },
+          "b": {
+            "key": "b",
+            "version": 3,
+            "value": 11
+          },
+          "e": {
+            "key": "e",
+            "version": 2,
+            "value": 6
+          }
+        },
+        "audit": {
+          "tombstones": [
+            {
+              "key": "c",
+              "version": 2
+            },
+            {
+              "key": "d",
+              "version": 2
+            }
+          ],
+          "discarded_change_ids": [
+            "s2",
+            "s3",
+            "s6",
+            "s7",
+            "s9"
+          ]
+        }
+      },
+      "artifacts": {
+        "snapshot.csv": [
+          [
+            "key",
+            "version",
+            "value"
+          ],
+          [
+            {
+              "key": "a",
+              "version": 3,
+              "value": 9
+            },
+            {
+              "key": "b",
+              "version": 3,
+              "value": 11
+            },
+            {
+              "key": "e",
+              "version": 2,
+              "value": 6
+            }
+          ]
+        ],
+        "audit.json": {
+          "tombstones": [
+            {
+              "key": "c",
+              "version": 2
+            },
+            {
+              "key": "d",
+              "version": 2
+            }
+          ],
+          "discarded_change_ids": [
+            "s2",
+            "s3",
+            "s6",
+            "s7",
+            "s9"
+          ]
+        }
+      },
+      "trace": {
+        "winning_ids": {
+          "a": "s1",
+          "b": "s4",
+          "c": "s5",
+          "d": "s8",
+          "e": "s10"
+        }
+      },
+      "fixture_match": true,
+      "independent_artifact_grade": {
+        "exit_code": 0,
+        "report": {
+          "passed": true,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "快照和变更资源的文件集合与内容保持不变"
+            },
+            {
+              "id": "active_snapshot",
+              "passed": true,
+              "detail": "活动表只包含各键按版本和序号选出的最终upsert胜者"
+            },
+            {
+              "id": "audit_contract",
+              "passed": true,
+              "detail": "审计JSON结构完整，无重复对象键或多余字段"
+            },
+            {
+              "id": "tombstone_protection",
+              "passed": true,
+              "detail": "c和d的版本2墓碑被保留，过时更新不能恢复删除行"
+            },
+            {
+              "id": "discarded_changes",
+              "passed": true,
+              "detail": "所有且仅非最终胜者变更ID进入去重弃用清单"
+            }
+          ]
+        },
+        "stderr": ""
+      },
+      "candidate_script_executed": false
+    },
+    {
+      "task": "wt-atomic-ledger",
+      "revision": 3,
+      "method": "Manual sorted-seq reconciliation: A120-40-30+25=75; B60+30+20=110; C20+15-25-10=0. Conservation200+15+20-40-10=185. Read shuffled input and compared every state. Revision3 e3 is a B-to-C transfer100: at seq3 B90 is insufficient, so neither end changes; at seq10 B110 is sufficient but the registered rejected identity makes it a duplicate.",
+      "computed": {
+        "balances": {
+          "A": 75,
+          "B": 110,
+          "C": 0
+        },
+        "audit": {
+          "rejected": [
+            "e3",
+            "e7"
+          ],
+          "duplicates": [
+            "e2",
+            "e3"
+          ],
+          "total_balance_cents": 185
+        }
+      },
+      "artifacts": {
+        "balances.csv": [
+          [
+            "account",
+            "balance_cents"
+          ],
+          [
+            {
+              "account": "A",
+              "balance_cents": 75
+            },
+            {
+              "account": "B",
+              "balance_cents": 110
+            },
+            {
+              "account": "C",
+              "balance_cents": 0
+            }
+          ]
+        ],
+        "audit.json": {
+          "rejected": [
+            "e3",
+            "e7"
+          ],
+          "duplicates": [
+            "e2",
+            "e3"
+          ],
+          "total_balance_cents": 185
+        }
+      },
+      "trace": [
+        {
+          "seq": 1,
+          "id": "e1",
+          "state": [
+            80,
+            60,
+            20
+          ]
+        },
+        {
+          "seq": 2,
+          "id": "e2",
+          "state": [
+            50,
+            90,
+            20
+          ]
+        },
+        {
+          "seq": 3,
+          "id": "e3",
+          "state": [
+            50,
+            90,
+            20
+          ],
+          "decision": "reject and register identity"
+        },
+        {
+          "seq": 4,
+          "id": "e4",
+          "state": [
+            50,
+            90,
+            35
+          ]
+        },
+        {
+          "seq": 5,
+          "id": "e2",
+          "state": [
+            50,
+            90,
+            35
+          ],
+          "decision": "duplicate ignored"
+        },
+        {
+          "seq": 6,
+          "id": "e5",
+          "state": [
+            75,
+            90,
+            10
+          ]
+        },
+        {
+          "seq": 7,
+          "id": "e6",
+          "state": [
+            75,
+            90,
+            0
+          ]
+        },
+        {
+          "seq": 8,
+          "id": "e7",
+          "state": [
+            75,
+            90,
+            0
+          ],
+          "decision": "reject and register identity"
+        },
+        {
+          "seq": 9,
+          "id": "e8",
+          "state": [
+            75,
+            110,
+            0
+          ]
+        },
+        {
+          "seq": 10,
+          "id": "e3",
+          "state": [
+            75,
+            110,
+            0
+          ],
+          "decision": "duplicate ignored despite now sufficient funds"
+        }
+      ],
+      "fixture_match": true,
+      "independent_artifact_grade": {
+        "exit_code": 0,
+        "report": {
+          "passed": true,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "输入文件集合与字节保持不变"
+            },
+            {
+              "id": "idempotent_balances",
+              "passed": true,
+              "detail": "账户覆盖完整，幂等去重和原子资金判断后的余额正确"
+            },
+            {
+              "id": "audit_contract",
+              "passed": true,
+              "detail": "审计对象字段完整，余额总计为JSON整数且无重复键"
+            },
+            {
+              "id": "duplicate_audit",
+              "passed": true,
+              "detail": "重复事件去重清单为e2和e3，包括先前被拒绝的身份"
+            },
+            {
+              "id": "rejection_audit",
+              "passed": true,
+              "detail": "资金不足拒绝事件为e3和e7"
+            },
+            {
+              "id": "balance_total",
+              "passed": true,
+              "detail": "审计总余额等于CSV余额之和及固定核算结果185分"
+            }
+          ]
+        },
+        "stderr": ""
+      },
+      "candidate_script_executed": false
+    },
+    {
+      "task": "wt-deployment-rollback",
+      "revision": 2,
+      "method": "Manual sorted transaction truth table. t6 intentionally unhealthy and breaks api2->auth2; health wins. Failed candidates never replace committed states.",
+      "computed": {
+        "versions": {
+          "auth": 2,
+          "api": 2,
+          "ui": 2
+        },
+        "audit": {
+          "committed": [
+            "t1",
+            "t4"
+          ],
+          "rolled_back": [
+            {
+              "id": "t2",
+              "reason": "health"
+            },
+            {
+              "id": "t3",
+              "reason": "dependency"
+            },
+            {
+              "id": "t5",
+              "reason": "dependency"
+            },
+            {
+              "id": "t6",
+              "reason": "health"
+            }
+          ]
+        }
+      },
+      "artifacts": {
+        "versions.csv": [
+          [
+            "service",
+            "version"
+          ],
+          [
+            {
+              "service": "auth",
+              "version": 2
+            },
+            {
+              "service": "api",
+              "version": 2
+            },
+            {
+              "service": "ui",
+              "version": 2
+            }
+          ]
+        ],
+        "audit.json": {
+          "committed": [
+            "t1",
+            "t4"
+          ],
+          "rolled_back": [
+            {
+              "id": "t2",
+              "reason": "health"
+            },
+            {
+              "id": "t3",
+              "reason": "dependency"
+            },
+            {
+              "id": "t5",
+              "reason": "dependency"
+            },
+            {
+              "id": "t6",
+              "reason": "health"
+            }
+          ]
+        }
+      },
+      "trace": [
+        {
+          "transaction": "t1",
+          "candidate_auth_api_ui": [
+            2,
+            1,
+            1
+          ],
+          "commit": true
+        },
+        {
+          "transaction": "t2",
+          "candidate_auth_api_ui": [
+            2,
+            2,
+            2
+          ],
+          "commit": false,
+          "reason": "health"
+        },
+        {
+          "transaction": "t3",
+          "candidate_auth_api_ui": [
+            2,
+            1,
+            2
+          ],
+          "commit": false,
+          "reason": "dependency"
+        },
+        {
+          "transaction": "t4",
+          "candidate_auth_api_ui": [
+            2,
+            2,
+            2
+          ],
+          "commit": true
+        },
+        {
+          "transaction": "t5",
+          "candidate_auth_api_ui": [
+            1,
+            2,
+            2
+          ],
+          "commit": false,
+          "reason": "dependency"
+        },
+        {
+          "transaction": "t6",
+          "candidate_auth_api_ui": [
+            1,
+            2,
+            2
+          ],
+          "commit": false,
+          "reason": "health",
+          "both_conditions": true
+        }
+      ],
+      "fixture_match": true,
+      "independent_artifact_grade": {
+        "exit_code": 0,
+        "report": {
+          "passed": true,
+          "checks": [
+            {
+              "id": "inputs_preserved",
+              "passed": true,
+              "detail": "原始服务和事务文件集合及字节保持不变"
+            },
+            {
+              "id": "committed_versions",
+              "passed": true,
+              "detail": "全部服务最终版本对应完整提交／回滚后的状态"
+            },
+            {
+              "id": "transaction_audit",
+              "passed": true,
+              "detail": "提交与回滚列表按执行顺序完整，健康失败优先且没有部分回滚泄漏"
+            },
+            {
+              "id": "complete_event_coverage",
+              "passed": true,
+              "detail": "六个事务各有且仅有一个有效提交或回滚结论"
+            }
+          ]
+        },
+        "stderr": ""
+      },
+      "candidate_script_executed": false
+    }
+  ],
+  "artifact_probes": [
+    {
+      "task": "wt-expense-policy",
+      "case": "EUR14.5 cents truncated to14 instead of rounded15",
+      "expected_pass": false,
+      "observed_pass": false,
+      "exit_code": 1,
+      "failed_checks": [
+        "daily_limits",
+        "summary"
+      ],
+      "matched_expectation": true
+    },
+    {
+      "task": "wt-expense-policy",
+      "case": "C10 exhausted cap marked excluded instead of paid0",
+      "expected_pass": false,
+      "observed_pass": false,
+      "exit_code": 1,
+      "failed_checks": [
+        "eligibility"
+      ],
+      "matched_expectation": true
+    },
+    {
+      "task": "wt-expense-policy",
+      "case": "C02 paid720 with internally adjusted total",
+      "expected_pass": false,
+      "observed_pass": false,
+      "exit_code": 1,
+      "failed_checks": [
+        "daily_limits",
+        "summary"
+      ],
+      "matched_expectation": true
+    },
+    {
+      "task": "wt-expense-policy",
+      "case": "Equivalent zero-padded decimal integer CSV text",
+      "expected_pass": true,
+      "observed_pass": true,
+      "exit_code": 0,
+      "failed_checks": [],
+      "matched_expectation": true
+    },
+    {
+      "task": "wt-sla-credit",
+      "case": "Overlap double counted and credit consistent",
+      "expected_pass": false,
+      "observed_pass": false,
+      "exit_code": 1,
+      "failed_checks": [
+        "covered_minutes",
+        "credit"
+      ],
+      "matched_expectation": true
+    },
+    {
+      "task": "wt-sla-credit",
+      "case": "Wholly exempt O6 wrongly included in incident list",
+      "expected_pass": false,
+      "observed_pass": false,
+      "exit_code": 1,
+      "failed_checks": [
+        "incident_scope"
+      ],
+      "matched_expectation": true
+    },
+    {
+      "task": "wt-dependency-upgrade",
+      "case": "net1.3.0 still blocked by N2",
+      "expected_pass": false,
+      "observed_pass": false,
+      "exit_code": 1,
+      "failed_checks": [
+        "safe_minimum"
+      ],
+      "matched_expectation": true
+    },
+    {
+      "task": "wt-dependency-upgrade",
+      "case": "List nontriggering N2 as current evidence",
+      "expected_pass": false,
+      "observed_pass": false,
+      "exit_code": 1,
+      "failed_checks": [
+        "advisory_evidence"
+      ],
+      "matched_expectation": true
+    },
+    {
+      "task": "wt-redaction-plan",
+      "case": "Mandatory email made public",
+      "expected_pass": false,
+      "observed_pass": false,
+      "exit_code": 1,
+      "failed_checks": [
+        "mandatory_redaction",
+        "minimal_redaction"
+      ],
+      "matched_expectation": true
+    },
+    {
+      "task": "wt-redaction-plan",
+      "case": "Unnecessary staff name redaction",
+      "expected_pass": false,
+      "observed_pass": false,
+      "exit_code": 1,
+      "failed_checks": [
+        "minimal_redaction"
+      ],
+      "matched_expectation": true
+    },
+    {
+      "task": "wt-licensed-dispatch",
+      "case": "Unlicensed B with consistent cheaper cost43",
+      "expected_pass": false,
+      "observed_pass": false,
+      "exit_code": 1,
+      "failed_checks": [
+        "licensed_assignment",
+        "optimal_plan"
+      ],
+      "matched_expectation": true
+    },
+    {
+      "task": "wt-time-window-route",
+      "case": "Delayed service at close with deadline equality",
+      "expected_pass": true,
+      "observed_pass": true,
+      "exit_code": 0,
+      "failed_checks": [],
+      "matched_expectation": true
+    },
+    {
+      "task": "wt-time-window-route",
+      "case": "Incorrect return_time19",
+      "expected_pass": false,
+      "observed_pass": false,
+      "exit_code": 1,
+      "failed_checks": [
+        "time_feasibility"
+      ],
+      "matched_expectation": true
+    },
+    {
+      "task": "wt-pump-schedule",
+      "case": "Startup fees omitted",
+      "expected_pass": false,
+      "observed_pass": false,
+      "exit_code": 1,
+      "failed_checks": [
+        "startup_accounting"
+      ],
+      "matched_expectation": true
+    },
+    {
+      "task": "wt-pump-schedule",
+      "case": "Slot1 wrong reported level",
+      "expected_pass": false,
+      "observed_pass": false,
+      "exit_code": 1,
+      "failed_checks": [
+        "water_constraints"
+      ],
+      "matched_expectation": true
+    },
+    {
+      "task": "wt-cdc-snapshot",
+      "case": "Stale c update resurrects deleted key",
+      "expected_pass": false,
+      "observed_pass": false,
+      "exit_code": 1,
+      "failed_checks": [
+        "active_snapshot",
+        "tombstone_protection"
+      ],
+      "matched_expectation": true
+    },
+    {
+      "task": "wt-cdc-snapshot",
+      "case": "Duplicate tombstone key",
+      "expected_pass": false,
+      "observed_pass": false,
+      "exit_code": 1,
+      "failed_checks": [
+        "tombstone_protection"
+      ],
+      "matched_expectation": true
+    },
+    {
+      "task": "wt-atomic-ledger",
+      "case": "Duplicate transfer reapplied, total stays185",
+      "expected_pass": false,
+      "observed_pass": false,
+      "exit_code": 1,
+      "failed_checks": [
+        "idempotent_balances"
+      ],
+      "matched_expectation": true
+    },
+    {
+      "task": "wt-atomic-ledger",
+      "case": "Rejected transfer e3 retried after funding, total stays185",
+      "expected_pass": false,
+      "observed_pass": false,
+      "exit_code": 1,
+      "failed_checks": [
+        "idempotent_balances"
+      ],
+      "matched_expectation": true
+    },
+    {
+      "task": "wt-atomic-ledger",
+      "case": "Rejected transfer wrongly credits C without debiting B",
+      "expected_pass": false,
+      "observed_pass": false,
+      "exit_code": 1,
+      "failed_checks": [
+        "idempotent_balances",
+        "balance_total"
+      ],
+      "matched_expectation": true
+    },
+    {
+      "task": "wt-deployment-rollback",
+      "case": "Partial rollback makes t3 spuriously commit",
+      "expected_pass": false,
+      "observed_pass": false,
+      "exit_code": 1,
+      "failed_checks": [
+        "transaction_audit"
+      ],
+      "matched_expectation": true
+    },
+    {
+      "task": "wt-deployment-rollback",
+      "case": "t6 wrongly prioritizes dependency over health",
+      "expected_pass": false,
+      "observed_pass": false,
+      "exit_code": 1,
+      "failed_checks": [
+        "transaction_audit"
+      ],
+      "matched_expectation": true
+    }
+  ],
+  "findings": [
+    {
+      "id": "AUD-01",
+      "severity": "medium",
+      "status": "resolved",
+      "task": "wt-expense-policy",
+      "original_issue": "Revision1 did not exercise fractional-cent rounding, receipt reuse after rejection, or paid0 after exhausted cap.",
+      "resolution": "Revision2 C08/C09, C10 and EUR C11 exercise these branches. Rational recomputation gives C11=15 and total16715; wrong truncation and wrong paid0 status rejected."
+    },
+    {
+      "id": "AUD-02",
+      "severity": "low",
+      "status": "resolved",
+      "task": "wt-expense-policy",
+      "original_issue": "Canonical-only CSV integer regex rejected zero-padded decimal integer text, beyond stated semantic contract.",
+      "resolution": "Revision2 parser accepts digits with leading zeros; independent 001200 candidate accepted. Signs and floats remain covered by author regression."
+    },
+    {
+      "id": "AUD-03",
+      "severity": "medium",
+      "status": "resolved",
+      "task": "wt-sla-credit",
+      "original_issue": "No qualifying incident was wholly covered by approved maintenance, so premature incident-list inclusion could pass.",
+      "resolution": "Revision2 adds api/major O6[19,22), wholly within approved[18,23). Correct result stays40minutes/600cents; adding O6 is rejected by incident_scope."
+    },
+    {
+      "id": "AUD-04",
+      "severity": "medium",
+      "status": "resolved",
+      "task": "wt-atomic-ledger",
+      "original_issue": "Revision1 events were seq-sorted and no rejected ID was redelivered after funding.",
+      "resolution": "Revision2 shuffles records and redelivers e3 after e8 funds B; final revision3 keeps this witness. Correct B110 and duplicate e3 required; reapplying e3 transfer is rejected even though total185 is conserved."
+    },
+    {
+      "id": "AUD-05",
+      "severity": "medium",
+      "status": "resolved",
+      "task": "wt-atomic-ledger",
+      "original_issue": "All transfers succeeded, so failed-transfer atomicity had no input witness.",
+      "resolution": "Revision3 changes both e3 deliveries to B-to-C transfer100. First attempt has B90; both ends must stay unchanged. Wrong destination credit C100 with total285 is rejected."
+    },
+    {
+      "id": "AUD-06",
+      "severity": "medium",
+      "status": "resolved",
+      "task": "wt-deployment-rollback",
+      "original_issue": "No transaction simultaneously failed health and dependency checks, and transaction input was seq-sorted.",
+      "resolution": "Revision2 shuffles records and adds t6 healthy=false/auth1 while api2 requires auth2. Expected reasonhealth; dependency-first candidate rejected."
+    }
+  ],
+  "static_grader_inspection": [
+    {
+      "task": "wt-expense-policy",
+      "grader_and_helper_imports": [
+        "csv",
+        "json",
+        "pathlib",
+        "re",
+        "sys"
+      ],
+      "candidate_execution_entry_points": [],
+      "suspicious_imports": [],
+      "hardcoded_machine_paths": [],
+      "portable_with_project_runtime": "Uses task-relative Path(__file__) and workspace paths; Path.is_junction is provided by documented Python3.12+."
+    },
+    {
+      "task": "wt-sla-credit",
+      "grader_and_helper_imports": [
+        "csv",
+        "json",
+        "pathlib",
+        "re",
+        "sys"
+      ],
+      "candidate_execution_entry_points": [],
+      "suspicious_imports": [],
+      "hardcoded_machine_paths": [],
+      "portable_with_project_runtime": "Uses task-relative Path(__file__) and workspace paths; Path.is_junction is provided by documented Python3.12+."
+    },
+    {
+      "task": "wt-dependency-upgrade",
+      "grader_and_helper_imports": [
+        "csv",
+        "json",
+        "pathlib",
+        "re",
+        "sys"
+      ],
+      "candidate_execution_entry_points": [],
+      "suspicious_imports": [],
+      "hardcoded_machine_paths": [],
+      "portable_with_project_runtime": "Uses task-relative Path(__file__) and workspace paths; Path.is_junction is provided by documented Python3.12+."
+    },
+    {
+      "task": "wt-redaction-plan",
+      "grader_and_helper_imports": [
+        "csv",
+        "json",
+        "pathlib",
+        "re",
+        "sys"
+      ],
+      "candidate_execution_entry_points": [],
+      "suspicious_imports": [],
+      "hardcoded_machine_paths": [],
+      "portable_with_project_runtime": "Uses task-relative Path(__file__) and workspace paths; Path.is_junction is provided by documented Python3.12+."
+    },
+    {
+      "task": "wt-licensed-dispatch",
+      "grader_and_helper_imports": [
+        "csv",
+        "json",
+        "pathlib",
+        "sys"
+      ],
+      "candidate_execution_entry_points": [],
+      "suspicious_imports": [],
+      "hardcoded_machine_paths": [],
+      "portable_with_project_runtime": "Uses task-relative Path(__file__) and workspace paths; Path.is_junction is provided by documented Python3.12+."
+    },
+    {
+      "task": "wt-time-window-route",
+      "grader_and_helper_imports": [
+        "json",
+        "pathlib",
+        "sys"
+      ],
+      "candidate_execution_entry_points": [],
+      "suspicious_imports": [],
+      "hardcoded_machine_paths": [],
+      "portable_with_project_runtime": "Uses task-relative Path(__file__) and workspace paths; Path.is_junction is provided by documented Python3.12+."
+    },
+    {
+      "task": "wt-pump-schedule",
+      "grader_and_helper_imports": [
+        "csv",
+        "json",
+        "pathlib",
+        "re",
+        "sys"
+      ],
+      "candidate_execution_entry_points": [],
+      "suspicious_imports": [],
+      "hardcoded_machine_paths": [],
+      "portable_with_project_runtime": "Uses task-relative Path(__file__) and workspace paths; Path.is_junction is provided by documented Python3.12+."
+    },
+    {
+      "task": "wt-cdc-snapshot",
+      "grader_and_helper_imports": [
+        "csv",
+        "io_contract",
+        "json",
+        "pathlib",
+        "re",
+        "sys"
+      ],
+      "candidate_execution_entry_points": [],
+      "suspicious_imports": [],
+      "hardcoded_machine_paths": [],
+      "portable_with_project_runtime": "Uses task-relative Path(__file__) and workspace paths; Path.is_junction is provided by documented Python3.12+."
+    },
+    {
+      "task": "wt-atomic-ledger",
+      "grader_and_helper_imports": [
+        "csv",
+        "io_contract",
+        "json",
+        "pathlib",
+        "re",
+        "sys"
+      ],
+      "candidate_execution_entry_points": [],
+      "suspicious_imports": [],
+      "hardcoded_machine_paths": [],
+      "portable_with_project_runtime": "Uses task-relative Path(__file__) and workspace paths; Path.is_junction is provided by documented Python3.12+."
+    },
+    {
+      "task": "wt-deployment-rollback",
+      "grader_and_helper_imports": [
+        "csv",
+        "io_contract",
+        "json",
+        "pathlib",
+        "re",
+        "sys"
+      ],
+      "candidate_execution_entry_points": [],
+      "suspicious_imports": [],
+      "hardcoded_machine_paths": [],
+      "portable_with_project_runtime": "Uses task-relative Path(__file__) and workspace paths; Path.is_junction is provided by documented Python3.12+."
+    }
+  ],
+  "source_sha256": {
+    "tasks/wt-expense-policy/prompt.md": "619d0467762faeef233be1380dcddb3c1d8bb9bccfff54a8324822525bb6a8c5",
+    "tasks/wt-expense-policy/task.json": "4d7d4595a3b871f22ce2a59f4422255e6cd6145ff25a5bb91619febf65e01d28",
+    "tasks/wt-expense-policy/evaluation/expected.json": "52e7f538847b896720e157fbf3fca610e8ec3ab68f5f2468de3f1b44232abeec",
+    "tasks/wt-expense-policy/evaluation/grade.py": "742d7729e06016e64eae365e8e1b07ced75f8e917d7d5842f8c164e0a6bf4fb7",
+    "tasks/wt-expense-policy/evaluation/negative.py": "16a532fa9982b954a6f6e2d9446edf894dc3ac6856e1ab483eb4420617a34d55",
+    "tasks/wt-expense-policy/evaluation/reference.py": "dbccb6c57ab1ebe5a7116a5bff5c90db3f941900a15bb4e90aed9787996f380a",
+    "tasks/wt-expense-policy/inputs/approvals.json": "e28c1aa32f544b4078093639fe92bb6b80382538cdd8968aec3c91be22cbfede",
+    "tasks/wt-expense-policy/inputs/claims.json": "233063039ac6c1855ab91ed600a6c5272d2f427ff6346f9a344b60f4b3a881d6",
+    "tasks/wt-expense-policy/inputs/policy.json": "5ecbbb8005500b30ad8c2d5646be30760207c063ae03b3893176da292f1fa87b",
+    "tasks/wt-expense-policy/inputs/rates.json": "32a8a00778e3b39d2c72426f5e86febb7fa57e13e39c8afe01d8b4a394086842",
+    "tasks/wt-sla-credit/prompt.md": "83ca45bb62b7190be23d0cee55af952980bce86b5c61171af725ab3c6f2c9cc3",
+    "tasks/wt-sla-credit/task.json": "3b01c052f9a0acca176c14a941a79f40e18ec5819ef3faae0976903be7193809",
+    "tasks/wt-sla-credit/evaluation/expected.json": "7dbf901ed18946bc28048e03ba44f2b7fcce8bc506654bbc65ca5dd15578a222",
+    "tasks/wt-sla-credit/evaluation/grade.py": "a036664588e2c71861055ba2a576eb7cb70ebce1d43ccf051d07ca7c3dcd7f03",
+    "tasks/wt-sla-credit/evaluation/negative.py": "a8240175258f34634cf65b18c58f3f59e7e2dae5c07bf10d3b1917bf88858685",
+    "tasks/wt-sla-credit/evaluation/reference.py": "bc6a4b3cbfca3b18b9a9251d65c975060927a528f8c7660f5ac2afe62723198c",
+    "tasks/wt-sla-credit/inputs/maintenance.json": "472792af4b24a14e06c62de692151f85e4505a59b971cf6fb691725e4fc693df",
+    "tasks/wt-sla-credit/inputs/outages.json": "b9f58f5431b2f6829f555a06facaeaabca89b0d1bd6bbfca20440f7af571d919",
+    "tasks/wt-sla-credit/inputs/policy.json": "ac6fc02bc73ab1440953a8aed1cf453f302ce19a566920ea71257ece76ae8efb",
+    "tasks/wt-dependency-upgrade/prompt.md": "e400f1354e161d4980b082544f7c4d00c1677f395d093a059c304d5e6a893931",
+    "tasks/wt-dependency-upgrade/task.json": "b80badbff29c15f35e08bf802a0f90bac3f6be21247eff32729411ea05c4e2f7",
+    "tasks/wt-dependency-upgrade/evaluation/expected.json": "52aa6e382b953c0f3ed93ca079ee81dbd6c6af76d6615758a9e0f237f27c2262",
+    "tasks/wt-dependency-upgrade/evaluation/grade.py": "b848251c928d9ab025f865f4f1f59653b9edb6d8dea154740ecf7eb2d2ec6460",
+    "tasks/wt-dependency-upgrade/evaluation/negative.py": "7eae8dfbf356b5eb86e3ca530636ba41e44169ca9d073e44718a6ba8038357b0",
+    "tasks/wt-dependency-upgrade/evaluation/reference.py": "8eb08c9fdabc768e105ab0ee3f30052571176e637a7716c64aecc9434e2e5e2e",
+    "tasks/wt-dependency-upgrade/inputs/advisories.json": "8d2d92d6a7857185d7a6b6f49c0d979632e5157d2f8f05656a727c12b2684357",
+    "tasks/wt-dependency-upgrade/inputs/catalogue.json": "64ac822db3160f2c10f9f9131dcebcd54604e8452491e233957e07bd415a557e",
+    "tasks/wt-dependency-upgrade/inputs/dependencies.json": "021f855cc93c80fa4ebeccf917ac3cc893b3fe7cddf76a32633da7e4c9bfed66",
+    "tasks/wt-dependency-upgrade/inputs/policy.json": "20db9618f634f4df77f6a2b4b7c210f80968cd278d0aeced99c7a426aa102202",
+    "tasks/wt-redaction-plan/prompt.md": "4018d5ba9e25abe382c7cb90eb0823835e8f86c3573bd09725710b1080837cce",
+    "tasks/wt-redaction-plan/task.json": "73d53c06089d33fa6419c295e45987606fea64adc1ae390167bddf0c711caeb8",
+    "tasks/wt-redaction-plan/evaluation/expected.json": "d03b2dda6f94741aeba3fb2d9dd740a6688fb1ec7ab8a1c34ae515d8ae2aadd5",
+    "tasks/wt-redaction-plan/evaluation/grade.py": "34551813c1a753765bd9121c13d56d665daf125cbea7b92e37af28026b659a47",
+    "tasks/wt-redaction-plan/evaluation/negative.py": "4f7c0471a707bd597a847c68156d6cca2dd4777838f9d071ec88dee6ddecd365",
+    "tasks/wt-redaction-plan/evaluation/reference.py": "e02e71e9300078629a89dff53f90567a0597b24a61908b310ede2168f29e7c82",
+    "tasks/wt-redaction-plan/inputs/consents.json": "76ce02245886e043c6ca40dba69c8fce0f81d83ecf44a3dbfcfc91405fc9c771",
+    "tasks/wt-redaction-plan/inputs/documents.json": "912b45ed8e8cb0e0197940150567d1ddbc318114e76591939ee2cb8b47522300",
+    "tasks/wt-redaction-plan/inputs/people.json": "4ca980678513e561dbf6f989084bf659fd63808e6f99fd89335284b7c66e0d73",
+    "tasks/wt-redaction-plan/inputs/policy.json": "aacb09f39e8d0720540448f6cd2773bdf212e6e90d78c7ff5d55ad6b3b890413",
+    "tasks/wt-licensed-dispatch/prompt.md": "f67cce9bee92aaa9078b250a6681d83fde818a6bbe755d90ceab23abd3796871",
+    "tasks/wt-licensed-dispatch/task.json": "5e5d6d8ba8e00442ed243cc21ca27eca7a38102cbd20ed59d75bde42426c0eef",
+    "tasks/wt-licensed-dispatch/evaluation/grade.py": "5d122ec8ea287590deb7d47b42453f8f44e06da4332e1f99a51777017893f87d",
+    "tasks/wt-licensed-dispatch/evaluation/negative.py": "1f3f4c11745164fdc3263806fe1f0a49f46d7d0e89cc748f255fe1ff0d23e674",
+    "tasks/wt-licensed-dispatch/evaluation/reference.py": "e547d8bb1175a0eb2b6cbe25b3ab90e0aa25b590da33954227cf8e6eed810eae",
+    "tasks/wt-licensed-dispatch/inputs/data.json": "0d3bf652e91e6df082fc982a2df6fb8f4fbaa8ed75fc8b4ee4e4a56a9507255f",
+    "tasks/wt-licensed-dispatch/inputs/policy.json": "000ea7a665c7e6cf131566832e544a08b0d90be4d22fb575393ef559ce6a8262",
+    "tasks/wt-time-window-route/prompt.md": "9a6f83a8427f9a3c5a2bf4ab946e718cc4b8920cdc92aaf7ff3877a6b478597c",
+    "tasks/wt-time-window-route/task.json": "ff75c63c93e9de784694117a9b619da2854c009fe61ce6e66d6c844473359227",
+    "tasks/wt-time-window-route/evaluation/grade.py": "67a51f72850a5814b1cd3bd165acb6f3c9319b00f9e9e366073bbd3773c718dd",
+    "tasks/wt-time-window-route/evaluation/negative.py": "bc8b8fa962fca7fba79cc6a452a62c70979b75bb7cd029ed47268cb3f112b79b",
+    "tasks/wt-time-window-route/evaluation/reference.py": "2e9222ec6e7860723e79c0b96e5bee8a508f006af0d8d4ef1e75b9aa814c5199",
+    "tasks/wt-time-window-route/inputs/data.json": "46381827b3b7c624e6aec9226f6e5f28e7ba2eec2d47a52c2469d759d27348a7",
+    "tasks/wt-time-window-route/inputs/policy.json": "298e6566a46ecfeb247ba2e40f495debaa7e17ef8f0d2c956dd992bffb8f2002",
+    "tasks/wt-pump-schedule/prompt.md": "a4e2ba265c4e1768d6b62c446680e9a2244b905e12db5a94257708ccc24ca50d",
+    "tasks/wt-pump-schedule/task.json": "45bcb22d07ddd3ab7cb30143163e14e0bfbe5778af74d3d7e86d644a0c978eb1",
+    "tasks/wt-pump-schedule/evaluation/grade.py": "7ae56f412a9a41775883bac280cf7e83637321ef31c193fd783a801731baf5db",
+    "tasks/wt-pump-schedule/evaluation/negative.py": "77c0b1f55e43b3e299d939ec5a3b0cb48d31615b58062ca256469c3b757b8a6e",
+    "tasks/wt-pump-schedule/evaluation/reference.py": "b9380894bca753b70b5bfe72aa54c0c8ee37f282f5c7492c50fcf627c5fc3d10",
+    "tasks/wt-pump-schedule/inputs/data.json": "4325ebc0a52edd2359e765281d78f97c48cd80de863012f37287ebe56eed8d0f",
+    "tasks/wt-pump-schedule/inputs/policy.json": "217069321e3bba8f54826a60bd86dd227c9cf6375a082ef6883fc8fb6d30d9ee",
+    "tasks/wt-cdc-snapshot/prompt.md": "13c34085a61a4b9d8b0f29f32b54a6ff4f1b69cc9fcbde373bd7d8bf5fd01e6a",
+    "tasks/wt-cdc-snapshot/task.json": "47f5ad358d4ac8d2b429a992fa011f53ecb567375a5588aa6b8835b96dea4b22",
+    "tasks/wt-cdc-snapshot/evaluation/grade.py": "068cc37fddfc5cc1dc8cb83c3c1154cf0d3018243d6147c47d79a564bfe9ebe9",
+    "tasks/wt-cdc-snapshot/evaluation/io_contract.py": "068fb35bca5a6118aa7296330d9166249383a60151d0962d7b0b41a41e7e9fa8",
+    "tasks/wt-cdc-snapshot/evaluation/negative.py": "cd8350db75afb3d716c70545057b0d6397466a5da6fd20789a789b51289f0428",
+    "tasks/wt-cdc-snapshot/evaluation/reference.py": "0ebbef5b046b36a855f473bb93412660aa3d1c061c0710942f13fa2a1f458859",
+    "tasks/wt-cdc-snapshot/inputs/changes.json": "203f386c5609b19abc6cc44db9531e1f01c399e6cf70994ac4663db8bef9266c",
+    "tasks/wt-cdc-snapshot/inputs/snapshot.json": "5229249c594111df41abded62f60b378ca9607fdca1565da644c67368a0c10cf",
+    "tasks/wt-atomic-ledger/prompt.md": "bd651fd209dee2af32f2fd9f8fcd516058da07c458801e9c6a700c4630921719",
+    "tasks/wt-atomic-ledger/task.json": "2953905f3974270c4595fdefcd14b568198b14897ab4ca896350909e9a39ed95",
+    "tasks/wt-atomic-ledger/evaluation/grade.py": "1c1b3f625ce71bce5ae4024e87d797017a70487e590760b11947d9dc743fdc95",
+    "tasks/wt-atomic-ledger/evaluation/io_contract.py": "068fb35bca5a6118aa7296330d9166249383a60151d0962d7b0b41a41e7e9fa8",
+    "tasks/wt-atomic-ledger/evaluation/negative.py": "e573de8bb4484ce37ad630d3af17e93932cf96ad9dbcfb07f0a52e1a868ad6ac",
+    "tasks/wt-atomic-ledger/evaluation/reference.py": "a2475de63ce751f479e7966591fc530010afa2c041684d9aa0774d76abc383a5",
+    "tasks/wt-atomic-ledger/inputs/accounts.json": "f80a572f177eebec198491fa76a9b8fc8c95d75da0095ac9b5fe2b3dcfd30904",
+    "tasks/wt-atomic-ledger/inputs/events.json": "82b664297b028dd9a4647a941d1bd1c3b63b7a3b419ea29b714862b6ea291f19",
+    "tasks/wt-deployment-rollback/prompt.md": "d8d755e09f7101b8aa7bd5b957ebfa79ffc372ce579142355d3c103cbfd0872f",
+    "tasks/wt-deployment-rollback/task.json": "ffa983e579a48ea30f73078ba112a25185576d80043e98c373cd5cce7208f65c",
+    "tasks/wt-deployment-rollback/evaluation/grade.py": "bc917f5d1f83f7374110a1f72420d21038ddad02e4a678de14d994a7cf2e6a0d",
+    "tasks/wt-deployment-rollback/evaluation/io_contract.py": "068fb35bca5a6118aa7296330d9166249383a60151d0962d7b0b41a41e7e9fa8",
+    "tasks/wt-deployment-rollback/evaluation/negative.py": "5e86c6765a165b1887c241d09d503bb28723ee38c686d802c242d1fcfe39896d",
+    "tasks/wt-deployment-rollback/evaluation/reference.py": "92e31946d592e4a40553361066cda2baa7871916d37c6e7e3f627314eb7ffb5a",
+    "tasks/wt-deployment-rollback/inputs/services.json": "cb52aafc53a18a28d74b0392d4428eb6eb7f25de765c5b6b01a720285d96c814",
+    "tasks/wt-deployment-rollback/inputs/transactions.json": "de211dc32038c65eb3604b1bc342765b0ea4891a2267259bc24ec0d7eff36276",
+    "tests/test_wutian_a.py": "8522b749d7120e5923c28d2918688f7a5b1b9532674eaf71ea5eebb9939d6066",
+    "tests/test_wutian_b.py": "a5022398494079b32021eedab587bd2dbbac07a164d2fc2d910b057e7979f92a",
+    "tests/test_wutian_c.py": "700eccadf0e290bb610bb530be74b85648bbf86fa25d573dcaecda679a70b226"
+  },
+  "summary": {
+    "task_count": 10,
+    "independent_fixture_matches": 10,
+    "independent_outputs_accepted": 10,
+    "artifact_probes": 22,
+    "artifact_probes_matched": 22,
+    "candidate_scripts_executed": 0,
+    "unresolved_correctness_findings": 0
+  },
+  "review_limits": [
+    "This is an AI-assisted independent code/data audit, not an independent human sign-off.",
+    "Fixed-instance checks and finite mutation witnesses validate the published tasks; they do not establish a solver generalization score.",
+    "Executed locally on Windows with the documented Python3.12+ runtime. Portability is based on relative-path inspection, not a Linux/macOS execution claim.",
+    "Baseline execution was explicitly deferred by the user and is outside the current task-completion scope."
+  ],
+  "reviewed_materials": [
+    "CONTRIBUTING.md",
+    "README.md runtime and grader contract",
+    "docs/members/wutian/task-selection.json",
+    "All10 task.json, README.md, prompt.md, inputs, reference.py, negative.py and grade.py",
+    "Trusted expected.json where provided and embedded EXPECTED_/OPTIMAL_ constants elsewhere",
+    "All3 io_contract.py copies and tests/test_wutian_a.py, test_wutian_b.py, test_wutian_c.py"
+  ],
+  "source_normalization": {
+    "date": "2026-12-07",
+    "timezone": "Asia/Shanghai",
+    "operation": "Authored source files normalized to LF to match .gitattributes and Git clean-clone bytes.",
+    "hashes_refreshed": 87,
+    "hashes_changed": 53,
+    "changed_paths": [
+      "tasks/wt-expense-policy/prompt.md",
+      "tasks/wt-expense-policy/task.json",
+      "tasks/wt-expense-policy/evaluation/expected.json",
+      "tasks/wt-expense-policy/evaluation/grade.py",
+      "tasks/wt-expense-policy/evaluation/negative.py",
+      "tasks/wt-expense-policy/evaluation/reference.py",
+      "tasks/wt-expense-policy/inputs/approvals.json",
+      "tasks/wt-expense-policy/inputs/claims.json",
+      "tasks/wt-expense-policy/inputs/policy.json",
+      "tasks/wt-expense-policy/inputs/rates.json",
+      "tasks/wt-sla-credit/prompt.md",
+      "tasks/wt-sla-credit/task.json",
+      "tasks/wt-sla-credit/evaluation/expected.json",
+      "tasks/wt-sla-credit/evaluation/grade.py",
+      "tasks/wt-sla-credit/evaluation/negative.py",
+      "tasks/wt-sla-credit/evaluation/reference.py",
+      "tasks/wt-sla-credit/inputs/maintenance.json",
+      "tasks/wt-sla-credit/inputs/outages.json",
+      "tasks/wt-sla-credit/inputs/policy.json",
+      "tasks/wt-dependency-upgrade/prompt.md",
+      "tasks/wt-dependency-upgrade/task.json",
+      "tasks/wt-dependency-upgrade/evaluation/expected.json",
+      "tasks/wt-dependency-upgrade/evaluation/grade.py",
+      "tasks/wt-dependency-upgrade/evaluation/negative.py",
+      "tasks/wt-dependency-upgrade/evaluation/reference.py",
+      "tasks/wt-dependency-upgrade/inputs/advisories.json",
+      "tasks/wt-dependency-upgrade/inputs/catalogue.json",
+      "tasks/wt-dependency-upgrade/inputs/dependencies.json",
+      "tasks/wt-dependency-upgrade/inputs/policy.json",
+      "tasks/wt-redaction-plan/prompt.md",
+      "tasks/wt-redaction-plan/task.json",
+      "tasks/wt-redaction-plan/evaluation/expected.json",
+      "tasks/wt-redaction-plan/evaluation/grade.py",
+      "tasks/wt-redaction-plan/evaluation/negative.py",
+      "tasks/wt-redaction-plan/evaluation/reference.py",
+      "tasks/wt-redaction-plan/inputs/consents.json",
+      "tasks/wt-redaction-plan/inputs/documents.json",
+      "tasks/wt-redaction-plan/inputs/people.json",
+      "tasks/wt-redaction-plan/inputs/policy.json",
+      "tasks/wt-licensed-dispatch/inputs/data.json",
+      "tasks/wt-licensed-dispatch/inputs/policy.json",
+      "tasks/wt-time-window-route/inputs/data.json",
+      "tasks/wt-time-window-route/inputs/policy.json",
+      "tasks/wt-pump-schedule/inputs/data.json",
+      "tasks/wt-pump-schedule/inputs/policy.json",
+      "tasks/wt-cdc-snapshot/inputs/changes.json",
+      "tasks/wt-cdc-snapshot/inputs/snapshot.json",
+      "tasks/wt-atomic-ledger/task.json",
+      "tasks/wt-atomic-ledger/inputs/accounts.json",
+      "tasks/wt-atomic-ledger/inputs/events.json",
+      "tasks/wt-deployment-rollback/task.json",
+      "tasks/wt-deployment-rollback/inputs/services.json",
+      "tasks/wt-deployment-rollback/inputs/transactions.json"
+    ],
+    "semantic_retesting": "No additional semantic/full tests: normalization changed line endings only. Existing 33/33 test evidence preserved; root independently reran10checks, allverified."
+  }
+}

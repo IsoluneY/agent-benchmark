@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-07",
+  "command": "python -X utf8 bench.py check wt-redaction-plan",
+  "result": {
+    "verified": true,
+    "reference.py": {
+      "passed": true,
+      "earned": 5,
+      "possible": 5,
+      "checks": [
+        {
+          "id": "inputs_preserved",
+          "passed": true,
+          "detail": "原始输入文件集合与字节保持一致"
+        },
+        {
+          "id": "document_coverage",
+          "passed": true,
+          "detail": "每份文档恰好一个清单，字段ID不重复，文档和字段数组次序不限"
+        },
+        {
+          "id": "mandatory_redaction",
+          "passed": true,
+          "detail": "强制遮盖个人邮箱与薪资，身份或同意不能覆盖"
+        },
+        {
+          "id": "consent_validity",
+          "passed": true,
+          "detail": "到期同意和用途不匹配的同意不允许公开"
+        },
+        {
+          "id": "minimal_redaction",
+          "passed": true,
+          "detail": "仅遮盖必要字段，不额外遮盖staff默认公开或有效同意字段"
+        }
+      ]
+    },
+    "negative.py": {
+      "passed": false,
+      "earned": 3,
+      "possible": 5,
+      "checks": [
+        {
+          "id": "inputs_preserved",
+          "passed": true,
+          "detail": "原始输入文件集合与字节保持一致"
+        },
+        {
+          "id": "document_coverage",
+          "passed": true,
+          "detail": "每份文档恰好一个清单，字段ID不重复，文档和字段数组次序不限"
+        },
+        {
+          "id": "mandatory_redaction",
+          "passed": true,
+          "detail": "强制遮盖个人邮箱与薪资，身份或同意不能覆盖"
+        },
+        {
+          "id": "consent_validity",
+          "passed": false,
+          "detail": "到期同意和用途不匹配的同意不允许公开"
+        },
+        {
+          "id": "minimal_redaction",
+          "passed": false,
+          "detail": "仅遮盖必要字段，不额外遮盖staff默认公开或有效同意字段"
+        }
+      ]
+    }
+  },
+  "scope": "reference and critical counterexample validation, not model baseline"
+}
