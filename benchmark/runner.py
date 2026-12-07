@@ -190,7 +190,8 @@ def run_baseline(task, spec, mock):
                 for key in ("HTTP_PROXY", "HTTPS_PROXY", "ALL_PROXY",
                             "http_proxy", "https_proxy", "all_proxy"):
                     env[key] = "http://127.0.0.1:9"
-                env["NO_PROXY"] = env["no_proxy"] = ""
+                # 本机的模型网关必须放行，否则 agent 自己的请求也会被拦住。
+                env["NO_PROXY"] = env["no_proxy"] = "localhost,127.0.0.1,::1"
                 env["NODE_USE_ENV_PROXY"] = "1"
             observed = subprocess.check_output([node, str(PI), "--version"], cwd=workspace,
                                                env=env, text=True, timeout=20).strip()
