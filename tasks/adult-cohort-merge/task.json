@@ -1,0 +1,8 @@
+{
+  "id": "adult-cohort-merge",
+  "revision": 1,
+  "title": "合并两个人口普查数据文件并统计高收入人数",
+  "deliverable": "资料与数据产物",
+  "tags": ["数据清洗", "格式差异", "精确统计"],
+  "negative_check": "total"
+}

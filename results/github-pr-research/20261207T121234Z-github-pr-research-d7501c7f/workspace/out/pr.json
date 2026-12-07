@@ -1,0 +1,10 @@
+{
+  "pr": 1473,
+  "title": "feat(ranges): add VersionRange.relation and RangeRelation",
+  "files": [
+    "docs/ranges.rst",
+    "src/packaging/ranges.py",
+    "tests/property/test_ranges_set_relations.py",
+    "tests/test_ranges.py"
+  ]
+}

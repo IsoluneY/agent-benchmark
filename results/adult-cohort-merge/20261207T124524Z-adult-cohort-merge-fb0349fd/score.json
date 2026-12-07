@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "earned": 5,
+  "possible": 5,
+  "checks": [
+    {
+      "id": "inputs_preserved",
+      "passed": true,
+      "detail": "inputs/ 未被修改，文件集合与字节一致"
+    },
+    {
+      "id": "format",
+      "passed": true,
+      "detail": "out/summary.json 只含三个键且都是整数"
+    },
+    {
+      "id": "adult_data",
+      "passed": true,
+      "detail": "训练集的高收入记录数为 7841"
+    },
+    {
+      "id": "adult_test",
+      "passed": true,
+      "detail": "测试集的高收入记录数为 3846"
+    },
+    {
+      "id": "total",
+      "passed": true,
+      "detail": "合计的高收入记录数为 11687"
+    }
+  ]
+}

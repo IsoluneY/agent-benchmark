@@ -1,0 +1,6 @@
+id,api,module,doc_file
+1,prepare_environment,packaging/markers.py,docs/markers.rst
+2,from_bounds,packaging/ranges.py,docs/ranges.rst
+3,snap_bounds,packaging/ranges.py,docs/ranges.rst
+4,RangeRelation,packaging/ranges.py,docs/ranges.rst
+5,interpreter_abi,packaging/tags.py,docs/tags.rst

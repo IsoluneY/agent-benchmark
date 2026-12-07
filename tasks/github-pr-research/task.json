@@ -1,0 +1,8 @@
+{
+  "id": "github-pr-research",
+  "revision": 1,
+  "title": "在 GitHub 上定位并核实一个功能 PR",
+  "deliverable": "资料与数据产物",
+  "tags": ["网页检索", "页面解析", "事实核实"],
+  "negative_check": "files_complete"
+}

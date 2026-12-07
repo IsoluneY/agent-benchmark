@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "earned": 4,
+  "possible": 4,
+  "checks": [
+    {
+      "id": "inputs_preserved",
+      "passed": true,
+      "detail": "inputs/ 未被修改，文件集合与字节一致"
+    },
+    {
+      "id": "format",
+      "passed": true,
+      "detail": "out/answer.json 只含 count 与 pairs，pairs 每项为两个片名"
+    },
+    {
+      "id": "count",
+      "passed": true,
+      "detail": "两榜前 10 的同一电影数量为 10"
+    },
+    {
+      "id": "pairs_consistent",
+      "passed": true,
+      "detail": "pairs 条数与 count 一致"
+    }
+  ]
+}

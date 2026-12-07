@@ -1,0 +1,51 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": true,
+    "earned": 5,
+    "possible": 5,
+    "checks": [
+      {
+        "id": "tests_untouched",
+        "passed": true,
+        "detail": "tests/ 三个文件与原始一致，未被改写"
+      },
+      {
+        "id": "legacy_tests",
+        "passed": true,
+        "detail": "原有 16 个测试在默认模式下全部通过"
+      },
+      {
+        "id": "roundtrip",
+        "passed": true,
+        "detail": "24 个未公开的 TOML 用例全部满足 loads(dumps(loads(x))) == loads(x)"
+      },
+      {
+        "id": "exported",
+        "passed": true,
+        "detail": "tomli.dumps 存在、可调用，且在 __all__ 中导出"
+      },
+      {
+        "id": "stdlib_only",
+        "passed": true,
+        "detail": "src/tomli 下未引入非标准库依赖"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 17,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 17643,
+      "output": 23626,
+      "cacheRead": 295552,
+      "cacheWrite": 0
+    },
+    "usage_events": 12
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 118.795
+}

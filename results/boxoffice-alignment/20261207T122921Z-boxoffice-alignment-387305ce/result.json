@@ -1,0 +1,46 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": true,
+    "earned": 4,
+    "possible": 4,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "inputs/ 未被修改，文件集合与字节一致"
+      },
+      {
+        "id": "format",
+        "passed": true,
+        "detail": "out/answer.json 只含 count 与 pairs，pairs 每项为两个片名"
+      },
+      {
+        "id": "count",
+        "passed": true,
+        "detail": "两榜前 10 的同一电影数量为 10"
+      },
+      {
+        "id": "pairs_consistent",
+        "passed": true,
+        "detail": "pairs 条数与 count 一致"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 9,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 10065,
+      "output": 3290,
+      "cacheRead": 65664,
+      "cacheWrite": 0
+    },
+    "usage_events": 9
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 26.62
+}

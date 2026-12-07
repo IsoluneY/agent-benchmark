@@ -1,0 +1,51 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": true,
+    "earned": 5,
+    "possible": 5,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "inputs/ 未被修改"
+      },
+      {
+        "id": "format",
+        "passed": true,
+        "detail": "out/pr.json 只含 pr、title、files 三个键且类型正确"
+      },
+      {
+        "id": "pr_number",
+        "passed": true,
+        "detail": "PR 编号正确（1473）"
+      },
+      {
+        "id": "title_accurate",
+        "passed": true,
+        "detail": "标题包含 VersionRange.relation 与 RangeRelation"
+      },
+      {
+        "id": "files_complete",
+        "passed": true,
+        "detail": "改动文件集合完整（含 tests/property/ 下的测试文件）"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 14,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 5828,
+      "output": 2057,
+      "cacheRead": 44672,
+      "cacheWrite": 0
+    },
+    "usage_events": 12
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 34.896
+}
