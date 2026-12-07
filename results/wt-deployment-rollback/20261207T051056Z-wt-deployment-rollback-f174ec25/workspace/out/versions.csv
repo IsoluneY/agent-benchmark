@@ -1,0 +1,4 @@
+service,version
+api,2
+auth,2
+ui,2

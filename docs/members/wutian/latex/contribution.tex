@@ -51,7 +51,43 @@ SLA 题补充完全位于维护时段的故障，不应进入计费事件清单�
 这些记录属于题目质量和验收核验，不等于人类审核或模型能力结论。
 
 \section{统一基线与后续归档}
-当前尚无本批十题的真实模型运行记录；已获准启动，等待本机凭据配置后发出请求。此处不报告模型成功率。
+本批共记录 10 次调用尝试，涉及 10/10 题；其中有效 live 配置 10/10 题、已导出可核验结果 10/10 题、正常结束 10/10 题、整题通过 10/10 题。可核验产物的分项验收为 48/48；原始产物与逐次记录保留，未以参考解替换。
+\begin{longtable}{@{}P{5.3cm}P{6cm}P{2.5cm}@{}}
+\toprule
+题目 & 实际运行状态 & 产物评分\\
+\midrule\endhead
+\nolinkurl{wt-expense-policy} & completed & 5/5 \\
+\nolinkurl{wt-sla-credit} & completed & 5/5 \\
+\nolinkurl{wt-dependency-upgrade} & completed & 4/4 \\
+\nolinkurl{wt-redaction-plan} & completed & 5/5 \\
+\nolinkurl{wt-licensed-dispatch} & completed & 5/5 \\
+\nolinkurl{wt-time-window-route} & completed & 4/4 \\
+\nolinkurl{wt-pump-schedule} & completed & 5/5 \\
+\nolinkurl{wt-atomic-ledger} & completed & 6/6 \\
+\nolinkurl{wt-deployment-rollback} & completed & 4/4 \\
+\nolinkurl{wt-cdc-snapshot} & completed & 5/5 \\
+\bottomrule
+\end{longtable}
+本批共发出 51 次真实模型请求，完成 53 次工具调用，逐题运行耗时之和为 139.687 秒。该时间包含工具与运行过程，不能当作单次模型延迟或账单。\par
+请求和响应只确认 \nolinkurl{deepseek-flash} 别名，不能据此独立确认不可变服务端快照。
+运行在正常 Windows 用户账号下，模型命令工具具有普通文件权限，不声称 OS 级强制隔离。
+每题原始轨迹、请求、产物和评分均已导出，可信评分器独立复评一致；
+运行时题目哈希和原始代码提交保留于 \nolinkurl{live-evidence-audit.json}。
+
+\subsection{三个实际成功案例}
+报销题实际交付保留 C08 未批准、C09 重复、C10 已批准但支付零、C11 舍入为 15 分，
+汇总 16715 分，通过 5/5。该结果连接了规则优先级、日期额度与 CSV／JSON 一致性。
+
+配送题实际输出路线 H-A-B-C-D-H，服务开始时刻为 [3,6,10,13]，回库 18，距离 13，
+通过 4/4；实际有 12 次请求与 12 次工具调用。评分也接受其他合法等待安排。
+工具步数较多只描述本次执行，不能推导该机制的一般难度。
+
+账本题实际余额为 A75、B110、C0，总额185；拒绝 e3/e7，重复 e2/e3，通过6/6。
+这与失败转账两端不变、已拒身份在补款后仍忽略重复投递的合同一致。
+
+本批十题均通过，没有真实模型失败案例可分析。固定小实例、单轮运行和统一工具条件
+尚不足以证明稳定泛化或题目高区分度；后续需结合其他成员任务与未公开变体进行评估。
+
 统一配置保持为小组仓库的 Pi 1.5.0、DeepSeek-V4.1-Flash-1017，
 接口调用别名 \nolinkurl{deepseek-flash}，high，最多 128 次请求、300 秒。
 别名的实际服务端快照可能变化，应记录实际调用日期与请求证据。

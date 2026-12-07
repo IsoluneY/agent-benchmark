@@ -1,0 +1,21 @@
+{
+  "versions": {
+    "auth": 1,
+    "api": 1,
+    "ui": 1
+  },
+  "dependencies": [
+    {
+      "service": "api",
+      "version_at_least": 2,
+      "requires": "auth",
+      "requires_at_least": 2
+    },
+    {
+      "service": "ui",
+      "version_at_least": 2,
+      "requires": "api",
+      "requires_at_least": 2
+    }
+  ]
+}

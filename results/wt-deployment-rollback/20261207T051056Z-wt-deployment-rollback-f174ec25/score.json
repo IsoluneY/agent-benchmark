@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "earned": 4,
+  "possible": 4,
+  "checks": [
+    {
+      "id": "inputs_preserved",
+      "passed": true,
+      "detail": "原始服务和事务文件集合及字节保持不变"
+    },
+    {
+      "id": "committed_versions",
+      "passed": true,
+      "detail": "全部服务最终版本对应完整提交／回滚后的状态"
+    },
+    {
+      "id": "transaction_audit",
+      "passed": true,
+      "detail": "提交与回滚列表按执行顺序完整，健康失败优先且没有部分回滚泄漏"
+    },
+    {
+      "id": "complete_event_coverage",
+      "passed": true,
+      "detail": "六个事务各有且仅有一个有效提交或回滚结论"
+    }
+  ]
+}

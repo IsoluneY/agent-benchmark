@@ -16,7 +16,7 @@
 
 ## 修订记录
 
-revision 1输入恰好按seq排列，且仅有成功事件的重复投递，未实际触及“被拒绝事件也登记已见”的规则。独立AI审查后，revision 2自然打乱文件行序，并追加B补款后的e3重新投递；业务规则不变，补齐可观察边界。完整旧题与验收材料保留于[revision 1快照](../../docs/members/wutian/revisions/wt-atomic-ledger/revision-1/)，未覆盖旧版本，也尚无真实模型运行需要追溯。
+revision 1输入恰好按seq排列，且仅有成功事件的重复投递，未实际触及“被拒绝事件也登记已见”的规则。独立AI审查后，revision 2自然打乱文件行序，并追加B补款后的e3重新投递；业务规则不变，补齐可观察边界。完整旧题与验收材料保留于[revision 1快照](../../docs/members/wutian/revisions/wt-atomic-ledger/revision-1/)，未覆盖旧版本，该修订发生在本次真实模型运行之前。
 
 再次审查发现revision 2尚无资金不足的转账，不能区分“转出失败时目的端必须不变”的实现。revision 3将e3两次投递均改为B向C转100，首次B90应原子拒绝，补款后重复仍应忽略；正确最终结果仍是185分。新增失败转账目的端副作用回归控制。完整[revision 2快照](../../docs/members/wutian/revisions/wt-atomic-ledger/revision-2/)保留，规则及正式基线配置未改变，未发生真实模型重试选优。
 
@@ -24,6 +24,19 @@ revision 1输入恰好按seq排列，且仅有成功事件的重复投递，未�
 
 - `python -X utf8 bench.py check wt-atomic-ledger`：revision 3已实际执行，`verified: true`；参考解6/6，关键反例5/6，`idempotent_balances`失败。
 - 相关验收回归检查见 `tests/test_wutian_c.py`。
-- 真实 Pi／DeepSeek 作者试跑及共享结果：待运行与归档，由根任务统一执行。上述本地构建检查不是模型成绩。
+- 真实基线已完成并归档，状态、得分和共享证据见下方运行记录；离线参考解验证与模型成绩分开统计。
 
 复现：`python -X utf8 bench.py baseline wt-atomic-ledger`，完成后使用 `bench.py export` 保留实际结果。正常失败不得用参考结果覆盖。
+
+<!-- WT_LIVE_RESULTS_START -->
+## 真实 Pi/DeepSeek 基线
+
+- 题目 revision 3；本题一次真实试跑，无模型失败后重试选优。
+- 运行状态 `completed`；产物评分 **6/6**；整题通过 `true`。
+- Pi 1.5.0；配置目标 `deepseek-v4.1-flash-1017`，实际接口和响应别名 `deepseek-flash`；high，128次请求／300秒预算。返回证据未确认不可变服务端快照。
+- 实际请求 4 次，工具调用 3 次，运行 elapsed_seconds 为 11.187 秒。
+- 调用开始时间（UTC）：`2026-12-07T05:10:44+00:00`。
+- [完整共享运行证据](../../results/wt-atomic-ledger/20261207T051044Z-wt-atomic-ledger-68ad31aa)，包含配置、评分、请求记录、压缩轨迹和实际工作区。
+- 运行代码提交 `584d36d3ac47082c1412350b4cdb6de396937766`；运行时整题 SHA256：`891cea892bbd9994fdd38a01e5b0097704d7e9512089a14d37e8b8901465b298`。
+- 真实产物经可信评分器独立复评，结果一致。此后只在README登记结果，未改题面、输入、参考程序、评分器或题目revision；运行时哈希和原始记录保留。
+<!-- WT_LIVE_RESULTS_END -->

@@ -20,5 +20,18 @@ CSV 行序与列序不影响业务含义，评分器接受这两种格式变体�
 - 离线验证命令：`python -X utf8 bench.py check wt-licensed-dispatch`。
 - 2026-12-07 实际 check：`verified=true`，参考解 **5/5**，关键反例 **3/5**，`licensed_assignment=false`，命令退出0。此为离线验收验证，不是模型成绩。
 - 2026-12-07 专属回归文件实际 **9项测试全部通过**（覆盖本组三题）。
-- 真实 Pi/DeepSeek 基线尚未在本题运行，由统一运行流程记录，不能以旧 Codex 预实验代替。
+- 真实基线已完成并归档，状态、得分和共享证据见下方运行记录；离线参考解验证与模型成绩分开统计。
 - 回归入口：`python -X utf8 -m unittest discover -s tests -p test_wutian_b.py`。
+
+<!-- WT_LIVE_RESULTS_START -->
+## 真实 Pi/DeepSeek 基线
+
+- 题目 revision 1；本题一次真实试跑，无模型失败后重试选优。
+- 运行状态 `completed`；产物评分 **5/5**；整题通过 `true`。
+- Pi 1.5.0；配置目标 `deepseek-v4.1-flash-1017`，实际接口和响应别名 `deepseek-flash`；high，128次请求／300秒预算。返回证据未确认不可变服务端快照。
+- 实际请求 5 次，工具调用 4 次，运行 elapsed_seconds 为 13.719 秒。
+- 调用开始时间（UTC）：`2026-12-07T05:09:43+00:00`。
+- [完整共享运行证据](../../results/wt-licensed-dispatch/20261207T050943Z-wt-licensed-dispatch-b5633a5d)，包含配置、评分、请求记录、压缩轨迹和实际工作区。
+- 运行代码提交 `584d36d3ac47082c1412350b4cdb6de396937766`；运行时整题 SHA256：`3116842049f23a0bfad1b9948b3d45f5c6538aa8fa05d6091af9fb0cfd626389`。
+- 真实产物经可信评分器独立复评，结果一致。此后只在README登记结果，未改题面、输入、参考程序、评分器或题目revision；运行时哈希和原始记录保留。
+<!-- WT_LIVE_RESULTS_END -->

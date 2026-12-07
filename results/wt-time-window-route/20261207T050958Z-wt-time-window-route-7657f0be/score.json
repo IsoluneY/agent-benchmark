@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "earned": 4,
+  "possible": 4,
+  "checks": [
+    {
+      "id": "inputs_preserved",
+      "passed": true,
+      "detail": "公开输入的文件集合和字节保持不变"
+    },
+    {
+      "id": "output_contract",
+      "passed": true,
+      "detail": "结果字段、数组长度和严格整数类型符合合同"
+    },
+    {
+      "id": "route_optimality",
+      "passed": true,
+      "detail": "完整路线满足访问与先后约束，距离正确且达到规范最优路线"
+    },
+    {
+      "id": "time_feasibility",
+      "passed": true,
+      "detail": "服务不早于实际到达且在窗口内，返回时刻与服务耗时一致且未超截止；接受合法等待"
+    }
+  ]
+}

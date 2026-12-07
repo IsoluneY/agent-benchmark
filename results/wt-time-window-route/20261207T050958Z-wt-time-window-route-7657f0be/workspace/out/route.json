@@ -1,0 +1,18 @@
+{
+  "route": [
+    "H",
+    "A",
+    "B",
+    "C",
+    "D",
+    "H"
+  ],
+  "service_starts": [
+    3,
+    6,
+    10,
+    13
+  ],
+  "return_time": 18,
+  "distance": 13
+}

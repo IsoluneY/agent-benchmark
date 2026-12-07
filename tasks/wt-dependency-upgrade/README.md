@@ -22,6 +22,19 @@
 - 验证命令：`python -X utf8 bench.py check wt-dependency-upgrade`。
 - 2026-12-07 实际 check：`verified=true`；参考解 4/4，关键反例 3/4。原始返回保存于 [check-evidence.json](evaluation/check-evidence.json)。
 - 评分回归：`python -X utf8 -m unittest discover -s tests -p test_wutian_a.py`，本组8项测试通过，覆盖合理格式等价、重复ID/JSON键、非整数金额、无效升级与过度遮盖等边界。
-- Pi/DeepSeek真实基线：待协调者运行后追加状态、得分与 `results/wt-dependency-upgrade/` 路径，不将参考解检查标为模型成绩。
+- 真实基线已完成并归档，状态、得分和共享证据见下方运行记录；离线参考解验证与模型成绩分开统计。
 
-真实基线准备与执行状态统一登记在 [个人交付记录](../../docs/members/wutian/README.md)；当前尚未声称产生Pi/DeepSeek成绩。
+真实基线准备与执行状态统一登记在 [个人交付记录](../../docs/members/wutian/README.md)；该记录现已包含真实Pi/DeepSeek结果。
+
+<!-- WT_LIVE_RESULTS_START -->
+## 真实 Pi/DeepSeek 基线
+
+- 题目 revision 1；本题一次真实试跑，无模型失败后重试选优。
+- 运行状态 `completed`；产物评分 **4/4**；整题通过 `true`。
+- Pi 1.5.0；配置目标 `deepseek-v4.1-flash-1017`，实际接口和响应别名 `deepseek-flash`；high，128次请求／300秒预算。返回证据未确认不可变服务端快照。
+- 实际请求 4 次，工具调用 7 次，运行 elapsed_seconds 为 9.421 秒。
+- 调用开始时间（UTC）：`2026-12-07T05:09:19+00:00`。
+- [完整共享运行证据](../../results/wt-dependency-upgrade/20261207T050919Z-wt-dependency-upgrade-49ec784d)，包含配置、评分、请求记录、压缩轨迹和实际工作区。
+- 运行代码提交 `584d36d3ac47082c1412350b4cdb6de396937766`；运行时整题 SHA256：`fae08c94687330cbc6186dade71ecde444c448a4b8095ac4e273e3b058cecd18`。
+- 真实产物经可信评分器独立复评，结果一致。此后只在README登记结果，未改题面、输入、参考程序、评分器或题目revision；运行时哈希和原始记录保留。
+<!-- WT_LIVE_RESULTS_END -->

@@ -1,0 +1,78 @@
+[
+  {
+    "id": "s1",
+    "key": "a",
+    "version": 3,
+    "seq": 8,
+    "op": "upsert",
+    "value": 9
+  },
+  {
+    "id": "s2",
+    "key": "a",
+    "version": 2,
+    "seq": 10,
+    "op": "upsert",
+    "value": 7
+  },
+  {
+    "id": "s3",
+    "key": "b",
+    "version": 3,
+    "seq": 4,
+    "op": "delete"
+  },
+  {
+    "id": "s4",
+    "key": "b",
+    "version": 3,
+    "seq": 5,
+    "op": "upsert",
+    "value": 11
+  },
+  {
+    "id": "s5",
+    "key": "c",
+    "version": 2,
+    "seq": 2,
+    "op": "delete"
+  },
+  {
+    "id": "s6",
+    "key": "c",
+    "version": 1,
+    "seq": 9,
+    "op": "upsert",
+    "value": 12
+  },
+  {
+    "id": "s7",
+    "key": "d",
+    "version": 1,
+    "seq": 1,
+    "op": "upsert",
+    "value": 2
+  },
+  {
+    "id": "s8",
+    "key": "d",
+    "version": 2,
+    "seq": 6,
+    "op": "delete"
+  },
+  {
+    "id": "s9",
+    "key": "e",
+    "version": 1,
+    "seq": 7,
+    "op": "delete"
+  },
+  {
+    "id": "s10",
+    "key": "e",
+    "version": 2,
+    "seq": 11,
+    "op": "upsert",
+    "value": 6
+  }
+]

@@ -22,14 +22,27 @@
 - 验证命令：`python -X utf8 bench.py check wt-expense-policy`。
 - 2026-12-07 实际 check：`verified=true`；参考解 5/5，关键反例 3/5。原始返回保存于 [check-evidence.json](evaluation/check-evidence.json)。
 - 评分回归：`python -X utf8 -m unittest discover -s tests -p test_wutian_a.py`，本组12项测试通过，覆盖合理格式等价、重复ID/JSON键、非整数金额、无效升级与过度遮盖等边界。
-- Pi/DeepSeek真实基线：待协调者运行后追加状态、得分与 `results/wt-expense-policy/` 路径，不将参考解检查标为模型成绩。
+- 真实基线已完成并归档，状态、得分和共享证据见下方运行记录；离线参考解验证与模型成绩分开统计。
 
-真实基线准备与执行状态统一登记在 [个人交付记录](../../docs/members/wutian/README.md)；当前尚未声称产生Pi/DeepSeek成绩。
+真实基线准备与执行状态统一登记在 [个人交付记录](../../docs/members/wutian/README.md)；该记录现已包含真实Pi/DeepSeek结果。
 
 ## revision 2 修订与留档
 
-独立AI审查发现revision 1虽声明了舍入、拒绝后receipt仍占用、额度耗尽仍paid三条规则，但原7笔固定输入没有实际触发这些边界。revision 2保留原有业务记录，并添加自然的后续申请C08-C11：未批申请和同票重提、额度耗尽后的额外餐费、两欧分产生14.50人民币分的舍入。规则目标不变，题面明确0.5分的取整口径；本次不是依据模型失败择题，尚无Pi/DeepSeek真实基线。
+独立AI审查发现revision 1虽声明了舍入、拒绝后receipt仍占用、额度耗尽仍paid三条规则，但原7笔固定输入没有实际触发这些边界。revision 2保留原有业务记录，并添加自然的后续申请C08-C11：未批申请和同票重提、额度耗尽后的额外餐费、两欧分产生14.50人民币分的舍入。规则目标不变，题面明确0.5分的取整口径；本次修订发生在真实模型运行之前，不是依据模型失败择题。
 
 revision 1完整题目快照由协调者保留在 [revision-1](../../docs/members/wutian/revisions/wt-expense-policy/revision-1/)。该快照保留当时check返回，不静默替换旧版本证据。revision 2夹具由逐项核算更新、参考程序独立重算后再次check；新增回归故意提交“14分”“C09重复支付”“C10改为excluded”并检查拒绝。核算与审核均为AI辅助过程，不代表独立真人复核。
 
 revision 2冻结前的格式验收核对：CSV的非负十进制整数允许前导零（如001200），按整数1200比较；负号、正号和小数点仍拒绝。该修正与题面语义一致，不改变业务结果或revision编号，已加入等价格式回归。
+
+<!-- WT_LIVE_RESULTS_START -->
+## 真实 Pi/DeepSeek 基线
+
+- 题目 revision 2；本题一次真实试跑，无模型失败后重试选优。
+- 运行状态 `completed`；产物评分 **5/5**；整题通过 `true`。
+- Pi 1.5.0；配置目标 `deepseek-v4.1-flash-1017`，实际接口和响应别名 `deepseek-flash`；high，128次请求／300秒预算。返回证据未确认不可变服务端快照。
+- 实际请求 5 次，工具调用 7 次，运行 elapsed_seconds 为 14.063 秒。
+- 调用开始时间（UTC）：`2026-12-07T05:08:55+00:00`。
+- [完整共享运行证据](../../results/wt-expense-policy/20261207T050854Z-wt-expense-policy-dff7807d)，包含配置、评分、请求记录、压缩轨迹和实际工作区。
+- 运行代码提交 `584d36d3ac47082c1412350b4cdb6de396937766`；运行时整题 SHA256：`2f8175549ec3560322cf45a35ab6093070f7867859bf31bfca72213403787ce7`。
+- 真实产物经可信评分器独立复评，结果一致。此后只在README登记结果，未改题面、输入、参考程序、评分器或题目revision；运行时哈希和原始记录保留。
+<!-- WT_LIVE_RESULTS_END -->

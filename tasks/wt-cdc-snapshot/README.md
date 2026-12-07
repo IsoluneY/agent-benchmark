@@ -18,6 +18,19 @@
 
 - `python -X utf8 bench.py check wt-cdc-snapshot`：已实际执行，`verified: true`；参考解5/5，关键反例2/5，`tombstone_protection`及对应活动／弃用检查失败。
 - 重排等价输出、非法墓碑版本与过期复活的测试见 `tests/test_wutian_c.py`。
-- 真实Pi／DeepSeek作者试跑、配置与共享结果尚待根任务运行归档；以上不是模型成绩。
+- 真实基线已完成并归档，状态、得分和共享证据见下方运行记录；离线参考解验证与模型成绩分开统计。
 
 复现：`python -X utf8 bench.py baseline wt-cdc-snapshot`，运行结束后使用 `bench.py export` 随题保存真实记录。
+
+<!-- WT_LIVE_RESULTS_START -->
+## 真实 Pi/DeepSeek 基线
+
+- 题目 revision 1；本题一次真实试跑，无模型失败后重试选优。
+- 运行状态 `completed`；产物评分 **5/5**；整题通过 `true`。
+- Pi 1.5.0；配置目标 `deepseek-v4.1-flash-1017`，实际接口和响应别名 `deepseek-flash`；high，128次请求／300秒预算。返回证据未确认不可变服务端快照。
+- 实际请求 4 次，工具调用 3 次，运行 elapsed_seconds 为 11.938 秒。
+- 调用开始时间（UTC）：`2026-12-07T05:11:05+00:00`。
+- [完整共享运行证据](../../results/wt-cdc-snapshot/20261207T051105Z-wt-cdc-snapshot-b045c6b9)，包含配置、评分、请求记录、压缩轨迹和实际工作区。
+- 运行代码提交 `584d36d3ac47082c1412350b4cdb6de396937766`；运行时整题 SHA256：`b723ef0ec48e26f5bf8ce9771f78fc5ce8240da7bd47f6710b05d5ed16351b56`。
+- 真实产物经可信评分器独立复评，结果一致。此后只在README登记结果，未改题面、输入、参考程序、评分器或题目revision；运行时哈希和原始记录保留。
+<!-- WT_LIVE_RESULTS_END -->

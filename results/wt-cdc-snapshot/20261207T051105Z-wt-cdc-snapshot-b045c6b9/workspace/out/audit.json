@@ -1,0 +1,7 @@
+{
+  "tombstones": [
+    {"key": "c", "version": 2},
+    {"key": "d", "version": 2}
+  ],
+  "discarded_change_ids": ["s2", "s3", "s6", "s7", "s9"]
+}

@@ -1,14 +1,11 @@
 {
-  "checked_utc": "2026-12-07T04:48:05.406010+00:00",
-  "status": "awaiting_local_deepseek_credentials",
+  "checked_utc": "2026-12-07T05:32:48.068054+00:00",
+  "status": "completed_and_evidence_verified",
   "user_authorized_live_run": true,
-  "saved_credential_present": false,
-  "process_user_machine_env_key_present": false,
-  "frozen_task_files_verified": 98,
   "tasks": 10,
-  "real_model_requests_sent": 0,
-  "entry_failure_regression_tests_passed": 1,
-  "reporting_fixture_tests_passed": 6,
-  "latex_compile": "success",
-  "note": "Credential presence was checked through the repository auth status and boolean-only checks of the named environment variable; no credential value was printed."
+  "real_model_requests_sent": 51,
+  "completed_tasks": 10,
+  "passed_tasks": 10,
+  "credential_value_logged": false,
+  "execution_context": "Windows normal account needed for DPAPI; credentials remain outside repository"
 }

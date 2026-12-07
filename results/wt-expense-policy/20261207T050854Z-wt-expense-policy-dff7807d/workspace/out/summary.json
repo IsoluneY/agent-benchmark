@@ -1,0 +1,9 @@
+{
+  "total_cents": 16715,
+  "counts": {
+    "paid": 6,
+    "duplicate": 2,
+    "unapproved": 2,
+    "excluded": 1
+  }
+}

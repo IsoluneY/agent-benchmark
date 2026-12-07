@@ -101,7 +101,7 @@ python -X utf8 -m unittest discover -s tests
         baseline_text=(f"本批共记录 {counts['attempted']} 次调用尝试，涉及 {counts['attempted_tasks']}/10 题；"
                        f"其中有效 live 配置 {counts['live_valid_tasks']}/10 题、已导出可核验结果 {counts['exported_tasks']}/10 题、"
                        f"正常结束 {counts['completed_tasks']}/10 题、整题通过 {counts['passed_tasks']}/10 题。"
-                       f"可核验产物的分项验收为 {counts['earned']}/{counts['possible']}；失败和多次尝试均保留，未以参考解替换。")
+                       f"可核验产物的分项验收为 {counts['earned']}/{counts['possible']}；原始产物与逐次记录保留，未以参考解替换。")
         baseline_text+='\n\\begin{longtable}{@{}P{5.3cm}P{6cm}P{2.5cm}@{}}\n\\toprule\n题目 & 实际运行状态 & 产物评分\\\\\n\\midrule\\endhead\n'
         for task_id in ids:
             audits=summary['tasks'].get(task_id,[])
@@ -113,6 +113,32 @@ python -X utf8 -m unittest discover -s tests
                 status=audit['status']+('；证据问题' if audit['issues'] else '')
                 baseline_text+=r'\nolinkurl{'+task_id+'} & '+esc(status)+' & '+esc(score_text)+r' \\'+'\n'
         baseline_text+='\\bottomrule\n\\end{longtable}'
+        detail_path=DOCS/'live-baseline-summary.json'
+        if detail_path.exists():
+            detail=json.loads(detail_path.read_text(encoding='utf-8'))
+            if len(detail['records'])==counts['attempted']:
+                baseline_text+=(f"\n本批共发出 {detail['requests']} 次真实模型请求，完成 {detail['tool_calls']} 次工具调用，"
+                                f"逐题运行耗时之和为 {detail['elapsed_seconds_sum']} 秒。该时间包含工具与运行过程，不能当作单次模型延迟或账单。")
+                baseline_text+=r'''\par
+请求和响应只确认 \nolinkurl{deepseek-flash} 别名，不能据此独立确认不可变服务端快照。
+运行在正常 Windows 用户账号下，模型命令工具具有普通文件权限，不声称 OS 级强制隔离。
+每题原始轨迹、请求、产物和评分均已导出，可信评分器独立复评一致；
+运行时题目哈希和原始代码提交保留于 \nolinkurl{live-evidence-audit.json}。
+
+\subsection{三个实际成功案例}
+报销题实际交付保留 C08 未批准、C09 重复、C10 已批准但支付零、C11 舍入为 15 分，
+汇总 16715 分，通过 5/5。该结果连接了规则优先级、日期额度与 CSV／JSON 一致性。
+
+配送题实际输出路线 H-A-B-C-D-H，服务开始时刻为 [3,6,10,13]，回库 18，距离 13，
+通过 4/4；实际有 12 次请求与 12 次工具调用。评分也接受其他合法等待安排。
+工具步数较多只描述本次执行，不能推导该机制的一般难度。
+
+账本题实际余额为 A75、B110、C0，总额185；拒绝 e3/e7，重复 e2/e3，通过6/6。
+这与失败转账两端不变、已拒身份在补款后仍忽略重复投递的合同一致。
+
+本批十题均通过，没有真实模型失败案例可分析。固定小实例、单轮运行和统一工具条件
+尚不足以证明稳定泛化或题目高区分度；后续需结合其他成员任务与未公开变体进行评估。
+'''
     source='\n'.join(lines).replace('%%ACTUAL_BASELINE_REPORT%%',baseline_text).rstrip()+'\n'
     (folder/'contribution.tex').write_text(source,encoding='utf-8',newline='\n')
     (folder/'README.md').write_text('# 个人贡献 LaTeX\n\n使用 XeLaTeX 编译 main.tex，两次可解析链接。main.tex 可独立编译；contribution.tex 是可并入小组报告的正文片段，使用 longtable、booktabs、array、xurl、hyperref 及自定义 P 列。\n\n基线部分由 baseline-runs.json 和已核验的实际导出结果生成，区分尝试、正常结束与整题通过；没有记录时明确不报告模型成功率。未采用旧50题成绩。\n',encoding='utf-8',newline='\n')

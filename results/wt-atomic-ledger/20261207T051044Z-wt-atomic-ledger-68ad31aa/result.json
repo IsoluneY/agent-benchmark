@@ -1,0 +1,56 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": true,
+    "earned": 6,
+    "possible": 6,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "输入文件集合与字节保持不变"
+      },
+      {
+        "id": "idempotent_balances",
+        "passed": true,
+        "detail": "账户覆盖完整，幂等去重和原子资金判断后的余额正确"
+      },
+      {
+        "id": "audit_contract",
+        "passed": true,
+        "detail": "审计对象字段完整，余额总计为JSON整数且无重复键"
+      },
+      {
+        "id": "duplicate_audit",
+        "passed": true,
+        "detail": "重复事件去重清单为e2和e3，包括先前被拒绝的身份"
+      },
+      {
+        "id": "rejection_audit",
+        "passed": true,
+        "detail": "资金不足拒绝事件为e3和e7"
+      },
+      {
+        "id": "balance_total",
+        "passed": true,
+        "detail": "审计总余额等于CSV余额之和及固定核算结果185分"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 3,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 2852,
+      "output": 1212,
+      "cacheRead": 9728,
+      "cacheWrite": 0
+    },
+    "usage_events": 4
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 11.187
+}

@@ -1,0 +1,23 @@
+{
+  "production_roots": [
+    "api"
+  ],
+  "edges": {
+    "api": [
+      "net",
+      "parser"
+    ],
+    "net": [
+      "ssl"
+    ],
+    "parser": [],
+    "ssl": []
+  },
+  "installed": {
+    "api": "1.0.0",
+    "net": "1.2.0",
+    "parser": "2.1.0",
+    "ssl": "3.0.0",
+    "tool": "0.9.0"
+  }
+}

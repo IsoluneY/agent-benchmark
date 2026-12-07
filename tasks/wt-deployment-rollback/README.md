@@ -16,12 +16,25 @@
 
 ## 修订记录
 
-revision 1的健康失败事务依赖有效，未实际区分健康与依赖原因优先级。独立AI审查后，revision 2追加同时健康失败且依赖非法的t6，并自然打乱输入文件行序；规则不变，补齐优先级与顺序边界。原题完整保留于[revision 1快照](../../docs/members/wutian/revisions/wt-deployment-rollback/revision-1/)。尚无真实模型成绩，不把修订前构建检查当作新版本正式基线。
+revision 1的健康失败事务依赖有效，未实际区分健康与依赖原因优先级。独立AI审查后，revision 2追加同时健康失败且依赖非法的t6，并自然打乱输入文件行序；规则不变，补齐优先级与顺序边界。原题完整保留于[revision 1快照](../../docs/members/wutian/revisions/wt-deployment-rollback/revision-1/)。该修订发生在真实模型运行之前，不把修订前构建检查当作新版本正式基线。
 
 ## 作者验证
 
 - `python -X utf8 bench.py check wt-deployment-rollback`：revision 2已实际执行，`verified: true`；参考解4/4，关键反例3/4，`transaction_audit`失败。
 - 有效格式变体、部分回滚、顺序错误及异常结构测试见 `tests/test_wutian_c.py`。
-- 真实Pi／DeepSeek作者试跑与共享结果待根任务运行和归档；本地参考解验证不视为模型成绩。
+- 真实基线已完成并归档，状态、得分和共享证据见下方运行记录；离线参考解验证与模型成绩分开统计。
 
 复现：`python -X utf8 bench.py baseline wt-deployment-rollback`，将真实运行目录用 `bench.py export` 归档，保留正常失败与修订记录。
+
+<!-- WT_LIVE_RESULTS_START -->
+## 真实 Pi/DeepSeek 基线
+
+- 题目 revision 2；本题一次真实试跑，无模型失败后重试选优。
+- 运行状态 `completed`；产物评分 **4/4**；整题通过 `true`。
+- Pi 1.5.0；配置目标 `deepseek-v4.1-flash-1017`，实际接口和响应别名 `deepseek-flash`；high，128次请求／300秒预算。返回证据未确认不可变服务端快照。
+- 实际请求 3 次，工具调用 2 次，运行 elapsed_seconds 为 9.453 秒。
+- 调用开始时间（UTC）：`2026-12-07T05:10:56+00:00`。
+- [完整共享运行证据](../../results/wt-deployment-rollback/20261207T051056Z-wt-deployment-rollback-f174ec25)，包含配置、评分、请求记录、压缩轨迹和实际工作区。
+- 运行代码提交 `584d36d3ac47082c1412350b4cdb6de396937766`；运行时整题 SHA256：`d184508be610e858bfc559ffed79d597108cead17ac33253e8bc61fb47090800`。
+- 真实产物经可信评分器独立复评，结果一致。此后只在README登记结果，未改题面、输入、参考程序、评分器或题目revision；运行时哈希和原始记录保留。
+<!-- WT_LIVE_RESULTS_END -->

@@ -1,0 +1,11 @@
+{
+  "start_time": 0,
+  "return_deadline": 22,
+  "depot": "H",
+  "require_before": [
+    [
+      "B",
+      "D"
+    ]
+  ]
+}

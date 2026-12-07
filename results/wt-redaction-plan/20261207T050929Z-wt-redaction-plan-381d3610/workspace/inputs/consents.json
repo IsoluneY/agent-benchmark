@@ -1,0 +1,37 @@
+[
+  {
+    "person": "P1",
+    "kind": "personal_email",
+    "purpose": "publish",
+    "start": "2026-11-01",
+    "end": "2026-12-01"
+  },
+  {
+    "person": "P2",
+    "kind": "name",
+    "purpose": "publish",
+    "start": "2026-11-01",
+    "end": "2026-11-16"
+  },
+  {
+    "person": "P2",
+    "kind": "work_email",
+    "purpose": "internal",
+    "start": "2026-11-01",
+    "end": "2026-12-01"
+  },
+  {
+    "person": "P1",
+    "kind": "phone",
+    "purpose": "publish",
+    "start": "2026-11-01",
+    "end": "2026-12-01"
+  },
+  {
+    "person": "P3",
+    "kind": "phone",
+    "purpose": "publish",
+    "start": "2026-11-01",
+    "end": "2026-11-16"
+  }
+]

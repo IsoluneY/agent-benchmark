@@ -1,0 +1,12 @@
+{
+  "initial": 3,
+  "capacity": 9,
+  "min_end": 2,
+  "pump_choices": [
+    0,
+    3,
+    5
+  ],
+  "startup_cost": 2,
+  "terminal_min": 3
+}
