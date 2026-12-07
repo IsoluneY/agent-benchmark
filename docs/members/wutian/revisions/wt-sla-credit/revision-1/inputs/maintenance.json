@@ -1,0 +1,12 @@
+[
+  {
+    "start": 18,
+    "end": 23,
+    "approved": true
+  },
+  {
+    "start": 60,
+    "end": 65,
+    "approved": false
+  }
+]

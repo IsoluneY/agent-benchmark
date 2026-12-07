@@ -1,0 +1,8 @@
+{
+  "id": "wt-cdc-snapshot",
+  "revision": 1,
+  "title": "重建乱序 CDC 与删除墓碑下的数据快照",
+  "deliverable": "活动快照 CSV 与墓碑审计 JSON",
+  "tags": ["多源快照", "版本优先级", "删除墓碑", "可追溯审计"],
+  "negative_check": "tombstone_protection"
+}

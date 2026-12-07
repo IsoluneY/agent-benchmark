@@ -1,0 +1,44 @@
+[
+  {
+    "id": "O1",
+    "service": "api",
+    "severity": "major",
+    "start": 5,
+    "end": 20
+  },
+  {
+    "id": "O2",
+    "service": "api",
+    "severity": "major",
+    "start": 15,
+    "end": 35
+  },
+  {
+    "id": "O3",
+    "service": "api",
+    "severity": "minor",
+    "start": 50,
+    "end": 60
+  },
+  {
+    "id": "O4",
+    "service": "api",
+    "severity": "major",
+    "start": 55,
+    "end": 75
+  },
+  {
+    "id": "O5",
+    "service": "web",
+    "severity": "major",
+    "start": 0,
+    "end": 70
+  },
+  {
+    "id": "O6",
+    "service": "api",
+    "severity": "major",
+    "start": 19,
+    "end": 22
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "t6",
+    "seq": 6,
+    "set": {
+      "auth": 1
+    },
+    "healthy": false
+  },
+  {
+    "id": "t3",
+    "seq": 3,
+    "set": {
+      "ui": 2
+    },
+    "healthy": true
+  },
+  {
+    "id": "t1",
+    "seq": 1,
+    "set": {
+      "auth": 2
+    },
+    "healthy": true
+  },
+  {
+    "id": "t5",
+    "seq": 5,
+    "set": {
+      "auth": 1
+    },
+    "healthy": true
+  },
+  {
+    "id": "t2",
+    "seq": 2,
+    "set": {
+      "api": 2,
+      "ui": 2
+    },
+    "healthy": false
+  },
+  {
+    "id": "t4",
+    "seq": 4,
+    "set": {
+      "api": 2,
+      "ui": 2
+    },
+    "healthy": true
+  }
+]

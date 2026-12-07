@@ -1,0 +1,9 @@
+{
+  "downtime_minutes": 40,
+  "credit_cents": 600,
+  "counted_incidents": [
+    "O1",
+    "O2",
+    "O4"
+  ]
+}

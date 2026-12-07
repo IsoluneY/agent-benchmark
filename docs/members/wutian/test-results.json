@@ -1,0 +1,16 @@
+{
+  "recorded_utc": "2026-12-07T04:21:45.627183+00:00",
+  "command": [
+    "python",
+    "-X",
+    "utf8",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests"
+  ],
+  "exit_code": 0,
+  "stdout": "可提交的运行结果 results\\fixture\\fixture-run\n",
+  "stderr": ".s.......................................\n----------------------------------------------------------------------\nRan 41 tests in 10.935s\n\nOK (skipped=1)\n"
+}

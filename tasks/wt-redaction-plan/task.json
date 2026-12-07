@@ -1,0 +1,12 @@
+{
+  "id": "wt-redaction-plan",
+  "revision": 1,
+  "title": "对外材料字段脱敏计划",
+  "deliverable": "JSON字段清单",
+  "tags": [
+    "规则优先级",
+    "同意有效期",
+    "最小遮盖"
+  ],
+  "negative_check": "consent_validity"
+}

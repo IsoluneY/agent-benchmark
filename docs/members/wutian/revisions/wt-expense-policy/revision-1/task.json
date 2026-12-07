@@ -1,0 +1,12 @@
+{
+  "id": "wt-expense-policy",
+  "revision": 1,
+  "title": "跨币种差旅报销审核交接包",
+  "deliverable": "CSV明细与JSON汇总",
+  "tags": [
+    "多源规则",
+    "金额换算",
+    "去重与累计额度"
+  ],
+  "negative_check": "daily_limits"
+}

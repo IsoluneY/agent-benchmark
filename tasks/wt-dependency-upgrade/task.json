@@ -1,0 +1,12 @@
+{
+  "id": "wt-dependency-upgrade",
+  "revision": 1,
+  "title": "生产依赖安全升级计划",
+  "deliverable": "JSON升级清单",
+  "tags": [
+    "依赖可达性",
+    "版本区间",
+    "最小安全变更"
+  ],
+  "negative_check": "safe_minimum"
+}
