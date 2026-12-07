@@ -19,7 +19,7 @@
 | 官方调用名 | `deepseek-flash`，服务端可能更新别名指向 |
 | 思考强度 | `high` |
 | 每响应输出上限 | 65,536 token，包含思考和回答 |
-| 每题预算 | 最多 128 次请求、300 秒 |
+| 每题预算 | 最多 256 次请求、900 秒 |
 | 工具 | `read`、`edit`、`write` 和终端工具 |
 | 终端 | Windows 使用 PowerShell，Linux、macOS、WSL 使用 Bash |
 

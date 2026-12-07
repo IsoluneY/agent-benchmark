@@ -5,8 +5,8 @@
   "context_window": 1000000,
   "thinking": "high",
   "max_output_tokens": 65536,
-  "max_requests": 128,
-  "timeout_seconds": 300,
+  "max_requests": 256,
+  "timeout_seconds": 900,
   "tools": ["read", "bash", "edit", "write"],
   "windows_shell_tool": "powershell"
 }
