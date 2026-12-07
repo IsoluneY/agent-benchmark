@@ -38,14 +38,16 @@ python -X utf8 -m unittest discover -s tests
 
 统一配置来自 `configs/baseline.json`：原版 Pi 1.5.0，目标模型 DeepSeek-V4.1-Flash-1017，官方调用别名 `deepseek-flash`，high，最多128次请求和300秒。别名的服务端实际快照可能变化，记录调用日期与实际请求证据。
 
-本轮已由成员明确确认“先完成题目和验证，真实基线稍后补跑”。本机最初检查未配置 DeepSeek 凭据，当前不运行真实模型，也不将未发生的成绩填入结果目录。后续请在个人终端配置，凭据不进入仓库：
+此前已完成题目和离线验证；成员现已授权启动真实基线。启动前检查显示本机保存凭据及 `DEEPSEEK_API_KEY` 均未配置，因此尚未发出真实请求，当前不报告模型成功率。请在个人终端配置，凭据不进入仓库：
 
 ```powershell
 python -X utf8 bench.py auth set
 python -X utf8 tools/wutian_baseline.py
 ```
 
-第二条命令为每题实际调用原仓库 `baseline` 和 `export`，将每次运行的配置、状态、评分、请求记录、压缩轨迹与工作区导出到 `results/<题目ID>/<运行目录>/`，并在 `baseline-runs.json` 登记。正常模型失败会保留并继续其他题；工程或接口故障会保留后暂停，避免重复消耗或自动挑选成功。显式复测使用 `--task TASK_ID --new-attempt` 并在修订记录写明原因。未生成 `baseline-runs.json` 表示这套10题尚无该入口登记的真实实验。
+第二条命令为每题实际调用原仓库 `baseline` 和 `export`，将每次运行的配置、状态、评分、请求记录、压缩轨迹与工作区导出到 `results/<题目ID>/<运行目录>/`，并在 `baseline-runs.json` 登记。正常模型失败会保留并继续其他题；工程或接口故障会保留后暂停，避免重复消耗或自动挑选成功。连初始化配置都未建立的入口失败也会登记，但不会算作有效 live 模型试跑。显式复测使用 `--task TASK_ID --new-attempt` 并在修订记录写明原因。未生成 `baseline-runs.json` 表示这套10题尚无该入口登记的真实实验。
+
+结果汇总核对实际 `config.json` 的 live 模式与题号，并比较登记、运行结果和导出分项评分；分别报告尝试、有效 live、导出、正常结束及整题通过数量。LaTeX 稿也从这些证据更新，避免在试跑后继续显示过时的“稍后补跑”或将一次失败尝试误记为成功。
 
 ## 交付与协作
 

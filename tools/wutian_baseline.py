@@ -38,7 +38,11 @@ def main():
         prior = set((ROOT / 'runs').glob('*')) if (ROOT / 'runs').exists() else set()
         command = [sys.executable,'-X','utf8','bench.py','baseline',task_id]
         print('Running ' + task_id, flush=True)
-        result = subprocess.run(command, cwd=ROOT)
+        result = subprocess.run(command, cwd=ROOT, capture_output=True, text=True, encoding='utf-8')
+        if result.stdout:
+            print(result.stdout, end='', flush=True)
+        if result.stderr:
+            print(result.stderr, end='', file=sys.stderr, flush=True)
         created = sorted(set((ROOT / 'runs').glob('*')) - prior)
         candidates = []
         for directory in created:
@@ -48,7 +52,21 @@ def main():
                 if config.get('mode') == 'live' and config['task']['id'] == task_id:
                     candidates.append(directory)
         if len(candidates) != 1:
-            raise SystemExit('Expected one live run directory. Inspect runs/ before continuing; no retry was made.')
+            # A failure before config.json is written is still an actual invocation.
+            # Preserve it without treating it as a request to the real model.
+            directories = [p for p in created if p.is_dir() and task_id in p.name]
+            directory = directories[0] if len(directories) == 1 else None
+            result_path = directory / 'result.json' if directory else None
+            entry_result = json.loads(result_path.read_text(encoding='utf-8')) if result_path and result_path.exists() else {'status':'entry_error','score':None}
+            manifest['runs'].append({
+                'id':task_id, 'run':directory.relative_to(ROOT).as_posix() if directory else None,
+                'baseline_exit_code':result.returncode,
+                'recorded_utc':datetime.now(timezone.utc).isoformat(), 'result':entry_result,
+                'entry_stdout':result.stdout, 'entry_stderr':result.stderr,
+                'export_exit_code':None, 'shared_result':None,
+                'evidence_issue':'No unique live config was created; this is not counted as a valid live model run.'})
+            manifest_path.write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
+            raise SystemExit('Setup/entry failure preserved in baseline-runs.json. Inspect runs/ before an explicit new attempt.')
         directory = candidates[0]
         result_path = directory / 'result.json'
         record = {'id':task_id, 'run':directory.relative_to(ROOT).as_posix(),
@@ -58,7 +76,7 @@ def main():
         record['export_exit_code'] = export.returncode
         record['shared_result'] = f'results/{task_id}/{directory.name}' if export.returncode == 0 else None
         manifest['runs'].append(record)
-        manifest_path.write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+        manifest_path.write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
         # A provider or infrastructure fault affects comparability; preserve it and stop.
         if result.returncode == 2 or export.returncode:
             raise SystemExit('Live run infrastructure/export fault preserved. Inspect evidence before an explicit new attempt.')

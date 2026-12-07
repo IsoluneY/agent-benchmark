@@ -3,7 +3,7 @@
   "student_id": "241880362",
   "branch": "members/wutian",
   "base_commit": "01c143b12db8b3e66d5f2149c2e37231bb272482",
-  "scope": "10 personal tasks and offline verification; live baseline explicitly deferred by user",
+  "scope": "10 personal tasks verified; live baseline authorized and awaiting local DeepSeek credentials",
   "tasks": 10,
   "input_json_files": 27,
   "reference_checks_passed": 48,
@@ -16,7 +16,7 @@
   },
   "personal_regression_tests": 33,
   "latex_compile": "success",
-  "live_baseline": "deferred by user; no live results claimed",
+  "live_baseline": "not started: no saved credential or DEEPSEEK_API_KEY; user requested local credential setup",
   "revisions": {
     "wt-expense-policy": 2,
     "wt-sla-credit": 2,
@@ -131,5 +131,7 @@
   },
   "artifact_credential_pattern_hits": 0,
   "frozen_utc": "2026-12-07T04:22:49.261652+00:00",
-  "source_line_endings": "LF, normalized to match repository .gitattributes before final Git snapshot"
+  "source_line_endings": "LF, normalized to match repository .gitattributes before final Git snapshot",
+  "baseline_entry_regression_tests": 1,
+  "baseline_reporting_regression_tests": 6
 }

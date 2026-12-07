@@ -12,6 +12,7 @@ def esc(value):
 
 
 def main():
+    from wutian_summary import collect_summary
     selection=json.loads((DOCS/'task-selection.json').read_text(encoding='utf-8'))
     evidence=json.loads((DOCS/'verification.json').read_text(encoding='utf-8'))
     assert evidence['all_verified'] and evidence['tasks']==10
@@ -64,7 +65,7 @@ SLA 题补充完全位于维护时段的故障，不应进入计费事件清单�
 这些记录属于题目质量和验收核验，不等于人类审核或模型能力结论。
 
 \section{统一基线与后续归档}
-本次按已确认的范围先完成题目与验证，真实基线稍后补跑。
+%%ACTUAL_BASELINE_REPORT%%
 统一配置保持为小组仓库的 Pi 1.5.0、DeepSeek-V4.1-Flash-1017，
 接口调用别名 \nolinkurl{deepseek-flash}，high，最多 128 次请求、300 秒。
 别名的实际服务端快照可能变化，应记录实际调用日期与请求证据。
@@ -76,7 +77,8 @@ python -X utf8 tools/wutian\_baseline.py
 \end{quote}
 入口逐题调用原仓库 baseline 与 export，并将 live 运行配置、请求、轨迹、产物及评分
 保存到 \nolinkurl{results/<task-id>/<run-id>/}，另写个人运行索引。
-正常模型失败保留，工程故障不自动重试选优。正式结果形成后，再将其汇总到小组论文。
+正常模型失败保留，工程故障不自动重试选优。结果统计区分调用尝试、有效 live 配置、
+已导出证据、正常结束及整题通过；接口故障或产物部分正确不能记作整题成功。
 
 \section{复现}
 \begin{quote}\ttfamily
@@ -88,8 +90,32 @@ python -X utf8 -m unittest discover -s tests
 ''')
     folder=DOCS/'latex'
     folder.mkdir(parents=True,exist_ok=True)
-    (folder/'contribution.tex').write_text('\n'.join(lines).rstrip()+'\n',encoding='utf-8',newline='\n')
-    (folder/'README.md').write_text('# 个人贡献 LaTeX\n\n使用 XeLaTeX 编译 main.tex，两次可解析链接。main.tex 可独立编译；contribution.tex 是可并入小组报告的正文片段，使用 longtable、booktabs、array、xurl、hyperref 及自定义 P 列。\n\n真实基线按本轮确认稍后补跑，文中明确保留该状态，未采用旧50题成绩。\n',encoding='utf-8')
+    manifest_path=DOCS/'baseline-runs.json'
+    manifest=json.loads(manifest_path.read_text(encoding='utf-8')) if manifest_path.exists() else {'runs':[]}
+    ids=[task['id'] for task in selection['tasks']]
+    summary=collect_summary(ROOT,manifest,ids)
+    counts=summary['counts']
+    if not counts['attempted']:
+        baseline_text='当前尚无本批十题的真实模型运行记录；已获准启动，等待本机凭据配置后发出请求。此处不报告模型成功率。'
+    else:
+        baseline_text=(f"本批共记录 {counts['attempted']} 次调用尝试，涉及 {counts['attempted_tasks']}/10 题；"
+                       f"其中有效 live 配置 {counts['live_valid_tasks']}/10 题、已导出可核验结果 {counts['exported_tasks']}/10 题、"
+                       f"正常结束 {counts['completed_tasks']}/10 题、整题通过 {counts['passed_tasks']}/10 题。"
+                       f"可核验产物的分项验收为 {counts['earned']}/{counts['possible']}；失败和多次尝试均保留，未以参考解替换。")
+        baseline_text+='\n\\begin{longtable}{@{}P{5.3cm}P{6cm}P{2.5cm}@{}}\n\\toprule\n题目 & 实际运行状态 & 产物评分\\\\\n\\midrule\\endhead\n'
+        for task_id in ids:
+            audits=summary['tasks'].get(task_id,[])
+            if not audits:
+                baseline_text+=r'\nolinkurl{'+task_id+r'} & 未试跑 & 无 \\'+'\n'
+            for audit in audits:
+                score=audit['score']
+                score_text=f"{score['earned']}/{score['possible']}" if score else '无有效评分'
+                status=audit['status']+('；证据问题' if audit['issues'] else '')
+                baseline_text+=r'\nolinkurl{'+task_id+'} & '+esc(status)+' & '+esc(score_text)+r' \\'+'\n'
+        baseline_text+='\\bottomrule\n\\end{longtable}'
+    source='\n'.join(lines).replace('%%ACTUAL_BASELINE_REPORT%%',baseline_text).rstrip()+'\n'
+    (folder/'contribution.tex').write_text(source,encoding='utf-8',newline='\n')
+    (folder/'README.md').write_text('# 个人贡献 LaTeX\n\n使用 XeLaTeX 编译 main.tex，两次可解析链接。main.tex 可独立编译；contribution.tex 是可并入小组报告的正文片段，使用 longtable、booktabs、array、xurl、hyperref 及自定义 P 列。\n\n基线部分由 baseline-runs.json 和已核验的实际导出结果生成，区分尝试、正常结束与整题通过；没有记录时明确不报告模型成功率。未采用旧50题成绩。\n',encoding='utf-8',newline='\n')
     print('Generated personal LaTeX contribution for',len(selection['tasks']),'tasks')
 
 
