@@ -81,6 +81,8 @@ def load_task(task_id):
             raise ValueError(f"{name} 不能为空。")
     if not (task / "inputs").is_dir():
         raise ValueError("缺少 inputs/。")
+    if "network" in spec and type(spec["network"]) is not bool:
+        raise ValueError("task.json 的 network 必须是布尔值。")
     tools = spec.get("tools")
     if tools is not None:
         if not isinstance(tools, list) or not tools:

@@ -172,7 +172,8 @@ def run_baseline(task, spec, mock):
     shell_tool = config["windows_shell_tool"] if os.name == "nt" else "bash"
     requested = spec.get("tools") or config["tools"]
     tools = [shell_tool if tool == "bash" else tool for tool in requested]
-    result = {"status": "setup_error", "score": None}
+    result = {"status": "setup_error", "score": None,
+              "network_policy": "blocked" if spec.get("network") is False else "open"}
     print(f"运行记录 {run.relative_to(ROOT)}", flush=True)
     try:
         with tempfile.TemporaryDirectory(prefix="hw3-pi-") as temp:
@@ -183,6 +184,14 @@ def run_baseline(task, spec, mock):
                 directory.mkdir()
             env = {**tool_env(), "PI_CODING_AGENT_DIR": str(agent_dir), "PI_TELEMETRY": "off",
                    "HOME": str(home), "USERPROFILE": str(home)}
+            # 尽力断网：把常见的代理变量指向不可达地址。不读取这些变量的程序拦不住，
+            # 需要严格断网的题目应在隔离网络中运行。
+            if spec.get("network") is False:
+                for key in ("HTTP_PROXY", "HTTPS_PROXY", "ALL_PROXY",
+                            "http_proxy", "https_proxy", "all_proxy"):
+                    env[key] = "http://127.0.0.1:9"
+                env["NO_PROXY"] = env["no_proxy"] = ""
+                env["NODE_USE_ENV_PROXY"] = "1"
             observed = subprocess.check_output([node, str(PI), "--version"], cwd=workspace,
                                                env=env, text=True, timeout=20).strip()
             if observed != config["pi_version"]:
