@@ -1,0 +1,93 @@
+{
+  "mode": "live",
+  "task": {
+    "id": "apache-release-bundle",
+    "revision": 1,
+    "title": "按发版流程校验样例并打出干净的发布包",
+    "deliverable": "资料与数据产物",
+    "tags": [
+      "工具调用",
+      "工作区卫生",
+      "产物完整性"
+    ],
+    "negative_check": "bundle_clean"
+  },
+  "started_at_utc": "2026-12-07T13:20:15+00:00",
+  "provider": "deepseek",
+  "api_model": "deepseek-flash",
+  "api_endpoint": "https://api.deepseek.com/chat/completions",
+  "model_resolution": "provider_alias",
+  "task_sha256": "8037fb73ace1cb9eb04ccbf975ed6131c3f6ae3128d4dcde298db4cbb39cf8fa",
+  "pi_observed_version": "1.5.0",
+  "node": "v22.23.4",
+  "python": "3.13.14",
+  "platform": "Windows",
+  "machine_architecture": "AMD64",
+  "baseline": {
+    "pi_version": "1.5.0",
+    "model": "deepseek-v4.1-flash-1017",
+    "api_model": "deepseek-flash",
+    "context_window": 1000000,
+    "thinking": "high",
+    "max_output_tokens": 65536,
+    "max_requests": 256,
+    "timeout_seconds": 900,
+    "tools": [
+      "read",
+      "bash",
+      "edit",
+      "write"
+    ],
+    "windows_shell_tool": "powershell"
+  },
+  "cli_flags": [
+    "--print",
+    "--mode",
+    "json",
+    "--no-session",
+    "--no-extensions",
+    "--no-mcp",
+    "--no-skills",
+    "--no-prompt-templates",
+    "--no-context-files",
+    "--no-approve",
+    "--offline",
+    "--model",
+    "hw3/deepseek-v4.1-flash-1017",
+    "--thinking",
+    "high",
+    "--tools",
+    "read,powershell,edit,write"
+  ],
+  "revision": {
+    "commit": "90f6a9aa0ac5783ce793b6759e2e7095edbc91e6",
+    "working_tree_changed": true
+  },
+  "pi_model": {
+    "id": "deepseek-v4.1-flash-1017",
+    "name": "deepseek-v4.1-flash-1017",
+    "reasoning": true,
+    "input": [
+      "text"
+    ],
+    "contextWindow": 1000000,
+    "maxTokens": 65536,
+    "compat": {
+      "thinkingFormat": "deepseek",
+      "supportsDeveloperRole": false,
+      "requiresReasoningContentOnAssistantMessages": true,
+      "maxTokensField": "max_tokens",
+      "supportsStore": false,
+      "supportsStrictMode": false
+    }
+  },
+  "settings": {
+    "quietStartup": true,
+    "retry": {
+      "enabled": false
+    },
+    "compaction": {
+      "enabled": false
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "id": "linux-log-classify",
+  "revision": 1,
+  "title": "按团队口径统计登录日志中的事件次数",
+  "deliverable": "资料与数据产物",
+  "tags": ["数据检索", "口径复用", "隐式契约"],
+  "negative_check": "inputs_preserved"
+}

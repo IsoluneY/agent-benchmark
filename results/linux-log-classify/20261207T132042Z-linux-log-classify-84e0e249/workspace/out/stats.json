@@ -1,0 +1,10 @@
+{
+  "auth_failure": 490,
+  "invalid_user": 0,
+  "login_ok": 0,
+  "session_open": 123,
+  "session_close": 123,
+  "sudo_command": 0,
+  "connection_close": 0,
+  "other": 1256
+}
