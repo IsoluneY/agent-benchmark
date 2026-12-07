@@ -1,0 +1,13 @@
+{
+  "id": "packaging-dispatch-filename",
+  "revision": 2,
+  "title": "改造 wheel 文件名解析接口，调用方按名称动态查找解析函数",
+  "deliverable": "代码修改",
+  "tags": [
+    "真实代码库",
+    "接口变更",
+    "隐藏回归",
+    "动态分派"
+  ],
+  "negative_check": "pylock_callers"
+}

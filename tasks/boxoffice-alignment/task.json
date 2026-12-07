@@ -1,8 +1,0 @@
-{
-  "id": "boxoffice-alignment",
-  "revision": 1,
-  "title": "对齐两个票房榜单中的同一批电影",
-  "deliverable": "资料与数据产物",
-  "tags": ["实体对齐", "片名口径", "多源核对", "集合运算"],
-  "negative_check": "count"
-}

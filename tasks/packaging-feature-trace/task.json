@@ -1,8 +1,0 @@
-{
-  "id": "packaging-feature-trace",
-  "revision": 1,
-  "title": "为 packaging 的新功能建立溯源表",
-  "deliverable": "资料与数据产物",
-  "tags": ["深度检索", "多源交叉", "文档溯源", "精确匹配"],
-  "negative_check": "trace_1"
-}

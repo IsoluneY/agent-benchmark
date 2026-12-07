@@ -1,8 +1,0 @@
-{
-  "id": "apache-release-bundle",
-  "revision": 1,
-  "title": "按发版流程校验样例并打出干净的发布包",
-  "deliverable": "资料与数据产物",
-  "tags": ["工具调用", "工作区卫生", "产物完整性"],
-  "negative_check": "bundle_clean"
-}

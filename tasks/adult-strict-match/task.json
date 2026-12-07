@@ -1,8 +1,0 @@
-{
-  "id": "adult-strict-match",
-  "revision": 1,
-  "title": "按字节级精确口径统计高收入记录",
-  "deliverable": "资料与数据产物",
-  "tags": ["指令遵循", "精确匹配", "口径纪律"],
-  "negative_check": "adult_test"
-}

@@ -1,8 +1,0 @@
-{
-  "id": "tomli-dumps",
-  "revision": 1,
-  "title": "为真实 TOML 库实现序列化并保证往返一致",
-  "deliverable": "代码修改",
-  "tags": ["真实代码库", "完整功能实现", "往返一致性", "格式与转义"],
-  "negative_check": "roundtrip"
-}
