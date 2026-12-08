@@ -1,0 +1,13 @@
+{
+  "id": "packaging-tagset-parse",
+  "revision": 3,
+  "title": "改造标签解析接口，返回带原始写法的对象且保持调用方契约",
+  "deliverable": "代码修改",
+  "tags": [
+    "真实代码库",
+    "接口变更",
+    "隐藏回归",
+    "契约一致性"
+  ],
+  "negative_check": "wheel_contract"
+}
