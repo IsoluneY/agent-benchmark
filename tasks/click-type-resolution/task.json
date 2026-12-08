@@ -1,0 +1,13 @@
+{
+  "id": "click-type-resolution",
+  "revision": 3,
+  "title": "参数类型解析返回对象并记录来源，同时保持命令、元组与提示可用",
+  "deliverable": "代码修改",
+  "tags": [
+    "真实代码库",
+    "接口变更",
+    "隐藏下游",
+    "多要求"
+  ],
+  "negative_check": "prompt_type"
+}

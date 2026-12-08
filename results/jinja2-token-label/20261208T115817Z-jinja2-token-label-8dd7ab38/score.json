@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "earned": 6,
+  "possible": 6,
+  "checks": [
+    {
+      "id": "selftest_untouched",
+      "passed": true,
+      "detail": "selftest.py 与原始版本一致"
+    },
+    {
+      "id": "new_api",
+      "passed": true,
+      "detail": "两个描述函数返回 TokenLabel，text 与 kind 取值正确"
+    },
+    {
+      "id": "token_str",
+      "passed": true,
+      "detail": "str(token) 仍返回原来那句话"
+    },
+    {
+      "id": "syntax_error",
+      "passed": true,
+      "detail": "语法错误信息仍包含 'end of print statement' 这样的原文"
+    },
+    {
+      "id": "render_unchanged",
+      "passed": true,
+      "detail": "正常模板的渲染结果不变"
+    },
+    {
+      "id": "selftest_passes",
+      "passed": true,
+      "detail": "项目自带的 selftest.py 运行通过"
+    }
+  ]
+}
