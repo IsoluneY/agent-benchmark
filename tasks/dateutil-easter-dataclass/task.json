@@ -1,0 +1,13 @@
+{
+  "id": "dateutil-easter-dataclass",
+  "revision": 2,
+  "title": "复活节日期改为纯数据对象（禁止继承日期），按复活节偏移的规则需保持",
+  "deliverable": "代码修改",
+  "tags": [
+    "真实代码库",
+    "接口变更",
+    "不可继承",
+    "冷路径下游"
+  ],
+  "negative_check": "byeaster_rrule"
+}

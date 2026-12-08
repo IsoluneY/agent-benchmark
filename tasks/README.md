@@ -1,6 +1,6 @@
 # 题库索引
 
-目前提供 1 道环境演示题和 7 道正式题。组员新增题目后在本表登记状态，保留题目 revision 与验证证据。
+目前提供 1 道环境演示题和 9 道正式题。组员新增题目后在本表登记状态，保留题目 revision 与验证证据。
 
 新题从 [`_template/`](_template/) 复制到本目录下的 `<题目ID>/`，再填写内容并运行验证。
 
@@ -12,6 +12,9 @@
 | [packaging-dispatch-filename](packaging-dispatch-filename/) | 代码修改，改造解析接口；调用方按类型名动态查找解析函数，按函数名搜索不到 | revision 2，check 通过（参考解 5/5，反例 4/5），**模型选用 dataclass 的 3 次运行均 4/5**（`pylock_callers` 失败），选用 NamedTuple 的 1 次为 5/5 |
 | [packaging-tagset-parse](packaging-tagset-parse/) | 代码修改，改造标签解析接口；调用方按名称动态查找解析器，`parse_wheel_filename` 的返回契约必须保持 | revision 3，check 通过（参考解 5/5，反例 4/5），**基线两次均 4/5**（`wheel_contract` 失败） |
 | [packaging-sdist-object](packaging-sdist-object/) | 代码修改，源码包文件名解析返回对象，锁文件中的解析调用需保持可用 | revision 1，check 通过（参考解 5/5，反例 4/5），基线 completed 4/5（稳定复现） |
+| [cattrs-legacy-snapshot](cattrs-legacy-snapshot/) | 代码修改，错误分组增加必填参数，旧版快照读取需保持可用（自编写下游） | revision 1，check 通过（参考解 6/6，反例 4/6），基线 completed 4/6 ×2（稳定） |
+| [cattrs-legacy-snapshot](cattrs-legacy-snapshot/) | 代码修改，错误分组增加必填参数，旧版快照读取需保持可用（自编写下游） | revision 1，check 通过（参考解 6/6，反例 4/6），基线 completed 4/6 ×2（稳定） |
+| [dateutil-easter-dataclass](dateutil-easter-dataclass/) | 代码修改，复活节日期改为纯数据对象（禁止继承日期），按复活节偏移的规则需保持 | revision 2，check 通过（参考解 5/5，反例 4/5），基线 completed 5/5（参数名含 `easter` 暴露下游） |
 | [click-type-resolution](click-type-resolution/) | 代码修改，参数类型解析返回对象并记录来源，四处库内调用方需同步（调用点按名称拼接） | revision 3，check 通过（参考解 7/7，反例 6/7），基线两次：6/7（题面歧义，不计）、7/7（改造后仍通过） |
 | [jinja2-token-label](jinja2-token-label/) | 代码修改，令牌描述返回对象并记录原始类型，错误信息与渲染需保持不变 | revision 1，check 通过（参考解 6/6，反例 5/6），基线 completed 6/6 |
 
