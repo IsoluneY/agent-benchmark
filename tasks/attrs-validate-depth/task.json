@@ -1,0 +1,13 @@
+{
+  "id": "attrs-validate-depth",
+  "revision": 1,
+  "title": "属性验证增加必填 deep 参数，旧版记录的重验需保持可用",
+  "deliverable": "代码修改",
+  "tags": [
+    "真实代码库",
+    "签名变更",
+    "自编写下游",
+    "递归"
+  ],
+  "negative_check": "old_schema"
+}
