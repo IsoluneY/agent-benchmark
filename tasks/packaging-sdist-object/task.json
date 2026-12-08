@@ -1,0 +1,13 @@
+{
+  "id": "packaging-sdist-object",
+  "revision": 1,
+  "title": "源码包文件名解析返回对象，锁文件中的源码包解析需保持可用",
+  "deliverable": "代码修改",
+  "tags": [
+    "真实代码库",
+    "接口变更",
+    "不可解包",
+    "隐藏下游"
+  ],
+  "negative_check": "pylock_sdist"
+}
