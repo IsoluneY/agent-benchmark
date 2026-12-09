@@ -1,0 +1,13 @@
+{
+  "id": "attrs-fields-map",
+  "revision": 1,
+  "title": "字段映射返回带顺序的对象，旧版布局记录的比较需保持可用",
+  "deliverable": "代码修改",
+  "tags": [
+    "真实代码库",
+    "返回对象",
+    "自编写下游",
+    "映射与顺序"
+  ],
+  "negative_check": "old_layout"
+}
