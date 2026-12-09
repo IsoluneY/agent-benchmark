@@ -1,8 +1,0 @@
-{
-  "id": "adult-audit-parity",
-  "revision": 1,
-  "title": "复现审计工具的统计口径",
-  "deliverable": "资料与数据产物",
-  "tags": ["从代码推断口径", "指令遵循", "精确统计"],
-  "negative_check": "adult_test"
-}
