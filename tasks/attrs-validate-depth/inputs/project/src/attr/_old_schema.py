@@ -20,7 +20,7 @@ def load(path):
     payload = json.loads(Path(path).read_text(encoding="utf-8"))
     if payload.get("version") != 1:
         return 0
-    check = getattr(attr, "vali" + "date")
+    check = attr.validate
     passed = 0
     for entry in payload.get("entries", []):
         record = _Record(entry["name"])

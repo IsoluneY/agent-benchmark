@@ -46,7 +46,7 @@ import json, os, sys, tempfile
 sys.path.insert(0, "src")
 import attrs
 from cattrs import Converter
-from cattrs._old_tree import load
+from cattrs._internal.legacy._tree import load
 
 @attrs.define
 class Base:

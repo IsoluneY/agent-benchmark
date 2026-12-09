@@ -40,3 +40,16 @@
 
 - `_old_layout.py` 是题目材料新增的库内模块，模拟“旧版布局记录比较”需求。
 - 材料沿用 `attrs-validate-depth` 的 attrs 源码与最小 `dist-info`。
+
+
+## 改造记录（revision 2，2026-12-09）
+
+问题：初版 `_old_layout.py` 用 `getattr(attr, "fields_" + "dict")` 拆分名字。对照实验证明，改成直接 `attr.fields_dict` 后模型 5/5 通过——**失败完全依赖拼接**，属于人为制造困难。
+
+改造：
+
+1. 去掉拼接，`_old_layout.py` 直接调用 `attr.fields_dict`；
+2. 把下游移到 `attr/_internal/legacy/_layout.py`（子包，深度 5），真实工程常见的内部目录结构；
+3. 重新 check + 基线。
+
+结果：**4/5**，失败项 `old_layout`。模型只搜 `src/attr/*.py`（顶层通配符），没有递归子包。

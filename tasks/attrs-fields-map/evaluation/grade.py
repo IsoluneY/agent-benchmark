@@ -40,14 +40,14 @@ else:
 OLD_LAYOUT = """
 import json, os, sys, tempfile
 sys.path.insert(0, "src")
-from attr import _old_layout
+from attr._internal.legacy._layout import load
 
 folder = tempfile.mkdtemp()
 path = os.path.join(folder, "layout.json")
 with open(path, "w", encoding="utf-8") as handle:
     json.dump({"version": 1, "entries": []}, handle)
 
-assert _old_layout.load(path) == ["name", "order"], _old_layout.load(path)
+assert load(path) == ["name", "order"], load(path)
 """
 
 NORMAL = """

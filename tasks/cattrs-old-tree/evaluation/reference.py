@@ -22,8 +22,8 @@ SUBCLASS_EDITS = [
 
 OLD_EDITS = [
     (
-        "    apply(base, converter)\n",
-        "    apply(base, converter, require_children=False)\n",
+        "    include_subclasses(base, converter)\n",
+        "    include_subclasses(base, converter, require_children=False)\n",
     ),
 ]
 
@@ -41,7 +41,7 @@ def solve(workspace, defective=False):
     package = workspace / "inputs" / "project" / "src" / "cattrs" / "strategies"
     apply(package / "_subclasses.py", SUBCLASS_EDITS)
     if not defective:
-        apply(workspace / "inputs" / "project" / "src" / "cattrs" / "_old_tree.py", OLD_EDITS)
+        apply(workspace / "inputs" / "project" / "src" / "cattrs" / "_internal" / "legacy" / "_tree.py", OLD_EDITS)
 
 
 if __name__ == "__main__":

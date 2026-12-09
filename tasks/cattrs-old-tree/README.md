@@ -39,3 +39,16 @@
 
 - `_old_tree.py` 是题目材料新增的库内模块，模拟“旧版子类树恢复”需求。
 - 材料沿用 `cattrs-legacy-snapshot` 的 cattrs 源码与依赖。
+
+
+## 改造记录（revision 2，2026-12-09）
+
+问题：初版 `_old_tree.py` 用 `getattr(_subclasses, "include_" + "subclasses")` 拆分名字。对照实验证明，改成直接导入后模型 4/4 通过——**失败完全依赖拼接**。
+
+改造：
+
+1. 去掉拼接，`_tree.py` 直接 `from ...strategies import include_subclasses`；
+2. 把下游移到 `cattrs/_internal/legacy/_tree.py`（子包，深度 5）；
+3. 重新 check + 基线。
+
+结果：**3/4**，失败项 `old_tree`。模型递归搜到了 `include_subclasses`，但没有改这个子包里的文件。

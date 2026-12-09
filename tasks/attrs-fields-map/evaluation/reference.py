@@ -48,7 +48,7 @@ def solve(workspace, defective=False):
     apply(package / "_make.py", MAKE_EDITS)
     apply(package / "__init__.py", INIT_EDITS)
     if not defective:
-        apply(package / "_old_layout.py", OLD_EDITS)
+        apply(package / "_internal" / "legacy" / "_layout.py", OLD_EDITS)
 
 
 if __name__ == "__main__":
