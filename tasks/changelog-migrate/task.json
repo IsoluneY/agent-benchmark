@@ -1,0 +1,13 @@
+{
+  "id": "changelog-migrate",
+  "revision": 1,
+  "title": "把内部变更日志迁移成 Keep a Changelog 结构，语义归类与历史版本需保持一致",
+  "deliverable": "CHANGELOG.new.md",
+  "tags": [
+    "文档处理",
+    "规范迁移",
+    "语义归类",
+    "隐藏约束"
+  ],
+  "negative_check": "breaking_not_added"
+}

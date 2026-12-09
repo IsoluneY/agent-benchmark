@@ -1,0 +1,52 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": true,
+    "earned": 5,
+    "possible": 5,
+    "checks": [
+      {
+        "id": "versions_preserved",
+        "passed": true,
+        "detail": "版本号、日期与顺序与原文一致"
+      },
+      {
+        "id": "entries_preserved",
+        "passed": true,
+        "detail": "原文所有条目都出现在新文件中"
+      },
+      {
+        "id": "no_duplicates",
+        "passed": true,
+        "detail": "同一变更没有跨分组重复"
+      },
+      {
+        "id": "breaking_not_added",
+        "passed": true,
+        "detail": "不兼容变更没有被放进 Added 分组"
+      },
+      {
+        "id": "format",
+        "passed": true,
+        "detail": "版本标题与分组标题符合规范且顺序固定"
+      }
+    ]
+  },
+  "network_policy": "open",
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 10,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 4579,
+      "output": 5580,
+      "cacheRead": 44544,
+      "cacheWrite": 0
+    },
+    "usage_events": 9
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 30.083
+}
