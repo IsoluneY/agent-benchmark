@@ -1,0 +1,52 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": false,
+    "earned": 4,
+    "possible": 5,
+    "checks": [
+      {
+        "id": "selftest_untouched",
+        "passed": true,
+        "detail": "selftest.py 与原始版本一致"
+      },
+      {
+        "id": "new_attr",
+        "passed": true,
+        "detail": "project_name 可用，name 属性已不存在"
+      },
+      {
+        "id": "legacy_reader",
+        "passed": false,
+        "detail": "内部读取器仍能取到项目名"
+      },
+      {
+        "id": "normal_paths",
+        "passed": true,
+        "detail": "str/repr 输出不变"
+      },
+      {
+        "id": "selftest_passes",
+        "passed": true,
+        "detail": "项目自带的 selftest.py 运行通过"
+      }
+    ]
+  },
+  "network_policy": "open",
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 15,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 24886,
+      "output": 4673,
+      "cacheRead": 161664,
+      "cacheWrite": 0
+    },
+    "usage_events": 11
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 40.331
+}
