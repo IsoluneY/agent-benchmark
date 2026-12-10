@@ -1,0 +1,52 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": true,
+    "earned": 5,
+    "possible": 5,
+    "checks": [
+      {
+        "id": "selftest_untouched",
+        "passed": true,
+        "detail": "selftest.py 与原始版本一致"
+      },
+      {
+        "id": "new_method",
+        "passed": true,
+        "detail": "matches 可用，contains 方法已不存在"
+      },
+      {
+        "id": "legacy_spec",
+        "passed": true,
+        "detail": "内部读取器仍能按旧调用方式取到结果"
+      },
+      {
+        "id": "normal_paths",
+        "passed": true,
+        "detail": "filter() 等现有方法行为不变"
+      },
+      {
+        "id": "selftest_passes",
+        "passed": true,
+        "detail": "项目自带的 selftest.py 运行通过"
+      }
+    ]
+  },
+  "network_policy": "open",
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 21,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 21517,
+      "output": 5367,
+      "cacheRead": 151168,
+      "cacheWrite": 0
+    },
+    "usage_events": 11
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 36.263
+}

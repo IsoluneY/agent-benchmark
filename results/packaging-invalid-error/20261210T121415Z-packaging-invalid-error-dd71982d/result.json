@@ -1,0 +1,52 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": true,
+    "earned": 5,
+    "possible": 5,
+    "checks": [
+      {
+        "id": "selftest_untouched",
+        "passed": true,
+        "detail": "selftest.py 与原始版本一致"
+      },
+      {
+        "id": "new_error",
+        "passed": true,
+        "detail": "非法文件名抛 WheelFilenameError，且不再是 InvalidWheelFilename"
+      },
+      {
+        "id": "old_handler",
+        "passed": true,
+        "detail": "旧的导入器仍能把不可解析的文件名识别为 skipped"
+      },
+      {
+        "id": "normal_paths",
+        "passed": true,
+        "detail": "合法文件名的解析结果不变"
+      },
+      {
+        "id": "selftest_passes",
+        "passed": true,
+        "detail": "项目自带的 selftest.py 运行通过"
+      }
+    ]
+  },
+  "network_policy": "open",
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 18,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 13776,
+      "output": 4093,
+      "cacheRead": 132480,
+      "cacheWrite": 0
+    },
+    "usage_events": 16
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 32.408
+}

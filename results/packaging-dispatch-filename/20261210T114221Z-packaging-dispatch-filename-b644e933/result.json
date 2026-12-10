@@ -1,0 +1,52 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": false,
+    "earned": 4,
+    "possible": 5,
+    "checks": [
+      {
+        "id": "selftest_untouched",
+        "passed": true,
+        "detail": "selftest.py 与原始版本一致"
+      },
+      {
+        "id": "new_api",
+        "passed": true,
+        "detail": "WheelFilename 已导出，属性、构建号、校验行为均正确"
+      },
+      {
+        "id": "selftest_passes",
+        "passed": true,
+        "detail": "项目自带的 selftest.py 运行通过"
+      },
+      {
+        "id": "pylock_callers",
+        "passed": false,
+        "detail": "Pylock.from_dict 与 Pylock.select 中调用该接口的位置仍能正常工作"
+      },
+      {
+        "id": "sdist_untouched",
+        "passed": true,
+        "detail": "parse_sdist_filename 的行为未被改动"
+      }
+    ]
+  },
+  "network_policy": "open",
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 12,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 8968,
+      "output": 2992,
+      "cacheRead": 73984,
+      "cacheWrite": 0
+    },
+    "usage_events": 10
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 27.439
+}
