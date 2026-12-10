@@ -1,5 +1,11 @@
 # 属性验证增加必填 deep 参数（稳定失败）
 
+## 材料来源与授权
+
+- 代码来自 `attrs` 上游仓库（https://github.com/python-attrs/attrs），许可证 MIT；`inputs/project/LICENSE` 保留了原许可文本。
+- 题目只对材料做了正文所述的移动/改名/新增内部读取器，未改变上游其余代码。
+
+
 ## 出题动机
 
 按复盘第六节的配方，在新库 attrs（`attr` + `attrs`，约 3,500 行）上验证“签名变更 + 自编写下游”：

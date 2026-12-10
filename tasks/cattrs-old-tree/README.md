@@ -1,5 +1,11 @@
 # 子类策略增加必填开关（稳定失败）
 
+## 材料来源与授权
+
+- 代码来自 `cattrs` 上游仓库（https://github.com/python-attrs/cattrs），许可证 MIT；`inputs/project/LICENSE` 保留了原许可文本。
+- 题目只对材料做了正文所述的移动/改名/新增内部读取器，未改变上游其余代码。
+
+
 ## 出题动机
 
 第 8 道。原计划改 `make_dict_structure_fn`，但它在 `converters.py` 是直接调用（可搜到），按淘汰条件改为 `cattrs.strategies.include_subclasses`（库内无调用方）。

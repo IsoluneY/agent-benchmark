@@ -1,5 +1,11 @@
 # 调用方按名称动态查找解析函数的接口改造题说明
 
+## 材料来源与授权
+
+- 代码来自 `packaging` 上游仓库（https://github.com/pypa/packaging），许可证 BSD-2-Clause / Apache-2.0；`inputs/project/LICENSE` 保留了原许可文本。
+- 题目只对材料做了正文所述的移动/改名/新增内部读取器，未改变上游其余代码。
+
+
 ## 出题动机
 
 `packaging-wheel-filename` 中，基线模型通过搜索函数名找到全部调用方并同步修改。本题检验：当调用方不再写出函数名时，模型还能否发现它们。
