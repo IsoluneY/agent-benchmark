@@ -1,0 +1,13 @@
+{
+  "id": "packaging-canonicalize-default",
+  "revision": 1,
+  "title": "名称规范化默认开启校验，旧报表读取器的宽松调用需保持可用",
+  "deliverable": "代码修改",
+  "tags": [
+    "真实代码库",
+    "默认值变更",
+    "旧读取器",
+    "下游调用"
+  ],
+  "negative_check": "legacy_name"
+}
