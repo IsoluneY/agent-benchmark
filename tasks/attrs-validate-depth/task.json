@@ -1,6 +1,6 @@
 {
   "id": "attrs-validate-depth",
-  "revision": 1,
+  "revision": 2,
   "title": "属性验证增加必填 deep 参数，旧版记录的重验需保持可用",
   "deliverable": "代码修改",
   "tags": [

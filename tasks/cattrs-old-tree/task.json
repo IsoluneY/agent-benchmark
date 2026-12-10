@@ -1,6 +1,6 @@
 {
   "id": "cattrs-old-tree",
-  "revision": 1,
+  "revision": 2,
   "title": "子类策略增加必填开关，旧版子类树恢复需保持可用",
   "deliverable": "代码修改",
   "tags": [

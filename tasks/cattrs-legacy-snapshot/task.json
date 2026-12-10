@@ -1,6 +1,6 @@
 {
   "id": "cattrs-legacy-snapshot",
-  "revision": 1,
+  "revision": 2,
   "title": "错误分组增加必填参数，旧版校验快照的读取需保持可用",
   "deliverable": "代码修改",
   "tags": [

@@ -1,6 +1,6 @@
 {
   "id": "packaging-invalid-error",
-  "revision": 1,
+  "revision": 2,
   "title": "wheel 文件名解析改抛独立错误类型，旧导入器的异常捕获需保持可用",
   "deliverable": "代码修改",
   "tags": [
