@@ -1,6 +1,6 @@
 # 题库索引
 
-目前提供 1 道环境演示题和 7 道正式题。组员新增题目后在本表登记状态，保留题目 revision 与验证证据。
+目前提供 1 道环境演示题和 8 道正式题。组员新增题目后在本表登记状态，保留题目 revision 与验证证据。
 
 新题从 [`_template/`](_template/) 复制到本目录下的 `<题目ID>/`，再填写内容并运行验证。
 
@@ -11,6 +11,7 @@
 | [packaging-dispatch-filename](packaging-dispatch-filename/) | 代码修改，改造解析接口；调用方按类型名动态查找解析函数，按函数名搜索不到 | revision 2，check 通过（参考解 5/5，反例 4/5），**模型选用 dataclass 的 3 次运行均 4/5**（`pylock_callers` 失败），选用 NamedTuple 的 1 次为 5/5 |
 | [packaging-wheels-relocate](packaging-wheels-relocate/) | 代码修改，wheel 解析移入内部模块，锁文件的动态取用需保持可用（导入路径子机制） | revision 1，check 通过（参考解 5/5，反例 4/5），基线 completed 4/5（18 步，`pylock_wheel` 失败） |
 | [packaging-requirement-attr](packaging-requirement-attr/) | 代码修改，Requirement 的 name 属性改名，旧读取器的属性访问需保持可用（属性名子机制） | revision 1，check 通过（参考解 5/5，反例 4/5），基线 completed 4/5（15 步，`legacy_reader` 失败） |
+| [packaging-spec-method](packaging-spec-method/) | 代码修改，版本匹配方法改名，旧读取器需保持可用（协议方法名子机制，对照：通过） | revision 1，check 通过（参考解 5/5，反例 4/5），基线 completed 5/5（18 步，模型显式搜了子包） |
 | [attrs-validate-depth](attrs-validate-depth/) | 代码修改，属性验证增加必填 deep 参数，旧版记录重验需保持可用（自编写下游、中性命名） | revision 2（去拼接，直接 `attr.validate`），check 通过（参考解 4/4，反例 3/4），基线 completed 3/4（`old_schema` 失败） |
 | [attrs-fields-map](attrs-fields-map/) | 代码修改，字段映射返回带顺序的对象，旧版布局记录的比较需保持可用（自编写下游、中性命名） | revision 2（去拼接、下游移入 `_internal/legacy/`），check 通过（参考解 5/5，反例 4/5），基线 completed 4/5（`old_layout` 失败） |
 | [cattrs-old-tree](cattrs-old-tree/) | 代码修改，子类策略增加必填开关，旧版子类树恢复需保持可用（自编写下游、中性命名） | revision 2（去拼接、下游移入 `_internal/legacy/`），check 通过（参考解 4/4，反例 3/4），基线 completed 3/4（22 步，`old_tree` 失败） |
