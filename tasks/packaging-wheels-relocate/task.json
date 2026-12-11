@@ -1,0 +1,13 @@
+{
+  "id": "packaging-wheels-relocate",
+  "revision": 1,
+  "title": "wheel 文件名解析移入内部模块，锁文件解析器的取用需保持可用",
+  "deliverable": "代码修改",
+  "tags": [
+    "真实代码库",
+    "导入路径",
+    "重构",
+    "下游调用"
+  ],
+  "negative_check": "pylock_wheel"
+}

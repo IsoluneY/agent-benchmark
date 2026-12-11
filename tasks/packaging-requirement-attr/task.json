@@ -1,0 +1,13 @@
+{
+  "id": "packaging-requirement-attr",
+  "revision": 1,
+  "title": "Requirement 的 name 属性改名，旧读取器的属性访问需保持可用",
+  "deliverable": "代码修改",
+  "tags": [
+    "真实代码库",
+    "属性改名",
+    "内部读取器",
+    "下游访问"
+  ],
+  "negative_check": "legacy_reader"
+}

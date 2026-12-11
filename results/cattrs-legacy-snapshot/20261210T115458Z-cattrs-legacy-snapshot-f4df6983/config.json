@@ -1,0 +1,94 @@
+{
+  "mode": "live",
+  "task": {
+    "id": "cattrs-legacy-snapshot",
+    "revision": 1,
+    "title": "错误分组增加必填参数，旧版校验快照的读取需保持可用",
+    "deliverable": "代码修改",
+    "tags": [
+      "真实代码库",
+      "签名变更",
+      "自编写下游",
+      "冷路径"
+    ],
+    "negative_check": "snapshot_lookup"
+  },
+  "started_at_utc": "2026-12-10T11:54:58+00:00",
+  "provider": "deepseek",
+  "api_model": "deepseek-flash",
+  "api_endpoint": "https://api.deepseek.com/chat/completions",
+  "model_resolution": "provider_alias",
+  "task_sha256": "d715d70df479e2f0f23b902bd7efc05b311d0d4915b4efe828f8ceb7ce3025d2",
+  "pi_observed_version": "1.5.0",
+  "node": "v22.23.4",
+  "python": "3.13.14",
+  "platform": "Windows",
+  "machine_architecture": "AMD64",
+  "baseline": {
+    "pi_version": "1.5.0",
+    "model": "deepseek-v4.1-flash-1017",
+    "api_model": "deepseek-flash",
+    "context_window": 1000000,
+    "thinking": "high",
+    "max_output_tokens": 65536,
+    "max_requests": 256,
+    "timeout_seconds": 900,
+    "tools": [
+      "read",
+      "bash",
+      "edit",
+      "write"
+    ],
+    "windows_shell_tool": "powershell"
+  },
+  "cli_flags": [
+    "--print",
+    "--mode",
+    "json",
+    "--no-session",
+    "--no-extensions",
+    "--no-mcp",
+    "--no-skills",
+    "--no-prompt-templates",
+    "--no-context-files",
+    "--no-approve",
+    "--offline",
+    "--model",
+    "hw3/deepseek-v4.1-flash-1017",
+    "--thinking",
+    "high",
+    "--tools",
+    "read,powershell,edit,write"
+  ],
+  "revision": {
+    "commit": "bec2fce61608b4caf70b7fc3e41761e31ea01eab",
+    "working_tree_changed": false
+  },
+  "pi_model": {
+    "id": "deepseek-v4.1-flash-1017",
+    "name": "deepseek-v4.1-flash-1017",
+    "reasoning": true,
+    "input": [
+      "text"
+    ],
+    "contextWindow": 1000000,
+    "maxTokens": 65536,
+    "compat": {
+      "thinkingFormat": "deepseek",
+      "supportsDeveloperRole": false,
+      "requiresReasoningContentOnAssistantMessages": true,
+      "maxTokensField": "max_tokens",
+      "supportsStore": false,
+      "supportsStrictMode": false
+    }
+  },
+  "settings": {
+    "quietStartup": true,
+    "retry": {
+      "enabled": false
+    },
+    "compaction": {
+      "enabled": false
+    }
+  }
+}

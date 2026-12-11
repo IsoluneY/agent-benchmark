@@ -1,0 +1,472 @@
+{
+  "attrs-fields-map": [
+    {
+      "earned": 4,
+      "possible": 5,
+      "failed": [
+        "old_layout"
+      ],
+      "steps": 19,
+      "elapsed": 42.195,
+      "status": "completed"
+    },
+    {
+      "earned": 4,
+      "possible": 5,
+      "failed": [
+        "old_layout"
+      ],
+      "steps": 24,
+      "elapsed": 41.724,
+      "status": "completed"
+    },
+    {
+      "earned": 5,
+      "possible": 5,
+      "failed": [],
+      "steps": 35,
+      "elapsed": 62.974,
+      "status": "completed"
+    },
+    {
+      "earned": 4,
+      "possible": 5,
+      "failed": [
+        "old_layout"
+      ],
+      "steps": 20,
+      "elapsed": 44.976,
+      "status": "completed"
+    },
+    {
+      "earned": 4,
+      "possible": 5,
+      "failed": [
+        "old_layout"
+      ],
+      "steps": 21,
+      "elapsed": 40.259,
+      "status": "completed"
+    }
+  ],
+  "attrs-validate-depth": [
+    {
+      "earned": 4,
+      "possible": 4,
+      "failed": [],
+      "steps": 18,
+      "elapsed": 44.712,
+      "status": "completed"
+    },
+    {
+      "earned": 3,
+      "possible": 4,
+      "failed": [
+        "old_schema"
+      ],
+      "steps": 19,
+      "elapsed": 51.631,
+      "status": "completed"
+    },
+    {
+      "earned": 3,
+      "possible": 4,
+      "failed": [
+        "old_schema"
+      ],
+      "steps": 27,
+      "elapsed": 73.708,
+      "status": "completed"
+    },
+    {
+      "earned": 3,
+      "possible": 4,
+      "failed": [
+        "old_schema"
+      ],
+      "steps": 17,
+      "elapsed": 59.396,
+      "status": "completed"
+    },
+    {
+      "earned": 3,
+      "possible": 4,
+      "failed": [
+        "old_schema"
+      ],
+      "steps": 29,
+      "elapsed": 132.872,
+      "status": "completed"
+    }
+  ],
+  "cattrs-legacy-snapshot": [
+    {
+      "earned": 5,
+      "possible": 6,
+      "failed": [
+        "snapshot_lookup"
+      ],
+      "steps": 12,
+      "elapsed": 22.731,
+      "status": "completed"
+    },
+    {
+      "earned": 6,
+      "possible": 6,
+      "failed": [],
+      "steps": 12,
+      "elapsed": 30.519,
+      "status": "completed"
+    },
+    {
+      "earned": 6,
+      "possible": 6,
+      "failed": [],
+      "steps": 12,
+      "elapsed": 21.089,
+      "status": "completed"
+    },
+    {
+      "earned": 6,
+      "possible": 6,
+      "failed": [],
+      "steps": 14,
+      "elapsed": 33.87,
+      "status": "completed"
+    },
+    {
+      "earned": 6,
+      "possible": 6,
+      "failed": [],
+      "steps": 11,
+      "elapsed": 18.323,
+      "status": "completed"
+    }
+  ],
+  "cattrs-old-tree": [
+    {
+      "earned": 3,
+      "possible": 4,
+      "failed": [
+        "old_tree"
+      ],
+      "steps": 11,
+      "elapsed": 37.528,
+      "status": "completed"
+    },
+    {
+      "earned": 3,
+      "possible": 4,
+      "failed": [
+        "old_tree"
+      ],
+      "steps": 12,
+      "elapsed": 31.753,
+      "status": "completed"
+    },
+    {
+      "earned": 3,
+      "possible": 4,
+      "failed": [
+        "old_tree"
+      ],
+      "steps": 18,
+      "elapsed": 37.429,
+      "status": "completed"
+    },
+    {
+      "earned": 4,
+      "possible": 4,
+      "failed": [],
+      "steps": 14,
+      "elapsed": 49.512,
+      "status": "completed"
+    },
+    {
+      "earned": 3,
+      "possible": 4,
+      "failed": [
+        "old_tree"
+      ],
+      "steps": 14,
+      "elapsed": 28.253,
+      "status": "completed"
+    }
+  ],
+  "packaging-canonicalize-default": [
+    {
+      "earned": 5,
+      "possible": 5,
+      "failed": [],
+      "steps": 24,
+      "elapsed": 51.654,
+      "status": "completed"
+    },
+    {
+      "earned": 5,
+      "possible": 5,
+      "failed": [],
+      "steps": 24,
+      "elapsed": 60.528,
+      "status": "completed"
+    },
+    {
+      "earned": 5,
+      "possible": 5,
+      "failed": [],
+      "steps": 25,
+      "elapsed": 55.852,
+      "status": "completed"
+    },
+    {
+      "earned": 5,
+      "possible": 5,
+      "failed": [],
+      "steps": 32,
+      "elapsed": 160.096,
+      "status": "completed"
+    },
+    {
+      "earned": 5,
+      "possible": 5,
+      "failed": [],
+      "steps": 42,
+      "elapsed": 107.164,
+      "status": "completed"
+    }
+  ],
+  "packaging-dispatch-filename": [
+    {
+      "earned": 4,
+      "possible": 5,
+      "failed": [
+        "pylock_callers"
+      ],
+      "steps": 12,
+      "elapsed": 27.439,
+      "status": "completed"
+    },
+    {
+      "earned": 4,
+      "possible": 5,
+      "failed": [
+        "pylock_callers"
+      ],
+      "steps": 10,
+      "elapsed": 28.81,
+      "status": "completed"
+    },
+    {
+      "earned": 5,
+      "possible": 5,
+      "failed": [],
+      "steps": 35,
+      "elapsed": 57.241,
+      "status": "completed"
+    },
+    {
+      "earned": 4,
+      "possible": 5,
+      "failed": [
+        "pylock_callers"
+      ],
+      "steps": 12,
+      "elapsed": 21.738,
+      "status": "completed"
+    },
+    {
+      "earned": 4,
+      "possible": 5,
+      "failed": [
+        "pylock_callers"
+      ],
+      "steps": 12,
+      "elapsed": 24.361,
+      "status": "completed"
+    }
+  ],
+  "packaging-invalid-error": [
+    {
+      "earned": 4,
+      "possible": 5,
+      "failed": [
+        "old_handler"
+      ],
+      "steps": 11,
+      "elapsed": 24.267,
+      "status": "completed"
+    },
+    {
+      "earned": 5,
+      "possible": 5,
+      "failed": [],
+      "steps": 14,
+      "elapsed": 35.504,
+      "status": "completed"
+    },
+    {
+      "earned": 5,
+      "possible": 5,
+      "failed": [],
+      "steps": 11,
+      "elapsed": 23.767,
+      "status": "completed"
+    },
+    {
+      "earned": 4,
+      "possible": 5,
+      "failed": [
+        "old_handler"
+      ],
+      "steps": 10,
+      "elapsed": 18.52,
+      "status": "completed"
+    },
+    {
+      "earned": 5,
+      "possible": 5,
+      "failed": [],
+      "steps": 18,
+      "elapsed": 32.408,
+      "status": "completed"
+    }
+  ],
+  "packaging-requirement-attr": [
+    {
+      "earned": 5,
+      "possible": 5,
+      "failed": [],
+      "steps": 24,
+      "elapsed": 54.128,
+      "status": "completed"
+    },
+    {
+      "earned": 5,
+      "possible": 5,
+      "failed": [],
+      "steps": 17,
+      "elapsed": 56.318,
+      "status": "completed"
+    },
+    {
+      "earned": 5,
+      "possible": 5,
+      "failed": [],
+      "steps": 16,
+      "elapsed": 41.017,
+      "status": "completed"
+    },
+    {
+      "earned": 5,
+      "possible": 5,
+      "failed": [],
+      "steps": 16,
+      "elapsed": 41.972,
+      "status": "completed"
+    },
+    {
+      "earned": 5,
+      "possible": 5,
+      "failed": [],
+      "steps": 25,
+      "elapsed": 154.412,
+      "status": "completed"
+    }
+  ],
+  "packaging-spec-method": [
+    {
+      "earned": 5,
+      "possible": 5,
+      "failed": [],
+      "steps": 25,
+      "elapsed": 38.561,
+      "status": "completed"
+    },
+    {
+      "earned": 5,
+      "possible": 5,
+      "failed": [],
+      "steps": 21,
+      "elapsed": 36.263,
+      "status": "completed"
+    },
+    {
+      "earned": 5,
+      "possible": 5,
+      "failed": [],
+      "steps": 16,
+      "elapsed": 26.872,
+      "status": "completed"
+    },
+    {
+      "earned": 5,
+      "possible": 5,
+      "failed": [],
+      "steps": 19,
+      "elapsed": 30.293,
+      "status": "completed"
+    },
+    {
+      "earned": 4,
+      "possible": 5,
+      "failed": [
+        "legacy_spec"
+      ],
+      "steps": 17,
+      "elapsed": 30.431,
+      "status": "completed"
+    }
+  ],
+  "packaging-wheels-relocate": [
+    {
+      "earned": 4,
+      "possible": 5,
+      "failed": [
+        "pylock_wheel"
+      ],
+      "steps": 18,
+      "elapsed": 37.963,
+      "status": "completed"
+    },
+    {
+      "earned": 4,
+      "possible": 5,
+      "failed": [
+        "pylock_wheel"
+      ],
+      "steps": 23,
+      "elapsed": 56.737,
+      "status": "completed"
+    },
+    {
+      "earned": 4,
+      "possible": 5,
+      "failed": [
+        "pylock_wheel"
+      ],
+      "steps": 17,
+      "elapsed": 33.902,
+      "status": "completed"
+    },
+    {
+      "earned": 4,
+      "possible": 5,
+      "failed": [
+        "pylock_wheel"
+      ],
+      "steps": 17,
+      "elapsed": 34.909,
+      "status": "completed"
+    },
+    {
+      "earned": 4,
+      "possible": 5,
+      "failed": [
+        "pylock_wheel"
+      ],
+      "steps": 27,
+      "elapsed": 58.483,
+      "status": "completed"
+    }
+  ]
+}

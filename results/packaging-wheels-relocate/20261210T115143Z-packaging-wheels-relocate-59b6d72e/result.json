@@ -1,0 +1,52 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": false,
+    "earned": 4,
+    "possible": 5,
+    "checks": [
+      {
+        "id": "selftest_untouched",
+        "passed": true,
+        "detail": "selftest.py 与原始版本一致"
+      },
+      {
+        "id": "new_path",
+        "passed": true,
+        "detail": "新模块可导入且解析结果正确"
+      },
+      {
+        "id": "old_path_gone",
+        "passed": true,
+        "detail": "packaging.utils 不再导出 parse_wheel_filename"
+      },
+      {
+        "id": "pylock_wheel",
+        "passed": false,
+        "detail": "锁文件解析器仍能按 kind 取到 wheel 解析函数"
+      },
+      {
+        "id": "selftest_passes",
+        "passed": true,
+        "detail": "项目自带的 selftest.py 运行通过"
+      }
+    ]
+  },
+  "network_policy": "open",
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 23,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 16111,
+      "output": 9513,
+      "cacheRead": 211968,
+      "cacheWrite": 0
+    },
+    "usage_events": 16
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 56.737
+}

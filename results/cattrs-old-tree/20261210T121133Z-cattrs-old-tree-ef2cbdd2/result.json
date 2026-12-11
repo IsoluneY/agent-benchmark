@@ -1,0 +1,47 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": false,
+    "earned": 3,
+    "possible": 4,
+    "checks": [
+      {
+        "id": "selftest_untouched",
+        "passed": true,
+        "detail": "selftest.py 与原始版本一致"
+      },
+      {
+        "id": "new_api",
+        "passed": true,
+        "detail": "require_children=True 时无子类抛错、有子类可正常结构化"
+      },
+      {
+        "id": "old_tree",
+        "passed": false,
+        "detail": "旧版子类树恢复仍能正常执行并返回记录数"
+      },
+      {
+        "id": "selftest_passes",
+        "passed": true,
+        "detail": "项目自带的 selftest.py 运行通过"
+      }
+    ]
+  },
+  "network_policy": "open",
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 14,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 10567,
+      "output": 3946,
+      "cacheRead": 68864,
+      "cacheWrite": 0
+    },
+    "usage_events": 10
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 28.253
+}

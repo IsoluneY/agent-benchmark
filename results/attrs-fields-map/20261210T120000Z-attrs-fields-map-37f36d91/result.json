@@ -1,0 +1,52 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": false,
+    "earned": 4,
+    "possible": 5,
+    "checks": [
+      {
+        "id": "selftest_untouched",
+        "passed": true,
+        "detail": "selftest.py 与原始版本一致"
+      },
+      {
+        "id": "new_api",
+        "passed": true,
+        "detail": "fields_dict 返回 FieldMap，by_name 与 order 正确且不可下标"
+      },
+      {
+        "id": "old_layout",
+        "passed": false,
+        "detail": "旧版布局记录的比较仍能按当前顺序执行"
+      },
+      {
+        "id": "normal_paths",
+        "passed": true,
+        "detail": "fields 与 asdict 的行为不变"
+      },
+      {
+        "id": "selftest_passes",
+        "passed": true,
+        "detail": "项目自带的 selftest.py 运行通过"
+      }
+    ]
+  },
+  "network_policy": "open",
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 20,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 14926,
+      "output": 5528,
+      "cacheRead": 155264,
+      "cacheWrite": 0
+    },
+    "usage_events": 14
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 44.976
+}

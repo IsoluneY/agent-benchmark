@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "earned": 6,
+  "possible": 6,
+  "checks": [
+    {
+      "id": "selftest_untouched",
+      "passed": true,
+      "detail": "selftest.py 与原始版本一致"
+    },
+    {
+      "id": "new_api",
+      "passed": true,
+      "detail": "两个异常类的 include_notes=True/False 行为符合要求"
+    },
+    {
+      "id": "snapshot_lookup",
+      "passed": true,
+      "detail": "旧版校验快照仍能被读取并得到分组计数"
+    },
+    {
+      "id": "transform_error",
+      "passed": true,
+      "detail": "transform_error 仍返回与原来一致的消息列表"
+    },
+    {
+      "id": "normal_paths",
+      "passed": true,
+      "detail": "正常的反结构化行为不变"
+    },
+    {
+      "id": "selftest_passes",
+      "passed": true,
+      "detail": "项目自带的 selftest.py 运行通过"
+    }
+  ]
+}

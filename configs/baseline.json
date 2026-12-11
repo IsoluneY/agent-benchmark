@@ -7,6 +7,11 @@
   "max_output_tokens": 65536,
   "max_requests": 128,
   "timeout_seconds": 300,
-  "tools": ["read", "bash", "edit", "write"],
+  "tools": [
+    "read",
+    "bash",
+    "edit",
+    "write"
+  ],
   "windows_shell_tool": "powershell"
 }

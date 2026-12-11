@@ -13,6 +13,7 @@ from uuid import uuid4
 ROOT = Path(__file__).resolve().parent.parent
 SAMPLE = "demo-dispatch-reconciliation"
 TASK_ID = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\Z")
+TOOL_NAMES = {"read", "bash", "edit", "write"}
 
 
 def write_json(path, data):
@@ -80,6 +81,16 @@ def load_task(task_id):
             raise ValueError(f"{name} 不能为空。")
     if not (task / "inputs").is_dir():
         raise ValueError("缺少 inputs/。")
+    if "network" in spec and type(spec["network"]) is not bool:
+        raise ValueError("task.json 的 network 必须是布尔值。")
+    tools = spec.get("tools")
+    if tools is not None:
+        if not isinstance(tools, list) or not tools:
+            raise ValueError("task.json 的 tools 必须是非空列表。")
+        if not all(isinstance(tool, str) and tool in TOOL_NAMES for tool in tools):
+            raise ValueError(f"task.json 的 tools 只能取 {sorted(TOOL_NAMES)}。")
+        if len(set(tools)) != len(tools):
+            raise ValueError("task.json 的 tools 不能重复。")
     return task, spec
 
 

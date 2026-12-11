@@ -1,9 +1,0 @@
-shipment_id,depot,status,approved_cents
-S-101,east,pay,2000
-S-102,east,review,0
-S-103,east,pay,1500
-S-104,west,review,0
-S-105,east,not_dispatched,0
-S-106,west,pay,3800
-S-107,west,pay,1131
-S-108,east,not_dispatched,0

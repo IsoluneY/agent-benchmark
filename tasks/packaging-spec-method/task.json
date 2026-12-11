@@ -1,0 +1,13 @@
+{
+  "id": "packaging-spec-method",
+  "revision": 1,
+  "title": "版本匹配方法改名，旧读取器的调用需保持可用",
+  "deliverable": "代码修改",
+  "tags": [
+    "真实代码库",
+    "协议方法",
+    "改名",
+    "内部读取器"
+  ],
+  "negative_check": "legacy_spec"
+}

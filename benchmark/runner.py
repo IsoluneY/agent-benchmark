@@ -170,8 +170,10 @@ def run_baseline(task, spec, mock):
     started_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
     started = time.monotonic()
     shell_tool = config["windows_shell_tool"] if os.name == "nt" else "bash"
-    tools = [shell_tool if tool == "bash" else tool for tool in config["tools"]]
-    result = {"status": "setup_error", "score": None}
+    requested = spec.get("tools") or config["tools"]
+    tools = [shell_tool if tool == "bash" else tool for tool in requested]
+    result = {"status": "setup_error", "score": None,
+              "network_policy": "isolation-required" if spec.get("network") is False else "open"}
     print(f"运行记录 {run.relative_to(ROOT)}", flush=True)
     try:
         with tempfile.TemporaryDirectory(prefix="hw3-pi-") as temp:

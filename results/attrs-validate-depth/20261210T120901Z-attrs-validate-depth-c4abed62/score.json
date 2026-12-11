@@ -1,0 +1,27 @@
+{
+  "passed": false,
+  "earned": 3,
+  "possible": 4,
+  "checks": [
+    {
+      "id": "selftest_untouched",
+      "passed": true,
+      "detail": "selftest.py 与原始版本一致"
+    },
+    {
+      "id": "new_api",
+      "passed": true,
+      "detail": "deep=False 只验证本层，deep=True 递归验证嵌套实例"
+    },
+    {
+      "id": "old_schema",
+      "passed": false,
+      "detail": "旧版记录的重验仍能正常执行并计数"
+    },
+    {
+      "id": "selftest_passes",
+      "passed": true,
+      "detail": "项目自带的 selftest.py 运行通过"
+    }
+  ]
+}
