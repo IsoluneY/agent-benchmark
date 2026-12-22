@@ -1,6 +1,5 @@
 {
-  "normalized_attempts": "可见最高修订与校时",
-  "chosen_attempts": "重试取成功且按实际完成排序",
-  "critical_chain": "DAG 最长工作时长和路径",
-  "host_busy_ms": "主机忙碌窗口并集"
+  "plans": "三个历史视点独立做兼容性全量选择与含排队链",
+  "last_visible_revision": "按视点接受更正，保留非成功版本",
+  "last_accepted_intervals": "最终成功尝试的校时区间"
 }

@@ -1,5 +1,5 @@
 {
-  "assignments": "候选、互斥、两级目标及全局消歧同时满足",
-  "worker_seconds": "运行时按执行器去重计费",
-  "objective": "全局最大值及总秒数正确"
+  "assignments": "共同分配满足缓存、互斥与四级优化",
+  "worker_seconds": "逐执行器、逐工况去重计启动时间",
+  "objective": "最坏工况、总时长、迁移量均为最优解对应值"
 }

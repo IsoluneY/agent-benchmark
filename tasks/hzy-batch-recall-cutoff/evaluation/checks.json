@@ -1,5 +1,6 @@
 {
-  "lineage": "多级拼批合并所有异常原料，正确截断时间",
-  "site_notices": "发货行级扣减与收货点通知",
-  "outstanding_units": "分批次净暴露量"
+  "formula_revisions": "全量替换配方及知识截止",
+  "source_mix": "精确有理数、多路径贡献守恒与零质检清除",
+  "site_notices": "跨阈值、业务和登记双截点与同单退货",
+  "outstanding_units": "按最终站点行动量聚合"
 }

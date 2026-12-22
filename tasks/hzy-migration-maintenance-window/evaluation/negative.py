@@ -12,5 +12,5 @@ subprocess.run([sys.executable, "-B", str(Path(__file__).with_name("reference.py
                 str(workspace)], check=True)
 path = workspace / "out" / "report.json"
 report = json.loads(path.read_text(encoding="utf-8"))
-report["schedule"]["reconcile"].update(start=8,end=10)
+report["before_decision"]["switch"] = report["schedules"]["normal"]["switch"]["start"]
 path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

@@ -1,63 +1,36 @@
 {
-  "fetch": {
-    "after": [],
-    "attempts": [
-      "f1",
-      "f2"
-    ]
+  "snapshots": [
+    12,
+    22,
+    30
+  ],
+  "clock_add": {
+    "i": -4,
+    "j": 5,
+    "k": -2
   },
-  "unpack": {
-    "after": [
+  "cross_host_delay": 2,
+  "after": {
+    "fetch": [],
+    "unpack": [
       "fetch"
     ],
-    "attempts": [
-      "u1",
-      "u2"
-    ]
-  },
-  "lint": {
-    "after": [
+    "lint": [
       "unpack"
     ],
-    "attempts": [
-      "l1"
-    ]
-  },
-  "map": {
-    "after": [
+    "map": [
       "unpack"
     ],
-    "attempts": [
-      "m1",
-      "m2"
-    ]
-  },
-  "verify": {
-    "after": [
-      "map",
-      "lint"
-    ],
-    "attempts": [
-      "v1",
-      "v2"
-    ]
-  },
-  "audit": {
-    "after": [
+    "scan": [
+      "lint",
       "map"
     ],
-    "attempts": [
-      "a1"
-    ]
-  },
-  "publish": {
-    "after": [
-      "verify",
-      "audit"
+    "export": [
+      "map"
     ],
-    "attempts": [
-      "p1",
-      "p2"
+    "publish": [
+      "scan",
+      "export"
     ]
   }
 }

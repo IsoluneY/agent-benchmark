@@ -5,52 +5,72 @@ import json
 import sys
 
 workspace = Path(sys.argv[1])
-def solve_schedule(inputs):
-    jobs = inputs["jobs.json"]
-    rules = inputs["windows.json"]
-    slots = list(range(rules["start"],rules["end"]))
-    crew = dict.fromkeys(slots,0)
-    pools = {p:dict.fromkeys(slots,0) for p in rules["pool_limit"]}
-    placed = {}
-    best = None
-    def place(index):
-        nonlocal best
-        if index == len(jobs):
-            end = max(e for _,e in placed.values())
-            weighted_end = sum(j["weight"] * placed[j["id"]][1] for j in jobs)
-            starts = tuple(placed[j["id"]][0] for j in sorted(jobs,key=lambda j:j["id"]))
-            rank = end,weighted_end,starts
-            if best is None or rank < best[0]:
-                best = rank,placed.copy(),crew.copy()
-            return
-        j = jobs[index]
-        earliest = max([j["earliest"],*(placed[p][1] for p in j["after"])])
-        latest_end = min(j["deadline"],best[0][0]) if best else j["deadline"]
-        for start in range(earliest,latest_end-j["hours"]+1):
-            end = start + j["hours"]
-            active = range(start,end)
-            if any(slot in rules["freeze"][j["pool"]] or
-                   crew[slot] + j["crew"] > rules["crew"][slot-rules["start"]] or
-                   pools[j["pool"]][slot] >= rules["pool_limit"][j["pool"]] for slot in active):
-                continue
-            placed[j["id"]]=(start,end)
-            for slot in active:
-                crew[slot]+=j["crew"]
-                pools[j["pool"]][slot]+=1
-            place(index+1)
-            for slot in active:
-                crew[slot]-=j["crew"]
-                pools[j["pool"]][slot]-=1
-            del placed[j["id"]]
-    place(0)
-    rank, placed, use = best
-    return {"schedule":{job:{"start":s,"end":e} for job,(s,e) in placed.items()},
-            "crew_by_hour":{str(h):v for h,v in use.items()},
-            "objective":{"finish":rank[0],"weighted_completion":rank[1]}}
+def solve(inputs):
+    jobs=inputs["jobs.json"]
+    limits=inputs["windows.json"]
+    hours=range(limits["start"],limits["end"])
+    names=sorted(job["id"] for job in jobs)
+    reveal=limits["decision_hour"]
+    def enumerate_plans(scenario):
+        crew=dict.fromkeys(hours,0)
+        active={pool:dict.fromkeys(hours,0) for pool in limits["pool_limit"]}
+        plans={}
+        dates={}
+        def place(index):
+            if index == len(jobs):
+                shared=tuple((name,dates[name][0]) for name in names if dates[name][0]<reveal)
+                finish=max(e for _,e in dates.values())
+                cost=sum(j["weight"]*dates[j["id"]][1] for j in jobs)
+                rank=(cost,tuple(dates[name][0] for name in names))
+                group=plans.setdefault(shared,{})
+                if finish not in group or rank < group[finish][0]:
+                    group[finish]=rank,dates.copy(),crew.copy()
+                return
+            job=jobs[index]
+            name,pool,n=job["id"],job["pool"],job["crew"]
+            earliest=max([job["earliest"],*(dates[p][1] for p in job["after"])])
+            for start in range(earliest,job["deadline"]-job["hours"]+1):
+                end=start+job["hours"]
+                span=range(start,end)
+                if any(slot in scenario["freeze"][pool]
+                       or crew[slot]+n>scenario["crew"][slot-limits["start"]]
+                       or active[pool][slot]>=limits["pool_limit"][pool] for slot in span):
+                    continue
+                dates[name]=(start,end)
+                for slot in span:
+                    crew[slot]+=n
+                    active[pool][slot]+=1
+                place(index+1)
+                for slot in span:
+                    crew[slot]-=n
+                    active[pool][slot]-=1
+                del dates[name]
+        place(0)
+        return plans
+    plans={name:enumerate_plans(scenario) for name,scenario in limits["scenarios"].items()}
+    best=None
+    for shared in plans["normal"].keys() & plans["reduced"].keys():
+        plans_pair={case:variants[shared] for case,variants in plans.items()}
+        worst=max(min(variants) for variants in plans_pair.values())
+        chosen={case:min((entry for end,entry in options.items() if end<=worst),key=lambda x:x[0])
+                for case,options in plans_pair.items()}
+        cost=sum(entry[0][0] for entry in chosen.values())
+        rank=worst,cost,chosen["normal"][0][1],chosen["reduced"][0][1]
+        if best is None or rank<best[0]:
+            best=rank,shared,chosen
+    rank,shared,chosen=best
+    return {
+        "before_decision":dict(shared),
+        "schedules":{case:{name:{"start":s,"end":e} for name,(s,e) in schedule.items()}
+                     for case,(_,schedule,_) in chosen.items()},
+        "crew_by_hour":{case:{str(h):n for h,n in crew.items()}
+                        for case,(_,_,crew) in chosen.items()},
+        "objective":{"worst_finish":rank[0],"weighted_completion_sum":rank[1]},
+    }
 
 inputs = {p.name: json.loads(p.read_text(encoding="utf-8")) if p.suffix == ".json"
           else p.read_text(encoding="utf-8") for p in (workspace / "inputs").iterdir()}
-report = solve_schedule(inputs)
+report = solve(inputs)
 output = workspace / "out"
 output.mkdir(exist_ok=True)
 (output / "report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

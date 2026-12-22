@@ -1,12 +1,13 @@
 {
   "id": "hzy-batch-recall-cutoff",
-  "revision": 1,
-  "title": "多级拼批召回通知包",
+  "revision": 2,
+  "title": "双截点与配方更正下的多级拼批召回",
   "deliverable": "结构化 JSON 工作产物",
   "tags": [
-    "谱系",
-    "转置汇总",
-    "截点一致性"
+    "谱系归因",
+    "等号阈值",
+    "精确分数",
+    "双截点"
   ],
   "negative_check": "site_notices"
 }

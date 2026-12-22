@@ -1,26 +1,51 @@
 {
   "assignments": {
-    "archive": "b",
-    "billing": "a",
-    "catalog": "a",
-    "contract": "d",
-    "export": "c",
-    "feed": "d",
-    "import": "b",
-    "invoice": "c",
-    "layout": "b",
-    "retry": "c",
-    "search": "d",
-    "snapshot": "c"
+    "pricing": "c",
+    "pipeline": "b",
+    "payments": "a",
+    "orders": "c",
+    "locales": "c",
+    "ledger": "b",
+    "invoices": "d",
+    "index": "e",
+    "feed": "b",
+    "export": "a",
+    "delivery": "b",
+    "contract": "e",
+    "cli": "a",
+    "checkout": "c",
+    "catalog": "c",
+    "bundles": "d",
+    "billing": "e",
+    "audit": "d",
+    "archives": "d",
+    "allocators": "e"
   },
   "worker_seconds": {
-    "a": 23,
-    "b": 36,
-    "c": 36,
-    "d": 36
+    "a": {
+      "warm": 35,
+      "cold": 55
+    },
+    "b": {
+      "warm": 52,
+      "cold": 57
+    },
+    "c": {
+      "warm": 50,
+      "cold": 57
+    },
+    "d": {
+      "warm": 49,
+      "cold": 57
+    },
+    "e": {
+      "warm": 52,
+      "cold": 58
+    }
   },
   "objective": {
-    "makespan": 36,
-    "total_seconds": 131
+    "worst_seconds": 58,
+    "total_seconds": 522,
+    "moved": 9
   }
 }

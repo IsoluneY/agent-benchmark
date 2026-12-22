@@ -1,12 +1,13 @@
 {
   "id": "hzy-ci-shard-affinity",
-  "revision": 1,
-  "title": "带启动亲和性和互斥约束的 CI 分片",
+  "revision": 2,
+  "title": "冷热双工况下的 CI 分片与迁移优化",
   "deliverable": "结构化 JSON 工作产物",
   "tags": [
-    "组合优化",
-    "约束分配",
-    "可复现消歧"
+    "双场景鲁棒规划",
+    "精确覆盖",
+    "多目标优化",
+    "容量亲和"
   ],
-  "negative_check": "worker_seconds"
+  "negative_check": "objective"
 }
