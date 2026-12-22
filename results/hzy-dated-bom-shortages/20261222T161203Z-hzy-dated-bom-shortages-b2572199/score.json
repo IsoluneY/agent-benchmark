@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "earned": 6,
+  "possible": 6,
+  "checks": [
+    {
+      "id": "inputs_preserved",
+      "passed": true,
+      "detail": "原始输入未变"
+    },
+    {
+      "id": "example",
+      "passed": true,
+      "detail": "基础实例"
+    },
+    {
+      "id": "cross_plant",
+      "passed": true,
+      "detail": "中间件库存不得抵扣叶子需求，跨工厂不可共享库存"
+    },
+    {
+      "id": "equal_paths",
+      "passed": true,
+      "detail": "两条不同路径汇合到同叶且乘积相同，必须完整累计"
+    },
+    {
+      "id": "dated_leaf",
+      "passed": true,
+      "detail": "同一件号在不同下单日可能展开或作为叶节点"
+    },
+    {
+      "id": "empty_orders",
+      "passed": true,
+      "detail": "有配方有库存，但没有需求时返回空结果"
+    }
+  ]
+}

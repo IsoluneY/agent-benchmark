@@ -1,0 +1,81 @@
+{
+  "decision_hour": 6,
+  "start": 0,
+  "end": 16,
+  "pool_limit": {
+    "warehouse": 1,
+    "service": 1,
+    "analytics": 2
+  },
+  "scenarios": {
+    "normal": {
+      "crew": [
+        3,
+        3,
+        2,
+        3,
+        3,
+        4,
+        3,
+        3,
+        3,
+        3,
+        4,
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      "freeze": {
+        "warehouse": [
+          3,
+          4
+        ],
+        "service": [
+          5,
+          10
+        ],
+        "analytics": [
+          2,
+          8
+        ]
+      }
+    },
+    "reduced": {
+      "crew": [
+        3,
+        3,
+        2,
+        3,
+        3,
+        4,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3
+      ],
+      "freeze": {
+        "warehouse": [
+          3,
+          4
+        ],
+        "service": [
+          5,
+          10,
+          11
+        ],
+        "analytics": [
+          2,
+          9
+        ]
+      }
+    }
+  }
+}

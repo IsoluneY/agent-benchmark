@@ -1,0 +1,51 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": false,
+    "earned": 3,
+    "possible": 5,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "原始输入保持完整"
+      },
+      {
+        "id": "report_structure",
+        "passed": true,
+        "detail": "JSON 有效，顶层字段完整且唯一"
+      },
+      {
+        "id": "visible_revisions",
+        "passed": true,
+        "detail": "先按入账截点确定事件版本"
+      },
+      {
+        "id": "event_charges",
+        "passed": false,
+        "detail": "本地日、阶梯边界、作废和峰时组合计价"
+      },
+      {
+        "id": "invoices",
+        "passed": false,
+        "detail": "期末精确合计、舍入和抵扣下限"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 4,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 4770,
+      "output": 5042,
+      "cacheRead": 19712,
+      "cacheWrite": 0
+    },
+    "usage_events": 5
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 19.107
+}

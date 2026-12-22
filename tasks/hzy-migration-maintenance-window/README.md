@@ -19,4 +19,6 @@
 
 - Revision 2。首轮基线全过，加入揭晓前共同承诺及两个可用性情景。
 - 离线验证：`check` 通过，参考解 6/6，关键反例 5/6（已拒绝）。
-- 真实 Pi/DeepSeek 基线：待运行。
+- 真实 Pi/DeepSeek 基线（全部尝试）：
+  - revision 1，[completed，5/5](../../results/hzy-migration-maintenance-window/20261222T161208Z-hzy-migration-maintenance-window-13d0e341/)
+  - revision 2，[completed，6/6](../../results/hzy-migration-maintenance-window/20261222T161753Z-hzy-migration-maintenance-window-3dc8b8f7/)

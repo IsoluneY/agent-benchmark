@@ -1,0 +1,36 @@
+{
+  "snapshots": [
+    12,
+    22,
+    30
+  ],
+  "clock_add": {
+    "i": -4,
+    "j": 5,
+    "k": -2
+  },
+  "cross_host_delay": 2,
+  "after": {
+    "fetch": [],
+    "unpack": [
+      "fetch"
+    ],
+    "lint": [
+      "unpack"
+    ],
+    "map": [
+      "unpack"
+    ],
+    "scan": [
+      "lint",
+      "map"
+    ],
+    "export": [
+      "map"
+    ],
+    "publish": [
+      "scan",
+      "export"
+    ]
+  }
+}

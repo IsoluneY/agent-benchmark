@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "earned": 5,
+  "possible": 5,
+  "checks": [
+    {
+      "id": "inputs_preserved",
+      "passed": true,
+      "detail": "原始输入保持完整"
+    },
+    {
+      "id": "report_structure",
+      "passed": true,
+      "detail": "JSON 有效，顶层字段完整且唯一"
+    },
+    {
+      "id": "plans",
+      "passed": true,
+      "detail": "三个历史视点独立做兼容性全量选择与含排队链"
+    },
+    {
+      "id": "last_visible_revision",
+      "passed": true,
+      "detail": "按视点接受更正，保留非成功版本"
+    },
+    {
+      "id": "last_accepted_intervals",
+      "passed": true,
+      "detail": "最终成功尝试的校时区间"
+    }
+  ]
+}

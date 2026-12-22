@@ -1,0 +1,56 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": true,
+    "earned": 6,
+    "possible": 6,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "原始输入保持完整"
+      },
+      {
+        "id": "report_structure",
+        "passed": true,
+        "detail": "JSON 有效，顶层字段完整且唯一"
+      },
+      {
+        "id": "before_decision",
+        "passed": true,
+        "detail": "两情景揭晓前严格同一开工承诺"
+      },
+      {
+        "id": "schedules",
+        "passed": true,
+        "detail": "两情景各自可行且组合全局最优"
+      },
+      {
+        "id": "crew_by_hour",
+        "passed": true,
+        "detail": "工单跨时段的人力累积"
+      },
+      {
+        "id": "objective",
+        "passed": true,
+        "detail": "最坏结束和总加权结束均准确"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 5,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 4057,
+      "output": 6223,
+      "cacheRead": 28416,
+      "cacheWrite": 0
+    },
+    "usage_events": 6
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 24.178
+}

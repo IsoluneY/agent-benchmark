@@ -1,0 +1,51 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": true,
+    "earned": 5,
+    "possible": 5,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "原始输入保持完整"
+      },
+      {
+        "id": "report_structure",
+        "passed": true,
+        "detail": "JSON 有效，顶层字段完整且唯一"
+      },
+      {
+        "id": "lineage",
+        "passed": true,
+        "detail": "多级拼批合并所有异常原料，正确截断时间"
+      },
+      {
+        "id": "site_notices",
+        "passed": true,
+        "detail": "发货行级扣减与收货点通知"
+      },
+      {
+        "id": "outstanding_units",
+        "passed": true,
+        "detail": "分批次净暴露量"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 2,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 2789,
+      "output": 1315,
+      "cacheRead": 6912,
+      "cacheWrite": 0
+    },
+    "usage_events": 3
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 5.147
+}

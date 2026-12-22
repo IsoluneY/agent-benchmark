@@ -20,4 +20,5 @@
 
 - Revision 1。
 - 离线验证：`check` 通过，参考解 6/6，关键反例 5/6（已拒绝）。
-- 真实 Pi/DeepSeek 基线：待运行。
+- 真实 Pi/DeepSeek 基线（全部尝试）：
+  - revision 1，[completed，6/6](../../results/hzy-dated-bom-shortages/20261222T161203Z-hzy-dated-bom-shortages-b2572199/)

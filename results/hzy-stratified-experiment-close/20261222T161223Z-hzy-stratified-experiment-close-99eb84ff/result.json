@@ -1,0 +1,61 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": true,
+    "earned": 7,
+    "possible": 7,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "原始输入保持完整"
+      },
+      {
+        "id": "report_structure",
+        "passed": true,
+        "detail": "JSON 有效，顶层字段完整且唯一"
+      },
+      {
+        "id": "enrolled",
+        "passed": true,
+        "detail": "有效曝光、同刻消歧和跨组筛选"
+      },
+      {
+        "id": "excluded",
+        "passed": true,
+        "detail": "账号剔除分型"
+      },
+      {
+        "id": "attribution",
+        "passed": true,
+        "detail": "以可见修订及随访边界归因"
+      },
+      {
+        "id": "strata",
+        "passed": true,
+        "detail": "转化以账号为单位，分层分母完整"
+      },
+      {
+        "id": "adjusted_lift",
+        "passed": true,
+        "detail": "固定权重的精确分层差"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 2,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 3810,
+      "output": 4758,
+      "cacheRead": 10240,
+      "cacheWrite": 0
+    },
+    "usage_events": 3
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 17.229
+}

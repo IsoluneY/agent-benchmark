@@ -1,0 +1,12 @@
+{
+  "enrollment": [
+    10,
+    30
+  ],
+  "followup_ticks": 8,
+  "close_seen": 40,
+  "weights": {
+    "desktop": 3,
+    "mobile": 7
+  }
+}

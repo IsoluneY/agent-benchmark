@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "earned": 5,
+  "possible": 5,
+  "checks": [
+    {
+      "id": "inputs_preserved",
+      "passed": true,
+      "detail": "原始输入保持完整"
+    },
+    {
+      "id": "report_structure",
+      "passed": true,
+      "detail": "JSON 有效，顶层字段完整且唯一"
+    },
+    {
+      "id": "assignments",
+      "passed": true,
+      "detail": "共同分配满足缓存、互斥与四级优化"
+    },
+    {
+      "id": "worker_seconds",
+      "passed": true,
+      "detail": "逐执行器、逐工况去重计启动时间"
+    },
+    {
+      "id": "objective",
+      "passed": true,
+      "detail": "最坏工况、总时长、迁移量均为最优解对应值"
+    }
+  ]
+}

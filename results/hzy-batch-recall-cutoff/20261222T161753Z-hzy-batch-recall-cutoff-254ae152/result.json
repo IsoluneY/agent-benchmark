@@ -1,0 +1,56 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": true,
+    "earned": 6,
+    "possible": 6,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "原始输入保持完整"
+      },
+      {
+        "id": "report_structure",
+        "passed": true,
+        "detail": "JSON 有效，顶层字段完整且唯一"
+      },
+      {
+        "id": "formula_revisions",
+        "passed": true,
+        "detail": "全量替换配方及知识截止"
+      },
+      {
+        "id": "source_mix",
+        "passed": true,
+        "detail": "精确有理数、多路径贡献守恒与零质检清除"
+      },
+      {
+        "id": "site_notices",
+        "passed": true,
+        "detail": "跨阈值、业务和登记双截点与同单退货"
+      },
+      {
+        "id": "outstanding_units",
+        "passed": true,
+        "detail": "按最终站点行动量聚合"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 3,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 3569,
+      "output": 13571,
+      "cacheRead": 22400,
+      "cacheWrite": 0
+    },
+    "usage_events": 4
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 50.159
+}

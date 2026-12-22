@@ -1,0 +1,452 @@
+[
+  {
+    "id": "f0",
+    "stage": "fetch",
+    "revision": 1,
+    "seen": 2,
+    "host": "i",
+    "start": 4,
+    "finish": 7,
+    "status": "ok",
+    "output": "A0",
+    "inputs": {}
+  },
+  {
+    "id": "f2",
+    "stage": "fetch",
+    "revision": 1,
+    "seen": 3,
+    "host": "k",
+    "start": 4,
+    "finish": 8,
+    "status": "ok",
+    "output": "A1",
+    "inputs": {}
+  },
+  {
+    "id": "u0",
+    "stage": "unpack",
+    "revision": 1,
+    "seen": 7,
+    "host": "j",
+    "start": 1,
+    "finish": 4,
+    "status": "ok",
+    "output": "U0",
+    "inputs": {
+      "fetch": "A0"
+    }
+  },
+  {
+    "id": "u2",
+    "stage": "unpack",
+    "revision": 1,
+    "seen": 8,
+    "host": "k",
+    "start": 11,
+    "finish": 15,
+    "status": "ok",
+    "output": "U1",
+    "inputs": {
+      "fetch": "A1"
+    }
+  },
+  {
+    "id": "l0",
+    "stage": "lint",
+    "revision": 1,
+    "seen": 8,
+    "host": "j",
+    "start": 4,
+    "finish": 8,
+    "status": "ok",
+    "output": "L0",
+    "inputs": {
+      "unpack": "U0"
+    }
+  },
+  {
+    "id": "l2",
+    "stage": "lint",
+    "revision": 1,
+    "seen": 8,
+    "host": "j",
+    "start": 5,
+    "finish": 10,
+    "status": "ok",
+    "output": "L1",
+    "inputs": {
+      "unpack": "U1"
+    }
+  },
+  {
+    "id": "m0",
+    "stage": "map",
+    "revision": 1,
+    "seen": 8,
+    "host": "j",
+    "start": 4,
+    "finish": 9,
+    "status": "ok",
+    "output": "M0",
+    "inputs": {
+      "unpack": "U0"
+    }
+  },
+  {
+    "id": "m2",
+    "stage": "map",
+    "revision": 1,
+    "seen": 8,
+    "host": "j",
+    "start": 5,
+    "finish": 11,
+    "status": "ok",
+    "output": "M2",
+    "inputs": {
+      "unpack": "U1"
+    }
+  },
+  {
+    "id": "s0",
+    "stage": "scan",
+    "revision": 1,
+    "seen": 10,
+    "host": "j",
+    "start": 9,
+    "finish": 12,
+    "status": "ok",
+    "output": "S0",
+    "inputs": {
+      "lint": "L0",
+      "map": "M0"
+    }
+  },
+  {
+    "id": "s2",
+    "stage": "scan",
+    "revision": 1,
+    "seen": 10,
+    "host": "i",
+    "start": 19,
+    "finish": 24,
+    "status": "ok",
+    "output": "S1",
+    "inputs": {
+      "lint": "L2",
+      "map": "M2"
+    }
+  },
+  {
+    "id": "e0",
+    "stage": "export",
+    "revision": 1,
+    "seen": 10,
+    "host": "j",
+    "start": 9,
+    "finish": 12,
+    "status": "ok",
+    "output": "E0",
+    "inputs": {
+      "map": "M0"
+    }
+  },
+  {
+    "id": "e2",
+    "stage": "export",
+    "revision": 1,
+    "seen": 10,
+    "host": "j",
+    "start": 11,
+    "finish": 14,
+    "status": "ok",
+    "output": "E1",
+    "inputs": {
+      "map": "M2"
+    }
+  },
+  {
+    "id": "p0",
+    "stage": "publish",
+    "revision": 1,
+    "seen": 12,
+    "host": "i",
+    "start": 23,
+    "finish": 27,
+    "status": "ok",
+    "output": "P0",
+    "inputs": {
+      "scan": "S0",
+      "export": "E0"
+    }
+  },
+  {
+    "id": "p2",
+    "stage": "publish",
+    "revision": 1,
+    "seen": 20,
+    "host": "j",
+    "start": 14,
+    "finish": 16,
+    "status": "ok",
+    "output": "P2",
+    "inputs": {
+      "scan": "S2",
+      "export": "E1"
+    }
+  },
+  {
+    "id": "m0",
+    "stage": "map",
+    "revision": 2,
+    "seen": 17,
+    "host": "j",
+    "start": 4,
+    "finish": 9,
+    "status": "void",
+    "output": "M0",
+    "inputs": {
+      "unpack": "U0"
+    }
+  },
+  {
+    "id": "p1",
+    "stage": "publish",
+    "revision": 2,
+    "seen": 30,
+    "host": "i",
+    "start": 24,
+    "finish": 26,
+    "status": "failed",
+    "output": "P1",
+    "inputs": {
+      "scan": "S1",
+      "export": "E1"
+    }
+  },
+  {
+    "id": "p1",
+    "stage": "publish",
+    "revision": 3,
+    "seen": 31,
+    "host": "i",
+    "start": 24,
+    "finish": 26,
+    "status": "ok",
+    "output": "P1",
+    "inputs": {
+      "scan": "S1",
+      "export": "E1"
+    }
+  },
+  {
+    "id": "u1",
+    "stage": "unpack",
+    "revision": 2,
+    "seen": 25,
+    "host": "j",
+    "start": 1,
+    "finish": 5,
+    "status": "void",
+    "output": "U1",
+    "inputs": {
+      "fetch": "A1"
+    }
+  },
+  {
+    "id": "p3",
+    "stage": "publish",
+    "revision": 1,
+    "seen": 12,
+    "host": "k",
+    "start": 20,
+    "finish": 23,
+    "status": "ok",
+    "output": "P3",
+    "inputs": {
+      "scan": "S0",
+      "export": "E0"
+    }
+  },
+  {
+    "id": "p1",
+    "stage": "publish",
+    "revision": 1,
+    "seen": 12,
+    "host": "i",
+    "start": 24,
+    "finish": 26,
+    "status": "ok",
+    "output": "P1",
+    "inputs": {
+      "scan": "S1",
+      "export": "E1"
+    }
+  },
+  {
+    "id": "e3",
+    "stage": "export",
+    "revision": 1,
+    "seen": 10,
+    "host": "i",
+    "start": 19,
+    "finish": 21,
+    "status": "ok",
+    "output": "E1",
+    "inputs": {
+      "map": "M2"
+    }
+  },
+  {
+    "id": "e1",
+    "stage": "export",
+    "revision": 1,
+    "seen": 10,
+    "host": "k",
+    "start": 17,
+    "finish": 19,
+    "status": "ok",
+    "output": "E1",
+    "inputs": {
+      "map": "M1"
+    }
+  },
+  {
+    "id": "s3",
+    "stage": "scan",
+    "revision": 1,
+    "seen": 18,
+    "host": "j",
+    "start": 12,
+    "finish": 14,
+    "status": "ok",
+    "output": "S2",
+    "inputs": {
+      "lint": "L1",
+      "map": "M2"
+    }
+  },
+  {
+    "id": "s1",
+    "stage": "scan",
+    "revision": 1,
+    "seen": 10,
+    "host": "i",
+    "start": 21,
+    "finish": 24,
+    "status": "ok",
+    "output": "S1",
+    "inputs": {
+      "lint": "L1",
+      "map": "M1"
+    }
+  },
+  {
+    "id": "m3",
+    "stage": "map",
+    "revision": 1,
+    "seen": 9,
+    "host": "i",
+    "start": 15,
+    "finish": 19,
+    "status": "ok",
+    "output": "M2",
+    "inputs": {
+      "unpack": "U2"
+    }
+  },
+  {
+    "id": "m1",
+    "stage": "map",
+    "revision": 1,
+    "seen": 8,
+    "host": "k",
+    "start": 14,
+    "finish": 17,
+    "status": "ok",
+    "output": "M1",
+    "inputs": {
+      "unpack": "U1"
+    }
+  },
+  {
+    "id": "l3",
+    "stage": "lint",
+    "revision": 1,
+    "seen": 9,
+    "host": "i",
+    "start": 15,
+    "finish": 19,
+    "status": "ok",
+    "output": "L2",
+    "inputs": {
+      "unpack": "U2"
+    }
+  },
+  {
+    "id": "l1",
+    "stage": "lint",
+    "revision": 1,
+    "seen": 8,
+    "host": "i",
+    "start": 16,
+    "finish": 20,
+    "status": "ok",
+    "output": "L1",
+    "inputs": {
+      "unpack": "U1"
+    }
+  },
+  {
+    "id": "u3",
+    "stage": "unpack",
+    "revision": 1,
+    "seen": 9,
+    "host": "i",
+    "start": 12,
+    "finish": 15,
+    "status": "ok",
+    "output": "U2",
+    "inputs": {
+      "fetch": "A2"
+    }
+  },
+  {
+    "id": "u1",
+    "stage": "unpack",
+    "revision": 1,
+    "seen": 8,
+    "host": "j",
+    "start": 1,
+    "finish": 5,
+    "status": "ok",
+    "output": "U1",
+    "inputs": {
+      "fetch": "A1"
+    }
+  },
+  {
+    "id": "f3",
+    "stage": "fetch",
+    "revision": 1,
+    "seen": 2,
+    "host": "i",
+    "start": 7,
+    "finish": 12,
+    "status": "ok",
+    "output": "A2",
+    "inputs": {}
+  },
+  {
+    "id": "f1",
+    "stage": "fetch",
+    "revision": 1,
+    "seen": 3,
+    "host": "j",
+    "start": -4,
+    "finish": 1,
+    "status": "ok",
+    "output": "A1",
+    "inputs": {}
+  }
+]

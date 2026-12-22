@@ -1,0 +1,93 @@
+{
+  "mode": "live",
+  "task": {
+    "id": "hzy-ci-shard-affinity",
+    "revision": 1,
+    "title": "带启动亲和性和互斥约束的 CI 分片",
+    "deliverable": "结构化 JSON 工作产物",
+    "tags": [
+      "组合优化",
+      "约束分配",
+      "可复现消歧"
+    ],
+    "negative_check": "worker_seconds"
+  },
+  "started_at_utc": "2026-12-22T16:12:03+00:00",
+  "provider": "deepseek",
+  "api_model": "deepseek-flash",
+  "api_endpoint": "https://api.deepseek.com/chat/completions",
+  "model_resolution": "provider_alias",
+  "task_sha256": "0993b42ffbc3547e0ecf7b1b5b92e08b33ca8a3e699d1bafb2fda5904b918c7c",
+  "pi_observed_version": "1.5.0",
+  "node": "v24.19.0",
+  "python": "3.13.7",
+  "platform": "Darwin",
+  "machine_architecture": "arm64",
+  "baseline": {
+    "pi_version": "1.5.0",
+    "model": "deepseek-v4.1-flash-1017",
+    "api_model": "deepseek-flash",
+    "context_window": 1000000,
+    "thinking": "high",
+    "max_output_tokens": 65536,
+    "max_requests": 128,
+    "timeout_seconds": 300,
+    "tools": [
+      "read",
+      "bash",
+      "edit",
+      "write"
+    ],
+    "windows_shell_tool": "powershell"
+  },
+  "cli_flags": [
+    "--print",
+    "--mode",
+    "json",
+    "--no-session",
+    "--no-extensions",
+    "--no-mcp",
+    "--no-skills",
+    "--no-prompt-templates",
+    "--no-context-files",
+    "--no-approve",
+    "--offline",
+    "--model",
+    "hw3/deepseek-v4.1-flash-1017",
+    "--thinking",
+    "high",
+    "--tools",
+    "read,bash,edit,write"
+  ],
+  "revision": {
+    "commit": "fdb5f6b81d18f6f37e70577a601dd0f5bececc2a",
+    "working_tree_changed": true
+  },
+  "pi_model": {
+    "id": "deepseek-v4.1-flash-1017",
+    "name": "deepseek-v4.1-flash-1017",
+    "reasoning": true,
+    "input": [
+      "text"
+    ],
+    "contextWindow": 1000000,
+    "maxTokens": 65536,
+    "compat": {
+      "thinkingFormat": "deepseek",
+      "supportsDeveloperRole": false,
+      "requiresReasoningContentOnAssistantMessages": true,
+      "maxTokensField": "max_tokens",
+      "supportsStore": false,
+      "supportsStrictMode": false
+    }
+  },
+  "settings": {
+    "quietStartup": true,
+    "retry": {
+      "enabled": false
+    },
+    "compaction": {
+      "enabled": false
+    }
+  }
+}

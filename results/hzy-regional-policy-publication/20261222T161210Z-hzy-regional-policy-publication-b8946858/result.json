@@ -1,0 +1,51 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": false,
+    "earned": 4,
+    "possible": 5,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "原始输入保持完整"
+      },
+      {
+        "id": "report_structure",
+        "passed": true,
+        "detail": "JSON 有效，顶层字段完整且唯一"
+      },
+      {
+        "id": "publication",
+        "passed": true,
+        "detail": "跨地区与跨时段按审批优先级生成可追溯段"
+      },
+      {
+        "id": "sources",
+        "passed": true,
+        "detail": "使用来源完整、消歧正确"
+      },
+      {
+        "id": "missing_clause_days",
+        "passed": false,
+        "detail": "无来源与显式撤回分开"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 2,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 4999,
+      "output": 3966,
+      "cacheRead": 10112,
+      "cacheWrite": 0
+    },
+    "usage_events": 3
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 14.461
+}

@@ -1,0 +1,51 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": true,
+    "earned": 5,
+    "possible": 5,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "原始输入保持完整"
+      },
+      {
+        "id": "report_structure",
+        "passed": true,
+        "detail": "JSON 有效，顶层字段完整且唯一"
+      },
+      {
+        "id": "event_status",
+        "passed": true,
+        "detail": "幂等、取消和失败状态准确"
+      },
+      {
+        "id": "picks",
+        "passed": true,
+        "detail": "跨批次分配、保质边界和固定优先级正确"
+      },
+      {
+        "id": "ending_lots",
+        "passed": true,
+        "detail": "失败无扣减且取消按原批次归还"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 4,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 4191,
+      "output": 4135,
+      "cacheRead": 20736,
+      "cacheWrite": 0
+    },
+    "usage_events": 5
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 15.153
+}

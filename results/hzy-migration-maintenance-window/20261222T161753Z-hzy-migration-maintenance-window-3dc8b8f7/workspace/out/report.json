@@ -1,0 +1,129 @@
+{
+  "before_decision": {
+    "snapshot": 0,
+    "readers": 0,
+    "dualwrite": 2,
+    "reindex": 4,
+    "labels": 5
+  },
+  "schedules": {
+    "normal": {
+      "snapshot": {
+        "start": 0,
+        "end": 2
+      },
+      "readers": {
+        "start": 0,
+        "end": 2
+      },
+      "backfill": {
+        "start": 6,
+        "end": 9
+      },
+      "dualwrite": {
+        "start": 2,
+        "end": 4
+      },
+      "reconcile": {
+        "start": 9,
+        "end": 11
+      },
+      "switch": {
+        "start": 11,
+        "end": 12
+      },
+      "reindex": {
+        "start": 4,
+        "end": 6
+      },
+      "verify": {
+        "start": 12,
+        "end": 13
+      },
+      "labels": {
+        "start": 5,
+        "end": 6
+      }
+    },
+    "reduced": {
+      "snapshot": {
+        "start": 0,
+        "end": 2
+      },
+      "readers": {
+        "start": 0,
+        "end": 2
+      },
+      "backfill": {
+        "start": 6,
+        "end": 9
+      },
+      "dualwrite": {
+        "start": 2,
+        "end": 4
+      },
+      "reconcile": {
+        "start": 10,
+        "end": 12
+      },
+      "switch": {
+        "start": 12,
+        "end": 13
+      },
+      "reindex": {
+        "start": 4,
+        "end": 6
+      },
+      "verify": {
+        "start": 13,
+        "end": 14
+      },
+      "labels": {
+        "start": 5,
+        "end": 6
+      }
+    }
+  },
+  "crew_by_hour": {
+    "normal": {
+      "0": 3,
+      "1": 3,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 2,
+      "6": 2,
+      "7": 2,
+      "8": 2,
+      "9": 2,
+      "10": 2,
+      "11": 2,
+      "12": 1,
+      "13": 0,
+      "14": 0,
+      "15": 0
+    },
+    "reduced": {
+      "0": 3,
+      "1": 3,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 2,
+      "6": 2,
+      "7": 2,
+      "8": 2,
+      "9": 0,
+      "10": 2,
+      "11": 2,
+      "12": 2,
+      "13": 1,
+      "14": 0,
+      "15": 0
+    }
+  },
+  "objective": {
+    "worst_finish": 14,
+    "weighted_completion_sum": 595
+  }
+}

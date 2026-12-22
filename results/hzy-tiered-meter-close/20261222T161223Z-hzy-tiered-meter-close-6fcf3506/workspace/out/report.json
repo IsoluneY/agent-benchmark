@@ -1,0 +1,122 @@
+{
+  "visible_revisions": {
+    "D0": 1,
+    "D1": 2,
+    "D2": 1,
+    "D3": 1,
+    "D4": 2,
+    "D5": 1,
+    "D6": 1,
+    "N1": 1,
+    "N2": 2,
+    "N3": 1,
+    "N4": 1,
+    "N5": 1,
+    "N6": 1,
+    "W1": 1,
+    "W2": 1
+  },
+  "event_charges": {
+    "D1": {
+      "revision": 2,
+      "local_day": 0,
+      "base_units": 7,
+      "overflow_units": 0,
+      "charge_millicents": 7000
+    },
+    "D2": {
+      "revision": 1,
+      "local_day": 0,
+      "base_units": 2,
+      "overflow_units": 3,
+      "charge_millicents": 6860
+    },
+    "D3": {
+      "revision": 1,
+      "local_day": 0,
+      "base_units": 0,
+      "overflow_units": 4,
+      "charge_millicents": 5980
+    },
+    "D4": {
+      "revision": 2,
+      "local_day": 0,
+      "base_units": 0,
+      "overflow_units": 4,
+      "charge_millicents": 5980
+    },
+    "D5": {
+      "revision": 1,
+      "local_day": 1,
+      "base_units": 9,
+      "overflow_units": 6,
+      "charge_millicents": 16845
+    },
+    "N1": {
+      "revision": 1,
+      "local_day": 0,
+      "base_units": 4,
+      "overflow_units": 0,
+      "charge_millicents": 3820
+    },
+    "N2": {
+      "revision": 2,
+      "local_day": 0,
+      "base_units": 0,
+      "overflow_units": 0,
+      "charge_millicents": 0
+    },
+    "N3": {
+      "revision": 1,
+      "local_day": 0,
+      "base_units": 2,
+      "overflow_units": 3,
+      "charge_millicents": 4940
+    },
+    "N4": {
+      "revision": 1,
+      "local_day": 1,
+      "base_units": 6,
+      "overflow_units": 0,
+      "charge_millicents": 3750
+    },
+    "N5": {
+      "revision": 1,
+      "local_day": 1,
+      "base_units": 0,
+      "overflow_units": 3,
+      "charge_millicents": 3690
+    },
+    "W1": {
+      "revision": 1,
+      "local_day": 0,
+      "base_units": 3,
+      "overflow_units": 0,
+      "charge_millicents": 1500
+    },
+    "W2": {
+      "revision": 1,
+      "local_day": 0,
+      "base_units": 1,
+      "overflow_units": 0,
+      "charge_millicents": 500
+    }
+  },
+  "invoices": {
+    "Dawn": {
+      "subtotal_millicents": 42665,
+      "precredit_cents": 43,
+      "payable_cents": 41
+    },
+    "Noon": {
+      "subtotal_millicents": 16200,
+      "precredit_cents": 16,
+      "payable_cents": 12
+    },
+    "West": {
+      "subtotal_millicents": 2000,
+      "precredit_cents": 2,
+      "payable_cents": 0
+    }
+  }
+}

@@ -18,4 +18,5 @@
 
 - Revision 1。
 - 离线验证：`check` 通过，参考解 5/5，关键反例 4/5（已拒绝）。
-- 真实 Pi/DeepSeek 基线：待运行。
+- 真实 Pi/DeepSeek 基线（全部尝试）：
+  - revision 1，[completed，3/5](../../results/hzy-tiered-meter-close/20261222T161223Z-hzy-tiered-meter-close-6fcf3506/) · `event_charges`, `invoices`

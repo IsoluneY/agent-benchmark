@@ -18,4 +18,6 @@
 
 - Revision 2。首轮基线全过，增加多视点修订、跨主机消费约束和全量组合选择。
 - 离线验证：`check` 通过，参考解 5/5，关键反例 4/5（已拒绝）。
-- 真实 Pi/DeepSeek 基线：待运行。
+- 真实 Pi/DeepSeek 基线（全部尝试）：
+  - revision 1，[completed，6/6](../../results/hzy-trace-critical-chain/20261222T161225Z-hzy-trace-critical-chain-54e54635/)
+  - revision 2，[completed，5/5](../../results/hzy-trace-critical-chain/20261222T161817Z-hzy-trace-critical-chain-f4c4db82/)

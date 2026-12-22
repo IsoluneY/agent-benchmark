@@ -1,0 +1,51 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": true,
+    "earned": 5,
+    "possible": 5,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "原始输入保持完整"
+      },
+      {
+        "id": "report_structure",
+        "passed": true,
+        "detail": "JSON 有效，顶层字段完整且唯一"
+      },
+      {
+        "id": "assignments",
+        "passed": true,
+        "detail": "共同分配满足缓存、互斥与四级优化"
+      },
+      {
+        "id": "worker_seconds",
+        "passed": true,
+        "detail": "逐执行器、逐工况去重计启动时间"
+      },
+      {
+        "id": "objective",
+        "passed": true,
+        "detail": "最坏工况、总时长、迁移量均为最优解对应值"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 17,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 7764,
+      "output": 12736,
+      "cacheRead": 223616,
+      "cacheWrite": 0
+    },
+    "usage_events": 18
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 55.822
+}

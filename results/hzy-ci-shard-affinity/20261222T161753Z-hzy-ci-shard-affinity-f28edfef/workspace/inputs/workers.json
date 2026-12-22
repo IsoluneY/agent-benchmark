@@ -1,0 +1,161 @@
+{
+  "runtime_cache_units": {
+    "db": 3,
+    "js": 3,
+    "py": 2,
+    "go": 2
+  },
+  "cache_units": {
+    "a": 6,
+    "b": 6,
+    "c": 6,
+    "d": 6,
+    "e": 6
+  },
+  "setup": {
+    "a": {
+      "db": {
+        "warm": 2,
+        "cold": 6
+      },
+      "js": {
+        "warm": 5,
+        "cold": 3
+      },
+      "py": {
+        "warm": 5,
+        "cold": 3
+      },
+      "go": {
+        "warm": 5,
+        "cold": 8
+      }
+    },
+    "b": {
+      "db": {
+        "warm": 5,
+        "cold": 8
+      },
+      "js": {
+        "warm": 2,
+        "cold": 3
+      },
+      "py": {
+        "warm": 5,
+        "cold": 8
+      },
+      "go": {
+        "warm": 4,
+        "cold": 5
+      }
+    },
+    "c": {
+      "db": {
+        "warm": 1,
+        "cold": 6
+      },
+      "js": {
+        "warm": 5,
+        "cold": 6
+      },
+      "py": {
+        "warm": 2,
+        "cold": 3
+      },
+      "go": {
+        "warm": 3,
+        "cold": 3
+      }
+    },
+    "d": {
+      "db": {
+        "warm": 4,
+        "cold": 8
+      },
+      "js": {
+        "warm": 4,
+        "cold": 3
+      },
+      "py": {
+        "warm": 4,
+        "cold": 3
+      },
+      "go": {
+        "warm": 4,
+        "cold": 7
+      }
+    },
+    "e": {
+      "db": {
+        "warm": 5,
+        "cold": 8
+      },
+      "js": {
+        "warm": 3,
+        "cold": 6
+      },
+      "py": {
+        "warm": 1,
+        "cold": 5
+      },
+      "go": {
+        "warm": 2,
+        "cold": 4
+      }
+    }
+  },
+  "separate": [
+    [
+      "audit",
+      "locales"
+    ],
+    [
+      "billing",
+      "catalog"
+    ],
+    [
+      "catalog",
+      "index"
+    ],
+    [
+      "audit",
+      "checkout"
+    ],
+    [
+      "cli",
+      "feed"
+    ],
+    [
+      "bundles",
+      "contract"
+    ],
+    [
+      "checkout",
+      "delivery"
+    ],
+    [
+      "billing",
+      "export"
+    ],
+    [
+      "invoices",
+      "pricing"
+    ],
+    [
+      "ledger",
+      "payments"
+    ],
+    [
+      "feed",
+      "payments"
+    ],
+    [
+      "payments",
+      "pipeline"
+    ],
+    [
+      "export",
+      "pricing"
+    ]
+  ]
+}

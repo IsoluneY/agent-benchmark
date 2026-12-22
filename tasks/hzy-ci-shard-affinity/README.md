@@ -18,4 +18,6 @@
 
 - Revision 2。首轮基线全过，增加冷热双工况、缓存容量和迁移目标以提高区分度。
 - 离线验证：`check` 通过，参考解 5/5，关键反例 4/5（已拒绝）。
-- 真实 Pi/DeepSeek 基线：待运行。
+- 真实 Pi/DeepSeek 基线（全部尝试）：
+  - revision 1，[completed，5/5](../../results/hzy-ci-shard-affinity/20261222T161203Z-hzy-ci-shard-affinity-bceaf25c/)
+  - revision 2，[completed，5/5](../../results/hzy-ci-shard-affinity/20261222T161753Z-hzy-ci-shard-affinity-f28edfef/)

@@ -1,0 +1,56 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": true,
+    "earned": 6,
+    "possible": 6,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "原始输入保持完整"
+      },
+      {
+        "id": "report_structure",
+        "passed": true,
+        "detail": "JSON 有效，顶层字段完整且唯一"
+      },
+      {
+        "id": "normalized_attempts",
+        "passed": true,
+        "detail": "可见最高修订与校时"
+      },
+      {
+        "id": "chosen_attempts",
+        "passed": true,
+        "detail": "重试取成功且按实际完成排序"
+      },
+      {
+        "id": "critical_chain",
+        "passed": true,
+        "detail": "DAG 最长工作时长和路径"
+      },
+      {
+        "id": "host_busy_ms",
+        "passed": true,
+        "detail": "主机忙碌窗口并集"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 2,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 3238,
+      "output": 2276,
+      "cacheRead": 7808,
+      "cacheWrite": 0
+    },
+    "usage_events": 3
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 8.389
+}

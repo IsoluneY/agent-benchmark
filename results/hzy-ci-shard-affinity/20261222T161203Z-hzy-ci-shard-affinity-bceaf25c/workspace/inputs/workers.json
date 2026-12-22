@@ -1,0 +1,46 @@
+{
+  "startups": {
+    "a": {
+      "py": 7,
+      "db": 3,
+      "js": 9
+    },
+    "b": {
+      "py": 4,
+      "db": 8,
+      "js": 4
+    },
+    "c": {
+      "py": 3,
+      "db": 6,
+      "js": 8
+    },
+    "d": {
+      "py": 8,
+      "db": 4,
+      "js": 3
+    }
+  },
+  "separate": [
+    [
+      "billing",
+      "invoice"
+    ],
+    [
+      "export",
+      "import"
+    ],
+    [
+      "feed",
+      "layout"
+    ],
+    [
+      "search",
+      "catalog"
+    ],
+    [
+      "snapshot",
+      "archive"
+    ]
+  ]
+}

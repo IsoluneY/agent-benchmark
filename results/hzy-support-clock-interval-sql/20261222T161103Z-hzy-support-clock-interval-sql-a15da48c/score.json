@@ -1,0 +1,37 @@
+{
+  "passed": false,
+  "earned": 1,
+  "possible": 6,
+  "checks": [
+    {
+      "id": "inputs_preserved",
+      "passed": true,
+      "detail": "原始输入未变"
+    },
+    {
+      "id": "example",
+      "passed": false,
+      "detail": "基础实例"
+    },
+    {
+      "id": "late_revision",
+      "passed": false,
+      "detail": "仅最新可见版本可暂停，晚到更正和可见撤销分别处理"
+    },
+    {
+      "id": "overlap_union",
+      "passed": false,
+      "detail": "业务窗口和暂停均有重叠，两个并集相交仅扣一次"
+    },
+    {
+      "id": "cutoffs_and_zero",
+      "passed": false,
+      "detail": "工单开关边界、零忙时和出现在截点的开放暂停"
+    },
+    {
+      "id": "long_timeline",
+      "passed": false,
+      "detail": "跨度过大，不能逐分钟展开；只按端点合并"
+    }
+  ]
+}

@@ -20,4 +20,5 @@
 
 - Revision 1。
 - 离线验证：`check` 通过，参考解 7/7，关键反例 6/7（已拒绝）。
-- 真实 Pi/DeepSeek 基线：待运行。
+- 真实 Pi/DeepSeek 基线（全部尝试）：
+  - revision 1，[completed，7/7](../../results/hzy-stratified-experiment-close/20261222T161223Z-hzy-stratified-experiment-close-99eb84ff/)

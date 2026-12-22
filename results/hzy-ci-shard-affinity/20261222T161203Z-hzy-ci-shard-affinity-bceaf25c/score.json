@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "earned": 5,
+  "possible": 5,
+  "checks": [
+    {
+      "id": "inputs_preserved",
+      "passed": true,
+      "detail": "原始输入保持完整"
+    },
+    {
+      "id": "report_structure",
+      "passed": true,
+      "detail": "JSON 有效，顶层字段完整且唯一"
+    },
+    {
+      "id": "assignments",
+      "passed": true,
+      "detail": "候选、互斥、两级目标及全局消歧同时满足"
+    },
+    {
+      "id": "worker_seconds",
+      "passed": true,
+      "detail": "运行时按执行器去重计费"
+    },
+    {
+      "id": "objective",
+      "passed": true,
+      "detail": "全局最大值及总秒数正确"
+    }
+  ]
+}
