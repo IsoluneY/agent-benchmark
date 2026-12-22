@@ -1,0 +1,12 @@
+{
+  "id": "hzy-ci-shard-affinity",
+  "revision": 1,
+  "title": "带启动亲和性和互斥约束的 CI 分片",
+  "deliverable": "结构化 JSON 工作产物",
+  "tags": [
+    "组合优化",
+    "约束分配",
+    "可复现消歧"
+  ],
+  "negative_check": "worker_seconds"
+}

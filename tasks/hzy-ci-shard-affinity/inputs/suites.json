@@ -1,0 +1,105 @@
+{
+  "archive": {
+    "runtime": "py",
+    "seconds": 7,
+    "eligible": [
+      "b",
+      "c"
+    ]
+  },
+  "billing": {
+    "runtime": "db",
+    "seconds": 9,
+    "eligible": [
+      "a",
+      "b"
+    ]
+  },
+  "catalog": {
+    "runtime": "db",
+    "seconds": 11,
+    "eligible": [
+      "a",
+      "c",
+      "d"
+    ]
+  },
+  "contract": {
+    "runtime": "js",
+    "seconds": 6,
+    "eligible": [
+      "b",
+      "d"
+    ]
+  },
+  "export": {
+    "runtime": "py",
+    "seconds": 8,
+    "eligible": [
+      "a",
+      "c",
+      "d"
+    ]
+  },
+  "feed": {
+    "runtime": "js",
+    "seconds": 11,
+    "eligible": [
+      "a",
+      "b",
+      "d"
+    ]
+  },
+  "import": {
+    "runtime": "py",
+    "seconds": 13,
+    "eligible": [
+      "a",
+      "b",
+      "c"
+    ]
+  },
+  "invoice": {
+    "runtime": "db",
+    "seconds": 5,
+    "eligible": [
+      "b",
+      "c",
+      "d"
+    ]
+  },
+  "layout": {
+    "runtime": "js",
+    "seconds": 8,
+    "eligible": [
+      "a",
+      "b",
+      "d"
+    ]
+  },
+  "retry": {
+    "runtime": "py",
+    "seconds": 4,
+    "eligible": [
+      "c",
+      "d"
+    ]
+  },
+  "search": {
+    "runtime": "db",
+    "seconds": 12,
+    "eligible": [
+      "a",
+      "c",
+      "d"
+    ]
+  },
+  "snapshot": {
+    "runtime": "py",
+    "seconds": 10,
+    "eligible": [
+      "b",
+      "c"
+    ]
+  }
+}

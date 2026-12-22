@@ -1,0 +1,84 @@
+{
+  "event_status": {
+    "E01": "received",
+    "E02": "received",
+    "E03": "received",
+    "E04": "received",
+    "E05": "picked",
+    "E06": "picked",
+    "E07": "held",
+    "E08": "cancelled",
+    "E09": "picked",
+    "E10": "insufficient",
+    "E11": "released",
+    "E12": "insufficient",
+    "E13": "insufficient",
+    "E14": "held",
+    "E15": "cancelled",
+    "E16": "insufficient",
+    "E17": "no_open_pick",
+    "E18": "received",
+    "E19": "picked",
+    "E20": "released",
+    "E21": "insufficient",
+    "E22": "no_open_pick",
+    "E23": "picked"
+  },
+  "picks": {
+    "O1": {
+      "active": false,
+      "allocations": {
+        "L1": 7,
+        "L2": 3
+      }
+    },
+    "O2": {
+      "active": true,
+      "allocations": {
+        "L2": 2,
+        "L3": 5
+      }
+    },
+    "O3": {
+      "active": false,
+      "allocations": {
+        "L1": 7,
+        "L3": 1
+      }
+    },
+    "O8": {
+      "active": true,
+      "allocations": {
+        "L5": 8
+      }
+    },
+    "O10": {
+      "active": true,
+      "allocations": {
+        "L3": 1
+      }
+    }
+  },
+  "ending_lots": {
+    "L1": {
+      "available": 7,
+      "held": false
+    },
+    "L3": {
+      "available": 0,
+      "held": false
+    },
+    "L2": {
+      "available": 3,
+      "held": false
+    },
+    "L4": {
+      "available": 9,
+      "held": false
+    },
+    "L5": {
+      "available": 0,
+      "held": false
+    }
+  }
+}

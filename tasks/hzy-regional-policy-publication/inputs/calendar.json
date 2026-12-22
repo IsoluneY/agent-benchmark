@@ -1,0 +1,17 @@
+{
+  "known_at": 19,
+  "days": [
+    10,
+    24
+  ],
+  "regions": [
+    "east",
+    "west",
+    "south"
+  ],
+  "clauses": [
+    "renewal",
+    "handoff",
+    "export"
+  ]
+}

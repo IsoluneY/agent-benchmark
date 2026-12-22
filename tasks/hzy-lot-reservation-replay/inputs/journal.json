@@ -1,0 +1,270 @@
+[
+  {
+    "tick": 2,
+    "seq": 1,
+    "event": [
+      "E01",
+      "receive",
+      "L1",
+      "tea",
+      9,
+      7
+    ]
+  },
+  {
+    "tick": 2,
+    "seq": 3,
+    "event": [
+      "E03",
+      "receive",
+      "L2",
+      "tea",
+      9,
+      5
+    ]
+  },
+  {
+    "tick": 4,
+    "seq": 1,
+    "event": [
+      "E05",
+      "pick",
+      "O1",
+      "tea",
+      10,
+      9
+    ]
+  },
+  {
+    "tick": 4,
+    "seq": 3,
+    "event": [
+      "E07",
+      "hold",
+      "L2",
+      true
+    ]
+  },
+  {
+    "tick": 4,
+    "seq": 5,
+    "event": [
+      "E09",
+      "pick",
+      "O3",
+      "tea",
+      8,
+      9
+    ]
+  },
+  {
+    "tick": 5,
+    "seq": 1,
+    "event": [
+      "E10",
+      "pick",
+      "O4",
+      "jam",
+      6,
+      7
+    ]
+  },
+  {
+    "tick": 5,
+    "seq": 3,
+    "event": [
+      "E12",
+      "pick",
+      "O5",
+      "tea",
+      4,
+      12
+    ]
+  },
+  {
+    "tick": 6,
+    "seq": 1,
+    "event": [
+      "E14",
+      "hold",
+      "L3",
+      true
+    ]
+  },
+  {
+    "tick": 6,
+    "seq": 3,
+    "event": [
+      "E16",
+      "pick",
+      "O7",
+      "tea",
+      11,
+      9
+    ]
+  },
+  {
+    "tick": 6,
+    "seq": 5,
+    "event": [
+      "E18",
+      "receive",
+      "L5",
+      "jam",
+      10,
+      8
+    ]
+  },
+  {
+    "tick": 8,
+    "seq": 1,
+    "event": [
+      "E20",
+      "hold",
+      "L3",
+      false
+    ]
+  },
+  {
+    "tick": 8,
+    "seq": 3,
+    "event": [
+      "E22",
+      "cancel",
+      "O6"
+    ]
+  },
+  {
+    "tick": 8,
+    "seq": 4,
+    "event": [
+      "E23",
+      "pick",
+      "O10",
+      "tea",
+      1,
+      12
+    ]
+  },
+  {
+    "tick": 8,
+    "seq": 2,
+    "event": [
+      "E21",
+      "pick",
+      "O9",
+      "tea",
+      5,
+      9
+    ]
+  },
+  {
+    "tick": 6,
+    "seq": 6,
+    "event": [
+      "E19",
+      "pick",
+      "O8",
+      "jam",
+      8,
+      8
+    ]
+  },
+  {
+    "tick": 6,
+    "seq": 4,
+    "event": [
+      "E17",
+      "cancel",
+      "O3"
+    ]
+  },
+  {
+    "tick": 6,
+    "seq": 2,
+    "event": [
+      "E15",
+      "cancel",
+      "O3"
+    ]
+  },
+  {
+    "tick": 5,
+    "seq": 4,
+    "event": [
+      "E13",
+      "pick",
+      "O6",
+      "tea",
+      4,
+      9
+    ]
+  },
+  {
+    "tick": 5,
+    "seq": 2,
+    "event": [
+      "E11",
+      "hold",
+      "L2",
+      false
+    ]
+  },
+  {
+    "tick": 4,
+    "seq": 6,
+    "event": [
+      "E05",
+      "pick",
+      "O1",
+      "tea",
+      10,
+      9
+    ]
+  },
+  {
+    "tick": 4,
+    "seq": 4,
+    "event": [
+      "E08",
+      "cancel",
+      "O1"
+    ]
+  },
+  {
+    "tick": 4,
+    "seq": 2,
+    "event": [
+      "E06",
+      "pick",
+      "O2",
+      "tea",
+      7,
+      9
+    ]
+  },
+  {
+    "tick": 2,
+    "seq": 4,
+    "event": [
+      "E04",
+      "receive",
+      "L4",
+      "jam",
+      7,
+      9
+    ]
+  },
+  {
+    "tick": 2,
+    "seq": 2,
+    "event": [
+      "E02",
+      "receive",
+      "L3",
+      "tea",
+      12,
+      6
+    ]
+  }
+]

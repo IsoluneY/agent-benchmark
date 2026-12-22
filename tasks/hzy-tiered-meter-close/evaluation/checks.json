@@ -1,0 +1,5 @@
+{
+  "visible_revisions": "先按入账截点确定事件版本",
+  "event_charges": "本地日、阶梯边界、作废和峰时组合计价",
+  "invoices": "期末精确合计、舍入和抵扣下限"
+}

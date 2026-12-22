@@ -1,0 +1,100 @@
+{
+  "normalized_attempts": {
+    "p2": {
+      "revision": 1,
+      "start": 142,
+      "end": 149,
+      "status": "ok"
+    },
+    "m1": {
+      "revision": 2,
+      "start": 41,
+      "end": 65,
+      "status": "ok"
+    },
+    "f2": {
+      "revision": 1,
+      "start": 9,
+      "end": 20,
+      "status": "ok"
+    },
+    "l1": {
+      "revision": 1,
+      "start": 38,
+      "end": 63,
+      "status": "ok"
+    },
+    "f1": {
+      "revision": 2,
+      "start": 0,
+      "end": 11,
+      "status": "failed"
+    },
+    "m2": {
+      "revision": 1,
+      "start": 61,
+      "end": 80,
+      "status": "ok"
+    },
+    "u1": {
+      "revision": 2,
+      "start": 21,
+      "end": 46,
+      "status": "cancelled"
+    },
+    "u2": {
+      "revision": 1,
+      "start": 24,
+      "end": 42,
+      "status": "ok"
+    },
+    "v1": {
+      "revision": 1,
+      "start": 82,
+      "end": 95,
+      "status": "failed"
+    },
+    "v2": {
+      "revision": 1,
+      "start": 87,
+      "end": 107,
+      "status": "ok"
+    },
+    "a1": {
+      "revision": 1,
+      "start": 81,
+      "end": 109,
+      "status": "ok"
+    },
+    "p1": {
+      "revision": 1,
+      "start": 127,
+      "end": 144,
+      "status": "ok"
+    }
+  },
+  "chosen_attempts": {
+    "fetch": "f2",
+    "unpack": "u2",
+    "lint": "l1",
+    "map": "m1",
+    "verify": "v2",
+    "audit": "a1",
+    "publish": "p1"
+  },
+  "critical_chain": {
+    "steps": [
+      "fetch",
+      "unpack",
+      "map",
+      "audit",
+      "publish"
+    ],
+    "work_ms": 98
+  },
+  "host_busy_ms": {
+    "i": 66,
+    "j": 90,
+    "k": 57
+  }
+}

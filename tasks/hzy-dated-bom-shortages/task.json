@@ -1,0 +1,13 @@
+{
+  "id": "hzy-dated-bom-shortages",
+  "revision": 1,
+  "title": "跨版本配方递归展开与缺件清单",
+  "deliverable": "可复用 SQLite 查询",
+  "tags": [
+    "递归 SQL",
+    "历时配方",
+    "多路径累积",
+    "隐含下游契约"
+  ],
+  "negative_check": "equal_paths"
+}

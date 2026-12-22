@@ -1,0 +1,12 @@
+{
+  "id": "hzy-lot-reservation-replay",
+  "revision": 1,
+  "title": "冷库批次预留流水重放",
+  "deliverable": "结构化 JSON 工作产物",
+  "tags": [
+    "状态重放",
+    "幂等",
+    "临期库存"
+  ],
+  "negative_check": "picks"
+}

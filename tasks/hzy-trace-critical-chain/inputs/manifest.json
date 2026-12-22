@@ -1,0 +1,63 @@
+{
+  "fetch": {
+    "after": [],
+    "attempts": [
+      "f1",
+      "f2"
+    ]
+  },
+  "unpack": {
+    "after": [
+      "fetch"
+    ],
+    "attempts": [
+      "u1",
+      "u2"
+    ]
+  },
+  "lint": {
+    "after": [
+      "unpack"
+    ],
+    "attempts": [
+      "l1"
+    ]
+  },
+  "map": {
+    "after": [
+      "unpack"
+    ],
+    "attempts": [
+      "m1",
+      "m2"
+    ]
+  },
+  "verify": {
+    "after": [
+      "map",
+      "lint"
+    ],
+    "attempts": [
+      "v1",
+      "v2"
+    ]
+  },
+  "audit": {
+    "after": [
+      "map"
+    ],
+    "attempts": [
+      "a1"
+    ]
+  },
+  "publish": {
+    "after": [
+      "verify",
+      "audit"
+    ],
+    "attempts": [
+      "p1",
+      "p2"
+    ]
+  }
+}

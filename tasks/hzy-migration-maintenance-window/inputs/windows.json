@@ -1,0 +1,39 @@
+{
+  "start": 0,
+  "end": 14,
+  "crew": [
+    3,
+    3,
+    2,
+    3,
+    3,
+    4,
+    3,
+    3,
+    3,
+    3,
+    4,
+    2,
+    3,
+    3
+  ],
+  "pool_limit": {
+    "warehouse": 1,
+    "service": 1,
+    "analytics": 2
+  },
+  "freeze": {
+    "warehouse": [
+      3,
+      4
+    ],
+    "service": [
+      5,
+      10
+    ],
+    "analytics": [
+      2,
+      8
+    ]
+  }
+}

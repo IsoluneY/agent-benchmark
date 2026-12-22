@@ -1,0 +1,13 @@
+{
+  "id": "hzy-trace-critical-chain",
+  "revision": 1,
+  "title": "跨主机构建轨迹的关键链复盘",
+  "deliverable": "结构化 JSON 工作产物",
+  "tags": [
+    "时钟校正",
+    "DAG",
+    "重试去重",
+    "区间并集"
+  ],
+  "negative_check": "critical_chain"
+}

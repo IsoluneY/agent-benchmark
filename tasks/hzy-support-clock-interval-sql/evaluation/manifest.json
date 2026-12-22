@@ -1,0 +1,11 @@
+{
+  "columns": [
+    "ticket",
+    "business_minutes",
+    "paused_minutes",
+    "eligible_minutes",
+    "over_minutes"
+  ],
+  "negative_from": "WHERE posted <= known_at",
+  "negative_to": "WHERE posted < known_at"
+}

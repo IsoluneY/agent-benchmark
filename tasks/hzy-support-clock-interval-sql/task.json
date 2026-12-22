@@ -1,0 +1,13 @@
+{
+  "id": "hzy-support-clock-interval-sql",
+  "revision": 1,
+  "title": "支持工单营业时钟与暂停区间 SQL",
+  "deliverable": "可复用 SQLite 查询",
+  "tags": [
+    "SQLite",
+    "时间窗口并集",
+    "可见修订",
+    "避免逐时刻展开"
+  ],
+  "negative_check": "late_revision"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "hzy-tiered-meter-close",
+  "revision": 1,
+  "title": "双时点更正下的阶梯用量结账",
+  "deliverable": "结构化 JSON 工作产物",
+  "tags": [
+    "双时点",
+    "阶梯计价",
+    "延迟舍入"
+  ],
+  "negative_check": "event_charges"
+}

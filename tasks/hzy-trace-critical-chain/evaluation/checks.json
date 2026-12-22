@@ -1,0 +1,6 @@
+{
+  "normalized_attempts": "可见最高修订与校时",
+  "chosen_attempts": "重试取成功且按实际完成排序",
+  "critical_chain": "DAG 最长工作时长和路径",
+  "host_busy_ms": "主机忙碌窗口并集"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "hzy-migration-maintenance-window",
+  "revision": 1,
+  "title": "停机窗口与容量约束下的迁移排程",
+  "deliverable": "结构化 JSON 工作产物",
+  "tags": [
+    "全局搜索",
+    "前序约束",
+    "共享容量"
+  ],
+  "negative_check": "schedule"
+}

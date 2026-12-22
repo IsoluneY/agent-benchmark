@@ -1,0 +1,152 @@
+{
+  "enrolled": {
+    "U01": {
+      "event": "e1",
+      "arm": "A",
+      "stratum": "desktop",
+      "tick": 10
+    },
+    "U02": {
+      "event": "e15",
+      "arm": "A",
+      "stratum": "desktop",
+      "tick": 12
+    },
+    "U03": {
+      "event": "e3",
+      "arm": "B",
+      "stratum": "desktop",
+      "tick": 13
+    },
+    "U05": {
+      "event": "e6",
+      "arm": "B",
+      "stratum": "desktop",
+      "tick": 18
+    },
+    "U06": {
+      "event": "e8",
+      "arm": "A",
+      "stratum": "desktop",
+      "tick": 17
+    },
+    "U07": {
+      "event": "e9",
+      "arm": "A",
+      "stratum": "mobile",
+      "tick": 11
+    },
+    "U08": {
+      "event": "e10",
+      "arm": "B",
+      "stratum": "mobile",
+      "tick": 15
+    },
+    "U09": {
+      "event": "e11",
+      "arm": "B",
+      "stratum": "mobile",
+      "tick": 15
+    },
+    "U10": {
+      "event": "e12",
+      "arm": "B",
+      "stratum": "mobile",
+      "tick": 19
+    },
+    "U11": {
+      "event": "e13",
+      "arm": "B",
+      "stratum": "mobile",
+      "tick": 21
+    }
+  },
+  "excluded": {
+    "U04": "crossover",
+    "U12": "not_enrolled"
+  },
+  "attribution": {
+    "U01": {
+      "net_cents": 115,
+      "orders": [
+        "o1"
+      ]
+    },
+    "U02": {
+      "net_cents": 0,
+      "orders": []
+    },
+    "U03": {
+      "net_cents": 175,
+      "orders": [
+        "o5"
+      ]
+    },
+    "U05": {
+      "net_cents": 190,
+      "orders": [
+        "o7"
+      ]
+    },
+    "U06": {
+      "net_cents": 310,
+      "orders": [
+        "o9"
+      ]
+    },
+    "U07": {
+      "net_cents": 0,
+      "orders": []
+    },
+    "U08": {
+      "net_cents": 95,
+      "orders": [
+        "o11"
+      ]
+    },
+    "U09": {
+      "net_cents": 0,
+      "orders": []
+    },
+    "U10": {
+      "net_cents": 190,
+      "orders": [
+        "o13"
+      ]
+    },
+    "U11": {
+      "net_cents": 0,
+      "orders": []
+    }
+  },
+  "strata": {
+    "desktop": {
+      "A": {
+        "n": 3,
+        "converted": 2,
+        "net_cents": 425
+      },
+      "B": {
+        "n": 2,
+        "converted": 2,
+        "net_cents": 365
+      }
+    },
+    "mobile": {
+      "A": {
+        "n": 1,
+        "converted": 0,
+        "net_cents": 0
+      },
+      "B": {
+        "n": 4,
+        "converted": 2,
+        "net_cents": 285
+      }
+    }
+  },
+  "adjusted_lift": {
+    "numerator": 9,
+    "denominator": 20
+  }
+}

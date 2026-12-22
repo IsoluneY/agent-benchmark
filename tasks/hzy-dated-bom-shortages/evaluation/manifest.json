@@ -1,0 +1,11 @@
+{
+  "columns": [
+    "plant",
+    "sku",
+    "required_units",
+    "free_units",
+    "short_units"
+  ],
+  "negative_from": "UNION ALL",
+  "negative_to": "UNION"
+}

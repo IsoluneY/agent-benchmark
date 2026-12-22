@@ -1,0 +1,26 @@
+{
+  "assignments": {
+    "archive": "b",
+    "billing": "a",
+    "catalog": "a",
+    "contract": "d",
+    "export": "c",
+    "feed": "d",
+    "import": "b",
+    "invoice": "c",
+    "layout": "b",
+    "retry": "c",
+    "search": "d",
+    "snapshot": "c"
+  },
+  "worker_seconds": {
+    "a": 23,
+    "b": 36,
+    "c": 36,
+    "d": 36
+  },
+  "objective": {
+    "makespan": 36,
+    "total_seconds": 131
+  }
+}

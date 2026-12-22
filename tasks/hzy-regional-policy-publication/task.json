@@ -1,0 +1,12 @@
+{
+  "id": "hzy-regional-policy-publication",
+  "revision": 1,
+  "title": "区域帮助中心条款的生效区间与来源合并",
+  "deliverable": "结构化 JSON 工作产物",
+  "tags": [
+    "跨材料",
+    "审批优先级",
+    "版本可追溯"
+  ],
+  "negative_check": "publication"
+}

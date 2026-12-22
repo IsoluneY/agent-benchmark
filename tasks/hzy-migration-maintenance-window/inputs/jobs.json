@@ -1,0 +1,107 @@
+[
+  {
+    "id": "snapshot",
+    "pool": "warehouse",
+    "crew": 2,
+    "hours": 2,
+    "earliest": 0,
+    "deadline": 4,
+    "after": [],
+    "weight": 3
+  },
+  {
+    "id": "readers",
+    "pool": "analytics",
+    "crew": 1,
+    "hours": 2,
+    "earliest": 0,
+    "deadline": 6,
+    "after": [],
+    "weight": 2
+  },
+  {
+    "id": "backfill",
+    "pool": "warehouse",
+    "crew": 2,
+    "hours": 3,
+    "earliest": 2,
+    "deadline": 10,
+    "after": [
+      "snapshot"
+    ],
+    "weight": 2
+  },
+  {
+    "id": "dualwrite",
+    "pool": "service",
+    "crew": 1,
+    "hours": 2,
+    "earliest": 2,
+    "deadline": 9,
+    "after": [
+      "snapshot"
+    ],
+    "weight": 3
+  },
+  {
+    "id": "reconcile",
+    "pool": "analytics",
+    "crew": 2,
+    "hours": 2,
+    "earliest": 4,
+    "deadline": 12,
+    "after": [
+      "backfill",
+      "readers"
+    ],
+    "weight": 4
+  },
+  {
+    "id": "switch",
+    "pool": "service",
+    "crew": 2,
+    "hours": 1,
+    "earliest": 6,
+    "deadline": 13,
+    "after": [
+      "dualwrite",
+      "reconcile"
+    ],
+    "weight": 6
+  },
+  {
+    "id": "reindex",
+    "pool": "analytics",
+    "crew": 1,
+    "hours": 2,
+    "earliest": 4,
+    "deadline": 11,
+    "after": [
+      "readers"
+    ],
+    "weight": 5
+  },
+  {
+    "id": "verify",
+    "pool": "analytics",
+    "crew": 1,
+    "hours": 1,
+    "earliest": 8,
+    "deadline": 14,
+    "after": [
+      "switch",
+      "reindex"
+    ],
+    "weight": 7
+  },
+  {
+    "id": "labels",
+    "pool": "warehouse",
+    "crew": 1,
+    "hours": 1,
+    "earliest": 5,
+    "deadline": 13,
+    "after": [],
+    "weight": 2
+  }
+]

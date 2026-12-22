@@ -1,0 +1,12 @@
+{
+  "id": "hzy-batch-recall-cutoff",
+  "revision": 1,
+  "title": "多级拼批召回通知包",
+  "deliverable": "结构化 JSON 工作产物",
+  "tags": [
+    "谱系",
+    "转置汇总",
+    "截点一致性"
+  ],
+  "negative_check": "site_notices"
+}
