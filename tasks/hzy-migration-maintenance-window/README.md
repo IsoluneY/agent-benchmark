@@ -20,4 +20,13 @@
 
 - Revision 3。加入两次揭晓、四个情景、情景加权与延后签收工单。
 - 离线验证：`check` 通过，参考解 7/7，关键反例 6/7（已拒绝）。
-- 真实 Pi/DeepSeek 基线：待运行。
+
+## 五轮真实基线
+
+- 第 1 轮 [completed 7/7](../../results/hzy-migration-maintenance-window/20261222T163024Z-hzy-migration-maintenance-window-22041352/)。
+- 第 2 轮 [completed 7/7](../../results/hzy-migration-maintenance-window/20261222T163125Z-hzy-migration-maintenance-window-42d8d7eb/)。
+- 第 3 轮 [completed 7/7](../../results/hzy-migration-maintenance-window/20261222T163255Z-hzy-migration-maintenance-window-b8cb1b9a/)。
+- 第 4 轮 [completed 7/7](../../results/hzy-migration-maintenance-window/20261222T163425Z-hzy-migration-maintenance-window-228f6463/)。
+- 第 5 轮 [completed 7/7](../../results/hzy-migration-maintenance-window/20261222T163546Z-hzy-migration-maintenance-window-d715d77f/)。
+
+全部配置、历史修订和接口异常见[五轮实验报告](../../docs/hzy/five-rounds.md)。

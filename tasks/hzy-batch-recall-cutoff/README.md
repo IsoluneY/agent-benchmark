@@ -19,4 +19,13 @@
 
 - Revision 4。明确空版本语义，新增最小触发来源集的反事实解释。
 - 离线验证：`check` 通过，参考解 6/6，关键反例 5/6（已拒绝）。
-- 真实 Pi/DeepSeek 基线：待运行。
+
+## 五轮真实基线
+
+- 第 1 轮 [completed 6/6](../../results/hzy-batch-recall-cutoff/20261222T164328Z-hzy-batch-recall-cutoff-b68cdae8/)。
+- 第 2 轮 [completed 6/6](../../results/hzy-batch-recall-cutoff/20261222T164425Z-hzy-batch-recall-cutoff-2ed2630e/)。
+- 第 3 轮 [completed 6/6](../../results/hzy-batch-recall-cutoff/20261222T164519Z-hzy-batch-recall-cutoff-b06d9ada/)。
+- 第 4 轮 [completed 6/6](../../results/hzy-batch-recall-cutoff/20261222T164622Z-hzy-batch-recall-cutoff-02dc7fb8/)。
+- 第 5 轮 [completed 6/6](../../results/hzy-batch-recall-cutoff/20261222T164744Z-hzy-batch-recall-cutoff-a829f0e1/)。
+
+全部配置、历史修订和接口异常见[五轮实验报告](../../docs/hzy/five-rounds.md)。

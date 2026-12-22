@@ -18,4 +18,13 @@ CI 的正常分片一旦启动就不能迁移幸存节点上的套件。需要�
 
 - Revision 4。加难为正常预布置及逐个故障场景只重派失联套件。
 - 离线验证：`check` 通过，参考解 5/5，关键反例 4/5（已拒绝）。
-- 真实 Pi/DeepSeek 基线：待运行。
+
+## 五轮真实基线
+
+- 第 1 轮 [completed 5/5](../../results/hzy-ci-shard-affinity/20261222T163844Z-hzy-ci-shard-affinity-a738e283/)。
+- 第 2 轮 [completed 5/5](../../results/hzy-ci-shard-affinity/20261222T163932Z-hzy-ci-shard-affinity-bd11e376/)。
+- 第 3 轮 [completed 5/5](../../results/hzy-ci-shard-affinity/20261222T164031Z-hzy-ci-shard-affinity-4dc3846d/)。
+- 第 4 轮 [completed 5/5](../../results/hzy-ci-shard-affinity/20261222T164133Z-hzy-ci-shard-affinity-19ffa320/)。
+- 第 5 轮 [completed 5/5](../../results/hzy-ci-shard-affinity/20261222T164233Z-hzy-ci-shard-affinity-87997257/)。
+
+全部配置、历史修订和接口异常见[五轮实验报告](../../docs/hzy/five-rounds.md)。

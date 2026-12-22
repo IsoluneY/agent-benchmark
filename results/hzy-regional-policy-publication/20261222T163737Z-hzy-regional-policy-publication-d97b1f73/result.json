@@ -1,0 +1,56 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": true,
+    "earned": 6,
+    "possible": 6,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "原始输入未变"
+      },
+      {
+        "id": "example",
+        "passed": true,
+        "detail": "基础实例"
+      },
+      {
+        "id": "deep_and_rank",
+        "passed": true,
+        "detail": "祖先任意层继承、职责高于地域、同职责更近地区优先"
+      },
+      {
+        "id": "cancel_and_gap",
+        "passed": true,
+        "detail": "先取可见版本再覆盖；取消不出段，撤回有来源，空档完整"
+      },
+      {
+        "id": "same_copy",
+        "passed": true,
+        "detail": "同文案但来源不同不得合并，候选边界无赢家变化时必须合并"
+      },
+      {
+        "id": "full_grid_without_revisions",
+        "passed": true,
+        "detail": "无版本时仍完整列出地区、条款和快照笛卡尔网格"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 3,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 5905,
+      "output": 5048,
+      "cacheRead": 10752,
+      "cacheWrite": 0
+    },
+    "usage_events": 3
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 19.467
+}

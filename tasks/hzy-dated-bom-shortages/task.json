@@ -1,7 +1,7 @@
 {
   "id": "hzy-dated-bom-shortages",
-  "revision": 3,
-  "title": "工业规模的多快照配方压缩展开",
+  "revision": 2,
+  "title": "多快照工厂级配方覆盖与缺料清单",
   "deliverable": "可复用 SQLite 查询",
   "tags": [
     "递归 SQL",

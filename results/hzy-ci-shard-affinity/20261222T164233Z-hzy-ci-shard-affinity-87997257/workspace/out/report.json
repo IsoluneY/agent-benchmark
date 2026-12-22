@@ -1,0 +1,144 @@
+{
+  "normal": {
+    "assignments": {
+      "audit": "a",
+      "commons": "d",
+      "delivery": "a",
+      "export": "a",
+      "grants": "a",
+      "hotfix": "c",
+      "imports": "c",
+      "invoice": "b",
+      "ledger": "d",
+      "manifest": "b",
+      "normalize": "c",
+      "orders": "b",
+      "payments": "b",
+      "probes": "d",
+      "queues": "c",
+      "rates": "d"
+    },
+    "seconds": {
+      "a": 48,
+      "b": 46,
+      "c": 41,
+      "d": 45
+    }
+  },
+  "recovery": {
+    "a": {
+      "assignments": {
+        "audit": "r",
+        "commons": "d",
+        "delivery": "r",
+        "export": "s",
+        "grants": "s",
+        "hotfix": "c",
+        "imports": "c",
+        "invoice": "b",
+        "ledger": "d",
+        "manifest": "b",
+        "normalize": "c",
+        "orders": "b",
+        "payments": "b",
+        "probes": "d",
+        "queues": "c",
+        "rates": "d"
+      },
+      "seconds": {
+        "b": 59,
+        "c": 59,
+        "d": 56,
+        "r": 28,
+        "s": 29
+      }
+    },
+    "b": {
+      "assignments": {
+        "audit": "a",
+        "commons": "d",
+        "delivery": "a",
+        "export": "a",
+        "grants": "a",
+        "hotfix": "c",
+        "imports": "c",
+        "invoice": "r",
+        "ledger": "d",
+        "manifest": "s",
+        "normalize": "c",
+        "orders": "s",
+        "payments": "r",
+        "probes": "d",
+        "queues": "c",
+        "rates": "d"
+      },
+      "seconds": {
+        "a": 59,
+        "c": 59,
+        "d": 56,
+        "r": 30,
+        "s": 32
+      }
+    },
+    "c": {
+      "assignments": {
+        "audit": "a",
+        "commons": "d",
+        "delivery": "a",
+        "export": "a",
+        "grants": "a",
+        "hotfix": "s",
+        "imports": "s",
+        "invoice": "b",
+        "ledger": "d",
+        "manifest": "b",
+        "normalize": "s",
+        "orders": "b",
+        "payments": "b",
+        "probes": "d",
+        "queues": "s",
+        "rates": "d"
+      },
+      "seconds": {
+        "a": 59,
+        "b": 59,
+        "d": 56,
+        "r": 0,
+        "s": 58
+      }
+    },
+    "d": {
+      "assignments": {
+        "audit": "a",
+        "commons": "s",
+        "delivery": "a",
+        "export": "a",
+        "grants": "a",
+        "hotfix": "c",
+        "imports": "c",
+        "invoice": "b",
+        "ledger": "s",
+        "manifest": "b",
+        "normalize": "c",
+        "orders": "b",
+        "payments": "b",
+        "probes": "s",
+        "queues": "c",
+        "rates": "s"
+      },
+      "seconds": {
+        "a": 59,
+        "b": 59,
+        "c": 59,
+        "r": 0,
+        "s": 58
+      }
+    }
+  },
+  "objective": {
+    "worst_recovery": 59,
+    "weighted_recovery_sum": 472,
+    "base_makespan": 48,
+    "moved": 9
+  }
+}

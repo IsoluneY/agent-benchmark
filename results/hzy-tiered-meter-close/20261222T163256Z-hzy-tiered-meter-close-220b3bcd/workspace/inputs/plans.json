@@ -1,0 +1,20 @@
+{
+  "Dawn": {
+    "offset": -5,
+    "low_millicents": 875,
+    "high_millicents": 1495,
+    "peak_millicents": 125
+  },
+  "Noon": {
+    "offset": 2,
+    "low_millicents": 625,
+    "high_millicents": 1230,
+    "peak_millicents": 330
+  },
+  "West": {
+    "offset": -1,
+    "low_millicents": 375,
+    "high_millicents": 810,
+    "peak_millicents": 125
+  }
+}

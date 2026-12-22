@@ -1,0 +1,25 @@
+{
+  "stock_day": 6,
+  "tracked_lots": [
+    "P1",
+    "P2",
+    "P3",
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8"
+  ],
+  "site_threshold_bp": {
+    "North": 30,
+    "South": 45,
+    "West": 75
+  },
+  "knowledge": {
+    "preview": 9,
+    "final": 12
+  }
+}

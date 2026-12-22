@@ -26,7 +26,7 @@ def run_case(query, schema, columns, fixture):
     allowed = {sqlite3.SQLITE_SELECT, sqlite3.SQLITE_FUNCTION, sqlite3.SQLITE_RECURSIVE}
 
     def authorize(action, name, _arg, database, _caller):
-        if action in allowed or (action == sqlite3.SQLITE_READ and database == "main" and (name in fixture or name in {"json_each", "json_tree"})):
+        if action in allowed or (action == sqlite3.SQLITE_READ and database == "main" and name in fixture):
             return sqlite3.SQLITE_OK
         return sqlite3.SQLITE_DENY
 

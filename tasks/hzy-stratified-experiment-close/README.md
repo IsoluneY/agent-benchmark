@@ -20,4 +20,13 @@
 
 - Revision 3。明确首曝编号类型，并输出逐租户留一敏感性分析。
 - 离线验证：`check` 通过，参考解 7/7，关键反例 6/7（已拒绝）。
-- 真实 Pi/DeepSeek 基线：待运行。
+
+## 五轮真实基线
+
+- 第 1 轮 [completed 7/7](../../results/hzy-stratified-experiment-close/20261222T164328Z-hzy-stratified-experiment-close-661180fe/)。
+- 第 2 轮 [completed 7/7](../../results/hzy-stratified-experiment-close/20261222T164441Z-hzy-stratified-experiment-close-f1961d11/)。
+- 第 3 轮 [completed 2/7](../../results/hzy-stratified-experiment-close/20261222T164551Z-hzy-stratified-experiment-close-b5607e49/)，失分 status、enrolled、cluster_ledger、effects、leave_one_tenant_out。
+- 第 4 轮 [completed 7/7](../../results/hzy-stratified-experiment-close/20261222T164709Z-hzy-stratified-experiment-close-0e47ca02/)。
+- 第 5 轮 [completed 7/7](../../results/hzy-stratified-experiment-close/20261222T164757Z-hzy-stratified-experiment-close-70195c00/)。
+
+全部配置、历史修订和接口异常见[五轮实验报告](../../docs/hzy/five-rounds.md)。

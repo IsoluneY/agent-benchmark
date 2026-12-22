@@ -18,4 +18,13 @@
 
 - Revision 2。加入跨库调拨和原子改单，对两个业务截点完整验收。
 - 离线验证：`check` 通过，参考解 5/5，关键反例 4/5（已拒绝）。
-- 真实 Pi/DeepSeek 基线：待运行。
+
+## 五轮真实基线
+
+- 第 1 轮 [completed 4/5](../../results/hzy-lot-reservation-replay/20261222T163024Z-hzy-lot-reservation-replay-1cbfd6d0/)，失分 visible_revisions。
+- 第 2 轮 [completed 5/5](../../results/hzy-lot-reservation-replay/20261222T163114Z-hzy-lot-reservation-replay-38de24d7/)。
+- 第 3 轮 [completed 4/5](../../results/hzy-lot-reservation-replay/20261222T163204Z-hzy-lot-reservation-replay-eb502d59/)，失分 visible_revisions。
+- 第 4 轮 [completed 4/5](../../results/hzy-lot-reservation-replay/20261222T163311Z-hzy-lot-reservation-replay-c1926b71/)，失分 visible_revisions。
+- 第 5 轮 [completed 5/5](../../results/hzy-lot-reservation-replay/20261222T163404Z-hzy-lot-reservation-replay-9a95dbd4/)。
+
+全部配置、历史修订和接口异常见[五轮实验报告](../../docs/hzy/five-rounds.md)。

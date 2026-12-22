@@ -20,4 +20,13 @@
 
 - Revision 2。加入覆盖日历、冲突信号、加权计费及首次超线时点。
 - 离线验证：`check` 通过，参考解 6/6，关键反例 3/6（已拒绝）。
-- 真实 Pi/DeepSeek 基线：待运行。
+
+## 五轮真实基线
+
+- 第 1 轮 [completed 6/6](../../results/hzy-support-clock-interval-sql/20261222T163024Z-hzy-support-clock-interval-sql-d1d9a557/)。
+- 第 2 轮 [completed 4/6](../../results/hzy-support-clock-interval-sql/20261222T163141Z-hzy-support-clock-interval-sql-486f731b/)，失分 example、limits。
+- 第 3 轮 [completed 6/6](../../results/hzy-support-clock-interval-sql/20261222T163255Z-hzy-support-clock-interval-sql-47fc3dcb/)。
+- 第 4 轮 [completed 6/6](../../results/hzy-support-clock-interval-sql/20261222T163401Z-hzy-support-clock-interval-sql-5cfa3f66/)。
+- 第 5 轮 [completed 4/6](../../results/hzy-support-clock-interval-sql/20261222T163546Z-hzy-support-clock-interval-sql-4b2eeed3/)，失分 example、limits。
+
+全部配置、历史修订和接口异常见[五轮实验报告](../../docs/hzy/five-rounds.md)。

@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "earned": 7,
+  "possible": 7,
+  "checks": [
+    {
+      "id": "inputs_preserved",
+      "passed": true,
+      "detail": "原始输入保持完整"
+    },
+    {
+      "id": "report_structure",
+      "passed": true,
+      "detail": "JSON 有效，顶层字段完整且唯一"
+    },
+    {
+      "id": "before_decision",
+      "passed": true,
+      "detail": "四情景最早共同承诺"
+    },
+    {
+      "id": "before_secondary",
+      "passed": true,
+      "detail": "同家族第二个揭晓前的共同工单"
+    },
+    {
+      "id": "schedules",
+      "passed": true,
+      "detail": "各情景约束及跨情景最优"
+    },
+    {
+      "id": "crew_by_hour",
+      "passed": true,
+      "detail": "所有占用小时的跨任务核对"
+    },
+    {
+      "id": "objective",
+      "passed": true,
+      "detail": "最坏结束时间及情景加权目标"
+    }
+  ]
+}

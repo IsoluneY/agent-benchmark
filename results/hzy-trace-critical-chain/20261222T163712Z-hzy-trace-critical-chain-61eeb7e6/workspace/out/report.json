@@ -1,0 +1,451 @@
+{
+  "normal": {
+    "visible_candidates": {
+      "fetch": [
+        "fetch-0",
+        "fetch-1",
+        "fetch-2",
+        "fetch-3",
+        "fetch-4",
+        "fetch-v"
+      ],
+      "manifest": [
+        "manifest-0",
+        "manifest-1",
+        "manifest-2",
+        "manifest-3",
+        "manifest-4",
+        "manifest-v"
+      ],
+      "decode": [
+        "decode-0",
+        "decode-1",
+        "decode-2",
+        "decode-3",
+        "decode-4",
+        "decode-v"
+      ],
+      "normalize": [
+        "normalize-0",
+        "normalize-1",
+        "normalize-2",
+        "normalize-3",
+        "normalize-4",
+        "normalize-v"
+      ],
+      "attributes": [
+        "attributes-0",
+        "attributes-1",
+        "attributes-2",
+        "attributes-3",
+        "attributes-4",
+        "attributes-v",
+        "attributes-vv"
+      ],
+      "schema": [
+        "schema-0",
+        "schema-1",
+        "schema-2",
+        "schema-3",
+        "schema-4",
+        "schema-v"
+      ],
+      "pricing": [
+        "pricing-0",
+        "pricing-1",
+        "pricing-2",
+        "pricing-3",
+        "pricing-4",
+        "pricing-v"
+      ],
+      "checks": [
+        "checks-0",
+        "checks-1",
+        "checks-2",
+        "checks-3",
+        "checks-4",
+        "checks-v"
+      ],
+      "pack": [
+        "pack-0",
+        "pack-1",
+        "pack-2",
+        "pack-3",
+        "pack-4",
+        "pack-v",
+        "pack-vv"
+      ],
+      "signoff": [
+        "signoff-0",
+        "signoff-1",
+        "signoff-2",
+        "signoff-3",
+        "signoff-4",
+        "signoff-v",
+        "signoff-vv"
+      ],
+      "publish": [
+        "publish-0",
+        "publish-1",
+        "publish-2",
+        "publish-3",
+        "publish-4",
+        "publish-v"
+      ],
+      "notify": [
+        "notify-0",
+        "notify-1",
+        "notify-2",
+        "notify-3",
+        "notify-4",
+        "notify-v",
+        "notify-vv"
+      ]
+    },
+    "winner": {
+      "finish": 76,
+      "risk": 14,
+      "work": 55,
+      "selected": {
+        "fetch": "fetch-3",
+        "manifest": "manifest-3",
+        "decode": "decode-v",
+        "normalize": "normalize-4",
+        "attributes": "attributes-3",
+        "schema": "schema-4",
+        "pricing": "pricing-3",
+        "checks": "checks-3",
+        "pack": "pack-4",
+        "signoff": "signoff-4",
+        "publish": "publish-4",
+        "notify": "notify-4"
+      }
+    },
+    "cooptimal_count": 3,
+    "cooptimal_attempts": {
+      "fetch": [
+        "fetch-3"
+      ],
+      "manifest": [
+        "manifest-3"
+      ],
+      "decode": [
+        "decode-v"
+      ],
+      "normalize": [
+        "normalize-4"
+      ],
+      "attributes": [
+        "attributes-3",
+        "attributes-v",
+        "attributes-vv"
+      ],
+      "schema": [
+        "schema-4"
+      ],
+      "pricing": [
+        "pricing-3"
+      ],
+      "checks": [
+        "checks-3"
+      ],
+      "pack": [
+        "pack-4"
+      ],
+      "signoff": [
+        "signoff-4"
+      ],
+      "publish": [
+        "publish-4"
+      ],
+      "notify": [
+        "notify-4"
+      ]
+    }
+  },
+  "missing_host": {
+    "visible_candidates": {
+      "fetch": [
+        "fetch-0",
+        "fetch-4",
+        "fetch-v"
+      ],
+      "manifest": [
+        "manifest-0",
+        "manifest-1",
+        "manifest-3",
+        "manifest-4",
+        "manifest-v"
+      ],
+      "decode": [
+        "decode-3",
+        "decode-4",
+        "decode-v"
+      ],
+      "normalize": [
+        "normalize-0",
+        "normalize-2",
+        "normalize-3",
+        "normalize-4",
+        "normalize-v"
+      ],
+      "attributes": [
+        "attributes-0",
+        "attributes-1",
+        "attributes-2",
+        "attributes-3",
+        "attributes-4",
+        "attributes-v",
+        "attributes-vv"
+      ],
+      "schema": [
+        "schema-0",
+        "schema-1",
+        "schema-2",
+        "schema-v"
+      ],
+      "pricing": [
+        "pricing-0",
+        "pricing-2",
+        "pricing-3",
+        "pricing-4",
+        "pricing-v"
+      ],
+      "checks": [
+        "checks-0",
+        "checks-2",
+        "checks-4",
+        "checks-v"
+      ],
+      "pack": [
+        "pack-0",
+        "pack-2",
+        "pack-3",
+        "pack-4",
+        "pack-v",
+        "pack-vv"
+      ],
+      "signoff": [
+        "signoff-0",
+        "signoff-1",
+        "signoff-2",
+        "signoff-3",
+        "signoff-v",
+        "signoff-vv"
+      ],
+      "publish": [
+        "publish-0",
+        "publish-2",
+        "publish-3",
+        "publish-4",
+        "publish-v"
+      ],
+      "notify": [
+        "notify-0",
+        "notify-1",
+        "notify-2",
+        "notify-v",
+        "notify-vv"
+      ]
+    },
+    "winner": {
+      "finish": 92,
+      "risk": 0,
+      "work": 70,
+      "selected": {
+        "fetch": "fetch-v",
+        "manifest": "manifest-v",
+        "decode": "decode-v",
+        "normalize": "normalize-v",
+        "attributes": "attributes-v",
+        "schema": "schema-v",
+        "pricing": "pricing-v",
+        "checks": "checks-v",
+        "pack": "pack-4",
+        "signoff": "signoff-v",
+        "publish": "publish-v",
+        "notify": "notify-v"
+      }
+    },
+    "cooptimal_count": 8,
+    "cooptimal_attempts": {
+      "fetch": [
+        "fetch-v"
+      ],
+      "manifest": [
+        "manifest-v"
+      ],
+      "decode": [
+        "decode-v"
+      ],
+      "normalize": [
+        "normalize-v"
+      ],
+      "attributes": [
+        "attributes-v",
+        "attributes-vv"
+      ],
+      "schema": [
+        "schema-v"
+      ],
+      "pricing": [
+        "pricing-v"
+      ],
+      "checks": [
+        "checks-v"
+      ],
+      "pack": [
+        "pack-4"
+      ],
+      "signoff": [
+        "signoff-v",
+        "signoff-vv"
+      ],
+      "publish": [
+        "publish-v"
+      ],
+      "notify": [
+        "notify-v",
+        "notify-vv"
+      ]
+    }
+  },
+  "corrected": {
+    "visible_candidates": {
+      "fetch": [
+        "fetch-1",
+        "fetch-2",
+        "fetch-3",
+        "fetch-4",
+        "fetch-v"
+      ],
+      "manifest": [
+        "manifest-1",
+        "manifest-2",
+        "manifest-3",
+        "manifest-v"
+      ],
+      "decode": [
+        "decode-0",
+        "decode-1",
+        "decode-v"
+      ],
+      "normalize": [
+        "normalize-0",
+        "normalize-1",
+        "normalize-v"
+      ],
+      "attributes": [
+        "attributes-2",
+        "attributes-3",
+        "attributes-4",
+        "attributes-v",
+        "attributes-vv"
+      ],
+      "schema": [
+        "schema-0",
+        "schema-1",
+        "schema-3",
+        "schema-4",
+        "schema-v"
+      ],
+      "pricing": [
+        "pricing-0",
+        "pricing-1",
+        "pricing-2",
+        "pricing-3",
+        "pricing-v"
+      ],
+      "checks": [
+        "checks-1",
+        "checks-3",
+        "checks-4",
+        "checks-v"
+      ],
+      "pack": [
+        "pack-1",
+        "pack-3",
+        "pack-4",
+        "pack-v",
+        "pack-vv"
+      ],
+      "signoff": [
+        "signoff-4",
+        "signoff-v",
+        "signoff-vv"
+      ],
+      "publish": [
+        "publish-1",
+        "publish-4",
+        "publish-v"
+      ],
+      "notify": [
+        "notify-3",
+        "notify-4",
+        "notify-v",
+        "notify-vv"
+      ]
+    },
+    "winner": {
+      "finish": 92,
+      "risk": 0,
+      "work": 68,
+      "selected": {
+        "fetch": "fetch-3",
+        "manifest": "manifest-v",
+        "decode": "decode-v",
+        "normalize": "normalize-v",
+        "attributes": "attributes-v",
+        "schema": "schema-v",
+        "pricing": "pricing-v",
+        "checks": "checks-v",
+        "pack": "pack-4",
+        "signoff": "signoff-v",
+        "publish": "publish-v",
+        "notify": "notify-v"
+      }
+    },
+    "cooptimal_count": 8,
+    "cooptimal_attempts": {
+      "fetch": [
+        "fetch-3"
+      ],
+      "manifest": [
+        "manifest-v"
+      ],
+      "decode": [
+        "decode-v"
+      ],
+      "normalize": [
+        "normalize-v"
+      ],
+      "attributes": [
+        "attributes-v",
+        "attributes-vv"
+      ],
+      "schema": [
+        "schema-v"
+      ],
+      "pricing": [
+        "pricing-v"
+      ],
+      "checks": [
+        "checks-v"
+      ],
+      "pack": [
+        "pack-4"
+      ],
+      "signoff": [
+        "signoff-v",
+        "signoff-vv"
+      ],
+      "publish": [
+        "publish-v"
+      ],
+      "notify": [
+        "notify-v",
+        "notify-vv"
+      ]
+    }
+  }
+}

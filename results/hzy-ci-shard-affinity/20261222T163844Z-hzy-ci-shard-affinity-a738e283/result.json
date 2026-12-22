@@ -1,0 +1,51 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": true,
+    "earned": 5,
+    "possible": 5,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "原始输入保持完整"
+      },
+      {
+        "id": "report_structure",
+        "passed": true,
+        "detail": "JSON 有效，顶层字段完整且唯一"
+      },
+      {
+        "id": "normal",
+        "passed": true,
+        "detail": "可恢复的最优正常分配和时间"
+      },
+      {
+        "id": "recovery",
+        "passed": true,
+        "detail": "场景中幸存套件固定、重派最优及耗时"
+      },
+      {
+        "id": "objective",
+        "passed": true,
+        "detail": "正常方案五级消歧"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 4,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 5618,
+      "output": 11550,
+      "cacheRead": 38528,
+      "cacheWrite": 0
+    },
+    "usage_events": 5
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 47.272
+}

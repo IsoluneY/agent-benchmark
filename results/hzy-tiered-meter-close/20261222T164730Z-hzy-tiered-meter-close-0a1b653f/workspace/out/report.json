@@ -1,0 +1,562 @@
+{
+  "preclose": {
+    "visible_revisions": {
+      "N6": 1,
+      "N5": 1,
+      "N4": 1,
+      "N3": 1,
+      "N2": 1,
+      "N1": 1,
+      "D0": 1,
+      "D6": 1,
+      "D5": 1,
+      "D4": 2,
+      "D3": 1,
+      "D2": 1,
+      "D1": 1,
+      "N7": 1,
+      "D7": 1,
+      "D8": 1,
+      "W4": 1,
+      "W5": 1,
+      "D9": 1,
+      "N9": 1
+    },
+    "events": {
+      "N5": {
+        "revision": 1,
+        "pool": "Noon",
+        "local_day": 1,
+        "base_units": 3,
+        "overflow_units": 0,
+        "surcharge": 0,
+        "charge": 1875
+      },
+      "N1": {
+        "revision": 1,
+        "pool": "Z",
+        "local_day": 0,
+        "base_units": 4,
+        "overflow_units": 0,
+        "surcharge": 1320,
+        "charge": 3820
+      },
+      "D3": {
+        "revision": 1,
+        "pool": "Z",
+        "local_day": 0,
+        "base_units": 0,
+        "overflow_units": 4,
+        "surcharge": 0,
+        "charge": 5980
+      },
+      "D2": {
+        "revision": 1,
+        "pool": "Z",
+        "local_day": 0,
+        "base_units": 0,
+        "overflow_units": 5,
+        "surcharge": 625,
+        "charge": 8100
+      },
+      "D1": {
+        "revision": 1,
+        "pool": "Z",
+        "local_day": 0,
+        "base_units": 6,
+        "overflow_units": 0,
+        "surcharge": 750,
+        "charge": 6000
+      },
+      "D7": {
+        "revision": 1,
+        "pool": "Z",
+        "local_day": 0,
+        "base_units": 0,
+        "overflow_units": 4,
+        "surcharge": 500,
+        "charge": 6480
+      },
+      "D9": {
+        "revision": 1,
+        "pool": "Z",
+        "local_day": 0,
+        "base_units": 0,
+        "overflow_units": 2,
+        "surcharge": 250,
+        "charge": 3240
+      },
+      "N4": {
+        "revision": 1,
+        "pool": "Z",
+        "local_day": 1,
+        "base_units": 6,
+        "overflow_units": 0,
+        "surcharge": 0,
+        "charge": 3750
+      },
+      "N7": {
+        "revision": 1,
+        "pool": "Z",
+        "local_day": 1,
+        "base_units": 4,
+        "overflow_units": 0,
+        "surcharge": 0,
+        "charge": 2500
+      },
+      "N3": {
+        "revision": 1,
+        "pool": "Q",
+        "local_day": 0,
+        "base_units": 3,
+        "overflow_units": 2,
+        "surcharge": 0,
+        "charge": 4335
+      },
+      "N2": {
+        "revision": 1,
+        "pool": "Q",
+        "local_day": 0,
+        "base_units": 5,
+        "overflow_units": 0,
+        "surcharge": 1650,
+        "charge": 4775
+      },
+      "W4": {
+        "revision": 1,
+        "pool": "Q",
+        "local_day": 0,
+        "base_units": 0,
+        "overflow_units": 6,
+        "surcharge": 750,
+        "charge": 5610
+      },
+      "W5": {
+        "revision": 1,
+        "pool": "Q",
+        "local_day": 0,
+        "base_units": 0,
+        "overflow_units": 1,
+        "surcharge": 125,
+        "charge": 935
+      },
+      "N9": {
+        "revision": 1,
+        "pool": "Q",
+        "local_day": 0,
+        "base_units": 0,
+        "overflow_units": 3,
+        "surcharge": 0,
+        "charge": 3690
+      },
+      "D4": {
+        "revision": 2,
+        "pool": "Dawn",
+        "local_day": 0,
+        "base_units": 4,
+        "overflow_units": 0,
+        "surcharge": 0,
+        "charge": 3500
+      },
+      "D5": {
+        "revision": 1,
+        "pool": "Dawn",
+        "local_day": 1,
+        "base_units": 13,
+        "overflow_units": 2,
+        "surcharge": 1875,
+        "charge": 16240
+      },
+      "D8": {
+        "revision": 1,
+        "pool": "Dawn",
+        "local_day": 1,
+        "base_units": 0,
+        "overflow_units": 3,
+        "surcharge": 375,
+        "charge": 4860
+      }
+    },
+    "pools": {
+      "Noon": {
+        "precredit_cents": {
+          "Noon": 2
+        },
+        "payable_cents": {
+          "Noon": 0
+        },
+        "unallocated_credit": 2,
+        "subtotal_millicents": 1875
+      },
+      "Z": {
+        "precredit_cents": {
+          "Noon": 10,
+          "Dawn": 30
+        },
+        "payable_cents": {
+          "Noon": 10,
+          "Dawn": 23
+        },
+        "unallocated_credit": 0,
+        "subtotal_millicents": 39870
+      },
+      "Q": {
+        "precredit_cents": {
+          "Noon": 13,
+          "West": 6
+        },
+        "payable_cents": {
+          "Noon": 9,
+          "West": 6
+        },
+        "unallocated_credit": 0,
+        "subtotal_millicents": 19345
+      },
+      "Dawn": {
+        "precredit_cents": {
+          "Dawn": 25
+        },
+        "payable_cents": {
+          "Dawn": 23
+        },
+        "unallocated_credit": 0,
+        "subtotal_millicents": 24600
+      }
+    },
+    "tier_ledger": {
+      "Noon": {
+        "1": {
+          "allowance": 6,
+          "carry": 0,
+          "remaining": 3
+        }
+      },
+      "Z": {
+        "0": {
+          "allowance": 10,
+          "carry": 0,
+          "remaining": 0
+        },
+        "1": {
+          "allowance": 10,
+          "carry": 0,
+          "remaining": 0
+        }
+      },
+      "Q": {
+        "0": {
+          "allowance": 8,
+          "carry": 0,
+          "remaining": 0
+        }
+      },
+      "Dawn": {
+        "0": {
+          "allowance": 9,
+          "carry": 0,
+          "remaining": 5
+        },
+        "1": {
+          "allowance": 13,
+          "carry": 4,
+          "remaining": 0
+        }
+      }
+    }
+  },
+  "final": {
+    "visible_revisions": {
+      "W2": 1,
+      "W1": 1,
+      "N6": 1,
+      "N5": 1,
+      "N4": 1,
+      "N3": 1,
+      "N2": 2,
+      "N1": 1,
+      "D0": 1,
+      "D6": 1,
+      "D5": 1,
+      "D4": 2,
+      "D3": 1,
+      "D2": 1,
+      "D1": 2,
+      "N7": 1,
+      "N8": 1,
+      "D7": 2,
+      "D8": 1,
+      "W4": 2,
+      "W5": 1,
+      "D9": 1,
+      "N9": 1
+    },
+    "events": {
+      "W2": {
+        "revision": 1,
+        "pool": "Q",
+        "local_day": 0,
+        "base_units": 1,
+        "overflow_units": 0,
+        "surcharge": 125,
+        "charge": 500
+      },
+      "W1": {
+        "revision": 1,
+        "pool": "Q",
+        "local_day": 0,
+        "base_units": 3,
+        "overflow_units": 0,
+        "surcharge": 375,
+        "charge": 1500
+      },
+      "D4": {
+        "revision": 2,
+        "pool": "Q",
+        "local_day": 0,
+        "base_units": 0,
+        "overflow_units": 4,
+        "surcharge": 0,
+        "charge": 5980
+      },
+      "D3": {
+        "revision": 1,
+        "pool": "Q",
+        "local_day": 0,
+        "base_units": 0,
+        "overflow_units": 4,
+        "surcharge": 0,
+        "charge": 5980
+      },
+      "D2": {
+        "revision": 1,
+        "pool": "Q",
+        "local_day": 0,
+        "base_units": 0,
+        "overflow_units": 5,
+        "surcharge": 625,
+        "charge": 8100
+      },
+      "D1": {
+        "revision": 2,
+        "pool": "Q",
+        "local_day": 0,
+        "base_units": 3,
+        "overflow_units": 4,
+        "surcharge": 875,
+        "charge": 9480
+      },
+      "D7": {
+        "revision": 2,
+        "pool": "Q",
+        "local_day": 0,
+        "base_units": 0,
+        "overflow_units": 8,
+        "surcharge": 1000,
+        "charge": 12960
+      },
+      "W4": {
+        "revision": 2,
+        "pool": "Q",
+        "local_day": 0,
+        "base_units": 0,
+        "overflow_units": 2,
+        "surcharge": 0,
+        "charge": 1620
+      },
+      "W5": {
+        "revision": 1,
+        "pool": "Q",
+        "local_day": 0,
+        "base_units": 1,
+        "overflow_units": 0,
+        "surcharge": 125,
+        "charge": 500
+      },
+      "D9": {
+        "revision": 1,
+        "pool": "Q",
+        "local_day": 0,
+        "base_units": 0,
+        "overflow_units": 2,
+        "surcharge": 250,
+        "charge": 3240
+      },
+      "N5": {
+        "revision": 1,
+        "pool": "Noon",
+        "local_day": 1,
+        "base_units": 3,
+        "overflow_units": 0,
+        "surcharge": 0,
+        "charge": 1875
+      },
+      "N3": {
+        "revision": 1,
+        "pool": "Z",
+        "local_day": 0,
+        "base_units": 5,
+        "overflow_units": 0,
+        "surcharge": 0,
+        "charge": 3125
+      },
+      "N2": {
+        "revision": 2,
+        "pool": "Z",
+        "local_day": 0,
+        "base_units": 0,
+        "overflow_units": 0,
+        "surcharge": 0,
+        "charge": 0
+      },
+      "N1": {
+        "revision": 1,
+        "pool": "Z",
+        "local_day": 0,
+        "base_units": 4,
+        "overflow_units": 0,
+        "surcharge": 1320,
+        "charge": 3820
+      },
+      "N8": {
+        "revision": 1,
+        "pool": "Z",
+        "local_day": 0,
+        "base_units": 0,
+        "overflow_units": 5,
+        "surcharge": 0,
+        "charge": 6150
+      },
+      "N9": {
+        "revision": 1,
+        "pool": "Z",
+        "local_day": 0,
+        "base_units": 1,
+        "overflow_units": 2,
+        "surcharge": 0,
+        "charge": 3085
+      },
+      "N4": {
+        "revision": 1,
+        "pool": "Z",
+        "local_day": 1,
+        "base_units": 6,
+        "overflow_units": 0,
+        "surcharge": 0,
+        "charge": 3750
+      },
+      "D5": {
+        "revision": 1,
+        "pool": "Z",
+        "local_day": 1,
+        "base_units": 0,
+        "overflow_units": 15,
+        "surcharge": 1875,
+        "charge": 24300
+      },
+      "N7": {
+        "revision": 1,
+        "pool": "Z",
+        "local_day": 1,
+        "base_units": 4,
+        "overflow_units": 0,
+        "surcharge": 0,
+        "charge": 2500
+      },
+      "D8": {
+        "revision": 1,
+        "pool": "Z",
+        "local_day": 1,
+        "base_units": 0,
+        "overflow_units": 3,
+        "surcharge": 375,
+        "charge": 4860
+      }
+    },
+    "pools": {
+      "Q": {
+        "precredit_cents": {
+          "West": 4,
+          "Dawn": 46
+        },
+        "payable_cents": {
+          "West": 4,
+          "Dawn": 42
+        },
+        "unallocated_credit": 0,
+        "subtotal_millicents": 49860
+      },
+      "Noon": {
+        "precredit_cents": {
+          "Noon": 2
+        },
+        "payable_cents": {
+          "Noon": 0
+        },
+        "unallocated_credit": 2,
+        "subtotal_millicents": 1875
+      },
+      "Z": {
+        "precredit_cents": {
+          "Noon": 23,
+          "Dawn": 29
+        },
+        "payable_cents": {
+          "Noon": 23,
+          "Dawn": 22
+        },
+        "unallocated_credit": 0,
+        "subtotal_millicents": 51590
+      }
+    },
+    "tier_ledger": {
+      "Q": {
+        "0": {
+          "allowance": 8,
+          "carry": 0,
+          "remaining": 0
+        }
+      },
+      "Noon": {
+        "1": {
+          "allowance": 6,
+          "carry": 0,
+          "remaining": 3
+        }
+      },
+      "Z": {
+        "0": {
+          "allowance": 10,
+          "carry": 0,
+          "remaining": 0
+        },
+        "1": {
+          "allowance": 10,
+          "carry": 0,
+          "remaining": 0
+        }
+      }
+    }
+  },
+  "payable_delta": {
+    "Dawn": {
+      "Dawn": -23,
+      "Noon": 0,
+      "West": 0
+    },
+    "Noon": {
+      "Dawn": 0,
+      "Noon": 0,
+      "West": 0
+    },
+    "Q": {
+      "Dawn": 42,
+      "Noon": -9,
+      "West": -2
+    },
+    "Z": {
+      "Dawn": -1,
+      "Noon": 13,
+      "West": 0
+    }
+  }
+}

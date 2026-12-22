@@ -1,0 +1,240 @@
+{
+  "visible_revisions": {
+    "E01": 1,
+    "E02": 1,
+    "E03": 2,
+    "E04": 1,
+    "E05": 1,
+    "E06": 1,
+    "E07": 1,
+    "E08": 1,
+    "E09": 1,
+    "E10": 1,
+    "E11": 1,
+    "E12": 1,
+    "E13": 1,
+    "E14": 1,
+    "E15": 1,
+    "E16": 1,
+    "E17": 1,
+    "E18": 2,
+    "E19": 1,
+    "E20": 1,
+    "E21": 1,
+    "E22": 1,
+    "E23": 1,
+    "E24": 1,
+    "E25": 2,
+    "E26": 1,
+    "E27": 1,
+    "E28": 1,
+    "E29": 1,
+    "E30": 1,
+    "E31": 1,
+    "E32": 1
+  },
+  "close_day_6": {
+    "event_status": {
+      "E01": "received",
+      "E02": "received",
+      "E03": "received",
+      "E04": "received",
+      "E05": "received",
+      "E06": "transferred",
+      "E07": "reserved",
+      "E08": "reserved",
+      "E09": "held",
+      "E10": "rejected",
+      "E11": "transfer_rejected",
+      "E12": "reserved",
+      "E13": "replaced",
+      "E14": "cancelled",
+      "E15": "released",
+      "E16": "reserved",
+      "E17": "transferred",
+      "E18": "void",
+      "E19": "cancelled",
+      "E20": "rejected",
+      "E21": "cancelled",
+      "E22": "rejected",
+      "E23": "held"
+    },
+    "request_allocations": {
+      "E07": {
+        "south/T2": 6,
+        "south/J1": 6
+      },
+      "E08": {
+        "south/T1": 3,
+        "north/T1": 4
+      },
+      "E10": null,
+      "E12": {
+        "north/T1": 3,
+        "north/T3": 4
+      },
+      "E13": {
+        "north/T1": 4,
+        "south/T1": 2,
+        "north/J2": 6
+      },
+      "E16": {
+        "south/T2": 7,
+        "south/J1": 4
+      },
+      "E20": null,
+      "E22": null
+    },
+    "open_orders": {
+      "D": {
+        "south/T2": 7,
+        "south/J1": 4
+      }
+    },
+    "ending_lots": {
+      "north/T1": {
+        "held": false,
+        "free": 8
+      },
+      "south/T2": {
+        "held": false,
+        "free": 1
+      },
+      "north/T3": {
+        "held": false,
+        "free": 8
+      },
+      "south/J1": {
+        "held": false,
+        "free": 5
+      },
+      "north/J2": {
+        "held": true,
+        "free": 6
+      },
+      "south/T1": {
+        "held": false,
+        "free": 2
+      }
+    }
+  },
+  "close_day_10": {
+    "event_status": {
+      "E01": "received",
+      "E02": "received",
+      "E03": "received",
+      "E04": "received",
+      "E05": "received",
+      "E06": "transferred",
+      "E07": "reserved",
+      "E08": "reserved",
+      "E09": "held",
+      "E10": "rejected",
+      "E11": "transfer_rejected",
+      "E12": "reserved",
+      "E13": "replaced",
+      "E14": "cancelled",
+      "E15": "released",
+      "E16": "reserved",
+      "E17": "transferred",
+      "E18": "void",
+      "E19": "cancelled",
+      "E20": "rejected",
+      "E21": "cancelled",
+      "E22": "rejected",
+      "E23": "held",
+      "E24": "reserved",
+      "E25": "transfer_rejected",
+      "E26": "released",
+      "E27": "cancelled",
+      "E28": "reserved",
+      "E29": "received",
+      "E30": "reserved",
+      "E31": "not_open",
+      "E32": "rejected"
+    },
+    "request_allocations": {
+      "E07": {
+        "south/T2": 6,
+        "south/J1": 6
+      },
+      "E08": {
+        "south/T1": 3,
+        "north/T1": 4
+      },
+      "E10": null,
+      "E12": {
+        "north/T1": 3,
+        "north/T3": 4
+      },
+      "E13": {
+        "north/T1": 4,
+        "south/T1": 2,
+        "north/J2": 6
+      },
+      "E16": {
+        "south/T2": 7,
+        "south/J1": 4
+      },
+      "E20": null,
+      "E22": null,
+      "E24": {
+        "south/J1": 5
+      },
+      "E28": {
+        "south/J1": 4,
+        "north/J2": 2,
+        "north/T3": 4
+      },
+      "E30": {
+        "north/T3": 4,
+        "south/T4": 6
+      },
+      "E32": null
+    },
+    "open_orders": {
+      "G": {
+        "south/J1": 5
+      },
+      "H": {
+        "south/J1": 4,
+        "north/J2": 2,
+        "north/T3": 4
+      },
+      "I": {
+        "north/T3": 4,
+        "south/T4": 6
+      }
+    },
+    "ending_lots": {
+      "north/T1": {
+        "held": false,
+        "free": 8
+      },
+      "south/T2": {
+        "held": false,
+        "free": 8
+      },
+      "north/T3": {
+        "held": false,
+        "free": 0
+      },
+      "south/J1": {
+        "held": false,
+        "free": 0
+      },
+      "north/J2": {
+        "held": false,
+        "free": 4
+      },
+      "south/T1": {
+        "held": false,
+        "free": 2
+      },
+      "south/T4": {
+        "held": false,
+        "free": 3
+      }
+    }
+  }
+}

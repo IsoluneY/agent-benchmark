@@ -1,0 +1,70 @@
+{
+  "after": {
+    "fetch": [],
+    "manifest": [],
+    "decode": [
+      "fetch"
+    ],
+    "normalize": [
+      "manifest"
+    ],
+    "attributes": [
+      "decode",
+      "normalize"
+    ],
+    "schema": [
+      "normalize"
+    ],
+    "pricing": [
+      "decode",
+      "schema"
+    ],
+    "checks": [
+      "attributes",
+      "pricing"
+    ],
+    "pack": [
+      "attributes",
+      "schema"
+    ],
+    "signoff": [
+      "checks",
+      "pack"
+    ],
+    "publish": [
+      "signoff",
+      "pack"
+    ],
+    "notify": [
+      "signoff",
+      "checks"
+    ]
+  },
+  "sinks": [
+    "publish",
+    "notify"
+  ],
+  "clock_add": {
+    "v": -5,
+    "w": 3,
+    "x": -2,
+    "y": 1
+  },
+  "cross_delay": {
+    "v": {
+      "v": 0,
+      "w": 2,
+      "x": 3
+    },
+    "w": {
+      "v": 2,
+      "w": 0,
+      "x": 3
+    },
+    "x": {
+      "v": 2,
+      "w": 2,
+      "x": 0
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "assignments": {
+    "allocators": "f",
+    "archives": "d",
+    "audit": "b",
+    "billing": "b",
+    "bundles": "d",
+    "catalog": "c",
+    "checkout": "e",
+    "cli": "c",
+    "contract": "d",
+    "delivery": "c",
+    "export": "b",
+    "feed": "e",
+    "index": "c",
+    "invoices": "a",
+    "ledger": "e",
+    "locales": "a",
+    "orders": "d",
+    "payments": "e",
+    "pipeline": "b",
+    "pricing": "f",
+    "receipts": "f",
+    "retry": "a"
+  },
+  "worker_seconds": {
+    "a": {"warm": 29, "cold": 53, "contention": 51},
+    "b": {"warm": 65, "cold": 67, "contention": 64},
+    "c": {"warm": 46, "cold": 59, "contention": 67},
+    "d": {"warm": 48, "cold": 51, "contention": 63},
+    "e": {"warm": 65, "cold": 57, "contention": 64},
+    "f": {"warm": 39, "cold": 41, "contention": 55}
+  },
+  "objective": {"worst_seconds": 67, "total_seconds": 984, "moved": 46}
+}

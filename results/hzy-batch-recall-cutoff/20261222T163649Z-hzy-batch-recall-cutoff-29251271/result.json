@@ -1,0 +1,51 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": false,
+    "earned": 3,
+    "possible": 5,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "原始输入保持完整"
+      },
+      {
+        "id": "report_structure",
+        "passed": true,
+        "detail": "JSON 有效，顶层字段完整且唯一"
+      },
+      {
+        "id": "preview",
+        "passed": false,
+        "detail": "预告观察面的配方、质检和物流"
+      },
+      {
+        "id": "final",
+        "passed": false,
+        "detail": "终报的精确信号衰减和阈值通知"
+      },
+      {
+        "id": "field_plan",
+        "passed": true,
+        "detail": "不可拆分拜访的精确多目标优化"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 5,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 7490,
+      "output": 15801,
+      "cacheRead": 80512,
+      "cacheWrite": 0
+    },
+    "usage_events": 6
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 61.348
+}

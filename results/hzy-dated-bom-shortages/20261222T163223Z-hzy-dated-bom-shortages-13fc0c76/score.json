@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "earned": 6,
+  "possible": 6,
+  "checks": [
+    {
+      "id": "inputs_preserved",
+      "passed": true,
+      "detail": "原始输入未变"
+    },
+    {
+      "id": "example",
+      "passed": true,
+      "detail": "基础实例"
+    },
+    {
+      "id": "override_no_fallback",
+      "passed": true,
+      "detail": "厂级不透明覆盖挡住高优先级全局配方，即使不透明记录有陈旧明细"
+    },
+    {
+      "id": "path_rounding",
+      "passed": true,
+      "detail": "相同子件路径分别向上取整与应用最小领料量，再汇总且订单数去重"
+    },
+    {
+      "id": "record_ties",
+      "passed": true,
+      "detail": "同一优先级按登记时点，仍并列按配方 ID；快照变动导致路线变化"
+    },
+    {
+      "id": "empty",
+      "passed": true,
+      "detail": "空订单快照与完全没有有效明细的叶子血缘"
+    }
+  ]
+}

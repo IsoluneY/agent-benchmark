@@ -1,0 +1,403 @@
+{
+  "cluster_ledger": {
+    "desktop": {
+      "A": {
+        "TA": {
+          "adjusted": 355,
+          "converted": 2,
+          "gross": 505,
+          "n": 2
+        }
+      },
+      "B": {
+        "TB": {
+          "adjusted": 525,
+          "converted": 2,
+          "gross": 555,
+          "n": 2
+        },
+        "TC": {
+          "adjusted": 190,
+          "converted": 1,
+          "gross": 190,
+          "n": 1
+        }
+      }
+    },
+    "mobile": {
+      "A": {
+        "TE": {
+          "adjusted": 885,
+          "converted": 3,
+          "gross": 1255,
+          "n": 4
+        },
+        "TH": {
+          "adjusted": 300,
+          "converted": 1,
+          "gross": 300,
+          "n": 1
+        }
+      },
+      "B": {
+        "TF": {
+          "adjusted": 220,
+          "converted": 1,
+          "gross": 220,
+          "n": 2
+        },
+        "TG": {
+          "adjusted": 990,
+          "converted": 3,
+          "gross": 1095,
+          "n": 4
+        }
+      }
+    }
+  },
+  "effects": {
+    "capped_cents_lift": [
+      -237,
+      8
+    ],
+    "conversion_lift": [
+      -3,
+      20
+    ]
+  },
+  "enrolled": {
+    "U03": {
+      "arm": "B",
+      "first": "e3",
+      "metrics": {
+        "adjusted": 175,
+        "converted": 1,
+        "gross": 175,
+        "n": 1
+      },
+      "orders": [
+        "o5"
+      ],
+      "stratum": "desktop",
+      "tenant": "TB"
+    },
+    "U05": {
+      "arm": "B",
+      "first": "e6",
+      "metrics": {
+        "adjusted": 190,
+        "converted": 1,
+        "gross": 190,
+        "n": 1
+      },
+      "orders": [
+        "o7"
+      ],
+      "stratum": "desktop",
+      "tenant": "TC"
+    },
+    "U07": {
+      "arm": "A",
+      "first": "e9",
+      "metrics": {
+        "adjusted": 115,
+        "converted": 1,
+        "gross": 115,
+        "n": 1
+      },
+      "orders": [
+        "o10"
+      ],
+      "stratum": "mobile",
+      "tenant": "TE"
+    },
+    "U09": {
+      "arm": "B",
+      "first": "e11",
+      "metrics": {
+        "adjusted": 0,
+        "converted": 0,
+        "gross": 0,
+        "n": 1
+      },
+      "orders": [
+        "o12"
+      ],
+      "stratum": "mobile",
+      "tenant": "TF"
+    },
+    "U10": {
+      "arm": "B",
+      "first": "e12",
+      "metrics": {
+        "adjusted": 190,
+        "converted": 1,
+        "gross": 190,
+        "n": 1
+      },
+      "orders": [
+        "o13"
+      ],
+      "stratum": "mobile",
+      "tenant": "TG"
+    },
+    "U11": {
+      "arm": "B",
+      "first": "e13",
+      "metrics": {
+        "adjusted": 400,
+        "converted": 1,
+        "gross": 490,
+        "n": 1
+      },
+      "orders": [
+        "o14"
+      ],
+      "stratum": "mobile",
+      "tenant": "TG"
+    },
+    "U12": {
+      "arm": "A",
+      "first": "e14",
+      "metrics": {
+        "adjusted": 400,
+        "converted": 1,
+        "gross": 800,
+        "n": 1
+      },
+      "orders": [
+        "o15"
+      ],
+      "stratum": "mobile",
+      "tenant": "TE"
+    },
+    "U13": {
+      "arm": "A",
+      "first": "x13",
+      "metrics": {
+        "adjusted": 5,
+        "converted": 1,
+        "gross": 5,
+        "n": 1
+      },
+      "orders": [
+        "o13a",
+        "o13b"
+      ],
+      "stratum": "desktop",
+      "tenant": "TA"
+    },
+    "U14": {
+      "arm": "B",
+      "first": "x14",
+      "metrics": {
+        "adjusted": 350,
+        "converted": 1,
+        "gross": 380,
+        "n": 1
+      },
+      "orders": [
+        "o14a",
+        "o14b"
+      ],
+      "stratum": "desktop",
+      "tenant": "TB"
+    },
+    "U15": {
+      "arm": "A",
+      "first": "x15",
+      "metrics": {
+        "adjusted": 350,
+        "converted": 1,
+        "gross": 500,
+        "n": 1
+      },
+      "orders": [
+        "o15a"
+      ],
+      "stratum": "desktop",
+      "tenant": "TA"
+    },
+    "U17": {
+      "arm": "A",
+      "first": "x17",
+      "metrics": {
+        "adjusted": 370,
+        "converted": 1,
+        "gross": 370,
+        "n": 1
+      },
+      "orders": [
+        "o17a"
+      ],
+      "stratum": "mobile",
+      "tenant": "TE"
+    },
+    "U18": {
+      "arm": "B",
+      "first": "x18",
+      "metrics": {
+        "adjusted": 220,
+        "converted": 1,
+        "gross": 220,
+        "n": 1
+      },
+      "orders": [
+        "o18a"
+      ],
+      "stratum": "mobile",
+      "tenant": "TF"
+    },
+    "U19": {
+      "arm": "B",
+      "first": "x19",
+      "metrics": {
+        "adjusted": 0,
+        "converted": 0,
+        "gross": 0,
+        "n": 1
+      },
+      "orders": [],
+      "stratum": "mobile",
+      "tenant": "TG"
+    },
+    "U20": {
+      "arm": "A",
+      "first": "x20",
+      "metrics": {
+        "adjusted": 300,
+        "converted": 1,
+        "gross": 300,
+        "n": 1
+      },
+      "orders": [
+        "o20a"
+      ],
+      "stratum": "mobile",
+      "tenant": "TH"
+    },
+    "U23": {
+      "arm": "A",
+      "first": "x23",
+      "metrics": {
+        "adjusted": 0,
+        "converted": 0,
+        "gross": -30,
+        "n": 1
+      },
+      "orders": [
+        "o23a",
+        "o23b"
+      ],
+      "stratum": "mobile",
+      "tenant": "TE"
+    },
+    "U24": {
+      "arm": "B",
+      "first": "x24",
+      "metrics": {
+        "adjusted": 400,
+        "converted": 1,
+        "gross": 415,
+        "n": 1
+      },
+      "orders": [
+        "o24a"
+      ],
+      "stratum": "mobile",
+      "tenant": "TG"
+    }
+  },
+  "leave_one_tenant_out": {
+    "TA": {
+      "capped_cents_lift": null,
+      "conversion_lift": null
+    },
+    "TB": {
+      "capped_cents_lift": [
+        -353,
+        8
+      ],
+      "conversion_lift": [
+        -3,
+        20
+      ]
+    },
+    "TC": {
+      "capped_cents_lift": [
+        -121,
+        8
+      ],
+      "conversion_lift": [
+        -3,
+        20
+      ]
+    },
+    "TE": {
+      "capped_cents_lift": [
+        -213,
+        4
+      ],
+      "conversion_lift": [
+        -9,
+        40
+      ]
+    },
+    "TF": {
+      "capped_cents_lift": [
+        93,
+        8
+      ],
+      "conversion_lift": [
+        -3,
+        40
+      ]
+    },
+    "TG": {
+      "capped_cents_lift": [
+        -567,
+        8
+      ],
+      "conversion_lift": [
+        -9,
+        40
+      ]
+    },
+    "TH": {
+      "capped_cents_lift": [
+        -6,
+        1
+      ],
+      "conversion_lift": [
+        -3,
+        40
+      ]
+    }
+  },
+  "status": {
+    "U01": "crossover",
+    "U02": "preexisting",
+    "U03": "enrolled",
+    "U04": "crossover",
+    "U05": "enrolled",
+    "U06": "mismatch",
+    "U07": "enrolled",
+    "U08": "crossover",
+    "U09": "enrolled",
+    "U10": "enrolled",
+    "U11": "enrolled",
+    "U12": "enrolled",
+    "U13": "enrolled",
+    "U14": "enrolled",
+    "U15": "enrolled",
+    "U16": "mismatch",
+    "U17": "enrolled",
+    "U18": "enrolled",
+    "U19": "enrolled",
+    "U20": "enrolled",
+    "U21": "right_censored",
+    "U22": "mismatch",
+    "U23": "enrolled",
+    "U24": "enrolled"
+  }
+}

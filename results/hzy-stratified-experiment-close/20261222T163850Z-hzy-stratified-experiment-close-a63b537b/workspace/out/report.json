@@ -1,0 +1,358 @@
+{
+  "status": {
+    "U01": "crossover",
+    "U02": "preexisting",
+    "U03": "enrolled",
+    "U04": "crossover",
+    "U05": "enrolled",
+    "U06": "enrolled",
+    "U07": "enrolled",
+    "U08": "crossover",
+    "U09": "enrolled",
+    "U10": "enrolled",
+    "U11": "enrolled",
+    "U12": "enrolled",
+    "U13": "enrolled",
+    "U14": "enrolled",
+    "U15": "enrolled",
+    "U16": "preexisting",
+    "U17": "enrolled",
+    "U18": "enrolled",
+    "U19": "enrolled",
+    "U20": "enrolled",
+    "U21": "right_censored",
+    "U22": "mismatch",
+    "U23": "enrolled",
+    "U24": "enrolled"
+  },
+  "enrolled": {
+    "U03": {
+      "first": "e3",
+      "tenant": "TB",
+      "arm": "B",
+      "stratum": "desktop",
+      "orders": [
+        "o5"
+      ],
+      "metrics": {
+        "n": 1,
+        "converted": 1,
+        "gross": 175,
+        "adjusted": 175
+      }
+    },
+    "U05": {
+      "first": "e6",
+      "tenant": "TC",
+      "arm": "B",
+      "stratum": "desktop",
+      "orders": [
+        "o7"
+      ],
+      "metrics": {
+        "n": 1,
+        "converted": 1,
+        "gross": 190,
+        "adjusted": 190
+      }
+    },
+    "U06": {
+      "first": "e8",
+      "tenant": "TD",
+      "arm": "A",
+      "stratum": "desktop",
+      "orders": [
+        "o9"
+      ],
+      "metrics": {
+        "n": 1,
+        "converted": 1,
+        "gross": 310,
+        "adjusted": 310
+      }
+    },
+    "U07": {
+      "first": "e9",
+      "tenant": "TE",
+      "arm": "A",
+      "stratum": "mobile",
+      "orders": [
+        "o10"
+      ],
+      "metrics": {
+        "n": 1,
+        "converted": 1,
+        "gross": 115,
+        "adjusted": 115
+      }
+    },
+    "U09": {
+      "first": "e11",
+      "tenant": "TF",
+      "arm": "B",
+      "stratum": "mobile",
+      "orders": [
+        "o12"
+      ],
+      "metrics": {
+        "n": 1,
+        "converted": 0,
+        "gross": 0,
+        "adjusted": 0
+      }
+    },
+    "U10": {
+      "first": "e12",
+      "tenant": "TG",
+      "arm": "B",
+      "stratum": "mobile",
+      "orders": [
+        "o13"
+      ],
+      "metrics": {
+        "n": 1,
+        "converted": 1,
+        "gross": 190,
+        "adjusted": 190
+      }
+    },
+    "U11": {
+      "first": "e13",
+      "tenant": "TG",
+      "arm": "B",
+      "stratum": "mobile",
+      "orders": [
+        "o14"
+      ],
+      "metrics": {
+        "n": 1,
+        "converted": 1,
+        "gross": 490,
+        "adjusted": 400
+      }
+    },
+    "U12": {
+      "first": "e14",
+      "tenant": "TE",
+      "arm": "A",
+      "stratum": "mobile",
+      "orders": [
+        "o15"
+      ],
+      "metrics": {
+        "n": 1,
+        "converted": 1,
+        "gross": 800,
+        "adjusted": 400
+      }
+    },
+    "U13": {
+      "first": "x13",
+      "tenant": "TA",
+      "arm": "A",
+      "stratum": "desktop",
+      "orders": [
+        "o13a",
+        "o13b"
+      ],
+      "metrics": {
+        "n": 1,
+        "converted": 1,
+        "gross": 5,
+        "adjusted": 5
+      }
+    },
+    "U14": {
+      "first": "x14",
+      "tenant": "TB",
+      "arm": "B",
+      "stratum": "desktop",
+      "orders": [
+        "o14a",
+        "o14b"
+      ],
+      "metrics": {
+        "n": 1,
+        "converted": 1,
+        "gross": 380,
+        "adjusted": 350
+      }
+    },
+    "U15": {
+      "first": "x15",
+      "tenant": "TA",
+      "arm": "A",
+      "stratum": "desktop",
+      "orders": [
+        "o15a"
+      ],
+      "metrics": {
+        "n": 1,
+        "converted": 1,
+        "gross": 500,
+        "adjusted": 350
+      }
+    },
+    "U17": {
+      "first": "x17",
+      "tenant": "TE",
+      "arm": "A",
+      "stratum": "mobile",
+      "orders": [
+        "o17a"
+      ],
+      "metrics": {
+        "n": 1,
+        "converted": 1,
+        "gross": 370,
+        "adjusted": 370
+      }
+    },
+    "U18": {
+      "first": "x18",
+      "tenant": "TF",
+      "arm": "B",
+      "stratum": "mobile",
+      "orders": [
+        "o18a"
+      ],
+      "metrics": {
+        "n": 1,
+        "converted": 1,
+        "gross": 220,
+        "adjusted": 220
+      }
+    },
+    "U19": {
+      "first": "x19",
+      "tenant": "TG",
+      "arm": "B",
+      "stratum": "mobile",
+      "orders": [],
+      "metrics": {
+        "n": 1,
+        "converted": 0,
+        "gross": 0,
+        "adjusted": 0
+      }
+    },
+    "U20": {
+      "first": "x20",
+      "tenant": "TH",
+      "arm": "A",
+      "stratum": "mobile",
+      "orders": [
+        "o20a"
+      ],
+      "metrics": {
+        "n": 1,
+        "converted": 1,
+        "gross": 300,
+        "adjusted": 300
+      }
+    },
+    "U23": {
+      "first": "x23",
+      "tenant": "TE",
+      "arm": "A",
+      "stratum": "mobile",
+      "orders": [
+        "o23a",
+        "o23b"
+      ],
+      "metrics": {
+        "n": 1,
+        "converted": 0,
+        "gross": -30,
+        "adjusted": 0
+      }
+    },
+    "U24": {
+      "first": "x24",
+      "tenant": "TG",
+      "arm": "B",
+      "stratum": "mobile",
+      "orders": [
+        "o24a"
+      ],
+      "metrics": {
+        "n": 1,
+        "converted": 1,
+        "gross": 415,
+        "adjusted": 400
+      }
+    }
+  },
+  "cluster_ledger": {
+    "desktop": {
+      "A": {
+        "TD": {
+          "n": 1,
+          "converted": 1,
+          "gross": 310,
+          "adjusted": 310
+        },
+        "TA": {
+          "n": 2,
+          "converted": 2,
+          "gross": 505,
+          "adjusted": 355
+        }
+      },
+      "B": {
+        "TB": {
+          "n": 2,
+          "converted": 2,
+          "gross": 555,
+          "adjusted": 525
+        },
+        "TC": {
+          "n": 1,
+          "converted": 1,
+          "gross": 190,
+          "adjusted": 190
+        }
+      }
+    },
+    "mobile": {
+      "A": {
+        "TE": {
+          "n": 4,
+          "converted": 3,
+          "gross": 1255,
+          "adjusted": 885
+        },
+        "TH": {
+          "n": 1,
+          "converted": 1,
+          "gross": 300,
+          "adjusted": 300
+        }
+      },
+      "B": {
+        "TF": {
+          "n": 2,
+          "converted": 1,
+          "gross": 220,
+          "adjusted": 220
+        },
+        "TG": {
+          "n": 4,
+          "converted": 3,
+          "gross": 1095,
+          "adjusted": 990
+        }
+      }
+    }
+  },
+  "effects": {
+    "conversion_lift": [
+      -3,
+      20
+    ],
+    "capped_cents_lift": [
+      -449,
+      8
+    ]
+  }
+}

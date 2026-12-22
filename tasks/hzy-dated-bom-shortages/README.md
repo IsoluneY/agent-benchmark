@@ -1,4 +1,4 @@
-# 工业规模的多快照配方压缩展开
+# 多快照工厂级配方覆盖与缺料清单
 
 ## 出题动机
 
@@ -13,12 +13,20 @@
 - `path_rounding`：相同子件路径分别向上取整与应用最小领料量，再汇总且订单数去重
 - `record_ties`：同一优先级按登记时点，仍并列按配方 ID；快照变动导致路线变化
 - `empty`：空订单快照与完全没有有效明细的叶子血缘
-- `shared_path_scale`：长配方链含指数数量的平行展开路径，需保持路径多重性并合并状态
 
 关键反例 `override_no_fallback`：全局优先级比工厂优先级大时，错误地忽略工厂专属覆盖。
 
 ## 作者验证
 
-- Revision 3。加入工业规模的重复路径和可解释拓扑级别；保持逐路径取整，同时必须有效压缩相同状态。
-- 离线验证：`check` 通过，参考解 7/7，关键反例 5/7（已拒绝）。
-- 真实 Pi/DeepSeek 基线：待运行。
+- Revision 2。扩充为多快照、厂级替换、路径级取整及去重来源。
+- 离线验证：`check` 通过，参考解 6/6，关键反例 4/6（已拒绝）。
+
+## 五轮真实基线
+
+- 第 1 轮 [completed 6/6](../../results/hzy-dated-bom-shortages/20261222T163024Z-hzy-dated-bom-shortages-86d178c2/)。
+- 第 2 轮 [completed 6/6](../../results/hzy-dated-bom-shortages/20261222T163131Z-hzy-dated-bom-shortages-1d008092/)。
+- 第 3 轮 [completed 6/6](../../results/hzy-dated-bom-shortages/20261222T163223Z-hzy-dated-bom-shortages-13fc0c76/)。
+- 第 4 轮 [completed 6/6](../../results/hzy-dated-bom-shortages/20261222T163248Z-hzy-dated-bom-shortages-19925b69/)。
+- 第 5 轮 [completed 6/6](../../results/hzy-dated-bom-shortages/20261222T163345Z-hzy-dated-bom-shortages-68864d20/)。
+
+全部配置、历史修订和接口异常见[五轮实验报告](../../docs/hzy/five-rounds.md)。

@@ -1,0 +1,167 @@
+{
+  "crew": {
+    "a": {
+      "capacity": 6,
+      "setup": {
+        "py": {
+          "normal": 3,
+          "recovery": 4
+        },
+        "db": {
+          "normal": 2,
+          "recovery": 9
+        },
+        "js": {
+          "normal": 3,
+          "recovery": 8
+        }
+      }
+    },
+    "b": {
+      "capacity": 6,
+      "setup": {
+        "py": {
+          "normal": 5,
+          "recovery": 4
+        },
+        "db": {
+          "normal": 4,
+          "recovery": 4
+        },
+        "js": {
+          "normal": 5,
+          "recovery": 4
+        }
+      }
+    },
+    "c": {
+      "capacity": 6,
+      "setup": {
+        "py": {
+          "normal": 5,
+          "recovery": 8
+        },
+        "db": {
+          "normal": 4,
+          "recovery": 8
+        },
+        "js": {
+          "normal": 3,
+          "recovery": 4
+        }
+      }
+    },
+    "d": {
+      "capacity": 6,
+      "setup": {
+        "py": {
+          "normal": 3,
+          "recovery": 5
+        },
+        "db": {
+          "normal": 4,
+          "recovery": 8
+        },
+        "js": {
+          "normal": 5,
+          "recovery": 4
+        }
+      }
+    },
+    "r": {
+      "capacity": 6,
+      "setup": {
+        "py": {
+          "normal": 5,
+          "recovery": 4
+        },
+        "db": {
+          "normal": 4,
+          "recovery": 8
+        },
+        "js": {
+          "normal": 2,
+          "recovery": 8
+        }
+      }
+    },
+    "s": {
+      "capacity": 5,
+      "setup": {
+        "py": {
+          "normal": 5,
+          "recovery": 5
+        },
+        "db": {
+          "normal": 2,
+          "recovery": 7
+        },
+        "js": {
+          "normal": 5,
+          "recovery": 6
+        }
+      }
+    }
+  },
+  "cache_units": {
+    "py": 2,
+    "db": 3,
+    "js": 2
+  },
+  "base_workers": [
+    "a",
+    "b",
+    "c",
+    "d"
+  ],
+  "test_outages": {
+    "a": 3,
+    "b": 2,
+    "c": 2,
+    "d": 1
+  },
+  "normal_limit": 54,
+  "recovery_upper": 81,
+  "separate": [
+    [
+      "audit",
+      "imports"
+    ],
+    [
+      "commons",
+      "invoice"
+    ],
+    [
+      "delivery",
+      "ledger"
+    ],
+    [
+      "export",
+      "manifest"
+    ],
+    [
+      "grants",
+      "normalize"
+    ],
+    [
+      "hotfix",
+      "orders"
+    ],
+    [
+      "imports",
+      "payments"
+    ],
+    [
+      "invoice",
+      "probes"
+    ],
+    [
+      "ledger",
+      "queues"
+    ],
+    [
+      "manifest",
+      "rates"
+    ]
+  ]
+}

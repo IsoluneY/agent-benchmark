@@ -1,0 +1,51 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": true,
+    "earned": 5,
+    "possible": 5,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "原始输入保持完整"
+      },
+      {
+        "id": "report_structure",
+        "passed": true,
+        "detail": "JSON 有效，顶层字段完整且唯一"
+      },
+      {
+        "id": "preclose",
+        "passed": true,
+        "detail": "预账单池归属、阶梯与分币"
+      },
+      {
+        "id": "final",
+        "passed": true,
+        "detail": "跨账户共享档及追溯更正、池级抵扣"
+      },
+      {
+        "id": "payable_delta",
+        "passed": true,
+        "detail": "池和账户在两版账单上的有符号差额"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 3,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 8299,
+      "output": 18197,
+      "cacheRead": 45056,
+      "cacheWrite": 0
+    },
+    "usage_events": 4
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 66.188
+}

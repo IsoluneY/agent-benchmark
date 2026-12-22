@@ -1,0 +1,200 @@
+{
+  "audit": {
+    "normal": 8,
+    "recovery": 14,
+    "current": "a",
+    "eligible": [
+      "a",
+      "d",
+      "r",
+      "s"
+    ],
+    "runtime": "py"
+  },
+  "commons": {
+    "normal": 8,
+    "recovery": 12,
+    "current": "b",
+    "eligible": [
+      "b",
+      "d",
+      "s"
+    ],
+    "runtime": "py"
+  },
+  "delivery": {
+    "normal": 12,
+    "recovery": 10,
+    "current": "c",
+    "eligible": [
+      "a",
+      "c",
+      "r",
+      "s"
+    ],
+    "runtime": "py"
+  },
+  "export": {
+    "normal": 13,
+    "recovery": 8,
+    "current": "d",
+    "eligible": [
+      "a",
+      "b",
+      "d",
+      "r",
+      "s"
+    ],
+    "runtime": "db"
+  },
+  "grants": {
+    "normal": 10,
+    "recovery": 14,
+    "current": "a",
+    "eligible": [
+      "a",
+      "b",
+      "d",
+      "r",
+      "s"
+    ],
+    "runtime": "db"
+  },
+  "hotfix": {
+    "normal": 7,
+    "recovery": 9,
+    "current": "b",
+    "eligible": [
+      "b",
+      "c",
+      "d",
+      "r",
+      "s"
+    ],
+    "runtime": "js"
+  },
+  "imports": {
+    "normal": 9,
+    "recovery": 13,
+    "current": "c",
+    "eligible": [
+      "a",
+      "c",
+      "d",
+      "s"
+    ],
+    "runtime": "py"
+  },
+  "invoice": {
+    "normal": 8,
+    "recovery": 10,
+    "current": "d",
+    "eligible": [
+      "b",
+      "d",
+      "r",
+      "s"
+    ],
+    "runtime": "py"
+  },
+  "ledger": {
+    "normal": 10,
+    "recovery": 15,
+    "current": "a",
+    "eligible": [
+      "a",
+      "d",
+      "r",
+      "s"
+    ],
+    "runtime": "py"
+  },
+  "manifest": {
+    "normal": 9,
+    "recovery": 13,
+    "current": "b",
+    "eligible": [
+      "a",
+      "b",
+      "d",
+      "r",
+      "s"
+    ],
+    "runtime": "db"
+  },
+  "normalize": {
+    "normal": 8,
+    "recovery": 9,
+    "current": "c",
+    "eligible": [
+      "a",
+      "c",
+      "r",
+      "s"
+    ],
+    "runtime": "py"
+  },
+  "orders": {
+    "normal": 7,
+    "recovery": 12,
+    "current": "d",
+    "eligible": [
+      "b",
+      "c",
+      "d",
+      "s"
+    ],
+    "runtime": "db"
+  },
+  "payments": {
+    "normal": 13,
+    "recovery": 16,
+    "current": "a",
+    "eligible": [
+      "a",
+      "b",
+      "d",
+      "r",
+      "s"
+    ],
+    "runtime": "py"
+  },
+  "probes": {
+    "normal": 12,
+    "recovery": 11,
+    "current": "b",
+    "eligible": [
+      "a",
+      "b",
+      "d",
+      "r",
+      "s"
+    ],
+    "runtime": "js"
+  },
+  "queues": {
+    "normal": 9,
+    "recovery": 16,
+    "current": "c",
+    "eligible": [
+      "b",
+      "c",
+      "d",
+      "r",
+      "s"
+    ],
+    "runtime": "js"
+  },
+  "rates": {
+    "normal": 7,
+    "recovery": 9,
+    "current": "d",
+    "eligible": [
+      "a",
+      "d",
+      "r",
+      "s"
+    ],
+    "runtime": "js"
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "allocators": {
+    "runtime": "py",
+    "current": "f",
+    "move_cost": 4,
+    "seconds": {
+      "warm": 10,
+      "cold": 7,
+      "contention": 16
+    },
+    "eligible": [
+      "d",
+      "f"
+    ]
+  },
+  "archives": {
+    "runtime": "js",
+    "current": "a",
+    "move_cost": 7,
+    "seconds": {
+      "warm": 9,
+      "cold": 13,
+      "contention": 20
+    },
+    "eligible": [
+      "a",
+      "d",
+      "f"
+    ]
+  },
+  "audit": {
+    "runtime": "js",
+    "current": "b",
+    "move_cost": 6,
+    "seconds": {
+      "warm": 13,
+      "cold": 17,
+      "contention": 13
+    },
+    "eligible": [
+      "b",
+      "d",
+      "e"
+    ]
+  },
+  "billing": {
+    "runtime": "js",
+    "current": "a",
+    "move_cost": 3,
+    "seconds": {
+      "warm": 14,
+      "cold": 16,
+      "contention": 13
+    },
+    "eligible": [
+      "a",
+      "b",
+      "f"
+    ]
+  },
+  "bundles": {
+    "runtime": "db",
+    "current": "d",
+    "move_cost": 4,
+    "seconds": {
+      "warm": 8,
+      "cold": 10,
+      "contention": 15
+    },
+    "eligible": [
+      "c",
+      "d"
+    ]
+  },
+  "catalog": {
+    "runtime": "db",
+    "current": "d",
+    "move_cost": 5,
+    "seconds": {
+      "warm": 11,
+      "cold": 17,
+      "contention": 15
+    },
+    "eligible": [
+      "a",
+      "c",
+      "d"
+    ]
+  },
+  "checkout": {
+    "runtime": "db",
+    "current": "c",
+    "move_cost": 6,
+    "seconds": {
+      "warm": 11,
+      "cold": 7,
+      "contention": 11
+    },
+    "eligible": [
+      "a",
+      "c",
+      "e"
+    ]
+  },
+  "cli": {
+    "runtime": "db",
+    "current": "c",
+    "move_cost": 5,
+    "seconds": {
+      "warm": 7,
+      "cold": 10,
+      "contention": 18
+    },
+    "eligible": [
+      "c",
+      "d",
+      "f"
+    ]
+  },
+  "contract": {
+    "runtime": "js",
+    "current": "e",
+    "move_cost": 2,
+    "seconds": {
+      "warm": 14,
+      "cold": 10,
+      "contention": 10
+    },
+    "eligible": [
+      "d",
+      "e"
+    ]
+  },
+  "delivery": {
+    "runtime": "db",
+    "current": "c",
+    "move_cost": 3,
+    "seconds": {
+      "warm": 13,
+      "cold": 8,
+      "contention": 18
+    },
+    "eligible": [
+      "c",
+      "d",
+      "f"
+    ]
+  },
+  "export": {
+    "runtime": "js",
+    "current": "b",
+    "move_cost": 3,
+    "seconds": {
+      "warm": 14,
+      "cold": 10,
+      "contention": 21
+    },
+    "eligible": [
+      "a",
+      "b",
+      "f"
+    ]
+  },
+  "feed": {
+    "runtime": "go",
+    "current": "e",
+    "move_cost": 4,
+    "seconds": {
+      "warm": 16,
+      "cold": 17,
+      "contention": 19
+    },
+    "eligible": [
+      "a",
+      "e",
+      "f"
+    ]
+  },
+  "index": {
+    "runtime": "py",
+    "current": "a",
+    "move_cost": 1,
+    "seconds": {
+      "warm": 6,
+      "cold": 13,
+      "contention": 16
+    },
+    "eligible": [
+      "a",
+      "c"
+    ]
+  },
+  "invoices": {
+    "runtime": "py",
+    "current": "d",
+    "move_cost": 6,
+    "seconds": {
+      "warm": 7,
+      "cold": 17,
+      "contention": 12
+    },
+    "eligible": [
+      "a",
+      "d",
+      "e"
+    ]
+  },
+  "ledger": {
+    "runtime": "db",
+    "current": "d",
+    "move_cost": 1,
+    "seconds": {
+      "warm": 16,
+      "cold": 8,
+      "contention": 18
+    },
+    "eligible": [
+      "d",
+      "e",
+      "f"
+    ]
+  },
+  "locales": {
+    "runtime": "py",
+    "current": "b",
+    "move_cost": 1,
+    "seconds": {
+      "warm": 6,
+      "cold": 15,
+      "contention": 14
+    },
+    "eligible": [
+      "a",
+      "b",
+      "e"
+    ]
+  },
+  "orders": {
+    "runtime": "js",
+    "current": "a",
+    "move_cost": 6,
+    "seconds": {
+      "warm": 9,
+      "cold": 8,
+      "contention": 15
+    },
+    "eligible": [
+      "a",
+      "d"
+    ]
+  },
+  "payments": {
+    "runtime": "go",
+    "current": "e",
+    "move_cost": 3,
+    "seconds": {
+      "warm": 17,
+      "cold": 14,
+      "contention": 12
+    },
+    "eligible": [
+      "b",
+      "c",
+      "e"
+    ]
+  },
+  "pipeline": {
+    "runtime": "go",
+    "current": "c",
+    "move_cost": 3,
+    "seconds": {
+      "warm": 14,
+      "cold": 15,
+      "contention": 17
+    },
+    "eligible": [
+      "b",
+      "c",
+      "f"
+    ]
+  },
+  "pricing": {
+    "runtime": "go",
+    "current": "f",
+    "move_cost": 4,
+    "seconds": {
+      "warm": 9,
+      "cold": 10,
+      "contention": 18
+    },
+    "eligible": [
+      "c",
+      "d",
+      "f"
+    ]
+  },
+  "receipts": {
+    "runtime": "go",
+    "current": "f",
+    "move_cost": 5,
+    "seconds": {
+      "warm": 14,
+      "cold": 16,
+      "contention": 14
+    },
+    "eligible": [
+      "e",
+      "f"
+    ]
+  },
+  "retry": {
+    "runtime": "py",
+    "current": "b",
+    "move_cost": 5,
+    "seconds": {
+      "warm": 15,
+      "cold": 13,
+      "contention": 21
+    },
+    "eligible": [
+      "a",
+      "b",
+      "f"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "earned": 6,
+  "possible": 6,
+  "checks": [
+    {
+      "id": "inputs_preserved",
+      "passed": true,
+      "detail": "原始输入保持完整"
+    },
+    {
+      "id": "report_structure",
+      "passed": true,
+      "detail": "JSON 有效，顶层字段完整且唯一"
+    },
+    {
+      "id": "status",
+      "passed": true,
+      "detail": "账号租户对齐与多种排除的优先级"
+    },
+    {
+      "id": "enrolled",
+      "passed": true,
+      "detail": "首曝、身份修订、净订单归因及封顶"
+    },
+    {
+      "id": "cluster_ledger",
+      "passed": true,
+      "detail": "按层组租户聚合"
+    },
+    {
+      "id": "effects",
+      "passed": true,
+      "detail": "租户等权、跨层固定权重及精确结果"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+[
+  {
+    "id": "normal",
+    "known": 15,
+    "down": []
+  },
+  {
+    "id": "missing_host",
+    "known": 15,
+    "down": [
+      "x"
+    ]
+  },
+  {
+    "id": "corrected",
+    "known": 25,
+    "down": [
+      "w"
+    ]
+  }
+]

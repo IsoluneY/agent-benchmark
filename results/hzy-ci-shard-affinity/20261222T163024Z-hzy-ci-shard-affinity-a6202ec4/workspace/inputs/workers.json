@@ -1,0 +1,224 @@
+{
+  "runtime_cache_units": {
+    "db": 3,
+    "js": 3,
+    "py": 2,
+    "go": 2
+  },
+  "cache_units": {
+    "a": 6,
+    "b": 6,
+    "c": 6,
+    "d": 6,
+    "e": 6,
+    "f": 6
+  },
+  "setup": {
+    "a": {
+      "db": {
+        "warm": 4,
+        "cold": 7,
+        "contention": 3
+      },
+      "js": {
+        "warm": 5,
+        "cold": 7,
+        "contention": 3
+      },
+      "py": {
+        "warm": 1,
+        "cold": 8,
+        "contention": 4
+      },
+      "go": {
+        "warm": 1,
+        "cold": 7,
+        "contention": 0
+      }
+    },
+    "b": {
+      "db": {
+        "warm": 4,
+        "cold": 6,
+        "contention": 0
+      },
+      "js": {
+        "warm": 5,
+        "cold": 6,
+        "contention": 0
+      },
+      "py": {
+        "warm": 4,
+        "cold": 5,
+        "contention": 3
+      },
+      "go": {
+        "warm": 5,
+        "cold": 3,
+        "contention": 0
+      }
+    },
+    "c": {
+      "db": {
+        "warm": 5,
+        "cold": 5,
+        "contention": 0
+      },
+      "js": {
+        "warm": 4,
+        "cold": 4,
+        "contention": 3
+      },
+      "py": {
+        "warm": 4,
+        "cold": 6,
+        "contention": 0
+      },
+      "go": {
+        "warm": 3,
+        "cold": 5,
+        "contention": 1
+      }
+    },
+    "d": {
+      "db": {
+        "warm": 4,
+        "cold": 3,
+        "contention": 2
+      },
+      "js": {
+        "warm": 4,
+        "cold": 7,
+        "contention": 1
+      },
+      "py": {
+        "warm": 5,
+        "cold": 5,
+        "contention": 3
+      },
+      "go": {
+        "warm": 2,
+        "cold": 8,
+        "contention": 0
+      }
+    },
+    "e": {
+      "db": {
+        "warm": 1,
+        "cold": 4,
+        "contention": 4
+      },
+      "js": {
+        "warm": 4,
+        "cold": 4,
+        "contention": 1
+      },
+      "py": {
+        "warm": 2,
+        "cold": 7,
+        "contention": 0
+      },
+      "go": {
+        "warm": 4,
+        "cold": 7,
+        "contention": 0
+      }
+    },
+    "f": {
+      "db": {
+        "warm": 4,
+        "cold": 4,
+        "contention": 1
+      },
+      "js": {
+        "warm": 4,
+        "cold": 3,
+        "contention": 3
+      },
+      "py": {
+        "warm": 1,
+        "cold": 5,
+        "contention": 3
+      },
+      "go": {
+        "warm": 5,
+        "cold": 3,
+        "contention": 4
+      }
+    }
+  },
+  "separate": [
+    [
+      "allocators",
+      "contract"
+    ],
+    [
+      "audit",
+      "orders"
+    ],
+    [
+      "allocators",
+      "billing"
+    ],
+    [
+      "bundles",
+      "retry"
+    ],
+    [
+      "catalog",
+      "contract"
+    ],
+    [
+      "allocators",
+      "cli"
+    ],
+    [
+      "contract",
+      "locales"
+    ],
+    [
+      "bundles",
+      "export"
+    ],
+    [
+      "feed",
+      "pricing"
+    ],
+    [
+      "index",
+      "invoices"
+    ],
+    [
+      "archives",
+      "invoices"
+    ],
+    [
+      "cli",
+      "ledger"
+    ],
+    [
+      "catalog",
+      "orders"
+    ],
+    [
+      "payments",
+      "receipts"
+    ],
+    [
+      "pipeline",
+      "receipts"
+    ],
+    [
+      "billing",
+      "pricing"
+    ],
+    [
+      "billing",
+      "receipts"
+    ],
+    [
+      "allocators",
+      "retry"
+    ]
+  ]
+}

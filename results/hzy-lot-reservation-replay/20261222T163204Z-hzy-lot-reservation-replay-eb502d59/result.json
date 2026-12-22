@@ -1,0 +1,51 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": false,
+    "earned": 4,
+    "possible": 5,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "原始输入保持完整"
+      },
+      {
+        "id": "report_structure",
+        "passed": true,
+        "detail": "JSON 有效，顶层字段完整且唯一"
+      },
+      {
+        "id": "visible_revisions",
+        "passed": false,
+        "detail": "观察时点可见版本"
+      },
+      {
+        "id": "close_day_6",
+        "passed": true,
+        "detail": "第六日完整状态与全量回滚"
+      },
+      {
+        "id": "close_day_10",
+        "passed": true,
+        "detail": "第十日跨库余额、撤销和更正后的完整状态"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 9,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 13054,
+      "output": 17502,
+      "cacheRead": 116992,
+      "cacheWrite": 0
+    },
+    "usage_events": 9
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 67.695
+}

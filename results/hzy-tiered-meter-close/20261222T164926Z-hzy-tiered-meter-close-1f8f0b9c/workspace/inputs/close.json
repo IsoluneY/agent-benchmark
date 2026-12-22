@@ -1,0 +1,35 @@
+{
+  "snapshots": {
+    "preclose": 30,
+    "final": 51
+  },
+  "local_range": [
+    0,
+    48
+  ],
+  "peak": [
+    13,
+    18
+  ],
+  "pool_tier_units": {
+    "Z": 10,
+    "Q": 8,
+    "Dawn": 9,
+    "Noon": 6,
+    "West": 4
+  },
+  "pool_credit_cents": {
+    "Z": 7,
+    "Q": 4,
+    "Dawn": 2,
+    "Noon": 4,
+    "West": 6
+  },
+  "carry_limit": {
+    "Dawn": 4,
+    "Noon": 3,
+    "West": 3,
+    "Z": 4,
+    "Q": 2
+  }
+}

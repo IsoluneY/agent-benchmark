@@ -1,0 +1,56 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": false,
+    "earned": 4,
+    "possible": 6,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "原始输入未变"
+      },
+      {
+        "id": "example",
+        "passed": false,
+        "detail": "基础实例"
+      },
+      {
+        "id": "priority_closure",
+        "passed": true,
+        "detail": "正确选营业重开与同权恢复信号，计算加权超线首分钟"
+      },
+      {
+        "id": "newest_before_filter",
+        "passed": true,
+        "detail": "先按知识截点取修订，再过滤撤销和区间覆盖"
+      },
+      {
+        "id": "limits",
+        "passed": false,
+        "detail": "无营业、精确等预算、半开收尾、首分钟跨线和零时长"
+      },
+      {
+        "id": "large_intervals",
+        "passed": true,
+        "detail": "跨千万分钟的开放暂停和远晚于结单的日历"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 5,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 3580,
+      "output": 16112,
+      "cacheRead": 61568,
+      "cacheWrite": 0
+    },
+    "usage_events": 6
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 59.587
+}
