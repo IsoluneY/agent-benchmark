@@ -75,16 +75,21 @@ def solve(inputs):
             total[name]+=value
     for (stratum,arm,tenant),row in clusters.items():
         summaries.setdefault(stratum,{}).setdefault(arm,{})[tenant]=row
-    def observed(field):
+    def observed(field, omit=None):
         effects=Fraction(0)
         for stratum,weight in windows["weights"].items():
             def arm_mean(arm):
-                rows=summaries[stratum][arm].values()
-                return sum(Fraction(row[field],row["n"]) for row in rows)/len(rows)
-            effects+=weight*(arm_mean("B")-arm_mean("A"))/sum(windows["weights"].values())
+                rows=[row for tenant,row in summaries[stratum][arm].items() if tenant!=omit]
+                return sum(Fraction(row[field],row["n"]) for row in rows)/len(rows) if rows else None
+            a,b=arm_mean("A"),arm_mean("B")
+            if a is None or b is None:
+                return None
+            effects+=weight*(b-a)/sum(windows["weights"].values())
         return [effects.numerator,effects.denominator]
-    return {"status":status,"enrolled":units,"cluster_ledger":summaries,
-            "effects":{"conversion_lift":observed("converted"),"capped_cents_lift":observed("adjusted")}}
+    def effects(omit=None):
+        return {"conversion_lift":observed("converted",omit),"capped_cents_lift":observed("adjusted",omit)}
+    return {"status":status,"enrolled":units,"cluster_ledger":summaries,"effects":effects(),
+            "leave_one_tenant_out":{tenant:effects(tenant) for tenant in sorted({t for _,_,t in clusters})}}
 
 inputs = {p.name: json.loads(p.read_text(encoding="utf-8")) if p.suffix == ".json"
           else p.read_text(encoding="utf-8") for p in (workspace / "inputs").iterdir()}

@@ -69,6 +69,21 @@ def solve(inputs):
         ranking[label]=visits
     visits=ranking["final"]
     sites=sorted(optimization["site_caps"])
+    from itertools import combinations
+    causes={}
+    for site,lines in views["final"]["site_notices"].items():
+        need=policy["site_threshold_bp"][site]
+        by_line={}
+        for line in lines:
+            _,batch=line.split("/")
+            parts={source:Fraction(*value) for source,value in views["final"]["source_mix"][batch].items()}
+            minimal=[]
+            for n in range(1,len(parts)+1):
+                for subset in combinations(sorted(parts),n):
+                    if sum(parts[s] for s in subset)*10000>=need and not any(set(old)<set(subset) for old in minimal):
+                        minimal.append(list(subset))
+            by_line[line]=sorted(minimal)
+        causes[site]=by_line
     coverage=[]
     names=sorted(visits)
     for front in range(1<<len(names)):
@@ -89,7 +104,7 @@ def solve(inputs):
             coverage.append((-score,-quantity,allotted,selected))
     risk,quantity,minutes,selected=min(coverage)
     neg=-risk
-    return {"preview":views["preview"],"final":views["final"],
+    return {"preview":views["preview"],"final":views["final"],"trigger_sets":causes,
             "field_plan":{"shipments":selected,"minutes":minutes,"units":-quantity,
                           "weighted_signal":[neg.numerator,neg.denominator]}}
 

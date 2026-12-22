@@ -21,6 +21,6 @@
 
 每层每组以租户为单位：先聚合租户的入选用户 n、converted、gross、adjusted；租户转化率为 converted/n，封顶收益率为 adjusted/n。组内对租户率等权平均（不按租户人数），组间用 B 减 A，最后按固定层权重除总权重后加权。夹具保证每层两组有入选租户。用最简分数记结果。
 
-输出 `status`（账号到分类）；`enrolled`（入选账号到 `{first,tenant,arm,stratum,orders,metrics}`，orders 为随访期间订单 ID 升序，metrics 为 `{n,converted,gross,adjusted}`）；`cluster_ledger`（层到组到租户到同字段指标）；`effects`（`conversion_lift` 和 `capped_cents_lift` 均为 [最简分子,正分母]）。
+输出 `status`（账号到分类）；`enrolled`（入选账号到 `{first,tenant,arm,stratum,orders,metrics}`，first 必须是首曝行的 exposure_id 字符串（如 e1），不是 tick；orders 为随访期间订单 ID 升序，metrics 为 `{n,converted,gross,adjusted}`）；`cluster_ledger`（层到组到租户到同字段指标）；`effects`（`conversion_lift` 和 `capped_cents_lift` 均为 [最简分子,正分母]）。另输出 `leave_one_tenant_out`：每个有入选账号的租户 ID 到移除该租户全部账号后重算的 effects 对象；原分层权重不改。若任一层的任一组失去最后一个租户，两个估计都输出 null，不重分配权重。
 
 保持 `inputs/` 原样。交付 UTF-8 JSON 文件 `out/report.json`，顶层只包含上述指定字段，不允许重复键。JSON 对象键顺序任意，数组按各字段说明排列。编号用字符串，数值字段用 JSON 整数，空值用 `null`。

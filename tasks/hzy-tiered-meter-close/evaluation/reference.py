@@ -18,7 +18,8 @@ def solve(inputs):
                 visible[eid]=(rev,account,utc,units,status)
         groups={}
         for eid,(rev,account,utc,units,status) in visible.items():
-            local=utc+plans[account]["offset"]
+            p=plans[account]
+            local=utc+p["offset"] if utc<p["switch_at"] else utc+p["after_offset"]
             if not cfg["local_range"][0]<=local<cfg["local_range"][1]:
                 continue
             memberships=[r for r in access if r[0]==account and r[2]<=utc<r[3] and r[4]<=cutoff]
@@ -26,8 +27,13 @@ def solve(inputs):
             groups.setdefault((pool,local//24),[]).append((utc,eid,account,local,units,status))
         per_event={}
         subtotals={}
+        audit={}
+        previous={}
         for (pool,day),events in sorted(groups.items()):
-            remaining=cfg["pool_tier_units"][pool]
+            prior_day,left=previous.get(pool,(-1,0))
+            carry = min(left,cfg["carry_limit"][pool]) if prior_day==day-1 else 0
+            allowance=cfg["pool_tier_units"][pool]+carry
+            remaining=allowance
             for utc,eid,account,local,units,status in sorted(events):
                 p=plans[account]
                 if status=="void":
@@ -40,6 +46,8 @@ def solve(inputs):
                 per_event[eid]=dict(revision=visible[eid][0],pool=pool,local_day=day,
                                     base_units=base,overflow_units=overflow,surcharge=surcharge,charge=charge)
                 subtotals[account,pool]=subtotals.get((account,pool),0)+charge
+            previous[pool]=(day,remaining)
+            audit.setdefault(pool,{})[str(day)]=dict(allowance=allowance,carry=carry,remaining=remaining)
         charged={}
         bill={}
         for (account,pool),amount in subtotals.items():
@@ -60,7 +68,7 @@ def solve(inputs):
                 remaining-=offset
             bill[pool]=dict(precredit_cents=cents,payable_cents=net,unallocated_credit=remaining,
                             subtotal_millicents=pool_amount)
-        reports[name]=dict(visible_revisions={eid:r[0] for eid,r in visible.items()},events=per_event,pools=bill)
+        reports[name]=dict(visible_revisions={eid:r[0] for eid,r in visible.items()},events=per_event,pools=bill,tier_ledger=audit)
     a=reports["preclose"]
     b=reports["final"]
     pool_changes={}

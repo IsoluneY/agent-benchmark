@@ -36,10 +36,10 @@
         "revision": 1,
         "pool": "Dawn",
         "local_day": 1,
-        "base_units": 9,
-        "overflow_units": 6,
+        "base_units": 13,
+        "overflow_units": 2,
         "surcharge": 1875,
-        "charge": 18720
+        "charge": 16240
       },
       "D8": {
         "revision": 1,
@@ -180,13 +180,13 @@
     "pools": {
       "Dawn": {
         "precredit_cents": {
-          "Dawn": 27
-        },
-        "payable_cents": {
           "Dawn": 25
         },
+        "payable_cents": {
+          "Dawn": 23
+        },
         "unallocated_credit": 0,
-        "subtotal_millicents": 27080
+        "subtotal_millicents": 24600
       },
       "Noon": {
         "precredit_cents": {
@@ -221,6 +221,46 @@
         },
         "unallocated_credit": 0,
         "subtotal_millicents": 39870
+      }
+    },
+    "tier_ledger": {
+      "Dawn": {
+        "0": {
+          "allowance": 9,
+          "carry": 0,
+          "remaining": 5
+        },
+        "1": {
+          "allowance": 13,
+          "carry": 4,
+          "remaining": 0
+        }
+      },
+      "Noon": {
+        "1": {
+          "allowance": 6,
+          "carry": 0,
+          "remaining": 3
+        }
+      },
+      "Q": {
+        "0": {
+          "allowance": 8,
+          "carry": 0,
+          "remaining": 0
+        }
+      },
+      "Z": {
+        "0": {
+          "allowance": 10,
+          "carry": 0,
+          "remaining": 0
+        },
+        "1": {
+          "allowance": 10,
+          "carry": 0,
+          "remaining": 0
+        }
       }
     }
   },
@@ -467,11 +507,39 @@
         "unallocated_credit": 0,
         "subtotal_millicents": 51590
       }
+    },
+    "tier_ledger": {
+      "Noon": {
+        "1": {
+          "allowance": 6,
+          "carry": 0,
+          "remaining": 3
+        }
+      },
+      "Q": {
+        "0": {
+          "allowance": 8,
+          "carry": 0,
+          "remaining": 0
+        }
+      },
+      "Z": {
+        "0": {
+          "allowance": 10,
+          "carry": 0,
+          "remaining": 0
+        },
+        "1": {
+          "allowance": 10,
+          "carry": 0,
+          "remaining": 0
+        }
+      }
     }
   },
   "payable_delta": {
     "Dawn": {
-      "Dawn": -25
+      "Dawn": -23
     },
     "Noon": {
       "Noon": 0

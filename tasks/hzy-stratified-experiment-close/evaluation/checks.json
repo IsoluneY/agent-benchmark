@@ -2,5 +2,6 @@
   "status": "账号租户对齐与多种排除的优先级",
   "enrolled": "首曝、身份修订、净订单归因及封顶",
   "cluster_ledger": "按层组租户聚合",
-  "effects": "租户等权、跨层固定权重及精确结果"
+  "effects": "租户等权、跨层固定权重及精确结果",
+  "leave_one_tenant_out": "逐租户影响与空组边界"
 }

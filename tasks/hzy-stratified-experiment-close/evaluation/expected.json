@@ -354,5 +354,87 @@
       -449,
       8
     ]
+  },
+  "leave_one_tenant_out": {
+    "TA": {
+      "conversion_lift": [
+        -3,
+        20
+      ],
+      "capped_cents_lift": [
+        -661,
+        8
+      ]
+    },
+    "TB": {
+      "conversion_lift": [
+        -3,
+        20
+      ],
+      "capped_cents_lift": [
+        -565,
+        8
+      ]
+    },
+    "TC": {
+      "conversion_lift": [
+        -3,
+        20
+      ],
+      "capped_cents_lift": [
+        -333,
+        8
+      ]
+    },
+    "TD": {
+      "conversion_lift": [
+        -3,
+        20
+      ],
+      "capped_cents_lift": [
+        -237,
+        8
+      ]
+    },
+    "TE": {
+      "conversion_lift": [
+        -9,
+        40
+      ],
+      "capped_cents_lift": [
+        -319,
+        4
+      ]
+    },
+    "TF": {
+      "conversion_lift": [
+        -3,
+        40
+      ],
+      "capped_cents_lift": [
+        -119,
+        8
+      ]
+    },
+    "TG": {
+      "conversion_lift": [
+        -9,
+        40
+      ],
+      "capped_cents_lift": [
+        -779,
+        8
+      ]
+    },
+    "TH": {
+      "conversion_lift": [
+        -3,
+        40
+      ],
+      "capped_cents_lift": [
+        -65,
+        2
+      ]
+    }
   }
 }

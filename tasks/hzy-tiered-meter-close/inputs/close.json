@@ -24,5 +24,12 @@
     "Dawn": 2,
     "Noon": 4,
     "West": 6
+  },
+  "carry_limit": {
+    "Dawn": 4,
+    "Noon": 3,
+    "West": 3,
+    "Z": 4,
+    "Q": 2
   }
 }
