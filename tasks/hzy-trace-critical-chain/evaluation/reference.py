@@ -6,56 +6,69 @@ import sys
 
 workspace = Path(sys.argv[1])
 def solve(inputs):
-    from itertools import product
-    model=inputs["manifest.json"]
-    names=list(model["after"])
-    offsets=model["clock_add"]
+    config=inputs["manifest.json"]
+    stages=list(config["after"])
+    names=sorted(stages)
     reports={}
-    for cutoff in model["snapshots"]:
-        latest={}
-        for attempt in inputs["attempts.json"]:
-            name=attempt["id"]
-            if attempt["seen"]<=cutoff and (name not in latest or attempt["revision"]>latest[name]["revision"]):
-                offset=offsets[attempt["host"]]
-                latest[name]=dict(attempt,start=attempt["start"]+offset,finish=attempt["finish"]+offset)
-        options={stage:sorted((x for x in latest.values() if x["stage"]==stage and x["status"]=="ok"),
-                             key=lambda x:x["id"]) for stage in names}
-        best=None
-        for choices in product(*(options[name] for name in names)):
-            chosen=dict(zip(names,choices))
-            def compatible(stage):
-                attempt=chosen[stage]
-                return all(attempt["inputs"][up]==chosen[up]["output"] and
-                           chosen[up]["finish"]+int(chosen[up]["host"]!=attempt["host"])*model["cross_host_delay"]
-                           <= attempt["start"] for up in model["after"][stage])
-            if not all(compatible(stage) for stage in names):
-                continue
-            elapsed=chosen["publish"]["finish"]
-            work=sum(a["finish"]-a["start"] for a in choices)
-            objective=elapsed,work,tuple(chosen[k]["id"] for k in sorted(names))
-            if best is None or objective<best[0]:
-                best=objective,chosen
-        def best_chain(stage):
-            attempt=chosen[stage]
-            duration=attempt["finish"]-attempt["start"]
-            paths=[]
-            for parent in model["after"][stage]:
-                cost,path=best_chain(parent)
-                ready=attempt["start"]-chosen[parent]["finish"]
-                paths.append((cost+ready+duration,[*path,stage]))
-            return min(paths,key=lambda q:(-q[0],q[1])) if paths else (duration,[stage])
-        if best is None:
-            plan=None
+    for scenario in inputs["views.json"]:
+        visible={}
+        for row in inputs["attempts.json"]:
+            if row["seen"]<=scenario["known"] and (row["id"] not in visible or row["rev"]>visible[row["id"]]["rev"]):
+                key=row["clock"]
+                offset=config["clock_add"][key]
+                visible[row["id"]]=dict(row,start=row["start"]+offset,finish=row["finish"]+offset,
+                                        announced=row["announced"]+offset)
+        groups={stage:[] for stage in stages}
+        for row in visible.values():
+            if row["state"]=="ok" and row["host"] not in scenario["down"]:
+                groups[row["step"]].append(row)
+        selected={}
+        occupied={}
+        result=None
+        options={}
+        winners=0
+        def explore(n,work,risk):
+            nonlocal result,options,winners
+            if n==len(stages):
+                objective=(max(selected[s]["finish"] for s in config["sinks"]),risk,work)
+                candidate=tuple(selected[name]["id"] for name in names)
+                key=(*objective,candidate)
+                if result is None or objective<result[:3]:
+                    result=key
+                    options={name:{a["id"]} for name,a in selected.items()}
+                    winners=1
+                elif objective==result[:3]:
+                    result=min(result,key)
+                    winners+=1
+                    for name,a in selected.items():
+                        options[name].add(a["id"])
+                return
+            stage=stages[n]
+            for a in groups[stage]:
+                if stage in config["sinks"] and result and a["finish"]>result[0]:
+                    continue
+                if any(not (selected[p]["output"]==a["reads"][p] and
+                            selected[p]["announced"]+config["cross_delay"][selected[p]["host"]][a["host"]]<=a["start"])
+                       for p in config["after"][stage]):
+                    continue
+                busy=occupied.setdefault(a["lane"],[])
+                if any(start<a["finish"] and a["start"]<end for start,end in busy):
+                    continue
+                selected[stage]=a
+                busy.append((a["start"],a["finish"]))
+                explore(n+1,work+a["finish"]-a["start"],risk+a["risk"])
+                busy.pop()
+                del selected[stage]
+        explore(0,0,0)
+        audit={name:sorted(x["id"] for x in values) for name,values in groups.items()}
+        if result is None:
+            reports[scenario["id"]]=dict(visible_candidates=audit,winner=None,cooptimal_count=0,cooptimal_attempts={})
         else:
-            rank,chosen=best
-            chain,steps=best_chain("publish")
-            plan={"attempts":{key:x["id"] for key,x in chosen.items()},
-                  "finish":rank[0],"work":rank[1],"chain":{"duration":chain,"stages":steps}}
-        reports[str(cutoff)]=plan
-    return {"plans":reports,
-            "last_visible_revision":{key:value["revision"] for key,value in latest.items()},
-            "last_accepted_intervals":{key:[value["start"],value["finish"]] for key,value in latest.items()
-                                       if value["status"]=="ok"}}
+            finish,risk,work,winner=result
+            reports[scenario["id"]]=dict(visible_candidates=audit,
+                winner={"finish":finish,"risk":risk,"work":work,"selected":dict(zip(names,winner))},
+                cooptimal_count=winners,cooptimal_attempts={name:sorted(ids) for name,ids in options.items()})
+    return {"normal":reports["normal"],"missing_host":reports["missing_host"],"corrected":reports["corrected"]}
 
 inputs = {p.name: json.loads(p.read_text(encoding="utf-8")) if p.suffix == ".json"
           else p.read_text(encoding="utf-8") for p in (workspace / "inputs").iterdir()}

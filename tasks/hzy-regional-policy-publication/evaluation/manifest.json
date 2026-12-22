@@ -1,0 +1,15 @@
+{
+  "columns": [
+    "edition",
+    "region",
+    "clause",
+    "lo",
+    "hi",
+    "wording",
+    "source",
+    "source_rev",
+    "mode"
+  ],
+  "negative_from": "ORDER BY c.rank DESC,c.depth",
+  "negative_to": "ORDER BY c.depth,c.rank DESC"
+}

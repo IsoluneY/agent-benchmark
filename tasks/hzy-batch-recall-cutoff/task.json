@@ -1,13 +1,13 @@
 {
   "id": "hzy-batch-recall-cutoff",
-  "revision": 2,
-  "title": "双截点与配方更正下的多级拼批召回",
+  "revision": 3,
+  "title": "多次质量处理后的召回推演与外勤排程",
   "deliverable": "结构化 JSON 工作产物",
   "tags": [
-    "谱系归因",
-    "等号阈值",
-    "精确分数",
-    "双截点"
+    "双观测视图",
+    "可追溯衰减",
+    "精确有理数",
+    "组合外勤计划"
   ],
-  "negative_check": "site_notices"
+  "negative_check": "final"
 }

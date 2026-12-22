@@ -1,13 +1,13 @@
 {
   "id": "hzy-trace-critical-chain",
-  "revision": 2,
-  "title": "跨主机构建证据链回溯",
+  "revision": 3,
+  "title": "多版本构建证据链、双交付端与共最优审计",
   "deliverable": "结构化 JSON 工作产物",
   "tags": [
-    "约束搜索",
-    "跨主机校时",
-    "谱系一致性",
-    "双时点"
+    "多资源约束",
+    "时钟域",
+    "全量共最优",
+    "双发布端"
   ],
-  "negative_check": "plans"
+  "negative_check": "corrected"
 }

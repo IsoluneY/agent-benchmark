@@ -1,452 +1,1466 @@
 [
   {
-    "id": "f0",
-    "stage": "fetch",
-    "revision": 1,
-    "seen": 2,
-    "host": "i",
-    "start": 4,
-    "finish": 7,
-    "status": "ok",
-    "output": "A0",
-    "inputs": {}
+    "id": "fetch-v",
+    "step": "fetch",
+    "rev": 1,
+    "seen": 11,
+    "host": "v",
+    "clock": "y",
+    "start": -1,
+    "finish": 5,
+    "announced": 6,
+    "state": "ok",
+    "output": "fetch.a",
+    "risk": 0,
+    "reads": {},
+    "lane": "v.io"
   },
   {
-    "id": "f2",
-    "stage": "fetch",
-    "revision": 1,
-    "seen": 3,
-    "host": "k",
-    "start": 4,
+    "id": "fetch-1",
+    "step": "fetch",
+    "rev": 1,
+    "seen": 11,
+    "host": "x",
+    "clock": "x",
+    "start": 2,
     "finish": 8,
-    "status": "ok",
-    "output": "A1",
-    "inputs": {}
+    "announced": 9,
+    "state": "ok",
+    "output": "fetch.b",
+    "risk": 1,
+    "reads": {},
+    "lane": "x.io"
   },
   {
-    "id": "u0",
-    "stage": "unpack",
-    "revision": 1,
-    "seen": 7,
-    "host": "j",
-    "start": 1,
-    "finish": 4,
-    "status": "ok",
-    "output": "U0",
-    "inputs": {
-      "fetch": "A0"
-    }
+    "id": "fetch-3",
+    "step": "fetch",
+    "rev": 1,
+    "seen": 13,
+    "host": "x",
+    "clock": "w",
+    "start": -3,
+    "finish": 1,
+    "announced": 1,
+    "state": "ok",
+    "output": "fetch.a",
+    "risk": 0,
+    "reads": {},
+    "lane": "x.io"
   },
   {
-    "id": "u2",
-    "stage": "unpack",
-    "revision": 1,
-    "seen": 8,
-    "host": "k",
-    "start": 11,
-    "finish": 15,
-    "status": "ok",
-    "output": "U1",
-    "inputs": {
-      "fetch": "A1"
-    }
-  },
-  {
-    "id": "l0",
-    "stage": "lint",
-    "revision": 1,
-    "seen": 8,
-    "host": "j",
-    "start": 4,
-    "finish": 8,
-    "status": "ok",
-    "output": "L0",
-    "inputs": {
-      "unpack": "U0"
-    }
-  },
-  {
-    "id": "l2",
-    "stage": "lint",
-    "revision": 1,
-    "seen": 8,
-    "host": "j",
-    "start": 5,
-    "finish": 10,
-    "status": "ok",
-    "output": "L1",
-    "inputs": {
-      "unpack": "U1"
-    }
-  },
-  {
-    "id": "m0",
-    "stage": "map",
-    "revision": 1,
-    "seen": 8,
-    "host": "j",
-    "start": 4,
-    "finish": 9,
-    "status": "ok",
-    "output": "M0",
-    "inputs": {
-      "unpack": "U0"
-    }
-  },
-  {
-    "id": "m2",
-    "stage": "map",
-    "revision": 1,
-    "seen": 8,
-    "host": "j",
+    "id": "manifest-v",
+    "step": "manifest",
+    "rev": 1,
+    "seen": 11,
+    "host": "v",
+    "clock": "y",
     "start": 5,
     "finish": 11,
-    "status": "ok",
-    "output": "M2",
-    "inputs": {
-      "unpack": "U1"
-    }
+    "announced": 12,
+    "state": "ok",
+    "output": "manifest.a",
+    "risk": 0,
+    "reads": {},
+    "lane": "v.io"
   },
   {
-    "id": "s0",
-    "stage": "scan",
-    "revision": 1,
-    "seen": 10,
-    "host": "j",
-    "start": 9,
+    "id": "manifest-1",
+    "step": "manifest",
+    "rev": 1,
+    "seen": 11,
+    "host": "v",
+    "clock": "x",
+    "start": 2,
+    "finish": 6,
+    "announced": 7,
+    "state": "ok",
+    "output": "manifest.b",
+    "risk": 3,
+    "reads": {},
+    "lane": "v.io"
+  },
+  {
+    "id": "manifest-3",
+    "step": "manifest",
+    "rev": 1,
+    "seen": 13,
+    "host": "v",
+    "clock": "y",
+    "start": 0,
+    "finish": 3,
+    "announced": 5,
+    "state": "ok",
+    "output": "manifest.a",
+    "risk": 3,
+    "reads": {},
+    "lane": "v.io"
+  },
+  {
+    "id": "decode-v",
+    "step": "decode",
+    "rev": 1,
+    "seen": 11,
+    "host": "v",
+    "clock": "y",
+    "start": 11,
+    "finish": 17,
+    "announced": 18,
+    "state": "ok",
+    "output": "decode.a",
+    "risk": 0,
+    "reads": {
+      "fetch": "fetch.a"
+    },
+    "lane": "v.cpu"
+  },
+  {
+    "id": "decode-1",
+    "step": "decode",
+    "rev": 1,
+    "seen": 11,
+    "host": "x",
+    "clock": "x",
+    "start": 8,
     "finish": 12,
-    "status": "ok",
-    "output": "S0",
-    "inputs": {
-      "lint": "L0",
-      "map": "M0"
-    }
+    "announced": 14,
+    "state": "ok",
+    "output": "decode.b",
+    "risk": 0,
+    "reads": {
+      "fetch": "fetch.b"
+    },
+    "lane": "x.cpu"
   },
   {
-    "id": "s2",
-    "stage": "scan",
-    "revision": 1,
+    "id": "decode-3",
+    "step": "decode",
+    "rev": 1,
+    "seen": 13,
+    "host": "w",
+    "clock": "w",
+    "start": 2,
+    "finish": 6,
+    "announced": 6,
+    "state": "ok",
+    "output": "decode.a",
+    "risk": 3,
+    "reads": {
+      "fetch": "fetch.a"
+    },
+    "lane": "w.cpu"
+  },
+  {
+    "id": "decode-2",
+    "step": "decode",
+    "rev": 2,
+    "seen": 24,
+    "host": "w",
+    "clock": "v",
+    "start": 9,
+    "finish": 16,
+    "announced": 19,
+    "state": "void",
+    "output": "decode.b",
+    "risk": 0,
+    "reads": {
+      "fetch": "fetch.b"
+    },
+    "lane": "w.cpu"
+  },
+  {
+    "id": "normalize-0",
+    "step": "normalize",
+    "rev": 1,
     "seen": 10,
-    "host": "i",
+    "host": "v",
+    "clock": "w",
+    "start": 0,
+    "finish": 5,
+    "announced": 6,
+    "state": "ok",
+    "output": "normalize.b",
+    "risk": 3,
+    "reads": {
+      "manifest": "manifest.b"
+    },
+    "lane": "v.cpu"
+  },
+  {
+    "id": "normalize-2",
+    "step": "normalize",
+    "rev": 1,
+    "seen": 12,
+    "host": "w",
+    "clock": "w",
+    "start": 10,
+    "finish": 13,
+    "announced": 15,
+    "state": "ok",
+    "output": "normalize.b",
+    "risk": 3,
+    "reads": {
+      "manifest": "manifest.b"
+    },
+    "lane": "w.cpu"
+  },
+  {
+    "id": "normalize-4",
+    "step": "normalize",
+    "rev": 1,
+    "seen": 14,
+    "host": "w",
+    "clock": "x",
+    "start": 16,
+    "finish": 19,
+    "announced": 21,
+    "state": "ok",
+    "output": "normalize.a",
+    "risk": 1,
+    "reads": {
+      "manifest": "manifest.a"
+    },
+    "lane": "w.cpu"
+  },
+  {
+    "id": "attributes-vv",
+    "step": "attributes",
+    "rev": 1,
+    "seen": 12,
+    "host": "v",
+    "clock": "x",
+    "start": 30,
+    "finish": 36,
+    "announced": 37,
+    "state": "ok",
+    "output": "attributes.a",
+    "risk": 0,
+    "reads": {
+      "decode": "decode.a",
+      "normalize": "normalize.a"
+    },
+    "lane": "v.cpu"
+  },
+  {
+    "id": "attributes-1",
+    "step": "attributes",
+    "rev": 1,
+    "seen": 11,
+    "host": "w",
+    "clock": "y",
+    "start": 14,
+    "finish": 19,
+    "announced": 21,
+    "state": "ok",
+    "output": "attributes.b",
+    "risk": 2,
+    "reads": {
+      "decode": "decode.b",
+      "normalize": "normalize.b"
+    },
+    "lane": "w.cpu"
+  },
+  {
+    "id": "attributes-3",
+    "step": "attributes",
+    "rev": 1,
+    "seen": 13,
+    "host": "v",
+    "clock": "x",
+    "start": 24,
+    "finish": 30,
+    "announced": 33,
+    "state": "ok",
+    "output": "attributes.a",
+    "risk": 0,
+    "reads": {
+      "decode": "decode.a",
+      "normalize": "normalize.a"
+    },
+    "lane": "v.cpu"
+  },
+  {
+    "id": "schema-v",
+    "step": "schema",
+    "rev": 1,
+    "seen": 11,
+    "host": "v",
+    "clock": "y",
+    "start": 33,
+    "finish": 39,
+    "announced": 40,
+    "state": "ok",
+    "output": "schema.a",
+    "risk": 0,
+    "reads": {
+      "normalize": "normalize.a"
+    },
+    "lane": "v.cpu"
+  },
+  {
+    "id": "schema-1",
+    "step": "schema",
+    "rev": 1,
+    "seen": 11,
+    "host": "v",
+    "clock": "y",
+    "start": 20,
+    "finish": 24,
+    "announced": 27,
+    "state": "ok",
+    "output": "schema.b",
+    "risk": 3,
+    "reads": {
+      "normalize": "normalize.b"
+    },
+    "lane": "v.cpu"
+  },
+  {
+    "id": "schema-3",
+    "step": "schema",
+    "rev": 1,
+    "seen": 13,
+    "host": "x",
+    "clock": "w",
     "start": 19,
     "finish": 24,
-    "status": "ok",
-    "output": "S1",
-    "inputs": {
-      "lint": "L2",
-      "map": "M2"
-    }
+    "announced": 26,
+    "state": "ok",
+    "output": "schema.a",
+    "risk": 2,
+    "reads": {
+      "normalize": "normalize.a"
+    },
+    "lane": "x.cpu"
   },
   {
-    "id": "e0",
-    "stage": "export",
-    "revision": 1,
+    "id": "schema-2",
+    "step": "schema",
+    "rev": 2,
+    "seen": 24,
+    "host": "w",
+    "clock": "v",
+    "start": 31,
+    "finish": 38,
+    "announced": 41,
+    "state": "void",
+    "output": "schema.b",
+    "risk": 0,
+    "reads": {
+      "normalize": "normalize.b"
+    },
+    "lane": "w.cpu"
+  },
+  {
+    "id": "pricing-0",
+    "step": "pricing",
+    "rev": 1,
     "seen": 10,
-    "host": "j",
-    "start": 9,
-    "finish": 12,
-    "status": "ok",
-    "output": "E0",
-    "inputs": {
-      "map": "M0"
-    }
+    "host": "v",
+    "clock": "v",
+    "start": 38,
+    "finish": 43,
+    "announced": 43,
+    "state": "ok",
+    "output": "pricing.b",
+    "risk": 3,
+    "reads": {
+      "decode": "decode.b",
+      "schema": "schema.b"
+    },
+    "lane": "v.cpu"
   },
   {
-    "id": "e2",
-    "stage": "export",
-    "revision": 1,
+    "id": "pricing-2",
+    "step": "pricing",
+    "rev": 1,
+    "seen": 12,
+    "host": "v",
+    "clock": "v",
+    "start": 45,
+    "finish": 48,
+    "announced": 50,
+    "state": "ok",
+    "output": "pricing.b",
+    "risk": 1,
+    "reads": {
+      "decode": "decode.b",
+      "schema": "schema.b"
+    },
+    "lane": "v.cpu"
+  },
+  {
+    "id": "pricing-4",
+    "step": "pricing",
+    "rev": 1,
+    "seen": 14,
+    "host": "w",
+    "clock": "v",
+    "start": 38,
+    "finish": 43,
+    "announced": 43,
+    "state": "ok",
+    "output": "pricing.a",
+    "risk": 3,
+    "reads": {
+      "decode": "decode.a",
+      "schema": "schema.a"
+    },
+    "lane": "w.cpu"
+  },
+  {
+    "id": "checks-0",
+    "step": "checks",
+    "rev": 1,
     "seen": 10,
-    "host": "j",
-    "start": 11,
-    "finish": 14,
-    "status": "ok",
-    "output": "E1",
-    "inputs": {
-      "map": "M2"
-    }
+    "host": "w",
+    "clock": "x",
+    "start": 41,
+    "finish": 46,
+    "announced": 49,
+    "state": "ok",
+    "output": "checks.b",
+    "risk": 0,
+    "reads": {
+      "attributes": "attributes.b",
+      "pricing": "pricing.b"
+    },
+    "lane": "w.qa"
   },
   {
-    "id": "p0",
-    "stage": "publish",
-    "revision": 1,
+    "id": "checks-2",
+    "step": "checks",
+    "rev": 1,
     "seen": 12,
-    "host": "i",
-    "start": 23,
-    "finish": 27,
-    "status": "ok",
-    "output": "P0",
-    "inputs": {
-      "scan": "S0",
-      "export": "E0"
-    }
+    "host": "w",
+    "clock": "v",
+    "start": 50,
+    "finish": 54,
+    "announced": 54,
+    "state": "ok",
+    "output": "checks.b",
+    "risk": 2,
+    "reads": {
+      "attributes": "attributes.b",
+      "pricing": "pricing.b"
+    },
+    "lane": "w.qa"
   },
   {
-    "id": "p2",
-    "stage": "publish",
-    "revision": 1,
-    "seen": 20,
-    "host": "j",
-    "start": 14,
-    "finish": 16,
-    "status": "ok",
-    "output": "P2",
-    "inputs": {
-      "scan": "S2",
-      "export": "E1"
-    }
+    "id": "checks-4",
+    "step": "checks",
+    "rev": 1,
+    "seen": 14,
+    "host": "v",
+    "clock": "w",
+    "start": 36,
+    "finish": 39,
+    "announced": 40,
+    "state": "ok",
+    "output": "checks.a",
+    "risk": 2,
+    "reads": {
+      "attributes": "attributes.a",
+      "pricing": "pricing.a"
+    },
+    "lane": "v.qa"
   },
   {
-    "id": "m0",
-    "stage": "map",
-    "revision": 2,
-    "seen": 17,
-    "host": "j",
-    "start": 4,
-    "finish": 9,
-    "status": "void",
-    "output": "M0",
-    "inputs": {
-      "unpack": "U0"
-    }
-  },
-  {
-    "id": "p1",
-    "stage": "publish",
-    "revision": 2,
-    "seen": 30,
-    "host": "i",
-    "start": 24,
-    "finish": 26,
-    "status": "failed",
-    "output": "P1",
-    "inputs": {
-      "scan": "S1",
-      "export": "E1"
-    }
-  },
-  {
-    "id": "p1",
-    "stage": "publish",
-    "revision": 3,
-    "seen": 31,
-    "host": "i",
-    "start": 24,
-    "finish": 26,
-    "status": "ok",
-    "output": "P1",
-    "inputs": {
-      "scan": "S1",
-      "export": "E1"
-    }
-  },
-  {
-    "id": "u1",
-    "stage": "unpack",
-    "revision": 2,
-    "seen": 25,
-    "host": "j",
-    "start": 1,
-    "finish": 5,
-    "status": "void",
-    "output": "U1",
-    "inputs": {
-      "fetch": "A1"
-    }
-  },
-  {
-    "id": "p3",
-    "stage": "publish",
-    "revision": 1,
+    "id": "pack-vv",
+    "step": "pack",
+    "rev": 1,
     "seen": 12,
-    "host": "k",
+    "host": "v",
+    "clock": "x",
+    "start": 62,
+    "finish": 68,
+    "announced": 69,
+    "state": "ok",
+    "output": "pack.a",
+    "risk": 0,
+    "reads": {
+      "attributes": "attributes.a",
+      "schema": "schema.a"
+    },
+    "lane": "v.io"
+  },
+  {
+    "id": "pack-1",
+    "step": "pack",
+    "rev": 1,
+    "seen": 11,
+    "host": "x",
+    "clock": "y",
+    "start": 51,
+    "finish": 55,
+    "announced": 56,
+    "state": "ok",
+    "output": "pack.b",
+    "risk": 0,
+    "reads": {
+      "attributes": "attributes.b",
+      "schema": "schema.b"
+    },
+    "lane": "x.io"
+  },
+  {
+    "id": "pack-3",
+    "step": "pack",
+    "rev": 1,
+    "seen": 13,
+    "host": "v",
+    "clock": "v",
+    "start": 56,
+    "finish": 62,
+    "announced": 65,
+    "state": "ok",
+    "output": "pack.a",
+    "risk": 2,
+    "reads": {
+      "attributes": "attributes.a",
+      "schema": "schema.a"
+    },
+    "lane": "v.io"
+  },
+  {
+    "id": "pack-2",
+    "step": "pack",
+    "rev": 2,
+    "seen": 24,
+    "host": "w",
+    "clock": "v",
+    "start": 57,
+    "finish": 64,
+    "announced": 67,
+    "state": "void",
+    "output": "pack.b",
+    "risk": 0,
+    "reads": {
+      "attributes": "attributes.b",
+      "schema": "schema.b"
+    },
+    "lane": "w.io"
+  },
+  {
+    "id": "signoff-vv",
+    "step": "signoff",
+    "rev": 1,
+    "seen": 12,
+    "host": "v",
+    "clock": "x",
+    "start": 72,
+    "finish": 78,
+    "announced": 79,
+    "state": "ok",
+    "output": "signoff.a",
+    "risk": 0,
+    "reads": {
+      "checks": "checks.a",
+      "pack": "pack.a"
+    },
+    "lane": "v.qa"
+  },
+  {
+    "id": "signoff-1",
+    "step": "signoff",
+    "rev": 1,
+    "seen": 11,
+    "host": "w",
+    "clock": "y",
+    "start": 65,
+    "finish": 69,
+    "announced": 70,
+    "state": "ok",
+    "output": "signoff.b",
+    "risk": 1,
+    "reads": {
+      "checks": "checks.b",
+      "pack": "pack.b"
+    },
+    "lane": "w.qa"
+  },
+  {
+    "id": "signoff-3",
+    "step": "signoff",
+    "rev": 1,
+    "seen": 13,
+    "host": "w",
+    "clock": "x",
+    "start": 65,
+    "finish": 70,
+    "announced": 72,
+    "state": "ok",
+    "output": "signoff.a",
+    "risk": 3,
+    "reads": {
+      "checks": "checks.a",
+      "pack": "pack.a"
+    },
+    "lane": "w.qa"
+  },
+  {
+    "id": "signoff-2",
+    "step": "signoff",
+    "rev": 2,
+    "seen": 24,
+    "host": "w",
+    "clock": "v",
+    "start": 67,
+    "finish": 74,
+    "announced": 77,
+    "state": "void",
+    "output": "signoff.b",
+    "risk": 0,
+    "reads": {
+      "checks": "checks.b",
+      "pack": "pack.b"
+    },
+    "lane": "w.qa"
+  },
+  {
+    "id": "publish-0",
+    "step": "publish",
+    "rev": 1,
+    "seen": 10,
+    "host": "w",
+    "clock": "x",
+    "start": 74,
+    "finish": 80,
+    "announced": 82,
+    "state": "ok",
+    "output": "publish.b",
+    "risk": 0,
+    "reads": {
+      "signoff": "signoff.b",
+      "pack": "pack.b"
+    },
+    "lane": "w.io"
+  },
+  {
+    "id": "publish-2",
+    "step": "publish",
+    "rev": 1,
+    "seen": 12,
+    "host": "w",
+    "clock": "v",
+    "start": 71,
+    "finish": 77,
+    "announced": 77,
+    "state": "ok",
+    "output": "publish.b",
+    "risk": 3,
+    "reads": {
+      "signoff": "signoff.b",
+      "pack": "pack.b"
+    },
+    "lane": "w.io"
+  },
+  {
+    "id": "publish-4",
+    "step": "publish",
+    "rev": 1,
+    "seen": 14,
+    "host": "v",
+    "clock": "w",
+    "start": 67,
+    "finish": 71,
+    "announced": 72,
+    "state": "ok",
+    "output": "publish.a",
+    "risk": 0,
+    "reads": {
+      "signoff": "signoff.a",
+      "pack": "pack.a"
+    },
+    "lane": "v.io"
+  },
+  {
+    "id": "notify-vv",
+    "step": "notify",
+    "rev": 1,
+    "seen": 12,
+    "host": "v",
+    "clock": "x",
+    "start": 88,
+    "finish": 94,
+    "announced": 95,
+    "state": "ok",
+    "output": "notify.a",
+    "risk": 0,
+    "reads": {
+      "signoff": "signoff.a",
+      "checks": "checks.a"
+    },
+    "lane": "v.io"
+  },
+  {
+    "id": "notify-1",
+    "step": "notify",
+    "rev": 1,
+    "seen": 11,
+    "host": "w",
+    "clock": "x",
+    "start": 74,
+    "finish": 78,
+    "announced": 78,
+    "state": "ok",
+    "output": "notify.b",
+    "risk": 3,
+    "reads": {
+      "signoff": "signoff.b",
+      "checks": "checks.b"
+    },
+    "lane": "w.io"
+  },
+  {
+    "id": "notify-3",
+    "step": "notify",
+    "rev": 1,
+    "seen": 13,
+    "host": "x",
+    "clock": "y",
+    "start": 75,
+    "finish": 79,
+    "announced": 79,
+    "state": "ok",
+    "output": "notify.a",
+    "risk": 3,
+    "reads": {
+      "signoff": "signoff.a",
+      "checks": "checks.a"
+    },
+    "lane": "x.io"
+  },
+  {
+    "id": "notify-4",
+    "step": "notify",
+    "rev": 1,
+    "seen": 14,
+    "host": "x",
+    "clock": "x",
+    "start": 74,
+    "finish": 78,
+    "announced": 78,
+    "state": "ok",
+    "output": "notify.a",
+    "risk": 2,
+    "reads": {
+      "signoff": "signoff.a",
+      "checks": "checks.a"
+    },
+    "lane": "x.io"
+  },
+  {
+    "id": "notify-2",
+    "step": "notify",
+    "rev": 1,
+    "seen": 12,
+    "host": "w",
+    "clock": "x",
+    "start": 84,
+    "finish": 90,
+    "announced": 90,
+    "state": "ok",
+    "output": "notify.b",
+    "risk": 1,
+    "reads": {
+      "signoff": "signoff.b",
+      "checks": "checks.b"
+    },
+    "lane": "w.io"
+  },
+  {
+    "id": "notify-0",
+    "step": "notify",
+    "rev": 1,
+    "seen": 10,
+    "host": "w",
+    "clock": "y",
+    "start": 74,
+    "finish": 78,
+    "announced": 79,
+    "state": "ok",
+    "output": "notify.b",
+    "risk": 3,
+    "reads": {
+      "signoff": "signoff.b",
+      "checks": "checks.b"
+    },
+    "lane": "w.io"
+  },
+  {
+    "id": "notify-v",
+    "step": "notify",
+    "rev": 1,
+    "seen": 11,
+    "host": "v",
+    "clock": "y",
+    "start": 85,
+    "finish": 91,
+    "announced": 92,
+    "state": "ok",
+    "output": "notify.a",
+    "risk": 0,
+    "reads": {
+      "signoff": "signoff.a",
+      "checks": "checks.a"
+    },
+    "lane": "v.io"
+  },
+  {
+    "id": "publish-3",
+    "step": "publish",
+    "rev": 1,
+    "seen": 13,
+    "host": "w",
+    "clock": "v",
+    "start": 72,
+    "finish": 78,
+    "announced": 81,
+    "state": "ok",
+    "output": "publish.a",
+    "risk": 3,
+    "reads": {
+      "signoff": "signoff.a",
+      "pack": "pack.a"
+    },
+    "lane": "w.io"
+  },
+  {
+    "id": "publish-1",
+    "step": "publish",
+    "rev": 1,
+    "seen": 11,
+    "host": "x",
+    "clock": "v",
+    "start": 79,
+    "finish": 82,
+    "announced": 83,
+    "state": "ok",
+    "output": "publish.b",
+    "risk": 2,
+    "reads": {
+      "signoff": "signoff.b",
+      "pack": "pack.b"
+    },
+    "lane": "x.io"
+  },
+  {
+    "id": "publish-v",
+    "step": "publish",
+    "rev": 1,
+    "seen": 11,
+    "host": "v",
+    "clock": "y",
+    "start": 79,
+    "finish": 85,
+    "announced": 86,
+    "state": "ok",
+    "output": "publish.a",
+    "risk": 0,
+    "reads": {
+      "signoff": "signoff.a",
+      "pack": "pack.a"
+    },
+    "lane": "v.io"
+  },
+  {
+    "id": "signoff-4",
+    "step": "signoff",
+    "rev": 1,
+    "seen": 14,
+    "host": "x",
+    "clock": "v",
+    "start": 62,
+    "finish": 68,
+    "announced": 69,
+    "state": "ok",
+    "output": "signoff.a",
+    "risk": 3,
+    "reads": {
+      "checks": "checks.a",
+      "pack": "pack.a"
+    },
+    "lane": "x.qa"
+  },
+  {
+    "id": "signoff-2",
+    "step": "signoff",
+    "rev": 1,
+    "seen": 12,
+    "host": "v",
+    "clock": "w",
+    "start": 63,
+    "finish": 67,
+    "announced": 70,
+    "state": "ok",
+    "output": "signoff.b",
+    "risk": 3,
+    "reads": {
+      "checks": "checks.b",
+      "pack": "pack.b"
+    },
+    "lane": "v.qa"
+  },
+  {
+    "id": "signoff-0",
+    "step": "signoff",
+    "rev": 1,
+    "seen": 10,
+    "host": "w",
+    "clock": "y",
+    "start": 61,
+    "finish": 67,
+    "announced": 69,
+    "state": "ok",
+    "output": "signoff.b",
+    "risk": 1,
+    "reads": {
+      "checks": "checks.b",
+      "pack": "pack.b"
+    },
+    "lane": "w.qa"
+  },
+  {
+    "id": "signoff-v",
+    "step": "signoff",
+    "rev": 1,
+    "seen": 11,
+    "host": "v",
+    "clock": "y",
+    "start": 69,
+    "finish": 75,
+    "announced": 76,
+    "state": "ok",
+    "output": "signoff.a",
+    "risk": 0,
+    "reads": {
+      "checks": "checks.a",
+      "pack": "pack.a"
+    },
+    "lane": "v.qa"
+  },
+  {
+    "id": "pack-4",
+    "step": "pack",
+    "rev": 1,
+    "seen": 14,
+    "host": "v",
+    "clock": "w",
+    "start": 43,
+    "finish": 47,
+    "announced": 48,
+    "state": "ok",
+    "output": "pack.a",
+    "risk": 0,
+    "reads": {
+      "attributes": "attributes.a",
+      "schema": "schema.a"
+    },
+    "lane": "v.io"
+  },
+  {
+    "id": "pack-2",
+    "step": "pack",
+    "rev": 1,
+    "seen": 12,
+    "host": "w",
+    "clock": "v",
+    "start": 57,
+    "finish": 63,
+    "announced": 66,
+    "state": "ok",
+    "output": "pack.b",
+    "risk": 0,
+    "reads": {
+      "attributes": "attributes.b",
+      "schema": "schema.b"
+    },
+    "lane": "w.io"
+  },
+  {
+    "id": "pack-0",
+    "step": "pack",
+    "rev": 1,
+    "seen": 10,
+    "host": "w",
+    "clock": "w",
+    "start": 46,
+    "finish": 52,
+    "announced": 55,
+    "state": "ok",
+    "output": "pack.b",
+    "risk": 1,
+    "reads": {
+      "attributes": "attributes.b",
+      "schema": "schema.b"
+    },
+    "lane": "w.io"
+  },
+  {
+    "id": "pack-v",
+    "step": "pack",
+    "rev": 1,
+    "seen": 11,
+    "host": "v",
+    "clock": "y",
+    "start": 59,
+    "finish": 65,
+    "announced": 66,
+    "state": "ok",
+    "output": "pack.a",
+    "risk": 0,
+    "reads": {
+      "attributes": "attributes.a",
+      "schema": "schema.a"
+    },
+    "lane": "v.io"
+  },
+  {
+    "id": "checks-3",
+    "step": "checks",
+    "rev": 1,
+    "seen": 13,
+    "host": "x",
+    "clock": "v",
+    "start": 53,
+    "finish": 59,
+    "announced": 62,
+    "state": "ok",
+    "output": "checks.a",
+    "risk": 3,
+    "reads": {
+      "attributes": "attributes.a",
+      "pricing": "pricing.a"
+    },
+    "lane": "x.qa"
+  },
+  {
+    "id": "checks-1",
+    "step": "checks",
+    "rev": 1,
+    "seen": 11,
+    "host": "x",
+    "clock": "w",
+    "start": 36,
+    "finish": 42,
+    "announced": 44,
+    "state": "ok",
+    "output": "checks.b",
+    "risk": 1,
+    "reads": {
+      "attributes": "attributes.b",
+      "pricing": "pricing.b"
+    },
+    "lane": "x.qa"
+  },
+  {
+    "id": "checks-v",
+    "step": "checks",
+    "rev": 1,
+    "seen": 11,
+    "host": "v",
+    "clock": "y",
+    "start": 53,
+    "finish": 59,
+    "announced": 60,
+    "state": "ok",
+    "output": "checks.a",
+    "risk": 0,
+    "reads": {
+      "attributes": "attributes.a",
+      "pricing": "pricing.a"
+    },
+    "lane": "v.qa"
+  },
+  {
+    "id": "pricing-3",
+    "step": "pricing",
+    "rev": 1,
+    "seen": 13,
+    "host": "v",
+    "clock": "y",
+    "start": 33,
+    "finish": 39,
+    "announced": 42,
+    "state": "ok",
+    "output": "pricing.a",
+    "risk": 0,
+    "reads": {
+      "decode": "decode.a",
+      "schema": "schema.a"
+    },
+    "lane": "v.cpu"
+  },
+  {
+    "id": "pricing-1",
+    "step": "pricing",
+    "rev": 1,
+    "seen": 11,
+    "host": "x",
+    "clock": "w",
+    "start": 33,
+    "finish": 39,
+    "announced": 42,
+    "state": "ok",
+    "output": "pricing.b",
+    "risk": 3,
+    "reads": {
+      "decode": "decode.b",
+      "schema": "schema.b"
+    },
+    "lane": "x.cpu"
+  },
+  {
+    "id": "pricing-v",
+    "step": "pricing",
+    "rev": 1,
+    "seen": 11,
+    "host": "v",
+    "clock": "y",
+    "start": 43,
+    "finish": 49,
+    "announced": 50,
+    "state": "ok",
+    "output": "pricing.a",
+    "risk": 0,
+    "reads": {
+      "decode": "decode.a",
+      "schema": "schema.a"
+    },
+    "lane": "v.cpu"
+  },
+  {
+    "id": "schema-4",
+    "step": "schema",
+    "rev": 1,
+    "seen": 14,
+    "host": "x",
+    "clock": "v",
+    "start": 29,
+    "finish": 32,
+    "announced": 33,
+    "state": "ok",
+    "output": "schema.a",
+    "risk": 2,
+    "reads": {
+      "normalize": "normalize.a"
+    },
+    "lane": "x.cpu"
+  },
+  {
+    "id": "schema-2",
+    "step": "schema",
+    "rev": 1,
+    "seen": 12,
+    "host": "w",
+    "clock": "w",
+    "start": 25,
+    "finish": 30,
+    "announced": 31,
+    "state": "ok",
+    "output": "schema.b",
+    "risk": 2,
+    "reads": {
+      "normalize": "normalize.b"
+    },
+    "lane": "w.cpu"
+  },
+  {
+    "id": "schema-0",
+    "step": "schema",
+    "rev": 1,
+    "seen": 10,
+    "host": "v",
+    "clock": "y",
+    "start": 18,
+    "finish": 24,
+    "announced": 26,
+    "state": "ok",
+    "output": "schema.b",
+    "risk": 0,
+    "reads": {
+      "normalize": "normalize.b"
+    },
+    "lane": "v.cpu"
+  },
+  {
+    "id": "attributes-4",
+    "step": "attributes",
+    "rev": 1,
+    "seen": 14,
+    "host": "v",
+    "clock": "v",
+    "start": 20,
+    "finish": 26,
+    "announced": 27,
+    "state": "ok",
+    "output": "attributes.a",
+    "risk": 0,
+    "reads": {
+      "decode": "decode.a",
+      "normalize": "normalize.a"
+    },
+    "lane": "v.cpu"
+  },
+  {
+    "id": "attributes-2",
+    "step": "attributes",
+    "rev": 1,
+    "seen": 12,
+    "host": "v",
+    "clock": "w",
     "start": 20,
     "finish": 23,
-    "status": "ok",
-    "output": "P3",
-    "inputs": {
-      "scan": "S0",
-      "export": "E0"
-    }
+    "announced": 26,
+    "state": "ok",
+    "output": "attributes.b",
+    "risk": 2,
+    "reads": {
+      "decode": "decode.b",
+      "normalize": "normalize.b"
+    },
+    "lane": "v.cpu"
   },
   {
-    "id": "p1",
-    "stage": "publish",
-    "revision": 1,
-    "seen": 12,
-    "host": "i",
-    "start": 24,
-    "finish": 26,
-    "status": "ok",
-    "output": "P1",
-    "inputs": {
-      "scan": "S1",
-      "export": "E1"
-    }
-  },
-  {
-    "id": "e3",
-    "stage": "export",
-    "revision": 1,
+    "id": "attributes-0",
+    "step": "attributes",
+    "rev": 1,
     "seen": 10,
-    "host": "i",
-    "start": 19,
-    "finish": 21,
-    "status": "ok",
-    "output": "E1",
-    "inputs": {
-      "map": "M2"
-    }
-  },
-  {
-    "id": "e1",
-    "stage": "export",
-    "revision": 1,
-    "seen": 10,
-    "host": "k",
-    "start": 17,
-    "finish": 19,
-    "status": "ok",
-    "output": "E1",
-    "inputs": {
-      "map": "M1"
-    }
-  },
-  {
-    "id": "s3",
-    "stage": "scan",
-    "revision": 1,
-    "seen": 18,
-    "host": "j",
-    "start": 12,
-    "finish": 14,
-    "status": "ok",
-    "output": "S2",
-    "inputs": {
-      "lint": "L1",
-      "map": "M2"
-    }
-  },
-  {
-    "id": "s1",
-    "stage": "scan",
-    "revision": 1,
-    "seen": 10,
-    "host": "i",
-    "start": 21,
-    "finish": 24,
-    "status": "ok",
-    "output": "S1",
-    "inputs": {
-      "lint": "L1",
-      "map": "M1"
-    }
-  },
-  {
-    "id": "m3",
-    "stage": "map",
-    "revision": 1,
-    "seen": 9,
-    "host": "i",
-    "start": 15,
-    "finish": 19,
-    "status": "ok",
-    "output": "M2",
-    "inputs": {
-      "unpack": "U2"
-    }
-  },
-  {
-    "id": "m1",
-    "stage": "map",
-    "revision": 1,
-    "seen": 8,
-    "host": "k",
-    "start": 14,
-    "finish": 17,
-    "status": "ok",
-    "output": "M1",
-    "inputs": {
-      "unpack": "U1"
-    }
-  },
-  {
-    "id": "l3",
-    "stage": "lint",
-    "revision": 1,
-    "seen": 9,
-    "host": "i",
-    "start": 15,
-    "finish": 19,
-    "status": "ok",
-    "output": "L2",
-    "inputs": {
-      "unpack": "U2"
-    }
-  },
-  {
-    "id": "l1",
-    "stage": "lint",
-    "revision": 1,
-    "seen": 8,
-    "host": "i",
+    "host": "w",
+    "clock": "y",
     "start": 16,
+    "finish": 22,
+    "announced": 22,
+    "state": "ok",
+    "output": "attributes.b",
+    "risk": 1,
+    "reads": {
+      "decode": "decode.b",
+      "normalize": "normalize.b"
+    },
+    "lane": "w.cpu"
+  },
+  {
+    "id": "attributes-v",
+    "step": "attributes",
+    "rev": 1,
+    "seen": 11,
+    "host": "v",
+    "clock": "y",
+    "start": 27,
+    "finish": 33,
+    "announced": 34,
+    "state": "ok",
+    "output": "attributes.a",
+    "risk": 0,
+    "reads": {
+      "decode": "decode.a",
+      "normalize": "normalize.a"
+    },
+    "lane": "v.cpu"
+  },
+  {
+    "id": "normalize-3",
+    "step": "normalize",
+    "rev": 1,
+    "seen": 13,
+    "host": "w",
+    "clock": "v",
+    "start": 17,
     "finish": 20,
-    "status": "ok",
-    "output": "L1",
-    "inputs": {
-      "unpack": "U1"
-    }
+    "announced": 21,
+    "state": "ok",
+    "output": "normalize.a",
+    "risk": 2,
+    "reads": {
+      "manifest": "manifest.a"
+    },
+    "lane": "w.cpu"
   },
   {
-    "id": "u3",
-    "stage": "unpack",
-    "revision": 1,
-    "seen": 9,
-    "host": "i",
-    "start": 12,
-    "finish": 15,
-    "status": "ok",
-    "output": "U2",
-    "inputs": {
-      "fetch": "A2"
-    }
+    "id": "normalize-1",
+    "step": "normalize",
+    "rev": 1,
+    "seen": 11,
+    "host": "x",
+    "clock": "x",
+    "start": 16,
+    "finish": 19,
+    "announced": 22,
+    "state": "ok",
+    "output": "normalize.b",
+    "risk": 2,
+    "reads": {
+      "manifest": "manifest.b"
+    },
+    "lane": "x.cpu"
   },
   {
-    "id": "u1",
-    "stage": "unpack",
-    "revision": 1,
-    "seen": 8,
-    "host": "j",
-    "start": 1,
-    "finish": 5,
-    "status": "ok",
-    "output": "U1",
-    "inputs": {
-      "fetch": "A1"
-    }
+    "id": "normalize-v",
+    "step": "normalize",
+    "rev": 1,
+    "seen": 11,
+    "host": "v",
+    "clock": "y",
+    "start": 17,
+    "finish": 23,
+    "announced": 24,
+    "state": "ok",
+    "output": "normalize.a",
+    "risk": 0,
+    "reads": {
+      "manifest": "manifest.a"
+    },
+    "lane": "v.cpu"
   },
   {
-    "id": "f3",
-    "stage": "fetch",
-    "revision": 1,
-    "seen": 2,
-    "host": "i",
-    "start": 7,
+    "id": "decode-4",
+    "step": "decode",
+    "rev": 1,
+    "seen": 14,
+    "host": "w",
+    "clock": "w",
+    "start": 0,
+    "finish": 6,
+    "announced": 8,
+    "state": "ok",
+    "output": "decode.a",
+    "risk": 1,
+    "reads": {
+      "fetch": "fetch.a"
+    },
+    "lane": "w.cpu"
+  },
+  {
+    "id": "decode-2",
+    "step": "decode",
+    "rev": 1,
+    "seen": 12,
+    "host": "x",
+    "clock": "v",
+    "start": 8,
     "finish": 12,
-    "status": "ok",
-    "output": "A2",
-    "inputs": {}
+    "announced": 15,
+    "state": "ok",
+    "output": "decode.b",
+    "risk": 2,
+    "reads": {
+      "fetch": "fetch.b"
+    },
+    "lane": "x.cpu"
   },
   {
-    "id": "f1",
-    "stage": "fetch",
-    "revision": 1,
-    "seen": 3,
-    "host": "j",
-    "start": -4,
+    "id": "decode-0",
+    "step": "decode",
+    "rev": 1,
+    "seen": 10,
+    "host": "x",
+    "clock": "y",
+    "start": 6,
+    "finish": 9,
+    "announced": 12,
+    "state": "ok",
+    "output": "decode.b",
+    "risk": 2,
+    "reads": {
+      "fetch": "fetch.b"
+    },
+    "lane": "x.cpu"
+  },
+  {
+    "id": "manifest-4",
+    "step": "manifest",
+    "rev": 1,
+    "seen": 14,
+    "host": "w",
+    "clock": "x",
+    "start": 2,
+    "finish": 6,
+    "announced": 7,
+    "state": "ok",
+    "output": "manifest.a",
+    "risk": 3,
+    "reads": {},
+    "lane": "w.io"
+  },
+  {
+    "id": "manifest-2",
+    "step": "manifest",
+    "rev": 1,
+    "seen": 12,
+    "host": "x",
+    "clock": "x",
+    "start": 2,
+    "finish": 6,
+    "announced": 6,
+    "state": "ok",
+    "output": "manifest.b",
+    "risk": 1,
+    "reads": {},
+    "lane": "x.io"
+  },
+  {
+    "id": "manifest-0",
+    "step": "manifest",
+    "rev": 1,
+    "seen": 10,
+    "host": "w",
+    "clock": "w",
+    "start": -3,
     "finish": 1,
-    "status": "ok",
-    "output": "A1",
-    "inputs": {}
+    "announced": 4,
+    "state": "ok",
+    "output": "manifest.b",
+    "risk": 1,
+    "reads": {},
+    "lane": "w.io"
+  },
+  {
+    "id": "fetch-4",
+    "step": "fetch",
+    "rev": 1,
+    "seen": 14,
+    "host": "v",
+    "clock": "w",
+    "start": -3,
+    "finish": 2,
+    "announced": 4,
+    "state": "ok",
+    "output": "fetch.a",
+    "risk": 2,
+    "reads": {},
+    "lane": "v.io"
+  },
+  {
+    "id": "fetch-2",
+    "step": "fetch",
+    "rev": 1,
+    "seen": 12,
+    "host": "x",
+    "clock": "x",
+    "start": 2,
+    "finish": 7,
+    "announced": 8,
+    "state": "ok",
+    "output": "fetch.b",
+    "risk": 2,
+    "reads": {},
+    "lane": "x.io"
+  },
+  {
+    "id": "fetch-0",
+    "step": "fetch",
+    "rev": 1,
+    "seen": 10,
+    "host": "w",
+    "clock": "y",
+    "start": -1,
+    "finish": 5,
+    "announced": 7,
+    "state": "ok",
+    "output": "fetch.b",
+    "risk": 1,
+    "reads": {},
+    "lane": "w.io"
   }
 ]

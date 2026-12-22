@@ -1,22 +1,23 @@
-# 跨主机构建证据链回溯
+# 多版本构建证据链、双交付端与共最优审计
 
 ## 工作场景与目标
 
-产线同时重试多个阶段。最快完成的单条记录并不一定消费了正确版本。发布审计需要在若干历史视点重建可兼容的完整交付证据链。
+发布系统允许重试阶段、复用同标号构件和共用执行泳道。审计要在正常、主机不可用、后续更正三个观察面上恢复可行发布组合，并记录所有同样优的替代尝试。
 
 ## 可用资料
 
-- `inputs/manifest.json`：视点、主机时钟修正、跨主机交接延迟、阶段及直接前驱。
-- `inputs/attempts.json`：尝试 ID、阶段、逐版本记录、入库序号、主机、本地毫秒起止、结果、产物标号与各前驱消费的标号。
+- `inputs/manifest.json`：拓扑顺序与阶段前序、两个最终交付端、各时钟域修正量、发布主机到消费主机的交接延迟。
+- `inputs/attempts.json`：尝试 ID、步骤 step、版本 rev、报告 seen、运行主机与时钟域、泳道、生成标识 output、上游读取标识 reads、运行起讫与产物发布时点 announced、风险分 risk。
+- `inputs/views.json`：各观察面能看到的记录截点与不可用主机。
 
 ## 业务规则和交付
 
-每个视点独立。在 `seen <= cutoff` 的记录里按尝试 ID 取最高 revision，两个端点都加主机 `clock_add`。只允许最终状态 `ok` 的记录。完整运行要为**全部阶段**各选一个尝试；子尝试的 `inputs[前驱阶段]` 必须等于选中前驱的 `output`，且前驱校正后的 `finish + delay <= 子start`；同主机 delay 为零，跨主机为 `cross_host_delay`。同一前驱被多个阶段消费时共享同一选择。产物标号可由不同尝试产出。
+分别处理每个观察面。对尝试 ID，先在 seen 不大于 known 的行中取 rev 最大的整行，再排除状态不为 ok 或主机不可用的行。起点、终点、announced 都加该记录的时钟域修正量，勿用运行主机代替 clock。visible_candidates 列出通过这一步的候选，即使后来依赖不匹配。
 
-在兼容组合中，先最小化 publish 的结束毫秒，再最小化所有选中尝试的 `finish - start` 之和，仍相同则按阶段 ID 升序比较尝试 ID 数组，取字典序最小。不存在兼容全量组合时计划为 null。
+每步选一个尝试，且为全部步骤作选择。若 A 是 B 的上游，B 的 reads[A] 必须等于所选 A 的 output，而且 A 的校正 announced 加两机的跨机延迟不晚于 B 的校正 start。多个下游须共享同一个上游尝试。相同标识可由不同尝试产出。不同步骤如果选在同一 lane，校正后的 [start,finish) 不可相交（端点相接可以），不同 lane 可重叠。
 
-对选中组合，找从任意源阶段沿依赖边到 publish 的**最长含排队链**：累加路径中每段工作时间和每条边的实际间隔（子 start 减父 finish，已包含交接，不另加 delay）。并列时取阶段 ID 数组字典序最小的路径。
+先最小化两个交付端里较晚的校正 finish；其次最小化所有选中 risk 的和；其次最小化所有选中工作时间 finish-start 的和。此时把三项都相同的可行全量选择都算作共最优，报告组合数与每步在这些组合里出现过的尝试 ID。winner 只从共最优组合中按步骤 ID 升序排列的尝试 ID 数组取字典序最小者，勿因此丢弃其他共最优。
 
-输出 `plans`（每个视点字符串到 null 或 `{attempts,finish,work,chain}`。其中 `attempts` 是阶段 ID 到尝试 ID，`chain` 是 `{duration,stages}`，`stages` 为有序阶段 ID 路径）；`last_visible_revision`（最后视点所有可见尝试 ID 到版本，含终止状态）；`last_accepted_intervals`（最后视点最终版本为 ok 的尝试 ID 到 `[校正后start,校正后finish]`，包括未被选中的尝试）。
+三个观察面 ID 各是一个顶层对象，分别含 `{visible_candidates,winner,cooptimal_count,cooptimal_attempts}`。两个候选映射都按步骤 ID 到尝试 ID 升序数组。 `winner` 含 `{finish,risk,work,selected}`，selected 是步骤到尝试 ID。若无可行组合，winner 为 null，共最优数量为 0、候选映射 cooptimal_attempts 为空对象，visible_candidates 照常输出。
 
 保持 `inputs/` 原样。交付 UTF-8 JSON 文件 `out/report.json`，顶层只包含上述指定字段，不允许重复键。JSON 对象键顺序任意，数组按各字段说明排列。编号用字符串，数值字段用 JSON 整数，空值用 `null`。

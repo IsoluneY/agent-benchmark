@@ -1,19 +1,18 @@
-# 区域帮助中心条款的生效区间与来源合并
+# 多层地域继承下的双时态条款发布查询
 
 ## 工作场景与目标
 
-帮助中心将在三个市场同步上线。合规和产品的批准范围、登记日期和生效日期不同，必须生成可核查来源的分段发布清单。
+帮助中心要为多个层级的区域和不同签发快照生成条款时间表。最终文案旁必须保留来源编号与修订，审批撤回和缺文档的审计语义不同。
 
 ## 可用资料
 
-- `inputs/release-policy.md`：审批优先级与覆盖规则。
-- `inputs/clauses.json`：登记版本，`region = '*'` 表示全球。
-- `inputs/calendar.json`：发布区间、可见登记截点、地区和条款全量清单。
+- `inputs/schema.sql` 定义数据库表。
+- `inputs/example.json` 是一组可用于自测的数据，各键是表名，列表内每行按建表字段顺序排列。
 
-## 业务规则和交付
+## 完成条件
 
-逐个地区、条款、整数日判定。候选限于 `recorded <= known_at`、已签发 `signed`、覆盖该地区、且日期属于 `[since,until)` 的版本。按审批文件选出一条；没有候选时文案与来源均为空。撤回文案的 `text` 已记为 null，但来源仍是实际批准记录。连续日只有文案和来源均相同才合并成一段，不因相同文案丢失来源变化。
+保持 `inputs/` 原样。交付 `out/query.sql`，UTF-8 编码，一条 SQLite 只读查询，可使用普通或递归 CTE，无需加载扩展。验收会将多组不同数据分别装入同一 schema 并执行同一条查询。输出列按以下顺序命名：`edition`, `region`, `clause`, `lo`, `hi`, `wording`, `source`, `source_rev`, `mode`。行顺序不限，不输出重复行或额外列。
 
-交付 `publication`（每个地区到每个条款到分段数组，分段含 `{since,until,text,source}`，覆盖整个发布区间且按 since 升序）；`sources`（实际使用的所有非空来源编号，去重并升序）；`missing_clause_days`（各地区没有任何生效来源的条款天数之和，显式撤回的天数不记缺失，含零值）。
+除列出所有地区外，还要给每个快照、每个地区、每个条款完整覆盖快照的 [day_lo,day_hi)。 `regions.parent` 是可空父区域，树无环，适用范围为自己及任意层祖先。发布记录首先按快照 known 截点取 `known_at <= known` 的最高 rev（按全局唯一 record 分组），整行替换。最新 action 为 cancel 时不参与覆盖，不回用旧修订；`publish` 和 `withdraw` 才是签发候选。候选还需要条款相同、scope 属于区域的祖先链且日期落在记录的 [day_lo,day_hi)。
 
-保持 `inputs/` 原样。交付 UTF-8 JSON 文件 `out/report.json`，顶层只包含上述指定字段，不允许重复键。JSON 对象键顺序任意，数组按各字段说明排列。编号用字符串，数值字段用 JSON 整数，空值用 `null`。
+一天内按职责 rank 大、scope 与区域距离小、known_at 大、record 字典序小排序取第一。发布行 mode 为 publish 且携带 wording；撤回行 mode 为 withdraw、wording 为 NULL、仍保留赢家 source（record）与 source_rev；无记录时 mode 为 missing，wording、source、source_rev 均 NULL。相邻天只有 mode、来源、来源修订、文案都相同时才合并，必须输出最大合并段。日期未知或已撤换的旧记录不应创造额外分段。

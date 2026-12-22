@@ -5,54 +5,90 @@ import json
 import sys
 
 workspace = Path(sys.argv[1])
-def solve_experiment(inputs):
+def solve(inputs):
     from fractions import Fraction
-    policy = inputs["experiment.json"]
-    users = inputs["accounts.json"]
-    exposure = {}
-    excluded = {}
-    for user, stratum in users.items():
-        events = sorted((tick, arm, eid) for eid, account, tick, arm in inputs["exposures.json"]
-                        if user == account and policy["enrollment"][0] <= tick < policy["enrollment"][1])
-        arms = {arm for _,arm,_ in events}
-        if not events:
-            excluded[user] = "not_enrolled"
-        elif len(arms) > 1:
-            excluded[user] = "crossover"
-        else:
-            tick, arm, eid = events[0]
-            exposure[user] = {"event":eid,"arm":arm,"stratum":stratum,"tick":tick}
-    orders = {}
-    for order, user, time, seen, revision, cents in inputs["orders.json"]:
-        if seen <= policy["close_seen"] and (order not in orders or orders[order][0] < revision):
-            orders[order] = revision,user,time,cents
-    credits = {}
-    for user, info in exposure.items():
-        credits[user] = {"net_cents":0,"orders":[]}
-        start = info["tick"]
-        for order, (_, account, placed, amount) in sorted(orders.items()):
-            if user == account and start <= placed < start + policy["followup_ticks"] and amount > 0:
-                credits[user]["net_cents"] += amount
-                credits[user]["orders"].append(order)
-    summary = {stratum:{"A":{"n":0,"converted":0,"net_cents":0},
-                        "B":{"n":0,"converted":0,"net_cents":0}}
-               for stratum in policy["weights"]}
-    for user, info in exposure.items():
-        stats = summary[info["stratum"]][info["arm"]]
-        stats["n"] += 1
-        stats["converted"] += bool(credits[user]["orders"])
-        stats["net_cents"] += credits[user]["net_cents"]
-    lift = Fraction(0)
-    for stratum, members in summary.items():
-        a,b = members["A"],members["B"]
-        lift += Fraction(policy["weights"][stratum],sum(policy["weights"].values())) * (
-            Fraction(b["converted"],b["n"]) - Fraction(a["converted"],a["n"]))
-    return {"enrolled":exposure,"excluded":excluded,"attribution":credits,"strata":summary,
-            "adjusted_lift":{"numerator":lift.numerator,"denominator":lift.denominator}}
+    accounts=inputs["accounts.json"]
+    windows=inputs["experiment.json"]
+    identity=inputs["identity.json"]
+    rotations=inputs["assignments.json"]
+    orders={}
+    for order,user,when,seen,rev,net in inputs["orders.json"]:
+        if seen<=windows["close_seen"] and (order not in orders or orders[order][0]<rev):
+            orders[order]=(rev,user,when,net)
+    def account(alias,when):
+        matches=[r for r in identity if r[0]==alias and r[2]<=when<r[3] and r[4]<=windows["close_seen"]]
+        return min(matches,key=lambda r:(-r[4],r[1]))[1] if matches else alias
+    visible_orders={}
+    for order,(rev,alias,when,value) in orders.items():
+        user=account(alias,when)
+        if user in accounts:
+            visible_orders.setdefault(user,[]).append((order,when,value))
+    seen_accounts={}
+    for exposure,alias,when,arm in inputs["exposures.json"]:
+        if windows["enrollment"][0]<=when<windows["enrollment"][1]:
+            user=account(alias,when)
+            if user in accounts:
+                seen_accounts.setdefault(user,[]).append((when,exposure,arm))
+    units={}
+    status={}
+    for user,member in accounts.items():
+        candidates=seen_accounts.get(user,[])
+        if not candidates:
+            status[user]="unexposed"
+            continue
+        when,eid,arm=min(candidates)
+        arms={a for _,_,a in candidates}
+        eligible=[r for r in rotations if r[0]==member["tenant"] and r[1]<=when<r[2] and r[3]<=windows["close_seen"]]
+        assign=min(eligible,key=lambda r:(-r[3],r[4])) if eligible else None
+        if not assign:
+            status[user]="unassigned"
+            continue
+        if len(arms)>1:
+            status[user]="crossover"
+            continue
+        if arm!=assign[4]:
+            status[user]="mismatch"
+            continue
+        length=windows["followup"][member["stratum"]]
+        if when+length>windows["complete_through"]:
+            status[user]="right_censored"
+            continue
+        if any(when-windows["washout"]<=t<when and amount>0 for _,t,amount in visible_orders.get(user,[])):
+            status[user]="preexisting"
+            continue
+        tracked={k:0 for k in ("n","converted","gross","adjusted")}
+        attributed=sorted((o,amount) for o,t,amount in visible_orders.get(user,[]) if when<=t<when+length)
+        tracked["n"]=1
+        gross=sum(amount for _,amount in attributed)
+        tracked["gross"]=gross
+        tracked["converted"]=int(gross>0)
+        tracked["adjusted"]=max(0,min(gross,windows["cap"][member["stratum"]]))
+        status[user]="enrolled"
+        units[user]={"first":eid,"tenant":member["tenant"],"arm":arm,"stratum":member["stratum"],
+                     "orders":[o for o,_ in attributed],"metrics":tracked}
+    clusters={}
+    summaries={}
+    for user,u in units.items():
+        key=u["stratum"],u["arm"],u["tenant"]
+        total=clusters.setdefault(key,dict.fromkeys(("n","converted","gross","adjusted"),0))
+        for name,value in u["metrics"].items():
+            total[name]+=value
+    for (stratum,arm,tenant),row in clusters.items():
+        summaries.setdefault(stratum,{}).setdefault(arm,{})[tenant]=row
+    def observed(field):
+        effects=Fraction(0)
+        for stratum,weight in windows["weights"].items():
+            def arm_mean(arm):
+                rows=summaries[stratum][arm].values()
+                return sum(Fraction(row[field],row["n"]) for row in rows)/len(rows)
+            effects+=weight*(arm_mean("B")-arm_mean("A"))/sum(windows["weights"].values())
+        return [effects.numerator,effects.denominator]
+    return {"status":status,"enrolled":units,"cluster_ledger":summaries,
+            "effects":{"conversion_lift":observed("converted"),"capped_cents_lift":observed("adjusted")}}
 
 inputs = {p.name: json.loads(p.read_text(encoding="utf-8")) if p.suffix == ".json"
           else p.read_text(encoding="utf-8") for p in (workspace / "inputs").iterdir()}
-report = solve_experiment(inputs)
+report = solve(inputs)
 output = workspace / "out"
 output.mkdir(exist_ok=True)
 (output / "report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

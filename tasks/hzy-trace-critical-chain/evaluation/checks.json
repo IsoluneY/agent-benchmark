@@ -1,5 +1,5 @@
 {
-  "plans": "三个历史视点独立做兼容性全量选择与含排队链",
-  "last_visible_revision": "按视点接受更正，保留非成功版本",
-  "last_accepted_intervals": "最终成功尝试的校时区间"
+  "normal": "正常下的泳道、构件兼容与共最优组合",
+  "missing_host": "禁用主机后重算全量约束",
+  "corrected": "更正后切换候选及重新消歧"
 }

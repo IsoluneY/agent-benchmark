@@ -1,12 +1,13 @@
 {
   "id": "hzy-stratified-experiment-close",
-  "revision": 1,
-  "title": "带跨组剔除与迟到退款的实验结案",
+  "revision": 2,
+  "title": "集群随机实验的可复算管线结案",
   "deliverable": "结构化 JSON 工作产物",
   "tags": [
-    "实验归因",
-    "时间边界",
-    "精确分数"
+    "集群随机",
+    "时态身份归并",
+    "洗脱与右删失",
+    "精确估计"
   ],
-  "negative_check": "attribution"
+  "negative_check": "enrolled"
 }

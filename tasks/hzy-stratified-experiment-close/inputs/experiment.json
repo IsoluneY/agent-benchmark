@@ -1,12 +1,21 @@
 {
   "enrollment": [
     10,
-    30
+    32
   ],
-  "followup_ticks": 8,
-  "close_seen": 40,
+  "close_seen": 45,
+  "complete_through": 40,
+  "washout": 5,
+  "followup": {
+    "desktop": 8,
+    "mobile": 10
+  },
+  "cap": {
+    "desktop": 350,
+    "mobile": 400
+  },
   "weights": {
-    "desktop": 3,
-    "mobile": 7
+    "desktop": 4,
+    "mobile": 6
   }
 }

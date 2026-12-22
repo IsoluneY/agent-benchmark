@@ -1,14 +1,98 @@
 {
-  "U01": "desktop",
-  "U02": "desktop",
-  "U03": "desktop",
-  "U04": "desktop",
-  "U05": "desktop",
-  "U06": "desktop",
-  "U07": "mobile",
-  "U08": "mobile",
-  "U09": "mobile",
-  "U10": "mobile",
-  "U11": "mobile",
-  "U12": "mobile"
+  "U01": {
+    "tenant": "TA",
+    "stratum": "desktop"
+  },
+  "U02": {
+    "tenant": "TA",
+    "stratum": "desktop"
+  },
+  "U03": {
+    "tenant": "TB",
+    "stratum": "desktop"
+  },
+  "U04": {
+    "tenant": "TB",
+    "stratum": "desktop"
+  },
+  "U05": {
+    "tenant": "TC",
+    "stratum": "desktop"
+  },
+  "U06": {
+    "tenant": "TD",
+    "stratum": "desktop"
+  },
+  "U07": {
+    "tenant": "TE",
+    "stratum": "mobile"
+  },
+  "U08": {
+    "tenant": "TF",
+    "stratum": "mobile"
+  },
+  "U09": {
+    "tenant": "TF",
+    "stratum": "mobile"
+  },
+  "U10": {
+    "tenant": "TG",
+    "stratum": "mobile"
+  },
+  "U11": {
+    "tenant": "TG",
+    "stratum": "mobile"
+  },
+  "U12": {
+    "tenant": "TE",
+    "stratum": "mobile"
+  },
+  "U13": {
+    "tenant": "TA",
+    "stratum": "desktop"
+  },
+  "U14": {
+    "tenant": "TB",
+    "stratum": "desktop"
+  },
+  "U15": {
+    "tenant": "TA",
+    "stratum": "desktop"
+  },
+  "U16": {
+    "tenant": "TD",
+    "stratum": "desktop"
+  },
+  "U17": {
+    "tenant": "TE",
+    "stratum": "mobile"
+  },
+  "U18": {
+    "tenant": "TF",
+    "stratum": "mobile"
+  },
+  "U19": {
+    "tenant": "TG",
+    "stratum": "mobile"
+  },
+  "U20": {
+    "tenant": "TH",
+    "stratum": "mobile"
+  },
+  "U21": {
+    "tenant": "TG",
+    "stratum": "mobile"
+  },
+  "U22": {
+    "tenant": "TH",
+    "stratum": "mobile"
+  },
+  "U23": {
+    "tenant": "TE",
+    "stratum": "mobile"
+  },
+  "U24": {
+    "tenant": "TG",
+    "stratum": "mobile"
+  }
 }

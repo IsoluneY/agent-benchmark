@@ -7,55 +7,91 @@ import sys
 workspace = Path(sys.argv[1])
 def solve(inputs):
     from fractions import Fraction
-    settings = inputs["notice.json"]
-    movements = inputs["flow.json"]
-    tests = {}
-    for lot, revision, received, units in inputs["assays.json"]:
-        if received <= settings["known_at"] and (lot not in tests or revision > tests[lot][0]):
-            tests[lot] = revision,units
-    mixes={}
-    for lot,revision,received,components in inputs["formulas.json"]:
-        if received <= settings["known_at"] and (lot not in mixes or revision > mixes[lot][0]):
-            mixes[lot]=revision,components
-    def shares(lot):
-        if lot not in mixes:
-            amount=Fraction(tests.get(lot,(0,0))[1],10000)
-            return {lot:amount} if amount else {}
-        parts=mixes[lot][1]
-        denominator=sum(parts.values())
-        result={}
-        for component, mass in parts.items():
-            for source, value in shares(component).items():
-                result[source]=result.get(source,Fraction(0))+mass*value/denominator
-        return result
-
-    lots={lot:shares(lot) for lot in settings["tracked_lots"]}
-    qualified={}
-    net={}
-    for day,sequence,recorded,op,shipment,site,lines in sorted(movements):
-        if day > settings["stock_day"] or recorded > settings["known_at"]:
-            continue
-        if op == "ship":
-            net[shipment] = site, dict(lines)
-        elif shipment in net:
-            for lot,quantity in lines.items():
-                net[shipment][1][lot] -= quantity
-    for loc, lines in net.values():
-        qualified.setdefault(loc,{})
-    candidates={}
-    for shipment,(site,lines) in net.items():
-        threshold=settings["site_threshold_bp"][site]
-        for lot,units in lines.items():
-            if units > 0 and sum(lots[lot].values())*10000 >= threshold:
-                qualified[site][shipment+"/"+lot]=units
-                candidates[lot]=candidates.get(lot,0)+units
-    def fraction(number):
-        return [number.numerator,number.denominator]
-    return {"formula_revisions":{lot:rev for lot,(rev,_) in mixes.items()},
-            "source_mix":{lot:{source:fraction(value) for source,value in values.items()}
-                          for lot,values in lots.items()},
-            "site_notices":{loc:lines for loc,lines in qualified.items() if lines},
-            "outstanding_units":candidates}
+    from functools import lru_cache
+    policy=inputs["notice.json"]
+    optimization=inputs["visits.json"]
+    views={}
+    ranking={}
+    for label,known in policy["knowledge"].items():
+        latest={}
+        for source,revision,seen,value in inputs["assays.json"]:
+            if seen<=known and (source not in latest or latest[source][0]<revision):
+                latest[source]=(revision,value)
+        versions={}
+        for batch,revision,seen,parts in inputs["formulas.json"]:
+            if seen<=known and (batch not in versions or versions[batch][0]<revision):
+                versions[batch]=(revision,parts)
+        filters={}
+        for batch,rev,seen,weights in inputs["treatments.json"]:
+            if seen<=known and (batch not in filters or filters[batch][0]<rev):
+                filters[batch]=(rev,weights)
+        @lru_cache(maxsize=None)
+        def components(batch):
+            if batch in versions:
+                parts=versions[batch][1]
+                mass=sum(parts.values())
+                signals={}
+                for part,amount in parts.items():
+                    for source,risk in components(part).items():
+                        signals[source]=signals.get(source,Fraction(0))+risk*amount/mass
+            else:
+                val=latest.get(batch,(0,0))[1]
+                signals={batch:Fraction(val,10000)} if val else {}
+            multipliers=filters.get(batch,(0,{}))[1]
+            return {src:risk*Fraction(multipliers.get(src,10000),10000) for src,risk in signals.items()
+                    if risk>0 and multipliers.get(src,10000)>0}
+        net={}
+        for day,seq,seen,op,shipment,site,lines in sorted(inputs["flow.json"]):
+            if day>policy["stock_day"] or seen>known:
+                continue
+            if op=="ship":
+                net[shipment]=site,dict(lines)
+            elif shipment in net:
+                for batch,units in lines.items():
+                    net[shipment][1][batch]-=units
+        mix={batch:components(batch) for batch in policy["tracked_lots"]}
+        fractions={batch:{src:[r.numerator,r.denominator] for src,r in origin.items()} for batch,origin in mix.items()}
+        notices={}
+        visits={}
+        for shipment,(site,lines) in sorted(net.items()):
+            quantity=0
+            score=Fraction(0)
+            for lot,units in sorted(lines.items()):
+                total=sum(mix[lot].values())
+                if units>0 and total*10000>=policy["site_threshold_bp"][site]:
+                    notices.setdefault(site,{})[shipment+"/"+lot]=units
+                    quantity+=units
+                    score+=total*units*optimization["site_weight"][site]
+            if quantity:
+                visits[shipment]=(site,quantity,score,optimization["minutes"][shipment])
+        views[label]={"formula_revisions":{batch:r[0] for batch,r in versions.items()},
+                      "source_mix":fractions,"site_notices":notices}
+        ranking[label]=visits
+    visits=ranking["final"]
+    sites=sorted(optimization["site_caps"])
+    coverage=[]
+    names=sorted(visits)
+    for front in range(1<<len(names)):
+        allotted=0
+        quantity=0
+        score=Fraction(0)
+        counts=dict.fromkeys(sites,0)
+        selected=[]
+        for index,shipment in enumerate(names):
+            if front>>index&1:
+                site,units,risk,time=visits[shipment]
+                allotted+=time
+                counts[site]+=1
+                quantity+=units
+                score+=risk
+                selected.append(shipment)
+        if allotted<=optimization["total_minutes"] and all(counts[s]<=optimization["site_caps"][s] for s in sites):
+            coverage.append((-score,-quantity,allotted,selected))
+    risk,quantity,minutes,selected=min(coverage)
+    neg=-risk
+    return {"preview":views["preview"],"final":views["final"],
+            "field_plan":{"shipments":selected,"minutes":minutes,"units":-quantity,
+                          "weighted_signal":[neg.numerator,neg.denominator]}}
 
 inputs = {p.name: json.loads(p.read_text(encoding="utf-8")) if p.suffix == ".json"
           else p.read_text(encoding="utf-8") for p in (workspace / "inputs").iterdir()}
