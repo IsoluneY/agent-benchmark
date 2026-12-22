@@ -1,6 +1,4 @@
-CREATE TABLE settings (known_at INTEGER NOT NULL);
-CREATE TABLE tickets (ticket TEXT PRIMARY KEY, queue TEXT NOT NULL, opened INTEGER NOT NULL, closed INTEGER);
-CREATE TABLE calendar (queue TEXT NOT NULL, first INTEGER NOT NULL, last INTEGER NOT NULL);
-CREATE TABLE pauses (pause_id TEXT NOT NULL, ticket TEXT NOT NULL, revision INTEGER NOT NULL,
-                     posted INTEGER NOT NULL, first INTEGER NOT NULL, last INTEGER, state TEXT NOT NULL);
-CREATE TABLE targets (queue TEXT PRIMARY KEY, minute_budget INTEGER NOT NULL);
+CREATE TABLE snapshots(name TEXT PRIMARY KEY, done INTEGER, known INTEGER);
+CREATE TABLE tickets(ticket TEXT PRIMARY KEY, queue TEXT, opened INTEGER, closed INTEGER, budget INTEGER);
+CREATE TABLE work(id TEXT PRIMARY KEY, queue TEXT, lo INTEGER, hi INTEGER, published INTEGER, rank INTEGER, state TEXT, rate INTEGER);
+CREATE TABLE pauses(id TEXT, ticket TEXT, rev INTEGER, posted INTEGER, lo INTEGER, hi INTEGER, strength INTEGER, state TEXT);

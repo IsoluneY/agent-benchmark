@@ -1,270 +1,665 @@
 [
   {
-    "tick": 2,
-    "seq": 1,
+    "tick": 4,
+    "seq": 4,
+    "posted": 13,
+    "rev": 2,
     "event": [
-      "E01",
-      "receive",
-      "L1",
-      "tea",
-      9,
-      7
+      "E16",
+      "void"
     ]
   },
   {
-    "tick": 2,
+    "tick": 7,
+    "seq": 2,
+    "posted": 12,
+    "rev": 2,
+    "event": [
+      "E25",
+      "transfer",
+      "J2",
+      "north",
+      "south",
+      3
+    ]
+  },
+  {
+    "tick": 5,
+    "seq": 2,
+    "posted": 12,
+    "rev": 2,
+    "event": [
+      "E18",
+      "void"
+    ]
+  },
+  {
+    "tick": 1,
     "seq": 3,
+    "posted": 11,
+    "rev": 2,
     "event": [
       "E03",
       "receive",
-      "L2",
+      "T3",
       "tea",
-      9,
-      5
-    ]
-  },
-  {
-    "tick": 4,
-    "seq": 1,
-    "event": [
-      "E05",
-      "pick",
-      "O1",
-      "tea",
-      10,
-      9
-    ]
-  },
-  {
-    "tick": 4,
-    "seq": 3,
-    "event": [
-      "E07",
-      "hold",
-      "L2",
-      true
-    ]
-  },
-  {
-    "tick": 4,
-    "seq": 5,
-    "event": [
-      "E09",
-      "pick",
-      "O3",
-      "tea",
-      8,
-      9
-    ]
-  },
-  {
-    "tick": 5,
-    "seq": 1,
-    "event": [
-      "E10",
-      "pick",
-      "O4",
-      "jam",
-      6,
-      7
-    ]
-  },
-  {
-    "tick": 5,
-    "seq": 3,
-    "event": [
-      "E12",
-      "pick",
-      "O5",
-      "tea",
-      4,
-      12
-    ]
-  },
-  {
-    "tick": 6,
-    "seq": 1,
-    "event": [
-      "E14",
-      "hold",
-      "L3",
-      true
-    ]
-  },
-  {
-    "tick": 6,
-    "seq": 3,
-    "event": [
-      "E16",
-      "pick",
-      "O7",
-      "tea",
-      11,
-      9
-    ]
-  },
-  {
-    "tick": 6,
-    "seq": 5,
-    "event": [
-      "E18",
-      "receive",
-      "L5",
-      "jam",
-      10,
+      "north",
+      15,
       8
     ]
   },
   {
+    "tick": 10,
+    "seq": 2,
+    "posted": 10,
+    "rev": 1,
+    "event": [
+      "E32",
+      "reserve",
+      "J",
+      [
+        [
+          "tea",
+          10,
+          15,
+          [
+            "south",
+            "north"
+          ]
+        ],
+        [
+          "jam",
+          4,
+          14,
+          [
+            "north"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "tick": 10,
+    "seq": 1,
+    "posted": 10,
+    "rev": 1,
+    "event": [
+      "E31",
+      "cancel",
+      "E"
+    ]
+  },
+  {
+    "tick": 9,
+    "seq": 2,
+    "posted": 9,
+    "rev": 1,
+    "event": [
+      "E30",
+      "reserve",
+      "I",
+      [
+        [
+          "tea",
+          7,
+          15,
+          [
+            "north",
+            "south"
+          ]
+        ],
+        [
+          "tea",
+          3,
+          15,
+          [
+            "south"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "tick": 9,
+    "seq": 1,
+    "posted": 9,
+    "rev": 1,
+    "event": [
+      "E29",
+      "receive",
+      "T4",
+      "tea",
+      "south",
+      20,
+      9
+    ]
+  },
+  {
+    "tick": 8,
+    "seq": 2,
+    "posted": 9,
+    "rev": 1,
+    "event": [
+      "E28",
+      "reserve",
+      "H",
+      [
+        [
+          "jam",
+          6,
+          12,
+          [
+            "north",
+            "south"
+          ]
+        ],
+        [
+          "tea",
+          4,
+          15,
+          [
+            "north",
+            "south"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
     "tick": 8,
     "seq": 1,
+    "posted": 8,
+    "rev": 1,
     "event": [
-      "E20",
+      "E27",
+      "cancel",
+      "D"
+    ]
+  },
+  {
+    "tick": 7,
+    "seq": 3,
+    "posted": 7,
+    "rev": 1,
+    "event": [
+      "E26",
       "hold",
-      "L3",
+      "north",
+      "J2",
       false
     ]
   },
   {
-    "tick": 8,
-    "seq": 3,
+    "tick": 7,
+    "seq": 2,
+    "posted": 7,
+    "rev": 1,
     "event": [
-      "E22",
-      "cancel",
-      "O6"
+      "E25",
+      "transfer",
+      "J2",
+      "north",
+      "south",
+      2
     ]
   },
   {
-    "tick": 8,
-    "seq": 4,
+    "tick": 7,
+    "seq": 1,
+    "posted": 8,
+    "rev": 1,
+    "event": [
+      "E24",
+      "reserve",
+      "G",
+      [
+        [
+          "jam",
+          5,
+          12,
+          [
+            "north",
+            "south"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "tick": 6,
+    "seq": 3,
+    "posted": 6,
+    "rev": 1,
     "event": [
       "E23",
-      "pick",
-      "O10",
-      "tea",
-      1,
-      12
+      "hold",
+      "north",
+      "J2",
+      true
     ]
   },
   {
-    "tick": 8,
+    "tick": 6,
     "seq": 2,
+    "posted": 6,
+    "rev": 1,
+    "event": [
+      "E22",
+      "reserve",
+      "F",
+      [
+        [
+          "jam",
+          8,
+          14,
+          [
+            "north",
+            "south"
+          ]
+        ],
+        [
+          "tea",
+          1,
+          15,
+          [
+            "north"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "tick": 6,
+    "seq": 1,
+    "posted": 6,
+    "rev": 1,
     "event": [
       "E21",
-      "pick",
-      "O9",
-      "tea",
-      5,
-      9
+      "cancel",
+      "B"
     ]
   },
   {
-    "tick": 6,
-    "seq": 6,
+    "tick": 5,
+    "seq": 4,
+    "posted": 5,
+    "rev": 1,
+    "event": [
+      "E20",
+      "reserve",
+      "F",
+      [
+        [
+          "jam",
+          10,
+          12,
+          [
+            "south",
+            "north"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "tick": 5,
+    "seq": 3,
+    "posted": 5,
+    "rev": 1,
     "event": [
       "E19",
-      "pick",
-      "O8",
-      "jam",
-      8,
-      8
+      "cancel",
+      "C"
     ]
   },
   {
-    "tick": 6,
-    "seq": 4,
+    "tick": 5,
+    "seq": 2,
+    "posted": 5,
+    "rev": 1,
+    "event": [
+      "E18",
+      "reserve",
+      "E",
+      [
+        [
+          "tea",
+          6,
+          12,
+          [
+            "north",
+            "south"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "tick": 5,
+    "seq": 1,
+    "posted": 5,
+    "rev": 1,
     "event": [
       "E17",
-      "cancel",
-      "O3"
+      "transfer",
+      "T1",
+      "south",
+      "north",
+      1
     ]
   },
   {
-    "tick": 6,
-    "seq": 2,
+    "tick": 4,
+    "seq": 4,
+    "posted": 4,
+    "rev": 1,
+    "event": [
+      "E16",
+      "reserve",
+      "D",
+      [
+        [
+          "tea",
+          7,
+          12,
+          [
+            "north",
+            "south"
+          ]
+        ],
+        [
+          "jam",
+          4,
+          12,
+          [
+            "south"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "tick": 4,
+    "seq": 3,
+    "posted": 4,
+    "rev": 1,
     "event": [
       "E15",
-      "cancel",
-      "O3"
-    ]
-  },
-  {
-    "tick": 5,
-    "seq": 4,
-    "event": [
-      "E13",
-      "pick",
-      "O6",
-      "tea",
-      4,
-      9
-    ]
-  },
-  {
-    "tick": 5,
-    "seq": 2,
-    "event": [
-      "E11",
       "hold",
-      "L2",
+      "south",
+      "T2",
       false
     ]
   },
   {
     "tick": 4,
-    "seq": 6,
-    "event": [
-      "E05",
-      "pick",
-      "O1",
-      "tea",
-      10,
-      9
-    ]
-  },
-  {
-    "tick": 4,
-    "seq": 4,
-    "event": [
-      "E08",
-      "cancel",
-      "O1"
-    ]
-  },
-  {
-    "tick": 4,
     "seq": 2,
+    "posted": 4,
+    "rev": 1,
     "event": [
-      "E06",
-      "pick",
-      "O2",
-      "tea",
-      7,
-      9
+      "E14",
+      "cancel",
+      "A"
+    ]
+  },
+  {
+    "tick": 4,
+    "seq": 1,
+    "posted": 4,
+    "rev": 1,
+    "event": [
+      "E13",
+      "reserve",
+      "B",
+      [
+        [
+          "tea",
+          6,
+          12,
+          [
+            "north",
+            "south"
+          ]
+        ],
+        [
+          "jam",
+          6,
+          16,
+          [
+            "north"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "tick": 3,
+    "seq": 4,
+    "posted": 3,
+    "rev": 1,
+    "event": [
+      "E12",
+      "reserve",
+      "C",
+      [
+        [
+          "tea",
+          5,
+          13,
+          [
+            "north",
+            "south"
+          ]
+        ],
+        [
+          "tea",
+          2,
+          13,
+          [
+            "north"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "tick": 3,
+    "seq": 3,
+    "posted": 3,
+    "rev": 1,
+    "event": [
+      "E11",
+      "transfer",
+      "T2",
+      "south",
+      "north",
+      2
+    ]
+  },
+  {
+    "tick": 3,
+    "seq": 2,
+    "posted": 3,
+    "rev": 1,
+    "event": [
+      "E10",
+      "reserve",
+      "A",
+      [
+        [
+          "tea",
+          4,
+          13,
+          [
+            "south",
+            "north"
+          ]
+        ],
+        [
+          "jam",
+          10,
+          16,
+          [
+            "north",
+            "south"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "tick": 3,
+    "seq": 1,
+    "posted": 3,
+    "rev": 1,
+    "event": [
+      "E09",
+      "hold",
+      "south",
+      "T2",
+      true
     ]
   },
   {
     "tick": 2,
+    "seq": 3,
+    "posted": 2,
+    "rev": 1,
+    "event": [
+      "E08",
+      "reserve",
+      "B",
+      [
+        [
+          "tea",
+          7,
+          13,
+          [
+            "south",
+            "north"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "tick": 2,
+    "seq": 2,
+    "posted": 2,
+    "rev": 1,
+    "event": [
+      "E07",
+      "reserve",
+      "A",
+      [
+        [
+          "tea",
+          6,
+          12,
+          [
+            "north",
+            "south"
+          ]
+        ],
+        [
+          "jam",
+          6,
+          12,
+          [
+            "south",
+            "north"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "tick": 2,
+    "seq": 1,
+    "posted": 2,
+    "rev": 1,
+    "event": [
+      "E06",
+      "transfer",
+      "T1",
+      "north",
+      "south",
+      3
+    ]
+  },
+  {
+    "tick": 1,
+    "seq": 5,
+    "posted": 1,
+    "rev": 1,
+    "event": [
+      "E05",
+      "receive",
+      "J2",
+      "jam",
+      "north",
+      16,
+      6
+    ]
+  },
+  {
+    "tick": 1,
     "seq": 4,
+    "posted": 1,
+    "rev": 1,
     "event": [
       "E04",
       "receive",
-      "L4",
+      "J1",
       "jam",
-      7,
+      "south",
+      12,
       9
     ]
   },
   {
-    "tick": 2,
+    "tick": 1,
+    "seq": 3,
+    "posted": 1,
+    "rev": 1,
+    "event": [
+      "E03",
+      "receive",
+      "T3",
+      "tea",
+      "north",
+      15,
+      6
+    ]
+  },
+  {
+    "tick": 1,
     "seq": 2,
+    "posted": 1,
+    "rev": 1,
     "event": [
       "E02",
       "receive",
-      "L3",
+      "T2",
       "tea",
+      "south",
       12,
-      6
+      8
+    ]
+  },
+  {
+    "tick": 1,
+    "seq": 1,
+    "posted": 1,
+    "rev": 1,
+    "event": [
+      "E01",
+      "receive",
+      "T1",
+      "tea",
+      "north",
+      13,
+      10
     ]
   }
 ]

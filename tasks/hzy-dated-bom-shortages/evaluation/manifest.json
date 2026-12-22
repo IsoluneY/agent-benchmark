@@ -1,11 +1,13 @@
 {
   "columns": [
+    "snapshot",
     "plant",
     "sku",
-    "required_units",
-    "free_units",
-    "short_units"
+    "required",
+    "free",
+    "short",
+    "origins"
   ],
-  "negative_from": "UNION ALL",
-  "negative_to": "UNION"
+  "negative_from": "ORDER BY (h.scope=k.plant) DESC,h.priority DESC",
+  "negative_to": "ORDER BY h.priority DESC,(h.scope=k.plant) DESC"
 }

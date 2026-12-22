@@ -1,14 +1,26 @@
 {
   "decision_hour": 6,
+  "secondary_hour": 10,
   "start": 0,
-  "end": 16,
+  "end": 18,
   "pool_limit": {
     "warehouse": 1,
     "service": 1,
     "analytics": 2
   },
+  "families": {
+    "full": [
+      "full-clear",
+      "full-late"
+    ],
+    "reduced": [
+      "reduced-clear",
+      "reduced-late"
+    ]
+  },
   "scenarios": {
-    "normal": {
+    "full-clear": {
+      "weight": 4,
       "crew": [
         3,
         3,
@@ -22,6 +34,8 @@
         3,
         4,
         2,
+        3,
+        3,
         3,
         3,
         3,
@@ -42,7 +56,47 @@
         ]
       }
     },
-    "reduced": {
+    "full-late": {
+      "weight": 2,
+      "crew": [
+        3,
+        3,
+        2,
+        3,
+        3,
+        4,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "freeze": {
+        "warehouse": [
+          3,
+          4,
+          12
+        ],
+        "service": [
+          5,
+          11,
+          12
+        ],
+        "analytics": [
+          2,
+          8
+        ]
+      }
+    },
+    "reduced-clear": {
+      "weight": 3,
       "crew": [
         3,
         3,
@@ -59,6 +113,8 @@
         3,
         3,
         2,
+        3,
+        3,
         3
       ],
       "freeze": {
@@ -74,6 +130,46 @@
         "analytics": [
           2,
           9
+        ]
+      }
+    },
+    "reduced-late": {
+      "weight": 1,
+      "crew": [
+        3,
+        3,
+        2,
+        3,
+        3,
+        4,
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "freeze": {
+        "warehouse": [
+          3,
+          4,
+          13
+        ],
+        "service": [
+          5,
+          10,
+          12
+        ],
+        "analytics": [
+          2,
+          9,
+          11
         ]
       }
     }

@@ -1,13 +1,13 @@
 {
   "id": "hzy-migration-maintenance-window",
-  "revision": 2,
-  "title": "揭晓故障前可承诺的双情景迁移排程",
+  "revision": 3,
+  "title": "分两次揭晓资源的跨情景迁移排程",
   "deliverable": "结构化 JSON 工作产物",
   "tags": [
-    "两阶段排程",
-    "不可预知状态",
-    "跨情景共享承诺",
-    "全局消歧"
+    "分阶段信息",
+    "鲁棒排程",
+    "跨情景最优",
+    "加权全局消歧"
   ],
-  "negative_check": "before_decision"
+  "negative_check": "before_secondary"
 }

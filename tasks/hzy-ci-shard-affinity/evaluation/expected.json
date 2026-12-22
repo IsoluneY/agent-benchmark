@@ -1,51 +1,63 @@
 {
   "assignments": {
-    "pricing": "c",
+    "retry": "a",
+    "receipts": "f",
+    "pricing": "f",
     "pipeline": "b",
-    "payments": "a",
-    "orders": "c",
-    "locales": "c",
-    "ledger": "b",
-    "invoices": "d",
-    "index": "e",
-    "feed": "b",
-    "export": "a",
-    "delivery": "b",
-    "contract": "e",
-    "cli": "a",
-    "checkout": "c",
+    "payments": "e",
+    "orders": "d",
+    "locales": "a",
+    "ledger": "e",
+    "invoices": "a",
+    "index": "c",
+    "feed": "e",
+    "export": "b",
+    "delivery": "c",
+    "contract": "d",
+    "cli": "c",
+    "checkout": "e",
     "catalog": "c",
     "bundles": "d",
-    "billing": "e",
-    "audit": "d",
+    "billing": "b",
+    "audit": "b",
     "archives": "d",
-    "allocators": "e"
+    "allocators": "f"
   },
   "worker_seconds": {
     "a": {
-      "warm": 35,
-      "cold": 55
+      "warm": 29,
+      "cold": 53,
+      "contention": 51
     },
     "b": {
-      "warm": 52,
-      "cold": 57
+      "warm": 65,
+      "cold": 67,
+      "contention": 64
     },
     "c": {
-      "warm": 50,
-      "cold": 57
+      "warm": 46,
+      "cold": 59,
+      "contention": 67
     },
     "d": {
-      "warm": 49,
-      "cold": 57
+      "warm": 48,
+      "cold": 51,
+      "contention": 63
     },
     "e": {
-      "warm": 52,
-      "cold": 58
+      "warm": 65,
+      "cold": 57,
+      "contention": 64
+    },
+    "f": {
+      "warm": 39,
+      "cold": 41,
+      "contention": 55
     }
   },
   "objective": {
-    "worst_seconds": 58,
-    "total_seconds": 522,
-    "moved": 9
+    "worst_seconds": 67,
+    "total_seconds": 984,
+    "moved": 46
   }
 }

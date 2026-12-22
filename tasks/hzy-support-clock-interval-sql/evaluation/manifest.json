@@ -1,11 +1,13 @@
 {
   "columns": [
+    "snapshot",
     "ticket",
-    "business_minutes",
-    "paused_minutes",
-    "eligible_minutes",
-    "over_minutes"
+    "business",
+    "paused",
+    "charge_units",
+    "over_units",
+    "escalation_minute"
   ],
-  "negative_from": "WHERE posted <= known_at",
-  "negative_to": "WHERE posted < known_at"
+  "negative_from": "(p.state='resume') DESC",
+  "negative_to": "(p.state='resume') ASC"
 }

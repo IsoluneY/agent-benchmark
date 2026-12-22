@@ -12,5 +12,5 @@ subprocess.run([sys.executable, "-B", str(Path(__file__).with_name("reference.py
                 str(workspace)], check=True)
 path = workspace / "out" / "report.json"
 report = json.loads(path.read_text(encoding="utf-8"))
-report["picks"]["O3"]["allocations"] = {"L1": 7, "L2": 1}
+report["close_day_6"]["request_allocations"]["E10"] = {"south/T1": 3, "north/T1": 1}
 path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

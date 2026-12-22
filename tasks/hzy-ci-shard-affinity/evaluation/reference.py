@@ -20,7 +20,7 @@ def solve(inputs):
         peers[a] |= 1 << b
         peers[b] |= 1 << a
 
-    profiles = ("warm","cold")
+    profiles = ("warm","cold","contention")
     def loads(worker, names):
         groups = {specs[name]["runtime"] for name in names}
         return [sum(specs[name]["seconds"][p] for name in names) +
@@ -37,8 +37,8 @@ def solve(inputs):
         setup = fleet["setup"][worker]
         memory_limit = fleet["cache_units"][worker]
         found = []
-        def choose(next_index, mask, cold, warm, groups, memory, changed, code):
-            found.append((mask, cold+warm, changed, code))
+        def choose(next_index, mask, cold, warm, contention, groups, memory, changed, code):
+            found.append((mask, cold+warm+contention, changed, code))
             for pos in range(next_index,len(eligible)):
                 bit=eligible[pos]
                 if peers[bit]&mask:
@@ -49,11 +49,12 @@ def solve(inputs):
                 new_memory=memory+(fleet["runtime_cache_units"][runtime] if first else 0)
                 new_warm=warm+spec["seconds"]["warm"]+(setup[runtime]["warm"] if first else 0)
                 new_cold=cold+spec["seconds"]["cold"]+(setup[runtime]["cold"] if first else 0)
-                if new_memory<=memory_limit and max(new_cold,new_warm)<=limit:
-                    choose(pos+1,mask|(1<<bit),new_cold,new_warm,groups|{runtime},
-                           new_memory,changed+(spec["current"]!=worker),
+                new_contention=contention+spec["seconds"]["contention"]+(setup[runtime]["contention"] if first else 0)
+                if new_memory<=memory_limit and max(new_cold,new_warm,new_contention)<=limit:
+                    choose(pos+1,mask|(1<<bit),new_cold,new_warm,new_contention,groups|{runtime},
+                           new_memory,changed+spec["move_cost"]*(spec["current"]!=worker),
                            code+worker_index*len(worker_ids)**(len(names)-1-bit))
-        choose(0,0,0,0,set(),0,0,0)
+        choose(0,0,0,0,0,set(),0,0,0)
         return found
 
     def exact_cover(limit, optimize):

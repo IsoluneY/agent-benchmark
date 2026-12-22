@@ -6,8 +6,27 @@
     "reindex": 4,
     "snapshot": 0
   },
+  "before_secondary": {
+    "full": {
+      "backfill": 6,
+      "dualwrite": 2,
+      "labels": 5,
+      "readers": 0,
+      "reconcile": 9,
+      "reindex": 4,
+      "snapshot": 0
+    },
+    "reduced": {
+      "backfill": 6,
+      "dualwrite": 2,
+      "labels": 5,
+      "readers": 0,
+      "reindex": 4,
+      "snapshot": 0
+    }
+  },
   "schedules": {
-    "normal": {
+    "full-clear": {
       "snapshot": {
         "start": 0,
         "end": 2
@@ -43,9 +62,55 @@
       "labels": {
         "start": 5,
         "end": 6
+      },
+      "signoff": {
+        "start": 12,
+        "end": 13
       }
     },
-    "reduced": {
+    "full-late": {
+      "snapshot": {
+        "start": 0,
+        "end": 2
+      },
+      "readers": {
+        "start": 0,
+        "end": 2
+      },
+      "backfill": {
+        "start": 6,
+        "end": 9
+      },
+      "dualwrite": {
+        "start": 2,
+        "end": 4
+      },
+      "reconcile": {
+        "start": 9,
+        "end": 11
+      },
+      "switch": {
+        "start": 13,
+        "end": 14
+      },
+      "reindex": {
+        "start": 4,
+        "end": 6
+      },
+      "verify": {
+        "start": 14,
+        "end": 15
+      },
+      "labels": {
+        "start": 5,
+        "end": 6
+      },
+      "signoff": {
+        "start": 14,
+        "end": 15
+      }
+    },
+    "reduced-clear": {
       "snapshot": {
         "start": 0,
         "end": 2
@@ -81,11 +146,57 @@
       "labels": {
         "start": 5,
         "end": 6
+      },
+      "signoff": {
+        "start": 13,
+        "end": 14
+      }
+    },
+    "reduced-late": {
+      "snapshot": {
+        "start": 0,
+        "end": 2
+      },
+      "readers": {
+        "start": 0,
+        "end": 2
+      },
+      "backfill": {
+        "start": 6,
+        "end": 9
+      },
+      "dualwrite": {
+        "start": 2,
+        "end": 4
+      },
+      "reconcile": {
+        "start": 12,
+        "end": 14
+      },
+      "switch": {
+        "start": 14,
+        "end": 15
+      },
+      "reindex": {
+        "start": 4,
+        "end": 6
+      },
+      "verify": {
+        "start": 15,
+        "end": 16
+      },
+      "labels": {
+        "start": 5,
+        "end": 6
+      },
+      "signoff": {
+        "start": 15,
+        "end": 16
       }
     }
   },
   "crew_by_hour": {
-    "normal": {
+    "full-clear": {
       "0": 3,
       "1": 3,
       "2": 1,
@@ -98,12 +209,34 @@
       "9": 2,
       "10": 2,
       "11": 2,
-      "12": 1,
+      "12": 2,
       "13": 0,
       "14": 0,
-      "15": 0
+      "15": 0,
+      "16": 0,
+      "17": 0
     },
-    "reduced": {
+    "full-late": {
+      "0": 3,
+      "1": 3,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 2,
+      "6": 2,
+      "7": 2,
+      "8": 2,
+      "9": 2,
+      "10": 2,
+      "11": 0,
+      "12": 0,
+      "13": 2,
+      "14": 2,
+      "15": 0,
+      "16": 0,
+      "17": 0
+    },
+    "reduced-clear": {
       "0": 3,
       "1": 3,
       "2": 1,
@@ -117,13 +250,35 @@
       "10": 2,
       "11": 2,
       "12": 2,
-      "13": 1,
+      "13": 2,
       "14": 0,
-      "15": 0
+      "15": 0,
+      "16": 0,
+      "17": 0
+    },
+    "reduced-late": {
+      "0": 3,
+      "1": 3,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 2,
+      "6": 2,
+      "7": 2,
+      "8": 2,
+      "9": 0,
+      "10": 0,
+      "11": 0,
+      "12": 2,
+      "13": 2,
+      "14": 2,
+      "15": 2,
+      "16": 0,
+      "17": 0
     }
   },
   "objective": {
-    "worst_finish": 14,
-    "weighted_completion_sum": 595
+    "worst_finish": 16,
+    "weighted_completion_sum": 3604
   }
 }

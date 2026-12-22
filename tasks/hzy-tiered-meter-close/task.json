@@ -1,12 +1,13 @@
 {
   "id": "hzy-tiered-meter-close",
-  "revision": 1,
-  "title": "双时点更正下的阶梯用量结账",
+  "revision": 2,
+  "title": "共享阶梯池迁移后的双快照账单重算",
   "deliverable": "结构化 JSON 工作产物",
   "tags": [
-    "双时点",
-    "阶梯计价",
-    "延迟舍入"
+    "共享阶梯",
+    "追溯归属",
+    "最大剩余分币",
+    "池级抵扣"
   ],
-  "negative_check": "event_charges"
+  "negative_check": "final"
 }

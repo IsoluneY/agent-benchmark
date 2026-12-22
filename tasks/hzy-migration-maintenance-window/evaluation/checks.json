@@ -1,6 +1,7 @@
 {
-  "before_decision": "两情景揭晓前严格同一开工承诺",
-  "schedules": "两情景各自可行且组合全局最优",
-  "crew_by_hour": "工单跨时段的人力累积",
-  "objective": "最坏结束和总加权结束均准确"
+  "before_decision": "四情景最早共同承诺",
+  "before_secondary": "同家族第二个揭晓前的共同工单",
+  "schedules": "各情景约束及跨情景最优",
+  "crew_by_hour": "所有占用小时的跨任务核对",
+  "objective": "最坏结束时间及情景加权目标"
 }

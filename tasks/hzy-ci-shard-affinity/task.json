@@ -1,10 +1,10 @@
 {
   "id": "hzy-ci-shard-affinity",
-  "revision": 2,
-  "title": "冷热双工况下的 CI 分片与迁移优化",
+  "revision": 3,
+  "title": "三工况下的 CI 分片与迁移优化",
   "deliverable": "结构化 JSON 工作产物",
   "tags": [
-    "双场景鲁棒规划",
+    "多场景鲁棒规划",
     "精确覆盖",
     "多目标优化",
     "容量亲和"
