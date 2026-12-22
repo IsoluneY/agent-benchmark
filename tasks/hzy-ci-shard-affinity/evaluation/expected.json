@@ -1,63 +1,144 @@
 {
-  "assignments": {
-    "retry": "a",
-    "receipts": "f",
-    "pricing": "f",
-    "pipeline": "b",
-    "payments": "e",
-    "orders": "d",
-    "locales": "a",
-    "ledger": "e",
-    "invoices": "a",
-    "index": "c",
-    "feed": "e",
-    "export": "b",
-    "delivery": "c",
-    "contract": "d",
-    "cli": "c",
-    "checkout": "e",
-    "catalog": "c",
-    "bundles": "d",
-    "billing": "b",
-    "audit": "b",
-    "archives": "d",
-    "allocators": "f"
+  "normal": {
+    "assignments": {
+      "audit": "a",
+      "delivery": "a",
+      "export": "a",
+      "grants": "a",
+      "invoice": "b",
+      "manifest": "b",
+      "orders": "b",
+      "payments": "b",
+      "hotfix": "c",
+      "imports": "c",
+      "normalize": "c",
+      "queues": "c",
+      "commons": "d",
+      "ledger": "d",
+      "probes": "d",
+      "rates": "d"
+    },
+    "seconds": {
+      "a": 48,
+      "b": 46,
+      "c": 41,
+      "d": 45
+    }
   },
-  "worker_seconds": {
+  "recovery": {
     "a": {
-      "warm": 29,
-      "cold": 53,
-      "contention": 51
+      "assignments": {
+        "invoice": "b",
+        "manifest": "b",
+        "orders": "b",
+        "payments": "b",
+        "hotfix": "c",
+        "imports": "c",
+        "normalize": "c",
+        "queues": "c",
+        "commons": "d",
+        "ledger": "d",
+        "probes": "d",
+        "rates": "d",
+        "audit": "r",
+        "delivery": "r",
+        "export": "s",
+        "grants": "s"
+      },
+      "seconds": {
+        "b": 59,
+        "c": 59,
+        "d": 56,
+        "r": 28,
+        "s": 29
+      }
     },
     "b": {
-      "warm": 65,
-      "cold": 67,
-      "contention": 64
+      "assignments": {
+        "audit": "a",
+        "delivery": "a",
+        "export": "a",
+        "grants": "a",
+        "hotfix": "c",
+        "imports": "c",
+        "normalize": "c",
+        "queues": "c",
+        "commons": "d",
+        "ledger": "d",
+        "probes": "d",
+        "rates": "d",
+        "invoice": "r",
+        "payments": "r",
+        "manifest": "s",
+        "orders": "s"
+      },
+      "seconds": {
+        "a": 59,
+        "c": 59,
+        "d": 56,
+        "r": 30,
+        "s": 32
+      }
     },
     "c": {
-      "warm": 46,
-      "cold": 59,
-      "contention": 67
+      "assignments": {
+        "audit": "a",
+        "delivery": "a",
+        "export": "a",
+        "grants": "a",
+        "invoice": "b",
+        "manifest": "b",
+        "orders": "b",
+        "payments": "b",
+        "commons": "d",
+        "ledger": "d",
+        "probes": "d",
+        "rates": "d",
+        "hotfix": "s",
+        "imports": "s",
+        "normalize": "s",
+        "queues": "s"
+      },
+      "seconds": {
+        "a": 59,
+        "b": 59,
+        "d": 56,
+        "r": 0,
+        "s": 58
+      }
     },
     "d": {
-      "warm": 48,
-      "cold": 51,
-      "contention": 63
-    },
-    "e": {
-      "warm": 65,
-      "cold": 57,
-      "contention": 64
-    },
-    "f": {
-      "warm": 39,
-      "cold": 41,
-      "contention": 55
+      "assignments": {
+        "audit": "a",
+        "delivery": "a",
+        "export": "a",
+        "grants": "a",
+        "invoice": "b",
+        "manifest": "b",
+        "orders": "b",
+        "payments": "b",
+        "hotfix": "c",
+        "imports": "c",
+        "normalize": "c",
+        "queues": "c",
+        "commons": "s",
+        "ledger": "s",
+        "probes": "s",
+        "rates": "s"
+      },
+      "seconds": {
+        "a": 59,
+        "b": 59,
+        "c": 59,
+        "r": 0,
+        "s": 58
+      }
     }
   },
   "objective": {
-    "worst_seconds": 67,
-    "total_seconds": 984,
-    "moved": 46
+    "worst_recovery": 59,
+    "weighted_recovery_sum": 472,
+    "base_makespan": 48,
+    "moved": 9
   }
 }

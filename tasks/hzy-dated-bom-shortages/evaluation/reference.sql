@@ -22,19 +22,35 @@ routes AS (
     FROM ranked r JOIN lines l ON l.recipe=r.recipe
     WHERE r.choice=1 AND r.state='released'
 ),
-expanded(snapshot,id,plant,sku,day,units) AS (
-    SELECT snapshot,id,plant,sku,day,units FROM seeds
+levels AS (
+    SELECT level,DENSE_RANK() OVER (ORDER BY level) AS step FROM (SELECT DISTINCT level FROM sku_levels)
+),
+process(snapshot,id,plant,day,step,frontier) AS (
+    SELECT snapshot,id,plant,day,1,json_object(json_array(sku,units),1) FROM seeds
     UNION ALL
-    SELECT x.snapshot,x.id,x.plant,r.component,x.day,
-           MAX(r.minimum,(x.units*r.numerator+r.denominator-1)/r.denominator)
-    FROM expanded x JOIN routes r
-      ON (r.snapshot,r.plant,r.sku,r.day)=(x.snapshot,x.plant,x.sku,x.day)
+    SELECT p.snapshot,p.id,p.plant,p.day,p.step+1,(
+        SELECT json_group_object(state,multiplicity)
+        FROM (
+             SELECT json_array(COALESCE(r.component,json_extract(j.key,'$[0]')),
+                        CASE WHEN r.component IS NULL THEN json_extract(j.key,'$[1]')
+                             ELSE MAX(r.minimum,(json_extract(j.key,'$[1]')*r.numerator+r.denominator-1)/r.denominator)
+                        END) AS state,
+                    SUM(j.value) AS multiplicity
+             FROM json_each(p.frontier) j
+             LEFT JOIN sku_levels k ON k.sku=json_extract(j.key,'$[0]')
+             LEFT JOIN routes r ON (r.snapshot,r.plant,r.day,r.sku) =
+                  (p.snapshot,p.plant,p.day,k.sku) AND k.level=l.level
+             GROUP BY state
+        )
+    )
+    FROM process p JOIN levels l ON l.step=p.step
 ),
 need AS (
-    SELECT x.snapshot,x.plant,x.sku,SUM(x.units) AS required,COUNT(DISTINCT x.id) AS origins
-    FROM expanded x WHERE NOT EXISTS (
-      SELECT 1 FROM routes r WHERE (r.snapshot,r.plant,r.sku,r.day)=(x.snapshot,x.plant,x.sku,x.day)
-    ) GROUP BY x.snapshot,x.plant,x.sku
+    SELECT p.snapshot,p.plant,json_extract(j.key,'$[0]') AS sku,
+           SUM(json_extract(j.key,'$[1]')*j.value) AS required,COUNT(DISTINCT p.id) AS origins
+    FROM process p CROSS JOIN json_each(p.frontier) j
+    WHERE p.step > (SELECT COALESCE(MAX(step),0) FROM levels)
+    GROUP BY p.snapshot,p.plant,sku
 ),
 free_stock AS (
     SELECT c.snapshot,b.plant,b.sku,SUM(b.units) AS free

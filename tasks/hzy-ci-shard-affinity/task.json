@@ -1,13 +1,13 @@
 {
   "id": "hzy-ci-shard-affinity",
-  "revision": 3,
-  "title": "三工况下的 CI 分片与迁移优化",
+  "revision": 4,
+  "title": "单点故障重派的 CI 预布置与场景恢复",
   "deliverable": "结构化 JSON 工作产物",
   "tags": [
-    "多场景鲁棒规划",
-    "精确覆盖",
-    "多目标优化",
-    "容量亲和"
+    "预先布置",
+    "场景重派",
+    "固定幸存任务",
+    "跨场景全局最优"
   ],
-  "negative_check": "objective"
+  "negative_check": "recovery"
 }

@@ -7,104 +7,123 @@ import sys
 workspace = Path(sys.argv[1])
 def solve(inputs):
     from functools import lru_cache
+    from itertools import product
+    suites=inputs["suites.json"]
+    config=inputs["workers.json"]
+    names=sorted(suites)
+    ids=sorted(config["crew"])
+    live=tuple(config["base_workers"])
+    allbits=(1<<len(names))-1
+    blocked=[0]*len(names)
+    for a,b in config["separate"]:
+        i,j=names.index(a),names.index(b)
+        blocked[i]|=1<<j
+        blocked[j]|=1<<i
+    indexes={w:[i for i,n in enumerate(names) if w in suites[n]["eligible"]] for w in ids}
 
-    specs = inputs["suites.json"]
-    fleet = inputs["workers.json"]
-    worker_ids = sorted(fleet["setup"])
-    names = sorted(specs)
-    names_to_index = {name:i for i,name in enumerate(names)}
-    full = (1 << len(names)) - 1
-    peers = [0] * len(names)
-    for left, right in fleet["separate"]:
-        a,b = names_to_index[left],names_to_index[right]
-        peers[a] |= 1 << b
-        peers[b] |= 1 << a
+    @lru_cache(maxsize=None)
+    def measure(worker, mask, mode):
+        bounds=config["crew"][worker]
+        if not mask:
+            return 0
+        groups=set()
+        cost=0
+        for i in indexes[worker]:
+            bit=1<<i
+            if mask&bit:
+                if blocked[i]&mask:
+                    return None
+                spec=suites[names[i]]
+                groups.add(spec["runtime"])
+                cost+=spec[mode]
+                mask ^= bit
+        if mask or sum(config["cache_units"][g] for g in groups)>bounds["capacity"]:
+            return None
+        return cost+sum(bounds["setup"][g][mode] for g in groups)
 
-    profiles = ("warm","cold","contention")
-    def loads(worker, names):
-        groups = {specs[name]["runtime"] for name in names}
-        return [sum(specs[name]["seconds"][p] for name in names) +
-                sum(fleet["setup"][worker][g][p] for g in groups) for p in profiles]
+    options={}
+    for w in live:
+        masks=[0]
+        for u in indexes[w]:
+            attach=[]
+            for mask in masks:
+                proposed=mask|(1<<u)
+                size=measure(w,proposed,"normal")
+                if size is not None and size<=config["normal_limit"]:
+                    attach.append(proposed)
+            masks+=attach
+        options[w]=set(masks)
+    remaining={}
+    covering=0
+    for w in reversed(live):
+        remaining[w]=covering
+        for mask in options[w]:
+            covering|=mask
 
-    incumbent = {w:[n for n in names if specs[n]["current"]==w] for w in worker_ids}
-    upper = max(max(loads(w,ls)) for w,ls in incumbent.items())
-    lower = max((sum(specs[n]["seconds"][p] for n in names)+len(worker_ids)-1)//len(worker_ids)
-                for p in profiles)
+    @lru_cache(maxsize=None)
+    def displace(lost, base_masks, cap):
+        base=dict(zip(live,base_masks))
+        untouched={w:m for w,m in base.items() if w!=lost}
+        pinned={w:untouched.get(w,0) for w in ids if w!=lost}
+        impacted=[i for i,n in enumerate(names) if base[lost]&(1<<i)]
+        candidates=[tuple(w for w in ids if w!=lost and i in indexes[w]) for i in impacted]
+        best=None
+        for assignment in product(*candidates):
+            local=pinned.copy()
+            for i,w in zip(impacted,assignment):
+                local[w]|=1<<i
+            all_times={}
+            for w,mask in local.items():
+                t=measure(w,mask,"recovery")
+                if t is None or t>cap:
+                    break
+                all_times[w]=t
+            else:
+                costs=max(all_times.values()),sum(all_times.values()),assignment
+                if best is None or costs<best[0]:
+                    best=costs,local,all_times
+        return best
 
-    def candidates(worker, limit):
-        worker_index = worker_ids.index(worker)
-        eligible = [i for i,name in enumerate(names) if worker in specs[name]["eligible"]]
-        setup = fleet["setup"][worker]
-        memory_limit = fleet["cache_units"][worker]
-        found = []
-        def choose(next_index, mask, cold, warm, contention, groups, memory, changed, code):
-            found.append((mask, cold+warm+contention, changed, code))
-            for pos in range(next_index,len(eligible)):
-                bit=eligible[pos]
-                if peers[bit]&mask:
-                    continue
-                spec=specs[names[bit]]
-                runtime=spec["runtime"]
-                first=runtime not in groups
-                new_memory=memory+(fleet["runtime_cache_units"][runtime] if first else 0)
-                new_warm=warm+spec["seconds"]["warm"]+(setup[runtime]["warm"] if first else 0)
-                new_cold=cold+spec["seconds"]["cold"]+(setup[runtime]["cold"] if first else 0)
-                new_contention=contention+spec["seconds"]["contention"]+(setup[runtime]["contention"] if first else 0)
-                if new_memory<=memory_limit and max(new_cold,new_warm,new_contention)<=limit:
-                    choose(pos+1,mask|(1<<bit),new_cold,new_warm,new_contention,groups|{runtime},
-                           new_memory,changed+spec["move_cost"]*(spec["current"]!=worker),
-                           code+worker_index*len(worker_ids)**(len(names)-1-bit))
-        choose(0,0,0,0,0,set(),0,0,0)
-        return found
+    def names_of(masks):
+        return {name:w for w,mask in masks.items() for i,name in enumerate(names) if mask&(1<<i)}
 
-    def exact_cover(limit, optimize):
-        from functools import reduce
-        from operator import or_
-        options = sorted((candidates(w,limit) for w in worker_ids),key=len)
-        reachable = [reduce(or_,(mask for mask,*_ in rows),0) for rows in options]
-        suffix = [0]*(len(worker_ids)+1)
-        for i in range(len(worker_ids)-1,-1,-1):
-            suffix[i]=reachable[i]|suffix[i+1]
-        lookup = [{r[0]:r[1:] for r in row} for row in options]
-
-        @lru_cache(maxsize=None)
-        def choose(i, remaining):
-            if remaining & ~suffix[i]:
-                return None
-            if i == len(worker_ids)-1:
-                return lookup[i].get(remaining)
-            mandatory=remaining & ~suffix[i+1]
-            best = None
-            for mask,cost,changed,code in options[i]:
-                if mask & remaining != mask or mask & mandatory != mandatory:
-                    continue
-                tail = choose(i+1,remaining^mask)
-                if tail is not None:
-                    score = cost+tail[0], changed+tail[1], code+tail[2]
-                    if not optimize:
-                        return score
-                    if best is None or score<best:
-                        best=score
-            return best
-        return choose(0,full)
-
-    while lower<upper:
-        mid=(lower+upper)//2
-        if exact_cover(mid,False) is None:
-            lower=mid+1
-        else:
-            upper=mid
-    total,changed,code=exact_cover(lower,True)
-    assignments={}
-    for name in reversed(names):
-        code,digit=divmod(code,len(worker_ids))
-        assignments[name]=worker_ids[digit]
-    worker_seconds={}
-    for w in worker_ids:
-        local=[n for n in names if assignments[n]==w]
-        worker_seconds[w]=dict(zip(profiles,loads(w,local)))
-    return {"assignments":assignments,"worker_seconds":worker_seconds,
-            "objective":{"worst_seconds":lower,"total_seconds":total,"moved":changed}}
+    best=None
+    base={}
+    def plan(index,unassigned):
+        nonlocal best
+        if index<len(live):
+            w=live[index]
+            mandatory=unassigned&~remaining[w]
+            for mask in options[w]:
+                if mask&unassigned==mask and mask&mandatory==mandatory:
+                    base[w]=mask
+                    plan(index+1,unassigned^mask)
+            return
+        if unassigned:
+            return
+        times={w:measure(w,mask,"normal") for w,mask in base.items()}
+        names_map=names_of(base)
+        changes=sum(suites[name]["current"]!=w for name,w in names_map.items())
+        base_masks=tuple(base[w] for w in live)
+        best_bound=best[0][0] if best else config["recovery_upper"]
+        recovery={}
+        for failed in config["test_outages"]:
+            pick=displace(failed,base_masks,best_bound)
+            if pick is None:
+                return
+            recovery[failed]=pick
+        worst=max(pick[0][0] for pick in recovery.values())
+        scenario_sum=sum(pick[0][0]*config["test_outages"][failed] for failed,pick in recovery.items())
+        rank=(worst,scenario_sum,max(times.values()),changes,tuple(names_map[n] for n in names))
+        if best is None or rank<best[0]:
+            best=rank,names_map,times,recovery
+    plan(0,allbits)
+    rank,normal,times,recovery=best
+    return {"normal":{"assignments":normal,"seconds":times},
+            "recovery":{failed:{"assignments":names_of(masks),"seconds":times}
+                        for failed,(_,masks,times) in recovery.items()},
+            "objective":{"worst_recovery":rank[0],"weighted_recovery_sum":rank[1],
+                         "base_makespan":rank[2],"moved":rank[3]}}
 
 inputs = {p.name: json.loads(p.read_text(encoding="utf-8")) if p.suffix == ".json"
           else p.read_text(encoding="utf-8") for p in (workspace / "inputs").iterdir()}

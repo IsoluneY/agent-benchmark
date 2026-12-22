@@ -1,224 +1,167 @@
 {
-  "runtime_cache_units": {
-    "db": 3,
-    "js": 3,
-    "py": 2,
-    "go": 2
-  },
-  "cache_units": {
-    "a": 6,
-    "b": 6,
-    "c": 6,
-    "d": 6,
-    "e": 6,
-    "f": 6
-  },
-  "setup": {
+  "crew": {
     "a": {
-      "db": {
-        "warm": 4,
-        "cold": 7,
-        "contention": 3
-      },
-      "js": {
-        "warm": 5,
-        "cold": 7,
-        "contention": 3
-      },
-      "py": {
-        "warm": 1,
-        "cold": 8,
-        "contention": 4
-      },
-      "go": {
-        "warm": 1,
-        "cold": 7,
-        "contention": 0
+      "capacity": 6,
+      "setup": {
+        "py": {
+          "normal": 3,
+          "recovery": 4
+        },
+        "db": {
+          "normal": 2,
+          "recovery": 9
+        },
+        "js": {
+          "normal": 3,
+          "recovery": 8
+        }
       }
     },
     "b": {
-      "db": {
-        "warm": 4,
-        "cold": 6,
-        "contention": 0
-      },
-      "js": {
-        "warm": 5,
-        "cold": 6,
-        "contention": 0
-      },
-      "py": {
-        "warm": 4,
-        "cold": 5,
-        "contention": 3
-      },
-      "go": {
-        "warm": 5,
-        "cold": 3,
-        "contention": 0
+      "capacity": 6,
+      "setup": {
+        "py": {
+          "normal": 5,
+          "recovery": 4
+        },
+        "db": {
+          "normal": 4,
+          "recovery": 4
+        },
+        "js": {
+          "normal": 5,
+          "recovery": 4
+        }
       }
     },
     "c": {
-      "db": {
-        "warm": 5,
-        "cold": 5,
-        "contention": 0
-      },
-      "js": {
-        "warm": 4,
-        "cold": 4,
-        "contention": 3
-      },
-      "py": {
-        "warm": 4,
-        "cold": 6,
-        "contention": 0
-      },
-      "go": {
-        "warm": 3,
-        "cold": 5,
-        "contention": 1
+      "capacity": 6,
+      "setup": {
+        "py": {
+          "normal": 5,
+          "recovery": 8
+        },
+        "db": {
+          "normal": 4,
+          "recovery": 8
+        },
+        "js": {
+          "normal": 3,
+          "recovery": 4
+        }
       }
     },
     "d": {
-      "db": {
-        "warm": 4,
-        "cold": 3,
-        "contention": 2
-      },
-      "js": {
-        "warm": 4,
-        "cold": 7,
-        "contention": 1
-      },
-      "py": {
-        "warm": 5,
-        "cold": 5,
-        "contention": 3
-      },
-      "go": {
-        "warm": 2,
-        "cold": 8,
-        "contention": 0
+      "capacity": 6,
+      "setup": {
+        "py": {
+          "normal": 3,
+          "recovery": 5
+        },
+        "db": {
+          "normal": 4,
+          "recovery": 8
+        },
+        "js": {
+          "normal": 5,
+          "recovery": 4
+        }
       }
     },
-    "e": {
-      "db": {
-        "warm": 1,
-        "cold": 4,
-        "contention": 4
-      },
-      "js": {
-        "warm": 4,
-        "cold": 4,
-        "contention": 1
-      },
-      "py": {
-        "warm": 2,
-        "cold": 7,
-        "contention": 0
-      },
-      "go": {
-        "warm": 4,
-        "cold": 7,
-        "contention": 0
+    "r": {
+      "capacity": 6,
+      "setup": {
+        "py": {
+          "normal": 5,
+          "recovery": 4
+        },
+        "db": {
+          "normal": 4,
+          "recovery": 8
+        },
+        "js": {
+          "normal": 2,
+          "recovery": 8
+        }
       }
     },
-    "f": {
-      "db": {
-        "warm": 4,
-        "cold": 4,
-        "contention": 1
-      },
-      "js": {
-        "warm": 4,
-        "cold": 3,
-        "contention": 3
-      },
-      "py": {
-        "warm": 1,
-        "cold": 5,
-        "contention": 3
-      },
-      "go": {
-        "warm": 5,
-        "cold": 3,
-        "contention": 4
+    "s": {
+      "capacity": 5,
+      "setup": {
+        "py": {
+          "normal": 5,
+          "recovery": 5
+        },
+        "db": {
+          "normal": 2,
+          "recovery": 7
+        },
+        "js": {
+          "normal": 5,
+          "recovery": 6
+        }
       }
     }
   },
+  "cache_units": {
+    "py": 2,
+    "db": 3,
+    "js": 2
+  },
+  "base_workers": [
+    "a",
+    "b",
+    "c",
+    "d"
+  ],
+  "test_outages": {
+    "a": 3,
+    "b": 2,
+    "c": 2,
+    "d": 1
+  },
+  "normal_limit": 54,
+  "recovery_upper": 81,
   "separate": [
     [
-      "allocators",
-      "contract"
-    ],
-    [
       "audit",
-      "orders"
+      "imports"
     ],
     [
-      "allocators",
-      "billing"
+      "commons",
+      "invoice"
     ],
     [
-      "bundles",
-      "retry"
-    ],
-    [
-      "catalog",
-      "contract"
-    ],
-    [
-      "allocators",
-      "cli"
-    ],
-    [
-      "contract",
-      "locales"
-    ],
-    [
-      "bundles",
-      "export"
-    ],
-    [
-      "feed",
-      "pricing"
-    ],
-    [
-      "index",
-      "invoices"
-    ],
-    [
-      "archives",
-      "invoices"
-    ],
-    [
-      "cli",
+      "delivery",
       "ledger"
     ],
     [
-      "catalog",
+      "export",
+      "manifest"
+    ],
+    [
+      "grants",
+      "normalize"
+    ],
+    [
+      "hotfix",
       "orders"
     ],
     [
-      "payments",
-      "receipts"
+      "imports",
+      "payments"
     ],
     [
-      "pipeline",
-      "receipts"
+      "invoice",
+      "probes"
     ],
     [
-      "billing",
-      "pricing"
+      "ledger",
+      "queues"
     ],
     [
-      "billing",
-      "receipts"
-    ],
-    [
-      "allocators",
-      "retry"
+      "manifest",
+      "rates"
     ]
   ]
 }
