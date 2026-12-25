@@ -1,0 +1,16 @@
+slot,field,weekday,weekend,preferences
+S2,qty,40,20,pslmn
+S2,tour,18,37,vgdtu
+S2,memo,24,40,raom
+W1,qty,22,40,nlp
+W1,tour,11,20,gut
+W1,memo,12,30,mar
+N8,qty,36,42,plnm
+N8,tour,17,27,gtdu
+N8,memo,17,12,rmca
+N2,qty,32,5,nlpb
+N2,tour,6,9,tgd
+N2,memo,7,31,mcar
+S8,qty,10,35,plnb
+S8,tour,15,32,gutd
+S8,memo,17,12,rmca

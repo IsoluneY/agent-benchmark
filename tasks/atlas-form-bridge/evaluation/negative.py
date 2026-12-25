@@ -1,4 +1,4 @@
-"""Drop one probe only when the first batch already has a missing lamp."""
+"""Remove one probe from a branch that is reachable only after a misread."""
 import csv
 import sys
 from pathlib import Path
@@ -6,14 +6,13 @@ from pathlib import Path
 from reference import solve, write
 
 root = Path(sys.argv[1])
-data = solve(root)
-with (root / "inputs/probes.csv").open(encoding="utf-8") as f:
-    probes = {r["id"]: r for r in csv.DictReader(f)}
-with (root / "inputs/states.csv").open(encoding="utf-8") as f:
-    loads = {r["id"]: int(r["load_seconds"]) for r in csv.DictReader(f)}
-card = next(branch for branch in data["branches"] if None in branch["seen"])
+result = solve(root)
+with (root / "inputs/probes.csv").open(encoding="utf-8") as stream:
+    probes = {r["id"]: r for r in csv.DictReader(stream)}
+with (root / "inputs/states.csv").open(encoding="utf-8") as stream:
+    loads = {r["id"]: int(r["load_seconds"]) for r in csv.DictReader(stream)}
+card = next(c for c in result["branches"] if c["seen"] == [0, 0])
 card["tests"].pop()
-scripts = data["first"] + card["tests"]
-card["seconds"] = (sum(int(probes[s]["seconds"]) for s in scripts)
-                   + sum(loads[k] for k in {probes[s]["start"] for s in scripts}))
-write(root, data)
+used = [probes[k] for k in result["first"] + card["tests"]]
+card["seconds"] = sum(int(r["seconds"]) for r in used) + sum(loads[s] for s in {r["start"] for r in used})
+write(root, result)

@@ -70,74 +70,102 @@ def infer(labels, evidence):
 
 
 def plan(signatures, probes, loads):
-    from itertools import combinations
-    from functools import lru_cache
+    from functools import cache
+    from itertools import combinations, product
 
-    @lru_cache(None)
+    @cache
     def seconds(mask):
         chosen = [probes[i] for i in bits(mask)]
         return sum(p[3] for p in chosen) + sum(loads[i] for i in {p[1] for p in chosen})
 
-    differences = {(i, j): sum(1 << k for k, (x, y) in enumerate(zip(signatures[i], signatures[j])) if x != y)
-                   for i, j in combinations(range(len(signatures)), 2)}
+    delta = {(i, j): sum(1 << k for k, (x, y) in enumerate(zip(signatures[i], signatures[j])) if x != y)
+             for i, j in combinations(range(len(signatures)), 2)}
 
-    def complete(prefix, cohort, redundancy):
-        masks = {differences[i, j] & ~prefix for i, j in combinations(cohort, 2)}
-        constraints = []
-        for mask in sorted(masks, key=int.bit_count):
-            if mask.bit_count() < redundancy:
-                return float("inf"), 0
-            if not any(mask & c == c for c in constraints):
-                constraints.append(mask)
-        best = float("inf"), 0
-        seen = set()
+    def reduce_sets(cuts):
+        minimal = []
+        for scope, demand in sorted(cuts, key=lambda x: (x[0].bit_count(), -x[1])):
+            if not any((scope & p) == p and q >= demand for p, q in minimal):
+                minimal.append((scope, demand))
+        return minimal
 
-        def search(selected):
-            nonlocal best
-            if selected in seen:
-                return
-            seen.add(selected)
-            cost = seconds(selected)
-            if cost >= best[0]:
-                return
-            for group in constraints:
-                missing = redundancy - (group & selected).bit_count()
-                if missing > 0:
-                    for batch in combinations(bits(group & ~selected), missing):
-                        search(selected | sum(1 << i for i in batch))
+    # Any two full rows must differ at least three times inside the installed library.
+    base = reduce_sets({(m, 3) for m in delta.values()})
+    seen = set()
+    capacity = 19
+
+    def libraries(mask):
+        if mask in seen:
+            return
+        seen.add(mask)
+        for scope, required in base:
+            count = required - (mask & scope).bit_count()
+            if count > 0:
+                if mask.bit_count() + count > capacity:
                     return
-            best = cost, selected & ~prefix
+                for batch in combinations(bits(scope & ~mask), count):
+                    yield from libraries(mask | sum(1 << i for i in batch))
+                return
+        # On these inputs every feasible pack fills all slots.
+        assert mask.bit_count() == capacity
+        yield mask
 
-        search(prefix)
+    @cache
+    def outcomes(a, b):
+        groups = []
+        for key in product(range(3), repeat=2):
+            wrong = [(row[a] != key[0]) + (row[b] != key[1]) for row in signatures]
+            cohort = [i for i, e in enumerate(wrong) if e <= 1]
+            if not cohort:
+                continue
+            cuts = {(delta[i, j] & ~((1 << a) | (1 << b)), 3 - wrong[i] - wrong[j])
+                    for i, j in combinations(cohort, 2)}
+            groups.append((key, wrong.count(0), reduce_sets(cuts)))
+        return groups
+
+    def complete(first, pack, cuts):
+        mandatory = first
+        for scope, need in cuts:
+            choices = scope & pack
+            if choices.bit_count() == need:
+                mandatory |= choices
+        best = (seconds(pack), pack)
+
+        def visit(mask):
+            nonlocal best
+            if seconds(mask) >= best[0]:
+                return
+            for scope, need in cuts:
+                gap = need - (mask & scope).bit_count()
+                if gap > 0:
+                    for extra in combinations(bits(scope & pack & ~mask), gap):
+                        visit(mask | sum(1 << i for i in extra))
+                    return
+            best = (seconds(mask), mask)
+
+        visit(mandatory)
         return best
 
+    fast = sum(1 << i for i, record in enumerate(probes) if record[3] <= 11)
     champion = (float("inf"), float("inf"))
-    chosen = None
-    fast = [i for i, record in enumerate(probes) if record[3] <= 11]
-    for a, b in combinations(fast, 2):
-        prefix = (1 << a) | (1 << b)
-        groups = {}
-        for i, lamps in enumerate(signatures):
-            x, y = lamps[a], lamps[b]
-            for outcome in [(x, y), (None, y), (x, None)]:
-                groups.setdefault(outcome, []).append(i)
-        worst = normal = 0
-        branches = []
-        for reading, cohort in groups.items():
-            cost, mask = complete(prefix, cohort, 1 if None in reading else 2)
-            if cost > champion[0] or cost == float("inf"):
-                break
-            worst = max(worst, cost)
-            if None not in reading:
-                normal += cost * len(cohort)
-            branches.append(dict(seen=list(reading), tests=[probes[i][0] for i in bits(mask)],
-                                 seconds=cost))
-        else:
-            if (worst, normal) < champion:
+    answer = None
+    for pack in sorted(libraries(0), key=seconds):
+        for a, b in combinations(bits(pack & fast), 2):
+            first = (1 << a) | (1 << b)
+            worst = normal = 0
+            branches = []
+            for key, weight, cuts in outcomes(a, b):
+                cost, mask = complete(first, pack, cuts)
+                worst = max(worst, cost)
+                normal += weight * cost
+                if (worst, normal) >= champion:
+                    break
+                branches.append(dict(seen=list(key), tests=[probes[i][0] for i in bits(mask & ~first)],
+                                     seconds=cost))
+            else:
                 champion = worst, normal
-                chosen = dict(first=[probes[a][0], probes[b][0]], branches=branches,
+                answer = dict(first=[probes[a][0], probes[b][0]], branches=branches,
                               worst=worst, normal_sum=normal)
-    return chosen
+    return answer
 
 
 def solve(root):

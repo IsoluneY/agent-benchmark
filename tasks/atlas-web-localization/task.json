@@ -1,6 +1,6 @@
 {
   "id": "atlas-web-localization",
-  "revision": 2,
+  "revision": 3,
   "title": "法语预约页的跨站接力与无障碍键位切换",
   "deliverable": "XHTML 预约页、可循环的键盘状态图与回放记录",
   "tags": [

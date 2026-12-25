@@ -1,12 +1,12 @@
-"""Replay every proposed machine. Test erasures by removing each readout column in turn."""
+"""Replay every proposed machine. Generate all reported tuples under any single substitution."""
 import csv
 import json
 import sys
 from pathlib import Path
 
 INPUT = Path(__file__).resolve().parents[1] / "inputs"
-# Independently enumerated constants for revision 2. No particular table order or plan is pinned.
-COUNT, TARGET = 80, (189, 12976)
+# Independently enumerated constants for revision 3. No particular table order or plan is pinned.
+COUNT, TARGET = 80, (302, 22432)
 
 
 def read_rows(name):
@@ -59,7 +59,7 @@ def card_index(branches, first):
         seen = card.get("seen")
         scripts = card.get("tests")
         if (not isinstance(seen, list) or len(seen) != 2
-                or any(v is not None and type(v) is not int for v in seen)
+                or any(type(v) is not int or v not in (0, 1, 2) for v in seen)
                 or tuple(seen) in cards or not catalog(scripts) or set(first).intersection(scripts)):
             return None
         cards[tuple(seen)] = card
@@ -68,7 +68,7 @@ def card_index(branches, first):
 
 def grade(data):
     configs, first = data.get("tables"), data.get("first")
-    shaped = (isinstance(configs, list) and bool(configs)
+    shaped = (isinstance(configs, list) and 0 < len(configs) <= COUNT
               and all(isinstance(c, dict) and valid(c.get("next")) for c in configs))
     distinct = shaped and len(configs) == len({tuple(map(tuple, c["next"])) for c in configs})
     replay = shaped and all(simulate(c["next"], row) == int(row["lamp"]) for c in configs for row in ARCHIVE)
@@ -89,29 +89,43 @@ def grade(data):
     coverage = full and cards is not None
     groups = {}
     if coverage:
-        for signals in readings:
+        for i, signals in enumerate(readings):
             x, y = (signals[p] for p in first)
-            for observed in [(x, y), (None, y), (x, None)]:
-                groups.setdefault(observed, []).append(signals)
+            groups.setdefault((x, y), []).append((i, True))
+            for value in range(3):
+                if value != x:
+                    groups.setdefault((value, y), []).append((i, False))
+                if value != y:
+                    groups.setdefault((x, value), []).append((i, False))
         coverage = cards.keys() == groups.keys()
 
     separate = robust = accurate = coverage
+    installed = set(first) if legal else set()
     worst = normal = 0
     if coverage:
         for observed, members in groups.items():
             card = cards[observed]
             scripts = card["tests"]
+            installed.update(scripts)
             elapsed = price(first + scripts)
             worst = max(worst, elapsed)
             accurate &= type(card.get("seconds")) is int and card["seconds"] == elapsed
-            batch = [tuple(m[p] for p in scripts) for m in members]
-            if None in observed:
-                robust &= len(set(batch)) == len(members)
-            else:
-                normal += elapsed * len(members)
-                separate &= len(set(batch)) == len(members)
-                for i in range(len(scripts)):
-                    robust &= len({row[:i]+row[i+1:] for row in batch}) == len(members)
+            clean = set()
+            decoded = {}
+            for i, intact in members:
+                row = tuple(readings[i][p] for p in scripts)
+                possibilities = [row]
+                if intact:
+                    normal += elapsed
+                    separate &= row not in clean
+                    clean.add(row)
+                    for j, color in enumerate(row):
+                        for replacement in range(3):
+                            if replacement != color:
+                                possibilities.append(row[:j] + (replacement,) + row[j + 1:])
+                for seen in possibilities:
+                    if decoded.setdefault(seen, i) != i:
+                        robust = False
     accurate &= (type(data.get("worst")) is int and type(data.get("normal_sum")) is int
                  and (worst, normal) == (data["worst"], data["normal_sum"]))
     return [
@@ -120,8 +134,9 @@ def grade(data):
         ("exhaustive", full, "all compatible tables and accurate count"),
         ("codebook", predictions, "predictions for all scripts in catalog order"),
         ("branching", coverage, "legal first pair, all reachable observations and no repeated probes"),
-        ("identification", separate, "unique readouts in the absence of loss"),
-        ("one_erasure", robust and separate, "distinguish tables after any one missing readout"),
+        ("library", coverage and len(installed) <= 19, "at most 19 distinct scripts installed across both rounds and all branches"),
+        ("identification", separate, "correct identification on clean runs"),
+        ("wrong_readout", robust and separate, "distinguish all tables after one unflagged wrong color in either round"),
         ("accounting", accurate, "costs include shared loading across both batches"),
         ("time", accurate and (worst, normal) == TARGET, "match both optimal time figures"),
     ]

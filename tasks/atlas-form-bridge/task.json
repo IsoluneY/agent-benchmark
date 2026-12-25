@@ -1,8 +1,8 @@
 {
   "id": "atlas-form-bridge",
-  "revision": 2,
-  "title": "从旧表单终态回执恢复兼容行为并安排两轮容错补测",
+  "revision": 3,
+  "title": "从旧表单终态回执恢复兼容行为并在受限脚本库中安排两轮纠错补测",
   "deliverable": "相容转移表集合、分支补测方案和逐表判读码本",
   "tags": ["信息整合与推理", "规划与依赖处理", "状态与异常处理", "验证与完整交付"],
-  "negative_check": "one_erasure"
+  "negative_check": "wrong_readout"
 }

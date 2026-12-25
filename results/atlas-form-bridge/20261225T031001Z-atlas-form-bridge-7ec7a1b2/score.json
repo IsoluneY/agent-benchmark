@@ -1,0 +1,57 @@
+{
+  "passed": false,
+  "earned": 0,
+  "possible": 10,
+  "checks": [
+    {
+      "id": "transitions",
+      "passed": false,
+      "detail": "well-formed different named transition tables"
+    },
+    {
+      "id": "evidence",
+      "passed": false,
+      "detail": "each table explains all archived trials"
+    },
+    {
+      "id": "exhaustive",
+      "passed": false,
+      "detail": "all compatible tables and accurate count"
+    },
+    {
+      "id": "codebook",
+      "passed": false,
+      "detail": "predictions for all scripts in catalog order"
+    },
+    {
+      "id": "branching",
+      "passed": false,
+      "detail": "legal first pair, all reachable observations and no repeated probes"
+    },
+    {
+      "id": "library",
+      "passed": false,
+      "detail": "at most 19 distinct scripts installed across both rounds and all branches"
+    },
+    {
+      "id": "identification",
+      "passed": false,
+      "detail": "correct identification on clean runs"
+    },
+    {
+      "id": "wrong_readout",
+      "passed": false,
+      "detail": "distinguish all tables after one unflagged wrong color in either round"
+    },
+    {
+      "id": "accounting",
+      "passed": false,
+      "detail": "costs include shared loading across both batches"
+    },
+    {
+      "id": "time",
+      "passed": false,
+      "detail": "match both optimal time figures"
+    }
+  ]
+}

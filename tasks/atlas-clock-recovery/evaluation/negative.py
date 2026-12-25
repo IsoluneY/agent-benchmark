@@ -1,15 +1,11 @@
-"""Mistake overlapping phase-conditioned sets for disjoint categories."""
+"""Suppress one replacement whose only changed field is the proof receipt."""
 import sys
 from pathlib import Path
 
-from reference import solve, deliver
+from reference import solve, write
 
 
 if __name__ == "__main__":
     root = Path(sys.argv[1])
-    report = solve(root)
-    row = report["phase_routes"]["12"]
-    # Treat a compatible zero phase as exclusive and discard the others.
-    assert row["0"] == report["route_count"] and len(row) > 1
-    report["phase_routes"]["12"] = {"0": row["0"]}
-    deliver(root, report)
+    desk, partner, changes = solve(root)
+    write(root, desk, partner, [r for r in changes if r[2] != "X2"])

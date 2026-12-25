@@ -1,13 +1,10 @@
 {
-  "modulus": 128,
-  "band_width_ticks": 100,
-  "tick_us": 1000,
-  "bias_ticks": {
-    "L": 3,
-    "R": -2,
-    "C": 4
-  },
-  "max_error_us": 4000,
-  "slew_steps": 22,
-  "left_total": 39
+  "station": "east",
+  "cutoff": "2026-11-02T09:00:00+08:00",
+  "clock_rules": [
+    {"camera": "N1", "from": "2026-10-01T00:00:00+08:00", "seconds": 2},
+    {"camera": "N1", "from": "2026-10-31T00:00:00+08:00", "seconds": -2},
+    {"camera": "N2", "from": "2026-10-01T00:00:00+08:00", "seconds": -3},
+    {"camera": "N3", "from": "2026-10-01T00:00:00+08:00", "seconds": 0}
+  ]
 }
