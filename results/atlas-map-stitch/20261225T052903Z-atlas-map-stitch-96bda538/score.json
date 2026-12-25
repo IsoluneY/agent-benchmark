@@ -1,0 +1,47 @@
+{
+  "passed": false,
+  "earned": 0,
+  "possible": 8,
+  "checks": [
+    {
+      "id": "layouts",
+      "passed": false,
+      "detail": "all 8 admissible orientations in canonical order"
+    },
+    {
+      "id": "scores",
+      "passed": false,
+      "detail": "exact landmark consensus weight for each retained layout"
+    },
+    {
+      "id": "motion",
+      "passed": false,
+      "detail": "no policy"
+    },
+    {
+      "id": "causality",
+      "passed": false,
+      "detail": "no use of hidden layout or unobserved energy"
+    },
+    {
+      "id": "energy",
+      "passed": false,
+      "detail": "recomputed individual costs in layout order"
+    },
+    {
+      "id": "objectives",
+      "passed": false,
+      "detail": "peak and weighted sum agree with actual traces"
+    },
+    {
+      "id": "efficient",
+      "passed": false,
+      "detail": "only distinct nondominated objective pairs"
+    },
+    {
+      "id": "complete",
+      "passed": false,
+      "detail": "all 5 required objective pairs"
+    }
+  ]
+}

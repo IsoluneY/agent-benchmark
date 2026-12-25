@@ -1,0 +1,66 @@
+{
+  "status": "timeout",
+  "score": {
+    "passed": false,
+    "earned": 0,
+    "possible": 8,
+    "checks": [
+      {
+        "id": "layouts",
+        "passed": false,
+        "detail": "all 8 admissible orientations in canonical order"
+      },
+      {
+        "id": "scores",
+        "passed": false,
+        "detail": "exact landmark consensus weight for each retained layout"
+      },
+      {
+        "id": "motion",
+        "passed": false,
+        "detail": "no policy"
+      },
+      {
+        "id": "causality",
+        "passed": false,
+        "detail": "no use of hidden layout or unobserved energy"
+      },
+      {
+        "id": "energy",
+        "passed": false,
+        "detail": "recomputed individual costs in layout order"
+      },
+      {
+        "id": "objectives",
+        "passed": false,
+        "detail": "peak and weighted sum agree with actual traces"
+      },
+      {
+        "id": "efficient",
+        "passed": false,
+        "detail": "only distinct nondominated objective pairs"
+      },
+      {
+        "id": "complete",
+        "passed": false,
+        "detail": "all 5 required objective pairs"
+      }
+    ]
+  },
+  "pi_exit_code": 1,
+  "trace": {
+    "agent_end": false,
+    "assistant_stop": "toolUse",
+    "tool_calls": 8,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 13228,
+      "output": 13300,
+      "cacheRead": 100608,
+      "cacheWrite": 0
+    },
+    "usage_events": 8
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 303.953
+}

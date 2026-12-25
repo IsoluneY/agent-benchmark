@@ -13,6 +13,18 @@
 
 - [真实基线记录](../../results/atlas-web-localization/20261225T033053Z-atlas-web-localization-26beca49/) 为 `completed`，7/7，耗时 59.110 秒，7 次请求、11 次工具调用。Agent 解除了停用按钮与预约单的绑定，保留了按钮原类型。随页自检与导出后的独立回放均通过。
 
+### 同版本五轮实跑
+
+| 轮次与证据 | 状态 | 耗时（秒） | 请求数 | 工具调用 | 得分 | 未通过项 |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| [第 1 轮](../../results/atlas-web-localization/20261225T033053Z-atlas-web-localization-26beca49/) | `completed` | 59.110 | 7 | 11 | 7/7 | 无 |
+| [第 2 轮](../../results/atlas-web-localization/20261225T052329Z-atlas-web-localization-ec613655/) | `completed` | 74.265 | 6 | 9 | 7/7 | 无 |
+| [第 3 轮](../../results/atlas-web-localization/20261225T053035Z-atlas-web-localization-5abb63c8/) | `completed` | 70.312 | 6 | 10 | 7/7 | 无 |
+| [第 4 轮](../../results/atlas-web-localization/20261225T053048Z-atlas-web-localization-57109303/) | `completed` | 68.391 | 8 | 12 | 7/7 | 无 |
+| [第 5 轮](../../results/atlas-web-localization/20261225T053146Z-atlas-web-localization-a71f6775/) | `completed` | 85.250 | 7 | 10 | 7/7 | 无 |
+
+五份页面均通过 7 项验收。除初始按钮路由外，独立回放还覆盖各表单单独编辑、清空必填项、免校验、独立重置和三处邮箱回车提交。
+
 ## 历史版本
 
 版本 3 的完整题目可由提交 [f6278c625f](https://github.com/IsoluneY/agent-benchmark/commit/f6278c625f48f6d46fb5ef080a19807873af8b69) 复评。下列版本涉及不同目标，应按各自版本回放，避免把不同版次的分数当作同一道题的重复采样。

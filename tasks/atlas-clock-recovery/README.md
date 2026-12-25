@@ -30,6 +30,18 @@
 
 Agent 正确区分了同一钟面时间所属的两个班次，将跨拨表的 F38、F39、F40 判为一次过件。11 月 1 日的 R8 与 AA1 分别应收 40 分和 86 分，两笔虽各只差一分，也都产生了撤回与补发。生成产物后的两次终端复核命令出现脚本错误，最终交付物仍通过独立验收。
 
+### 同版本五轮实跑
+
+| 轮次与证据 | 状态 | 耗时（秒） | 请求数 | 工具调用 | 得分 | 未通过项 |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| [第 1 轮](../../results/atlas-clock-recovery/20261225T034343Z-atlas-clock-recovery-70091870/) | `completed` | 148.265 | 10 | 21 | 9/9 | 无 |
+| [第 2 轮](../../results/atlas-clock-recovery/20261225T052326Z-atlas-clock-recovery-a13732f9/) | `completed` | 190.046 | 10 | 9 | 9/9 | 无 |
+| [第 3 轮](../../results/atlas-clock-recovery/20261225T052636Z-atlas-clock-recovery-362bcc78/) | `completed` | 160.610 | 10 | 19 | 9/9 | 无 |
+| [第 4 轮](../../results/atlas-clock-recovery/20261225T052740Z-atlas-clock-recovery-7808378c/) | `completed` | 162.390 | 9 | 19 | 9/9 | 无 |
+| [第 5 轮](../../results/atlas-clock-recovery/20261225T053031Z-atlas-clock-recovery-013e8eff/) | `completed` | 176.843 | 9 | 8 | 9/9 | 无 |
+
+五轮均得到 29 次过件、10 组班次、19 行承运清单，合计 1,205 分。各轮需撤销 13 条、补发 15 条。独立验收还逐条检查了交班时刻、费用和重报主键。
+
 ## Revision 3 历史记录
 
 原题《夜班相机纠时与承运商重报》使用固定偏移，不含整票折让。复现以下结果请在提交 [f6278c625f](https://github.com/IsoluneY/agent-benchmark/commit/f6278c625f48f6d46fb5ef080a19807873af8b69) 的独立检出目录中使用第三版评分器。

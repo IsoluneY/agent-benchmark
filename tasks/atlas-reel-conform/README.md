@@ -24,6 +24,18 @@
 
 [真实基线记录](../../results/atlas-reel-conform/20261225T025043Z-atlas-reel-conform-566e27f4/)为 `completed`，12/12。共 9 次请求、8 次工具调用，耗时 157.907 秒。Agent 还用 500 个随机小例子自检了缓存优化逻辑。
 
+### 同版本五轮实跑
+
+| 轮次与证据 | 状态 | 耗时（秒） | 请求数 | 工具调用 | 得分 | 未通过项 |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| [第 1 轮](../../results/atlas-reel-conform/20261225T025043Z-atlas-reel-conform-566e27f4/) | `completed` | 157.907 | 9 | 8 | 12/12 | 无 |
+| [第 2 轮](../../results/atlas-reel-conform/20261225T052324Z-atlas-reel-conform-9dd14b54/) | `completed` | 168.391 | 14 | 18 | 12/12 | 无 |
+| [第 3 轮](../../results/atlas-reel-conform/20261225T052613Z-atlas-reel-conform-5f3dacf9/) | `completed` | 169.922 | 8 | 7 | 12/12 | 无 |
+| [第 4 轮](../../results/atlas-reel-conform/20261225T052725Z-atlas-reel-conform-4700e6dc/) | `completed` | 185.828 | 11 | 11 | 12/12 | 无 |
+| [第 5 轮](../../results/atlas-reel-conform/20261225T053023Z-atlas-reel-conform-074de035/) | `completed` | 187.312 | 11 | 10 | 12/12 | 无 |
+
+五轮调档成本均为 634，最低冷读成本均为 12,755。58 个降配场景中均有 26 个不可行、13 个保持原价、19 个提高成本。独立评分器逐批检查了复用页、显存槽和冷读限制。
+
 ### 版本 1（试测）
 
 旧版按提交 [756a646eca](https://github.com/IsoluneY/agent-benchmark/commit/756a646eca3c694332d604197075413690113fac) 复评，下述透明度反例对应旧评分。

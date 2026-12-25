@@ -1,0 +1,5 @@
+reel,frames,handle,page,limit,setup,rate
+lights,208,3,4,8,11,3
+pier,216,1,4,6,13,4
+wall,176,2,8,5,23,6
+sign,144,2,4,7,16,5

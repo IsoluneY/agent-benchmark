@@ -34,6 +34,18 @@
 
 轨迹中，Agent 在配准搜索、能耗求解和恢复中间结果时先后遇到 Python 类型、作用域和对象载入错误，均自行修复。它保留各场景的能耗向量，在起点得到 34 个互不逐项支配的向量，再按两项运营指标筛出 5 个点。最小峰值策略先向北行驶到远端读卡位，最小加权总耗能策略先在起点读卡，后者有一条轨迹读卡 5 次。此次运行完成了更复杂的决策任务，未出现最终交付失败。
 
+### 同版本五轮实跑
+
+| 轮次与证据 | 状态 | 耗时（秒） | 请求数 | 工具调用 | 得分 | 未通过项 |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| [第 1 轮](../../results/atlas-map-stitch/20261225T025233Z-atlas-map-stitch-3f4456ee/) | `completed` | 222.172 | 21 | 22 | 8/8 | 无 |
+| [第 2 轮](../../results/atlas-map-stitch/20261225T052320Z-atlas-map-stitch-a64c13f4/) | `completed` | 195.953 | 24 | 24 | 8/8 | 无 |
+| [第 3 轮](../../results/atlas-map-stitch/20261225T052330Z-atlas-map-stitch-ef29df26/) | `completed` | 234.062 | 22 | 23 | 8/8 | 无 |
+| [第 4 轮](../../results/atlas-map-stitch/20261225T052637Z-atlas-map-stitch-9a1c8739/) | `completed` | 238.125 | 18 | 18 | 8/8 | 无 |
+| [第 5 轮](../../results/atlas-map-stitch/20261225T052903Z-atlas-map-stitch-96bda538/) | `timeout` | 303.953 | 8 | 8 | 超时 | 超出时限，单列 |
+
+前四轮均恢复 8 个地图场景，给出相同的 5 个非支配目标点。每轮重放 40 条路线均通过。第 5 轮触发 300 秒时限，[中间文件](../../results/atlas-map-stitch/20261225T052903Z-atlas-map-stitch-96bda538/workspace/part1_solutions.json)记下最高权重 292，方案列表仍为空，工作区没有 `out/map.json`。该轮只作探索，未将缺件造成的 0/8 计作正常交付错误。
+
 ## Revision 1 历史记录
 
 原题《展馆巡检车地图拼接与转弯验收》使用单地图，复现时请在提交 [756a646eca](https://github.com/IsoluneY/agent-benchmark/commit/756a646eca3c694332d604197075413690113fac) 的独立检出目录中执行第一版评分器。

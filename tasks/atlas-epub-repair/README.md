@@ -20,6 +20,18 @@
 
 [真实基线记录](../../results/atlas-epub-repair/20261225T030510Z-atlas-epub-repair-fb072f3a/)为 `completed`，12/12。共 22 次请求、21 次工具调用，用时 195.516 秒。Agent 在短篇文章上另外做了枚举校验。附录的一次锚点自检抛出异常，最终两份产物均通过了独立评分。
 
+### 同版本五轮实跑
+
+| 轮次与证据 | 状态 | 耗时（秒） | 请求数 | 工具调用 | 得分 | 未通过项 |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| [第 1 轮](../../results/atlas-epub-repair/20261225T030510Z-atlas-epub-repair-fb072f3a/) | `completed` | 195.516 | 22 | 21 | 12/12 | 无 |
+| [第 2 轮](../../results/atlas-epub-repair/20261225T052322Z-atlas-epub-repair-86d3a4bc/) | `completed` | 212.875 | 15 | 16 | 12/12 | 无 |
+| [第 3 轮](../../results/atlas-epub-repair/20261225T052443Z-atlas-epub-repair-4fae4671/) | `completed` | 176.391 | 16 | 17 | 12/12 | 无 |
+| [第 4 轮](../../results/atlas-epub-repair/20261225T052655Z-atlas-epub-repair-e5961c88/) | `completed` | 232.594 | 16 | 15 | 12/12 | 无 |
+| [第 5 轮](../../results/atlas-epub-repair/20261225T052917Z-atlas-epub-repair-234e4797/) | `completed` | 290.921 | 22 | 23 | 12/12 | 无 |
+
+五份 EPUB 的字节大小不同，双版本导航、脚注回链和划线恢复均通过独立验收。五轮对附录可见结果的计数均为 22,585,185,819,121,909,707,427,992,849。
+
 ## 版本 1（试测）
 
 旧版按提交 [756a646eca](https://github.com/IsoluneY/agent-benchmark/commit/756a646eca3c694332d604197075413690113fac) 复评，脚注反例和归档缺失时的分数均对应旧版。
