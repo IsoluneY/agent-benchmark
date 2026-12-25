@@ -1,0 +1,56 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": true,
+    "earned": 6,
+    "possible": 6,
+    "checks": [
+      {
+        "id": "visible_frames",
+        "passed": true,
+        "detail": "all visible frame IDs, exactly once"
+      },
+      {
+        "id": "nested_mix",
+        "passed": true,
+        "detail": "exact composite weights, first mismatches []"
+      },
+      {
+        "id": "review",
+        "passed": true,
+        "detail": "merged QC intervals computed from trusted footage"
+      },
+      {
+        "id": "reel_limits",
+        "passed": true,
+        "detail": "aligned disjoint orders within capacity"
+      },
+      {
+        "id": "handles",
+        "passed": true,
+        "detail": "all needed pages including handles"
+      },
+      {
+        "id": "minimum_cost",
+        "passed": true,
+        "detail": "accurate quote at minimum feasible cost"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 5,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 4110,
+      "output": 6496,
+      "cacheRead": 38144,
+      "cacheWrite": 0
+    },
+    "usage_events": 6
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 35.328
+}

@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "earned": 8,
+  "possible": 8,
+  "checks": [
+    {
+      "id": "transitions",
+      "passed": true,
+      "detail": "well-formed different named transition tables"
+    },
+    {
+      "id": "evidence",
+      "passed": true,
+      "detail": "each table explains all archived trials"
+    },
+    {
+      "id": "exhaustive",
+      "passed": true,
+      "detail": "all compatible tables and accurate count"
+    },
+    {
+      "id": "probe_cost",
+      "passed": true,
+      "detail": "catalog IDs, no repeats, shared load cost"
+    },
+    {
+      "id": "codebook",
+      "passed": true,
+      "detail": "final lamps for independently restored trials"
+    },
+    {
+      "id": "identification",
+      "passed": true,
+      "detail": "unique full readouts across the full family"
+    },
+    {
+      "id": "one_erasure",
+      "passed": true,
+      "detail": "still unique after deletion of any column"
+    },
+    {
+      "id": "time",
+      "passed": true,
+      "detail": "meets the optimal test time"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "atlas-web-localization",
+  "revision": 1,
+  "title": "迁移博物馆预约页的法语键盘与表单语义",
+  "deliverable": "静态 XHTML 预约页",
+  "tags": [
+    "需求理解与约束遵循",
+    "信息整合与推理",
+    "验证与完整交付"
+  ],
+  "negative_check": "accelerators"
+}

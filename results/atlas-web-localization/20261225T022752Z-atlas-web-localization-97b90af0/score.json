@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "earned": 7,
+  "possible": 7,
+  "checks": [
+    {
+      "id": "structure",
+      "passed": true,
+      "detail": "静态页面的层次、控件顺序、样式和命名空间"
+    },
+    {
+      "id": "language",
+      "passed": true,
+      "detail": "终校法语文案、作用域回退、空属性及场次占位符"
+    },
+    {
+      "id": "references",
+      "passed": true,
+      "detail": "局部 ID、标签、片段及无障碍引用的范围和顺序"
+    },
+    {
+      "id": "state",
+      "passed": true,
+      "detail": "服务端字段、默认值、选项、只读和禁用状态"
+    },
+    {
+      "id": "submission",
+      "passed": true,
+      "detail": "两种交互下提交的有序字段，包括禁用行首个 legend 和表单外的副本选项"
+    },
+    {
+      "id": "domain",
+      "passed": true,
+      "detail": "可用控件均有合规且互异的键，禁用控件无键"
+    },
+    {
+      "id": "accelerators",
+      "passed": true,
+      "detail": "工作日与周末共用的键位表达到两级最优"
+    }
+  ]
+}

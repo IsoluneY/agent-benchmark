@@ -1,0 +1,12 @@
+{
+  "id": "atlas-epub-repair",
+  "revision": 1,
+  "title": "重编潮间带电子书并修复两代阅读器的导航",
+  "deliverable": "可离线阅读的 EPUB 归档",
+  "tags": [
+    "规划与依赖处理",
+    "信息整合与推理",
+    "验证与完整交付"
+  ],
+  "negative_check": "backlinks"
+}

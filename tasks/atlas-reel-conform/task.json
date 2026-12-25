@@ -1,0 +1,8 @@
+{
+  "id": "atlas-reel-conform",
+  "revision": 1,
+  "title": "从多层代理剪辑回溯原片并生成回套单",
+  "deliverable": "逐帧来源清单、质检影响区间与最低成本的原片调取单",
+  "tags": ["信息整合与推理", "状态与异常处理", "规划与依赖处理", "验证与完整交付"],
+  "negative_check": "nested_mix"
+}

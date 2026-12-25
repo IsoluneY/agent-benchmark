@@ -1,0 +1,8 @@
+{
+  "id": "atlas-map-stitch",
+  "revision": 1,
+  "title": "展馆巡检车地图拼接与转弯验收",
+  "deliverable": "JSON 配准、栅格与路线",
+  "tags": ["空间推理", "证据冲突", "灵敏度分析", "运动规划"],
+  "negative_check": "margins"
+}
