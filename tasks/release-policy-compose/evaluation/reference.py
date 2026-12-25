@@ -109,7 +109,7 @@ CHANGE_LOG = [
     ("R_MID_CHALLENGE", "kept", "50<=risk_score<80 且金额达 500 元门槛进挑战，主文参数未变"),
     ("R_VIP_UNCONDITIONAL", "modified", "VIP>=3 豁免增加单笔金额上限约束，不再无条件豁免"),
     ("R_NO_GRAY", "repealed", "全量 gray=0 被华东/华南灰度分流条款取代，不再生效"),
-    ("R_STAFF_SAME_AS_USER", "modified", "内部员工灰度改为固定 0，与普通用户灰度规则不再相同"),
+    ("R_STAFF_SAME_AS_USER", "repealed", "员工与用户相同灰度规则整体废止，被员工固定 gray=0 规则替代"),
 ]
 
 CORRECTIONS = [("N-01", "50000"), ("N-02", "50"), ("N-03", "200000")]

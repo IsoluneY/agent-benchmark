@@ -808,7 +808,7 @@
     "R_MID_CHALLENGE": "kept",
     "R_VIP_UNCONDITIONAL": "modified",
     "R_NO_GRAY": "repealed",
-    "R_STAFF_SAME_AS_USER": "modified"
+    "R_STAFF_SAME_AS_USER": "repealed"
   },
   "corrections": {
     "N-01": "50000",

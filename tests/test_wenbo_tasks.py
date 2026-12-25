@@ -46,7 +46,7 @@ class WenboTasksRegressionTest(unittest.TestCase):
                 spec = json.loads((task_dir / "task.json").read_text(encoding="utf-8"))
                 self.assertEqual(spec["id"], task_id)
                 self.assertIsInstance(spec["revision"], int)
-                self.assertEqual(spec["revision"], 1)
+                self.assertGreaterEqual(spec["revision"], 1)
 
                 with tempfile.TemporaryDirectory(prefix="wb-ref-") as tmp:
                     ws = Path(tmp)

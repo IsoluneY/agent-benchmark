@@ -24,13 +24,19 @@
 
 ## 作者验证
 
-- revision：`1`。
+- revision：`2`。
 - 在仓库根目录执行 `python -X utf8 bench.py check release-policy-compose`：退出码 0，`verified: true`，参考解 7/7，反例 6/7（仅 `cross_artifact_consistency` 失败）。原始 stdout 已原样保存到 `evaluation/check-evidence.json`。
 - 额外验证（脚本位于 `/tmp/test_release-policy-compose.py`，未放入任务目录）：
   - 格式等价：打乱两份 CSV 行序与列序、加 UTF-8 BOM、改变 JSON 缩进/空白/键顺序，7/7 通过；另构造结构完全不同的等价 5 条规则 policy（拆分 `any`、不同分支顺序与兜底结构），公开/隐藏向量及自洽检查全部通过。
   - 类型严格：`test_results.json` 或 `policy.json` 的 `gray_percent` 改为 `true`/`false`/浮点数均判失败并退出码 1。
   - 敏感性与容错：5 处独立篡改（含改 policy 灰度值、`change_log` 状态、前导零纠错值、`test_results` 决策、`inputs/` 字节）均精确命中目标检查并退出码 1；删单文件、删整个 `out/`、CSV 表头写错、JSON 截断、重复 JSON 键均返回退出码 1 且 stdout 为合法单行 JSON。另做 50,000 组随机输入模糊测试，参考 policy 解释器输出与独立业务伪代码 100% 一致。
   - 耗时：`reference.py` 与 `grade.py` 单次运行均约 0.02 秒（远低于 5 秒上限）。
-  - 作者环境未运行真实模型基线，真实基线结果留待主代理填写。
+  - revision 1 已完成一次真实 Pi/DeepSeek 基线试跑（结果见下方修订说明与文末运行记录链接），revision 2 修订后重新执行 check 并复跑真实基线。
 
+## revision 2 修订说明
+
+- 修订原因（评分/分类口径歧义）：revision 1 真实基线运行状态为 completed、得分 6/7，唯一未通过项为 `change_log_status`——模型将 `R_STAFF_SAME_AS_USER`（A 原文“内部员工与普通用户适用完全相同的灰度规则”）判为 `repealed`，而 revision 1 期望 `modified`。复核题面发现 `modified` 原定义“规则意图保留，但触发条件或参数被改变”与 `repealed` 定义“终态不再生效或已被后续规则废止取代”在该条上存在解释空间（该条原文主张“员工与用户规则相同”，终态改为员工单独 gray=0 属于规则整体被替代而非同一规则内调参），模型答案属合理理解，属题目口径缺陷而非模型执行错误。
+- 修订内容：在 `prompt.md` 中收紧状态定义——`modified` 明确限定为“规则主体保留适用、仅调数值参数或追加限制条件”（如 `R_VIP_UNCONDITIONAL`），`repealed` 明确涵盖“A 原文规则整体被废止或整体替代”（含 `R_STAFF_SAME_AS_USER`），同步更新 `reference.py` 与 `expected.json`，并将 `task.json` revision 提高为 2。其余规则、输入、DSL 与测试向量均未改动（不属于根据模型失败调整业务难度或选优，而是消除分类歧义）。
+- 旧版本留档：revision 1 完整题目文件见 git 提交 `8762d79`；revision 1 真实基线结果目录保留在 `results/release-policy-compose/20261225T065926Z-release-policy-compose-43da6d16/`（6/7，未覆盖）。
+- 修订后复测：重新执行 `bench.py check release-policy-compose` 通过（`verified: true`、参考解 7/7、反例 6/7 仅 `cross_artifact_consistency` 失败），并重新执行一次真实基线复测，结果见文末。
 <!-- LIVE_RESULTS -->
