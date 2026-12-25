@@ -1,12 +1,13 @@
 {
-  "modulus": 4096,
-  "band_width_ticks": 3000,
-  "max_error_us": 18000,
-  "period_us": [9999, 10000, 10001],
-  "bias_us": [-2000, 2000],
-  "beacons": [
-    {"camera": "L", "elapsed_ticks": 6000, "min_us": 59998000, "max_us": 60008000},
-    {"camera": "R", "elapsed_ticks": 6000, "min_us": 59998000, "max_us": 60008000},
-    {"camera": "C", "elapsed_ticks": 6000, "min_us": 59995000, "max_us": 59997000}
-  ]
+  "modulus": 128,
+  "band_width_ticks": 100,
+  "tick_us": 1000,
+  "bias_ticks": {
+    "L": 3,
+    "R": -2,
+    "C": 4
+  },
+  "max_error_us": 4000,
+  "slew_steps": 22,
+  "left_total": 39
 }

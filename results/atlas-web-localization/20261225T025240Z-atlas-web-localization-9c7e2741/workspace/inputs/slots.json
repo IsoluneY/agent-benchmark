@@ -1,0 +1,52 @@
+[
+  {
+    "code": "N8",
+    "order": 3,
+    "room": "Minéraux",
+    "time": "12:30",
+    "qty": 1,
+    "tour": false,
+    "mode": "open",
+    "memo": ""
+  },
+  {
+    "code": "S2",
+    "order": 1,
+    "room": "Maquettes",
+    "time": "09:30",
+    "qty": 2,
+    "tour": true,
+    "mode": "open",
+    "memo": "A & B"
+  },
+  {
+    "code": "N2",
+    "order": 4,
+    "room": "Herbier",
+    "time": "13:30",
+    "qty": 0,
+    "tour": false,
+    "mode": "self",
+    "memo": ""
+  },
+  {
+    "code": "W1",
+    "order": 2,
+    "room": "Rivière",
+    "time": "10:45",
+    "qty": 1,
+    "tour": false,
+    "mode": "closed",
+    "memo": "Rappel"
+  },
+  {
+    "code": "S8",
+    "order": 5,
+    "room": "Maquettes",
+    "time": "15:00",
+    "qty": 1,
+    "tour": true,
+    "mode": "open",
+    "memo": ""
+  }
+]

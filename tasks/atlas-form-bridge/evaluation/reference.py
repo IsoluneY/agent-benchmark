@@ -71,36 +71,73 @@ def infer(labels, evidence):
 
 def plan(signatures, probes, loads):
     from itertools import combinations
+    from functools import lru_cache
 
-    # Every pair of tables must disagree on at least two installed probes.
-    masks = {sum(1 << k for k, (x, y) in enumerate(zip(a, b)) if x != y)
-             for a, b in combinations(signatures, 2)}
-    constraints = []
-    for mask in sorted(masks, key=int.bit_count):
-        if not any(mask & c == c for c in constraints):
-            constraints.append(mask)
-    best = float("inf"), None
-    seen = set()
+    @lru_cache(None)
+    def seconds(mask):
+        chosen = [probes[i] for i in bits(mask)]
+        return sum(p[3] for p in chosen) + sum(loads[i] for i in {p[1] for p in chosen})
 
-    def search(selected):
-        nonlocal best
-        if selected in seen:
-            return
-        seen.add(selected)
-        chosen = [probes[i] for i in bits(selected)]
-        cost = sum(p[3] for p in chosen) + sum(loads[i] for i in {p[1] for p in chosen})
-        if cost >= best[0]:
-            return
-        for group in constraints:
-            missing = 2 - (group & selected).bit_count()
-            if missing > 0:
-                for batch in combinations(bits(group & ~selected), missing):
-                    search(selected | sum(1 << i for i in batch))
+    differences = {(i, j): sum(1 << k for k, (x, y) in enumerate(zip(signatures[i], signatures[j])) if x != y)
+                   for i, j in combinations(range(len(signatures)), 2)}
+
+    def complete(prefix, cohort, redundancy):
+        masks = {differences[i, j] & ~prefix for i, j in combinations(cohort, 2)}
+        constraints = []
+        for mask in sorted(masks, key=int.bit_count):
+            if mask.bit_count() < redundancy:
+                return float("inf"), 0
+            if not any(mask & c == c for c in constraints):
+                constraints.append(mask)
+        best = float("inf"), 0
+        seen = set()
+
+        def search(selected):
+            nonlocal best
+            if selected in seen:
                 return
-        best = cost, list(bits(selected))
+            seen.add(selected)
+            cost = seconds(selected)
+            if cost >= best[0]:
+                return
+            for group in constraints:
+                missing = redundancy - (group & selected).bit_count()
+                if missing > 0:
+                    for batch in combinations(bits(group & ~selected), missing):
+                        search(selected | sum(1 << i for i in batch))
+                    return
+            best = cost, selected & ~prefix
 
-    search(0)
-    return best
+        search(prefix)
+        return best
+
+    champion = (float("inf"), float("inf"))
+    chosen = None
+    fast = [i for i, record in enumerate(probes) if record[3] <= 11]
+    for a, b in combinations(fast, 2):
+        prefix = (1 << a) | (1 << b)
+        groups = {}
+        for i, lamps in enumerate(signatures):
+            x, y = lamps[a], lamps[b]
+            for outcome in [(x, y), (None, y), (x, None)]:
+                groups.setdefault(outcome, []).append(i)
+        worst = normal = 0
+        branches = []
+        for reading, cohort in groups.items():
+            cost, mask = complete(prefix, cohort, 1 if None in reading else 2)
+            if cost > champion[0] or cost == float("inf"):
+                break
+            worst = max(worst, cost)
+            if None not in reading:
+                normal += cost * len(cohort)
+            branches.append(dict(seen=list(reading), tests=[probes[i][0] for i in bits(mask)],
+                                 seconds=cost))
+        else:
+            if (worst, normal) < champion:
+                champion = worst, normal
+                chosen = dict(first=[probes[a][0], probes[b][0]], branches=branches,
+                              worst=worst, normal_sum=normal)
+    return chosen
 
 
 def solve(root):
@@ -121,12 +158,11 @@ def solve(root):
         return labels[pos]
 
     signatures = [[lamp(m, s, w) for _, s, w, _ in probes] for m in models]
-    seconds, chosen = plan(signatures, probes, loads)
-    tables = [{"next": [model[i:i+4] for i in range(0, len(model), 4)],
-               "lamps": [signature[k] for k in chosen]}
-              for model, signature in zip(models, signatures)]
-    return {"count": len(models), "tests": [probes[i][0] for i in chosen],
-            "seconds": seconds, "tables": tables}
+    result = plan(signatures, probes, loads)
+    result["tables"] = [{"next": [model[i:i+4] for i in range(0, len(model), 4)],
+                         "lamps": signature} for model, signature in zip(models, signatures)]
+    result["count"] = len(models)
+    return result
 
 
 def write(root, result):

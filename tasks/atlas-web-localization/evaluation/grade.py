@@ -1,10 +1,11 @@
 """Read the XHTML as data. Never load the page in a browser or execute page contents."""
 import copy
-import csv
 import json
 import sys
 import xml.etree.ElementTree as ET
 from pathlib import Path
+
+from certify import ROWS, STATIONS
 
 
 INPUTS = Path(__file__).resolve().parents[1] / "inputs"
@@ -32,8 +33,12 @@ LABELS = {
     "references": "局部 ID、标签、片段及无障碍引用的范围和顺序",
     "state": "服务端字段、默认值、选项、只读和禁用状态",
     "submission": "两种交互下提交的有序字段，包括禁用行首个 legend 和表单外的副本选项",
-    "domain": "可用控件均有合规且互异的键，禁用控件无键",
-    "accelerators": "工作日与周末共用的键位表达到两级最优",
+    "domain": "各站绑定合法且覆盖恰好全部启用字段，首页绑定和启动节点一致",
+    "routes": "状态图覆盖全部去向，无悬空边或不可达节点",
+    "locks": "每跳最多改三键，任何相邻两跳的改键字段不重复",
+    "credits": "任意转接历史下均有足够额度且按交接顺序扣减和回充",
+    "fairness": "最坏站点损失及启动节点总损失均最优",
+    "history": "真实页面控件、热键、焦点、托管及草稿回放产生正确提交记录",
 }
 
 
@@ -119,7 +124,7 @@ def compare(root, verdict):
     verdict["state"] = all(normalized(a, CONTROLS) == normalized(b, CONTROLS) for a, b in pairs)
 
 
-def submit(root, action, edits):
+def submit(root, action, edits, host=None):
     sent = []
 
     def visit(node, form=None, disabled=False):
@@ -135,7 +140,7 @@ def submit(root, action, edits):
             if disabled or node.get("form", form) != "booking" or "disabled" in node.attrib:
                 return
             name, element_id = node.get("name"), node.get("id")
-            if not name:
+            if not name or (host is not None and host == element_id):
                 return
             value = node.get("value")
             if tag == X + "button" and element_id != action:
@@ -180,47 +185,138 @@ def submissions(root):
     return True
 
 
-def keyboard(root, verdict):
-    with (INPUTS / "keypad.csv").open(encoding="utf-8", newline="") as f:
-        rows = [r for r in csv.DictReader(f) if r["slot"] != "W1"
-                and (r["slot"], r["field"]) != ("N2", "tour")]
-    keys = [(n.get("id"), n.get("accesskey")) for n in root.iter() if "accesskey" in n.attrib]
-    by_id = dict(keys)
-    if len(keys) != len(rows) + 2 or by_id.get("save") != "s" or by_id.get("send") != "v":
+def unique(items):
+    result = dict(items)
+    if len(items) != len(result):
+        raise ValueError("duplicate JSON key")
+    return result
+
+
+def read(file):
+    return json.loads(file.read_text(encoding="utf-8-sig"), object_pairs_hook=unique)
+
+
+def losses(station, keys):
+    rules = STATIONS[station]
+    if set(keys) != set(ROWS) - {rules["host"]}:
         return
-    used = set("svhq")
+    used = set("svhq" + rules["blocked"])
     w = e = 0
-    for r in rows:
-        letter = by_id.get(r["slot"] + "-" + r["field"], "")
-        if len(letter) != 1 or letter in used or letter not in r["preferences"]:
+    for field, key in keys.items():
+        row = ROWS[field]
+        if not isinstance(key, str) or len(key) != 1 or key in used or key not in row["preferences"]:
             return
-        used.add(letter)
-        rank = r["preferences"].index(letter)
-        w += rank * int(r["weekday"])
-        e += rank * int(r["weekend"])
-    verdict["domain"] = True
-    # Enumerate every complete assignment, including ties on the primary objective.
-    feasible = [(0, 0, "svhq")]
-    for row in rows:
-        weekday, weekend = int(row["weekday"]), int(row["weekend"])
-        feasible = [(a + i * weekday, b + i * weekend, taken + key)
-                    for a, b, taken in feasible
-                    for i, key in enumerate(row["preferences"]) if key not in taken]
-    optimum = min((max(a, b), a + b) for a, b, _ in feasible)
-    verdict["accelerators"] = (max(w, e), w + e) == optimum
+        used.add(key)
+        rank = row["preferences"].index(key)
+        w += rank * int(row["weekday"])
+        e += rank * int(row["weekend"])
+    return w, e
+
+
+def delta(a, b):
+    return frozenset(f for f in a["bind"] if f in b["bind"] and a["bind"][f] != b["bind"][f])
+
+
+def verify_graph(page, graph, verdict):
+    start, states = graph["start"], graph["states"]
+    if states[start]["station"] != "desk" or not isinstance(states, dict):
+        return
+    costs = {}
+    edges = {}
+    for name, state in states.items():
+        station, routes = state["station"], state["to"]
+        if not name or not isinstance(routes, dict) or not isinstance(state["bind"], dict):
+            return
+        if routes.keys() != set(STATIONS[station]["to"]):
+            return
+        edges[name] = []
+        for dest, label in routes.items():
+            if states[label]["station"] != dest:
+                return
+            edges[name].append((label, delta(state, states[label])))
+        costs[name] = losses(station, state["bind"])
+
+    # At a join, explore each incoming lock mask and each possible balance separately.
+    queue = [(start, 4, frozenset())]
+    seen = set(queue)
+    locked = credits = True
+    for name, budget, previous in queue:
+        for dest, movement in edges[name]:
+            if len(movement) > 3 or previous & movement:
+                locked = False
+            left = budget - len(movement)
+            if left < 0:
+                credits = False
+            follow = (dest, min(4, max(0, left) + 1), movement)
+            if follow not in seen:
+                seen.add(follow)
+                queue.append(follow)
+    if {x[0] for x in queue} != states.keys():
+        return
+    verdict.update(routes=True, locks=locked, credits=credits)
+    if not all(costs.values()):
+        return
+    actual = [(e.get("id"), e.get("accesskey")) for e in page.iter() if "accesskey" in e.attrib]
+    expected = {**states[start]["bind"], "save": "s", "send": "v"}
+    verdict["domain"] = len(actual) == len(expected) and dict(actual) == expected
+    # independently reproduced by certify.py using the finite product with credit levels
+    verdict["fairness"] = max(map(max, costs.values())) == 366 and sum(costs[start]) == 504
+
+
+def history(page, graph, observed):
+    states = graph["states"]
+    current = states[graph["start"]]
+    controls = {node.get("id"): node for node in page.iter() if node.get("id")}
+    edits = {}
+    focus, balance = "S2-qty", 4
+    if not isinstance(observed, list):
+        return False
+    idx = 0
+    for op, arg in read(INPUTS / "session.json"):
+        if op == "key":
+            focus = next((f for f, key in current["bind"].items() if key == arg), focus)
+        if op == "focus" and (arg in current["bind"] or arg == "copy"):
+            focus = arg
+        if op == "move":
+            nxt = states[current["to"][arg]]
+            balance = min(4, balance - len(delta(current, nxt)) + 1)
+            current = nxt
+            if STATIONS[current["station"]]["host"] == focus:
+                focus = focus.split("-")[0] + "-qty"
+        if op == "edit":
+            node = controls[focus]
+            if node.tag == X + "select" and arg in [e.get("value") for e in node]:
+                edits[focus] = arg
+            if node.get("type") == "checkbox" and isinstance(arg, bool):
+                edits[focus] = arg
+            if node.get("type") == "text" and isinstance(arg, str) and "readonly" not in node.attrib:
+                edits[focus] = arg
+        if op == "post":
+            entry = observed[idx]
+            idx += 1
+            host = STATIONS[current["station"]]["host"]
+            expected = [list(t) for t in submit(page, arg, edits, host)]
+            if (type(entry["credits"]) is not int or entry["credits"] != balance
+                    or entry["focus"] != focus or entry["post"] != expected):
+                return False
+    return len(observed) == idx
 
 
 def grade(workspace):
     verdict = dict.fromkeys(LABELS, False)
+    out = workspace / "out"
     try:
-        raw = (workspace / "out/booking.xhtml").read_text(encoding="utf-8-sig")
+        raw = (out / "booking.xhtml").read_text(encoding="utf-8-sig")
         if "<!DOCTYPE" in raw:
             return verdict
         doc = ET.fromstring(raw)
         compare(doc, verdict)
-        keyboard(doc, verdict)
         verdict["submission"] = submissions(doc)
-    except (ET.ParseError, OSError, ValueError, RecursionError, IndexError):
+        graph = read(out / "relay.json")
+        verify_graph(doc, graph, verdict)
+        if verdict["routes"]:
+            verdict["history"] = history(doc, graph, read(out / "history.json"))
+    except (ET.ParseError, OSError, ValueError, RecursionError, IndexError, KeyError, TypeError, AttributeError):
         pass
     return verdict
 

@@ -1,6 +1,6 @@
-"""The alternative has optimal peak cost but higher total keyboard cost."""
+"""An unexercised alternative route only exhausts credit after repeated handovers."""
+import json
 import sys
-import xml.etree.ElementTree as ET
 from pathlib import Path
 
 from reference import solve
@@ -8,13 +8,12 @@ from reference import solve
 
 def near_miss(workspace):
     solve(workspace)
-    path = workspace / "out/booking.xhtml"
-    page = ET.parse(path)
-    keys = iter("pgrltabmnuc")
-    for node in page.iter():
-        if node.get("accesskey") and node.get("id") not in {"send", "save"}:
-            node.set("accesskey", next(keys))
-    page.write(path, encoding="utf-8", xml_declaration=True)
+    path = workspace / "out/relay.json"
+    relay = json.loads(path.read_text(encoding="utf-8"))
+    route = relay["states"]["16"]["to"]
+    assert route["scan"] == "21"
+    route["scan"] = "5"
+    path.write_text(json.dumps(relay), encoding="utf-8")
 
 
 if __name__ == "__main__":

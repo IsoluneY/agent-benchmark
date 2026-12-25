@@ -5,8 +5,8 @@ import sys
 from pathlib import Path
 
 INPUT = Path(__file__).resolve().parents[1] / "inputs"
-# Independently enumerated constants for revision 1. No particular table order or plan is pinned.
-COUNT, MIN_SECONDS = 80, 245
+# Independently enumerated constants for revision 2. No particular table order or plan is pinned.
+COUNT, TARGET = 80, (189, 12976)
 
 
 def read_rows(name):
@@ -38,42 +38,92 @@ def valid(table):
                     and all(type(t) is int and t in STATES for t in row) for row in table))
 
 
+def catalog(items):
+    return (isinstance(items, list) and all(type(p) is str and p in PROBES for p in items)
+            and len(set(items)) == len(items))
+
+
+def price(probes):
+    starts = {int(PROBES[p]["start"]) for p in probes}
+    return (sum(int(PROBES[p]["seconds"]) for p in probes)
+            + sum(int(STATES[s]["load_seconds"]) for s in starts))
+
+
+def card_index(branches, first):
+    if not isinstance(branches, list):
+        return None
+    cards = {}
+    for card in branches:
+        if not isinstance(card, dict):
+            return None
+        seen = card.get("seen")
+        scripts = card.get("tests")
+        if (not isinstance(seen, list) or len(seen) != 2
+                or any(v is not None and type(v) is not int for v in seen)
+                or tuple(seen) in cards or not catalog(scripts) or set(first).intersection(scripts)):
+            return None
+        cards[tuple(seen)] = card
+    return cards
+
+
 def grade(data):
-    configs, selected = data.get("tables"), data.get("tests")
-    legal = (isinstance(selected, list) and all(isinstance(key, str) and key in PROBES for key in selected)
-             and len(set(selected)) == len(selected))
-    cost = None
-    if legal:
-        cost = sum(int(PROBES[key]["seconds"]) for key in selected)
-        cost += sum(int(STATES[i]["load_seconds"]) for i in {int(PROBES[key]["start"]) for key in selected})
-    exact = legal and type(data.get("seconds")) is int and data["seconds"] == cost
+    configs, first = data.get("tables"), data.get("first")
     shaped = (isinstance(configs, list) and bool(configs)
               and all(isinstance(c, dict) and valid(c.get("next")) for c in configs))
     distinct = shaped and len(configs) == len({tuple(map(tuple, c["next"])) for c in configs})
     replay = shaped and all(simulate(c["next"], row) == int(row["lamp"]) for c in configs for row in ARCHIVE)
     full = (distinct and replay and len(configs) == COUNT and type(data.get("count")) is int
             and data["count"] == COUNT)
+    predictions = shaped
     readings = []
-    predictions = legal and shaped
-    if predictions:
+    if shaped:
         for c in configs:
-            lights = tuple(simulate(c["next"], PROBES[key]) for key in selected)
+            lights = {key: simulate(c["next"], row) for key, row in PROBES.items()}
             readings.append(lights)
             lamps = c.get("lamps")
             predictions &= (isinstance(lamps, list) and all(type(v) is int for v in lamps)
-                            and tuple(lamps) == lights)
-    separate = full and legal and len(set(readings)) == COUNT
-    robust = separate and all(len({row[:i]+row[i+1:] for row in readings}) == COUNT
-                              for i in range(len(selected)))
+                            and lamps == list(lights.values()))
+
+    legal = catalog(first) and len(first) == 2 and all(int(PROBES[p]["seconds"]) <= 11 for p in first)
+    cards = card_index(data.get("branches"), first) if legal else None
+    coverage = full and cards is not None
+    groups = {}
+    if coverage:
+        for signals in readings:
+            x, y = (signals[p] for p in first)
+            for observed in [(x, y), (None, y), (x, None)]:
+                groups.setdefault(observed, []).append(signals)
+        coverage = cards.keys() == groups.keys()
+
+    separate = robust = accurate = coverage
+    worst = normal = 0
+    if coverage:
+        for observed, members in groups.items():
+            card = cards[observed]
+            scripts = card["tests"]
+            elapsed = price(first + scripts)
+            worst = max(worst, elapsed)
+            accurate &= type(card.get("seconds")) is int and card["seconds"] == elapsed
+            batch = [tuple(m[p] for p in scripts) for m in members]
+            if None in observed:
+                robust &= len(set(batch)) == len(members)
+            else:
+                normal += elapsed * len(members)
+                separate &= len(set(batch)) == len(members)
+                for i in range(len(scripts)):
+                    robust &= len({row[:i]+row[i+1:] for row in batch}) == len(members)
+    accurate &= (type(data.get("worst")) is int and type(data.get("normal_sum")) is int
+                 and (worst, normal) == (data["worst"], data["normal_sum"]))
     return [
         ("transitions", distinct, "well-formed different named transition tables"),
         ("evidence", replay, "each table explains all archived trials"),
         ("exhaustive", full, "all compatible tables and accurate count"),
-        ("probe_cost", exact, "catalog IDs, no repeats, shared load cost"),
-        ("codebook", predictions, "final lamps for independently restored trials"),
-        ("identification", separate, "unique full readouts across the full family"),
-        ("one_erasure", robust, "still unique after deletion of any column"),
-        ("time", exact and cost == MIN_SECONDS, "meets the optimal test time"),
+        ("codebook", predictions, "predictions for all scripts in catalog order"),
+        ("branching", coverage, "legal first pair, all reachable observations and no repeated probes"),
+        ("identification", separate, "unique readouts in the absence of loss"),
+        ("one_erasure", robust and separate, "distinguish tables after any one missing readout"),
+        ("accounting", accurate, "costs include shared loading across both batches"),
+        ("time", accurate and (worst, normal) == TARGET, "match both optimal time figures"),
     ]
 
 

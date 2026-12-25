@@ -1,8 +1,8 @@
 {
   "id": "atlas-clock-recovery",
-  "revision": 1,
-  "title": "回绕相机时钟恢复与分拣配对审计",
-  "deliverable": "JSON 配对审计表",
-  "tags": ["多源数据整合", "时钟校准", "全局匹配", "不确定性分析"],
-  "negative_check": "pair_support"
+  "revision": 2,
+  "title": "分拣相机调相日志恢复与去重归属审计",
+  "deliverable": "JSON 时序配对与多层去重审计表",
+  "tags": ["跨源时间重建", "全局约束", "分层优化", "投影去重", "不确定性分析"],
+  "negative_check": "phase_routes"
 }

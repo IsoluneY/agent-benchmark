@@ -1,0 +1,71 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": true,
+    "earned": 9,
+    "possible": 9,
+    "checks": [
+      {
+        "id": "transitions",
+        "passed": true,
+        "detail": "well-formed different named transition tables"
+      },
+      {
+        "id": "evidence",
+        "passed": true,
+        "detail": "each table explains all archived trials"
+      },
+      {
+        "id": "exhaustive",
+        "passed": true,
+        "detail": "all compatible tables and accurate count"
+      },
+      {
+        "id": "codebook",
+        "passed": true,
+        "detail": "predictions for all scripts in catalog order"
+      },
+      {
+        "id": "branching",
+        "passed": true,
+        "detail": "legal first pair, all reachable observations and no repeated probes"
+      },
+      {
+        "id": "identification",
+        "passed": true,
+        "detail": "unique readouts in the absence of loss"
+      },
+      {
+        "id": "one_erasure",
+        "passed": true,
+        "detail": "distinguish tables after any one missing readout"
+      },
+      {
+        "id": "accounting",
+        "passed": true,
+        "detail": "costs include shared loading across both batches"
+      },
+      {
+        "id": "time",
+        "passed": true,
+        "detail": "match both optimal time figures"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 31,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 21022,
+      "output": 31504,
+      "cacheRead": 750720,
+      "cacheWrite": 0
+    },
+    "usage_events": 32
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 189.422
+}
