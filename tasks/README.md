@@ -12,7 +12,7 @@
 
 ## Atlas 正式题（10 题）
 
-10 题各运行 5 轮，按每题当前版本的首轮计，**7/10 题通过**。合计 49 次有效运行，35 次通过，14 次正常结束后未通过验收，涉及 5 道题。多地图第 5 轮耗时 303.953 秒，单列为探索记录。题名链接到题目说明，首轮得分链接到当次结果。反例分数是仍然通过的检查数。全部轮次见[实跑记录与失误复核](../docs/atlas-trials.md)。
+10 题各运行 5 轮，按每题当前版本的首轮计，**7/10 题通过**。50 次都在 300 秒内正常结束，34 次通过，16 次未通过验收，涉及 6 道题。题名链接到题目说明，首轮得分链接到当次结果。反例分数是仍然通过的检查数。全部轮次见[实跑记录与失误复核](../docs/atlas-trials.md)。
 
 | 题目与证据 | 版本 | 参考解 | 反例 | 首轮得分 | 首轮秒数 | 通过 / 有效 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -22,11 +22,11 @@
 | [让货运开单器保留客户填写的质量单位](atlas-freight-units/) | 1 | 7/7 | 6/7 | [7/7](../results/atlas-freight-units/20261225T043921Z-atlas-freight-units-77e06df2/result.json) | 38.469 | 1/5 |
 | [矢量描图器的无副作用吸附预览](atlas-sketch-undo/) | 1 | 8/8 | 7/8 | [8/8](../results/atlas-sketch-undo/20261225T044417Z-atlas-sketch-undo-661c547c/result.json) | 42.078 | 4/5 |
 | [换季夜班相机纠时与承运商重报](atlas-clock-recovery/) | 4 | 9/9 | 8/9 | [9/9](../results/atlas-clock-recovery/20261225T034343Z-atlas-clock-recovery-70091870/result.json) | 148.265 | 5/5 |
-| [展馆巡检车多地图恢复与盲区决策](atlas-map-stitch/) | 2 | 8/8 | 7/8 | [8/8](../results/atlas-map-stitch/20261225T025233Z-atlas-map-stitch-3f4456ee/result.json) | 222.172 | 4/4 |
+| [剧场提示台的单次触发与排练隔离](atlas-cue-once/) | 2 | 11/11 | 10/11 | [11/11](../results/atlas-cue-once/20261225T054436Z-atlas-cue-once-bad2111d/result.json) | 41.562 | 3/5 |
 | [合订潮间带电子书并迁移两台设备的重叠划线](atlas-epub-repair/) | 2 | 12/12 | 11/12 | [12/12](../results/atlas-epub-repair/20261225T030510Z-atlas-epub-repair-fb072f3a/result.json) | 195.516 | 5/5 |
 | [多层原片回套与显存调度](atlas-reel-conform/) | 2 | 12/12 | 11/12 | [12/12](../results/atlas-reel-conform/20261225T025043Z-atlas-reel-conform-566e27f4/result.json) | 157.907 | 5/5 |
 | [博物馆法语预约页的分表单交接](atlas-web-localization/) | 4 | 7/7 | 6/7 | [7/7](../results/atlas-web-localization/20261225T033053Z-atlas-web-localization-26beca49/result.json) | 59.110 | 5/5 |
 
-这批原创合成任务覆盖接口升级、离线表单、时钟与对账、部分可观测规划、电子书、视频编辑计划和网页交互。所有题目均已验证参考解、指定反例和空目录。
+这批原创合成任务覆盖接口升级、离线表单、时钟与对账、嵌套事件与排练隔离、电子书、视频编辑计划和网页交互。所有题目均已验证参考解、指定反例和空目录。
 
-旧版的 12 份交付均保留，其中 3 次实际耗时超过 300 秒。它们均不计入表内结果。复评方法见[版本归档](../docs/atlas-trials.md#旧版归档)。
+旧版的 16 份交付均保留，其中 3 次实际耗时超过 300 秒。它们均不计入表内结果。复评方法见[版本归档](../docs/atlas-trials.md#旧版归档)。

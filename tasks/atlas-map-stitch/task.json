@@ -1,8 +1,0 @@
-{
-  "id": "atlas-map-stitch",
-  "revision": 2,
-  "title": "展馆巡检车多地图恢复与盲区决策",
-  "deliverable": "JSON 候选地图和按读卡反馈执行的策略集",
-  "tags": ["空间配准", "冲突证据", "不完全信息决策", "多目标规划", "策略验证"],
-  "negative_check": "causality"
-}
