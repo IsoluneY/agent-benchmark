@@ -1,0 +1,8 @@
+{
+  "id": "rebate-settlement-close",
+  "revision": 1,
+  "title": "季度渠道返利清算与规则修订合并",
+  "deliverable": "CSV结算明细与审计、JSON汇总、客观事实纠正表",
+  "tags": ["规则合并", "财务计算", "多源核对", "边界判定"],
+  "negative_check": "settlement_rebate"
+}

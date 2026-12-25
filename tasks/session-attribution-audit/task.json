@@ -1,0 +1,13 @@
+{
+  "id": "session-attribution-audit",
+  "revision": 1,
+  "title": "用户行为会话切割与触点归因审计",
+  "deliverable": "CSV明细、账号汇总与JSON汇总",
+  "tags": [
+    "多源规则合并",
+    "时区换算",
+    "会话归因",
+    "事实纠错"
+  ],
+  "negative_check": "last_touch_attribution"
+}

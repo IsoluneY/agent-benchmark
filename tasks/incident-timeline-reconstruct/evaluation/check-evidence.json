@@ -1,0 +1,97 @@
+{
+  "verified": true,
+  "reference.py": {
+    "passed": true,
+    "earned": 8,
+    "possible": 8,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "inputs \u6587\u4ef6\u96c6\u5408\u4e0e\u5b57\u8282\u5b8c\u5168\u4fdd\u6301\u539f\u6837"
+      },
+      {
+        "id": "fact_corrections",
+        "passed": true,
+        "detail": "corrections.csv \u4e09\u5904\u5ba2\u89c2\u4e8b\u5b9e\u7ea0\u6b63\u503c\u7cbe\u786e\u6b63\u786e"
+      },
+      {
+        "id": "maintenance_filter",
+        "passed": true,
+        "detail": "\u7ef4\u62a4\u7a97\u53e3\u95ed\u533a\u95f4\u53ea\u5254 warning\u3001\u4fdd\u7559 critical \u751f\u6548\uff0cT0 \u4e0e alerts_clean \u805a\u5408\u6b63\u786e"
+      },
+      {
+        "id": "timeline_points",
+        "passed": true,
+        "detail": "T0\u3001\u6839\u56e0\u90e8\u7f72\u3001\u56de\u6eda\u3001\u6062\u590d\u786e\u8ba4\u56db\u4e2a UTC \u65f6\u95f4\u70b9\u7cbe\u786e\u6b63\u786e"
+      },
+      {
+        "id": "mttr_and_root_cause",
+        "passed": true,
+        "detail": "\u6839\u56e0\u90e8\u7f72 ID \u6b63\u786e\uff0cMTTR=4715 \u79d2\u4e14\u4e0e T3-T0 \u81ea\u6d3d"
+      },
+      {
+        "id": "error_rate_and_level",
+        "passed": true,
+        "detail": "\u4e1a\u52a1\u8bf7\u6c42\u9519\u8bef\u7387 bp=100 \u4e0e\u7cbe\u786e\u6bd4\u503c\u5b9a\u7ea7 P3 \u6b63\u786e"
+      },
+      {
+        "id": "report_sync",
+        "passed": true,
+        "detail": "postmortem.md \u56fa\u5b9a\u6807\u9898\u3001\u8868\u5934\u30014 \u884c\u8282\u70b9\u4e0e 3 \u6761\u952e\u503c\u884c\u9f50\u5168\u4e14\u4e0e incident.json \u4e00\u81f4"
+      },
+      {
+        "id": "cross_artifact_consistency",
+        "passed": true,
+        "detail": "out/ \u6587\u4ef6\u96c6\u5408\u7cbe\u786e\uff0cincident\u3001alerts_clean\u3001postmortem \u8de8\u4ea7\u7269\u81ea\u6d3d\u4e14\u4e0e\u671f\u671b\u4e00\u81f4"
+      }
+    ]
+  },
+  "negative.py": {
+    "passed": false,
+    "earned": 3,
+    "possible": 8,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "inputs \u6587\u4ef6\u96c6\u5408\u4e0e\u5b57\u8282\u5b8c\u5168\u4fdd\u6301\u539f\u6837"
+      },
+      {
+        "id": "fact_corrections",
+        "passed": true,
+        "detail": "corrections.csv \u4e09\u5904\u5ba2\u89c2\u4e8b\u5b9e\u7ea0\u6b63\u503c\u7cbe\u786e\u6b63\u786e"
+      },
+      {
+        "id": "maintenance_filter",
+        "passed": false,
+        "detail": "T0 \u4e0d\u7b26\uff08\u7ef4\u62a4\u7a97\u53e3\u5185 critical \u53ef\u80fd\u672a\u4fdd\u7559\u6216\u7a97\u53e3\u5185 warning \u672a\u5254\u9664\uff09: \u5f97\u5230 2026-11-20T03:45:00Z\uff0c\u671f\u671b 2026-11-20T03:12:05Z"
+      },
+      {
+        "id": "timeline_points",
+        "passed": false,
+        "detail": "\u65f6\u95f4\u70b9\u4e0e\u671f\u671b\u4e0d\u7b26: {'t0_utc': ('2026-11-20T03:45:00Z', '2026-11-20T03:12:05Z'), 't_deploy_utc': ('2026-11-20T03:30:00Z', '2026-11-20T02:12:05Z')}"
+      },
+      {
+        "id": "mttr_and_root_cause",
+        "passed": false,
+        "detail": "MTTR \u6216\u6839\u56e0\u90e8\u7f72 ID \u4e0d\u7b26: mttr \u5f97\u5230 2740\uff08\u671f\u671b 4715\uff09\uff0cdeploy_id \u5f97\u5230 DEP-NG-018\uff08\u671f\u671b DEP-BOUNDARY-3600\uff09"
+      },
+      {
+        "id": "error_rate_and_level",
+        "passed": false,
+        "detail": "\u9519\u8bef\u7387 bp \u6216 P \u7ea7\u522b\u4e0d\u7b26: \u5f97\u5230 (86, P3)\uff0c\u671f\u671b (100, P3)"
+      },
+      {
+        "id": "report_sync",
+        "passed": true,
+        "detail": "postmortem.md \u56fa\u5b9a\u6807\u9898\u3001\u8868\u5934\u30014 \u884c\u8282\u70b9\u4e0e 3 \u6761\u952e\u503c\u884c\u9f50\u5168\u4e14\u4e0e incident.json \u4e00\u81f4"
+      },
+      {
+        "id": "cross_artifact_consistency",
+        "passed": false,
+        "detail": "\u8de8\u4ea7\u7269\u5185\u90e8\u7ed3\u6784\u81ea\u6d3d\uff0c\u4f46 incident \u6216 alerts_clean \u4e0e\u671f\u671b\u7ed3\u679c\u4e0d\u4e00\u81f4"
+      }
+    ]
+  }
+}

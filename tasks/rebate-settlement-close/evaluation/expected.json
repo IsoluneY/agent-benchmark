@@ -1,0 +1,4424 @@
+{
+  "csv": {
+    "settlement.csv": [
+      {
+        "dealer_id": "D001",
+        "group_id": "G02",
+        "tier": "A",
+        "basis_cents": 528215791,
+        "rebate_before_cap_cents": 23692947,
+        "rebate_cents": 10000000,
+        "capped": "true"
+      },
+      {
+        "dealer_id": "D002",
+        "group_id": "G03",
+        "tier": "B",
+        "basis_cents": 220065249,
+        "rebate_before_cap_cents": 6802610,
+        "rebate_cents": 6802610,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D003",
+        "group_id": "G04",
+        "tier": "C",
+        "basis_cents": 144999240,
+        "rebate_before_cap_cents": 3799970,
+        "rebate_cents": 3799970,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D004",
+        "group_id": "G05",
+        "tier": "A",
+        "basis_cents": 300000000,
+        "rebate_before_cap_cents": 10000000,
+        "rebate_cents": 10000000,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D005",
+        "group_id": "G20",
+        "tier": "B",
+        "basis_cents": 195880591,
+        "rebate_before_cap_cents": 5835224,
+        "rebate_cents": 5835224,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D006",
+        "group_id": "G07",
+        "tier": "C",
+        "basis_cents": 135427355,
+        "rebate_before_cap_cents": 3417094,
+        "rebate_cents": 3417094,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D007",
+        "group_id": "G08",
+        "tier": "A",
+        "basis_cents": 46271033,
+        "rebate_before_cap_cents": 925421,
+        "rebate_cents": 925421,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D008",
+        "group_id": "G09",
+        "tier": "B",
+        "basis_cents": 146383840,
+        "rebate_before_cap_cents": 3855354,
+        "rebate_cents": 3855354,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D009",
+        "group_id": "G10",
+        "tier": "C",
+        "basis_cents": 63109840,
+        "rebate_before_cap_cents": 1262197,
+        "rebate_cents": 1262197,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D010",
+        "group_id": "G11",
+        "tier": "A",
+        "basis_cents": 113615752,
+        "rebate_before_cap_cents": 2544630,
+        "rebate_cents": 2544630,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D011",
+        "group_id": "G12",
+        "tier": "B",
+        "basis_cents": 169045443,
+        "rebate_before_cap_cents": 4761818,
+        "rebate_cents": 4761818,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D012",
+        "group_id": "G21",
+        "tier": "C",
+        "basis_cents": 143020560,
+        "rebate_before_cap_cents": 3720822,
+        "rebate_cents": 3720822,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D013",
+        "group_id": "G02",
+        "tier": "A",
+        "basis_cents": 80930480,
+        "rebate_before_cap_cents": 1618610,
+        "rebate_cents": 1618610,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D014",
+        "group_id": "G03",
+        "tier": "B",
+        "basis_cents": 94942240,
+        "rebate_before_cap_cents": 1898845,
+        "rebate_cents": 1898845,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D015",
+        "group_id": "G04",
+        "tier": "C",
+        "basis_cents": 163511647,
+        "rebate_before_cap_cents": 4540466,
+        "rebate_cents": 4540466,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D016",
+        "group_id": "G05",
+        "tier": "A",
+        "basis_cents": 123055222,
+        "rebate_before_cap_cents": 2922209,
+        "rebate_cents": 2922209,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D017",
+        "group_id": "G06",
+        "tier": "B",
+        "basis_cents": 195436255,
+        "rebate_before_cap_cents": 5817450,
+        "rebate_cents": 5817450,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D018",
+        "group_id": "G07",
+        "tier": "C",
+        "basis_cents": 256464360,
+        "rebate_before_cap_cents": 8258574,
+        "rebate_cents": 8258574,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D019",
+        "group_id": "G08",
+        "tier": "A",
+        "basis_cents": 121312040,
+        "rebate_before_cap_cents": 2852482,
+        "rebate_cents": 2852482,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D020",
+        "group_id": "G09",
+        "tier": "B",
+        "basis_cents": 113153190,
+        "rebate_before_cap_cents": 2526128,
+        "rebate_cents": 2526128,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D021",
+        "group_id": "G10",
+        "tier": "C",
+        "basis_cents": 109954695,
+        "rebate_before_cap_cents": 2398188,
+        "rebate_cents": 2398188,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D022",
+        "group_id": "G11",
+        "tier": "A",
+        "basis_cents": 106221069,
+        "rebate_before_cap_cents": 2248843,
+        "rebate_cents": 2248843,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D023",
+        "group_id": "G12",
+        "tier": "B",
+        "basis_cents": 156587500,
+        "rebate_before_cap_cents": 4263500,
+        "rebate_cents": 4263500,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D024",
+        "group_id": "G01",
+        "tier": "C",
+        "basis_cents": 144379020,
+        "rebate_before_cap_cents": 3775161,
+        "rebate_cents": 3775161,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D025",
+        "group_id": "G23",
+        "tier": "A",
+        "basis_cents": 105565761,
+        "rebate_before_cap_cents": 2222630,
+        "rebate_cents": 2222630,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D026",
+        "group_id": "G03",
+        "tier": "B",
+        "basis_cents": 200411036,
+        "rebate_before_cap_cents": 6016441,
+        "rebate_cents": 6016441,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D027",
+        "group_id": "G04",
+        "tier": "C",
+        "basis_cents": 109598346,
+        "rebate_before_cap_cents": 2383934,
+        "rebate_cents": 2383934,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D028",
+        "group_id": "G05",
+        "tier": "A",
+        "basis_cents": 60889620,
+        "rebate_before_cap_cents": 1217792,
+        "rebate_cents": 1217792,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D029",
+        "group_id": "G06",
+        "tier": "B",
+        "basis_cents": 135837360,
+        "rebate_before_cap_cents": 3433494,
+        "rebate_cents": 3433494,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D030",
+        "group_id": "G07",
+        "tier": "C",
+        "basis_cents": 176129254,
+        "rebate_before_cap_cents": 5045170,
+        "rebate_cents": 5045170,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D031",
+        "group_id": "G08",
+        "tier": "A",
+        "basis_cents": 162670664,
+        "rebate_before_cap_cents": 4506827,
+        "rebate_cents": 4506827,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D032",
+        "group_id": "G09",
+        "tier": "B",
+        "basis_cents": 121967610,
+        "rebate_before_cap_cents": 2878704,
+        "rebate_cents": 2878704,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D033",
+        "group_id": "G10",
+        "tier": "C",
+        "basis_cents": 197430780,
+        "rebate_before_cap_cents": 5897231,
+        "rebate_cents": 5897231,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D034",
+        "group_id": "G11",
+        "tier": "A",
+        "basis_cents": 162478720,
+        "rebate_before_cap_cents": 4499149,
+        "rebate_cents": 4499149,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D035",
+        "group_id": "G12",
+        "tier": "B",
+        "basis_cents": 147858252,
+        "rebate_before_cap_cents": 3914330,
+        "rebate_cents": 3914330,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D036",
+        "group_id": "G01",
+        "tier": "C",
+        "basis_cents": 87793356,
+        "rebate_before_cap_cents": 1755867,
+        "rebate_cents": 1755867,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D037",
+        "group_id": "G02",
+        "tier": "A",
+        "basis_cents": 207962609,
+        "rebate_before_cap_cents": 6318504,
+        "rebate_cents": 6318504,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D038",
+        "group_id": "G03",
+        "tier": "B",
+        "basis_cents": 209481300,
+        "rebate_before_cap_cents": 6379252,
+        "rebate_cents": 6379252,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D039",
+        "group_id": "G04",
+        "tier": "C",
+        "basis_cents": 173250240,
+        "rebate_before_cap_cents": 4930010,
+        "rebate_cents": 4930010,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D040",
+        "group_id": "G05",
+        "tier": "A",
+        "basis_cents": 112393720,
+        "rebate_before_cap_cents": 2495749,
+        "rebate_cents": 2495749,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D041",
+        "group_id": "G06",
+        "tier": "B",
+        "basis_cents": 65172961,
+        "rebate_before_cap_cents": 1303459,
+        "rebate_cents": 1303459,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D042",
+        "group_id": "G07",
+        "tier": "C",
+        "basis_cents": 187119018,
+        "rebate_before_cap_cents": 5484761,
+        "rebate_cents": 5484761,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D043",
+        "group_id": "G08",
+        "tier": "A",
+        "basis_cents": 161317100,
+        "rebate_before_cap_cents": 4452684,
+        "rebate_cents": 4452684,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D044",
+        "group_id": "G09",
+        "tier": "B",
+        "basis_cents": 164239900,
+        "rebate_before_cap_cents": 4569596,
+        "rebate_cents": 4569596,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D045",
+        "group_id": "G10",
+        "tier": "C",
+        "basis_cents": 135664423,
+        "rebate_before_cap_cents": 3426577,
+        "rebate_cents": 3426577,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D046",
+        "group_id": "G11",
+        "tier": "A",
+        "basis_cents": 155129131,
+        "rebate_before_cap_cents": 4205165,
+        "rebate_cents": 4205165,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D047",
+        "group_id": "G12",
+        "tier": "B",
+        "basis_cents": 119821828,
+        "rebate_before_cap_cents": 2792873,
+        "rebate_cents": 2792873,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D048",
+        "group_id": "G01",
+        "tier": "C",
+        "basis_cents": 173617080,
+        "rebate_before_cap_cents": 4944683,
+        "rebate_cents": 4944683,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D049",
+        "group_id": "G02",
+        "tier": "A",
+        "basis_cents": 142245760,
+        "rebate_before_cap_cents": 3689830,
+        "rebate_cents": 3689830,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D050",
+        "group_id": "G03",
+        "tier": "B",
+        "basis_cents": 170372473,
+        "rebate_before_cap_cents": 4814899,
+        "rebate_cents": 4814899,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D051",
+        "group_id": "G04",
+        "tier": "C",
+        "basis_cents": 156630064,
+        "rebate_before_cap_cents": 4265203,
+        "rebate_cents": 4265203,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D052",
+        "group_id": "G05",
+        "tier": "A",
+        "basis_cents": 128656507,
+        "rebate_before_cap_cents": 3146260,
+        "rebate_cents": 3146260,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D053",
+        "group_id": "G06",
+        "tier": "B",
+        "basis_cents": 81714240,
+        "rebate_before_cap_cents": 1634285,
+        "rebate_cents": 1634285,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D054",
+        "group_id": "G07",
+        "tier": "C",
+        "basis_cents": 202995220,
+        "rebate_before_cap_cents": 6119809,
+        "rebate_cents": 6119809,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D055",
+        "group_id": "G08",
+        "tier": "A",
+        "basis_cents": 177036789,
+        "rebate_before_cap_cents": 5081472,
+        "rebate_cents": 5081472,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D056",
+        "group_id": "G09",
+        "tier": "B",
+        "basis_cents": 184289442,
+        "rebate_before_cap_cents": 5371578,
+        "rebate_cents": 5371578,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D057",
+        "group_id": "G10",
+        "tier": "C",
+        "basis_cents": 83923498,
+        "rebate_before_cap_cents": 1678470,
+        "rebate_cents": 1678470,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D058",
+        "group_id": "G11",
+        "tier": "A",
+        "basis_cents": 176069160,
+        "rebate_before_cap_cents": 5042766,
+        "rebate_cents": 5042766,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D059",
+        "group_id": "G12",
+        "tier": "B",
+        "basis_cents": 0,
+        "rebate_before_cap_cents": 0,
+        "rebate_cents": 0,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "D060",
+        "group_id": "G01",
+        "tier": "C",
+        "basis_cents": 78464023,
+        "rebate_before_cap_cents": 1569280,
+        "rebate_cents": 1569280,
+        "capped": "false"
+      }
+    ],
+    "order_audit.csv": [
+      {
+        "order_id": "O00001",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 50000000
+      },
+      {
+        "order_id": "O00002",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 80000000
+      },
+      {
+        "order_id": "O00003",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00004",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00005",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 40000000
+      },
+      {
+        "order_id": "O00006",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00007",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00008",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 300000000
+      },
+      {
+        "order_id": "O00009",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 400000000
+      },
+      {
+        "order_id": "O00010",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 1250125
+      },
+      {
+        "order_id": "O00011",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00012",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 2978900
+      },
+      {
+        "order_id": "O00013",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00014",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 18337100
+      },
+      {
+        "order_id": "O00015",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 29603000
+      },
+      {
+        "order_id": "O00016",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 29594900
+      },
+      {
+        "order_id": "O00017",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 9213400
+      },
+      {
+        "order_id": "O00018",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 23623100
+      },
+      {
+        "order_id": "O00019",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 12055500
+      },
+      {
+        "order_id": "O00020",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 14028400
+      },
+      {
+        "order_id": "O00021",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00022",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 29331900
+      },
+      {
+        "order_id": "O00023",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00024",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 22486300
+      },
+      {
+        "order_id": "O00025",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 25431100
+      },
+      {
+        "order_id": "O00026",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 23711400
+      },
+      {
+        "order_id": "O00027",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 25137100
+      },
+      {
+        "order_id": "O00028",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 23799600
+      },
+      {
+        "order_id": "O00029",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 28323100
+      },
+      {
+        "order_id": "O00030",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 26854000
+      },
+      {
+        "order_id": "O00031",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 30595500
+      },
+      {
+        "order_id": "O00032",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00033",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 26170000
+      },
+      {
+        "order_id": "O00034",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00035",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 24695000
+      },
+      {
+        "order_id": "O00036",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 15974400
+      },
+      {
+        "order_id": "O00037",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 25409900
+      },
+      {
+        "order_id": "O00038",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00039",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00040",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 25681900
+      },
+      {
+        "order_id": "O00041",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 15435600
+      },
+      {
+        "order_id": "O00042",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 17082800
+      },
+      {
+        "order_id": "O00043",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00054",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 27867800
+      },
+      {
+        "order_id": "O00055",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 3676600
+      },
+      {
+        "order_id": "O00056",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 29277900
+      },
+      {
+        "order_id": "O00057",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 13054200
+      },
+      {
+        "order_id": "O00058",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00059",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 19175600
+      },
+      {
+        "order_id": "O00060",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 7466100
+      },
+      {
+        "order_id": "O00061",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00062",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 21459300
+      },
+      {
+        "order_id": "O00063",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 26205200
+      },
+      {
+        "order_id": "O00064",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00065",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 16891000
+      },
+      {
+        "order_id": "O00066",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 19656400
+      },
+      {
+        "order_id": "O00067",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00068",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 23244200
+      },
+      {
+        "order_id": "O00069",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 33096500
+      },
+      {
+        "order_id": "O00070",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00071",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 11467900
+      },
+      {
+        "order_id": "O00072",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 15070000
+      },
+      {
+        "order_id": "O00073",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 2695900
+      },
+      {
+        "order_id": "O00074",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 16056100
+      },
+      {
+        "order_id": "O00075",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00076",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 8403800
+      },
+      {
+        "order_id": "O00077",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00078",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 15509500
+      },
+      {
+        "order_id": "O00079",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 7711100
+      },
+      {
+        "order_id": "O00080",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00081",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00082",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 2600400
+      },
+      {
+        "order_id": "O00083",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 12737300
+      },
+      {
+        "order_id": "O00084",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00085",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00086",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00087",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00088",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 20094600
+      },
+      {
+        "order_id": "O00089",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 24822300
+      },
+      {
+        "order_id": "O00090",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 29051200
+      },
+      {
+        "order_id": "O00091",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 12420700
+      },
+      {
+        "order_id": "O00092",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 10085700
+      },
+      {
+        "order_id": "O00093",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 9001300
+      },
+      {
+        "order_id": "O00094",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 12796600
+      },
+      {
+        "order_id": "O00095",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 30264000
+      },
+      {
+        "order_id": "O00096",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 5004100
+      },
+      {
+        "order_id": "O00097",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 8268100
+      },
+      {
+        "order_id": "O00098",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 3090200
+      },
+      {
+        "order_id": "O00099",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 5020500
+      },
+      {
+        "order_id": "O00100",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00101",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 29505900
+      },
+      {
+        "order_id": "O00102",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00103",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00104",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 5841500
+      },
+      {
+        "order_id": "O00105",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 14244900
+      },
+      {
+        "order_id": "O00106",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 6210800
+      },
+      {
+        "order_id": "O00107",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 22334000
+      },
+      {
+        "order_id": "O00108",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 22614300
+      },
+      {
+        "order_id": "O00109",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 29510900
+      },
+      {
+        "order_id": "O00110",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00111",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00112",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 33684200
+      },
+      {
+        "order_id": "O00113",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00114",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00115",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00116",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 18073700
+      },
+      {
+        "order_id": "O00117",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00118",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 14982300
+      },
+      {
+        "order_id": "O00119",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 26762300
+      },
+      {
+        "order_id": "O00120",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 33806800
+      },
+      {
+        "order_id": "O00121",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00122",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 17344200
+      },
+      {
+        "order_id": "O00123",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 22400100
+      },
+      {
+        "order_id": "O00124",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 11338600
+      },
+      {
+        "order_id": "O00125",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 33691700
+      },
+      {
+        "order_id": "O00126",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00127",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 8912600
+      },
+      {
+        "order_id": "O00128",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 12045600
+      },
+      {
+        "order_id": "O00129",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 33648700
+      },
+      {
+        "order_id": "O00130",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 19302300
+      },
+      {
+        "order_id": "O00131",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00132",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 28920500
+      },
+      {
+        "order_id": "O00133",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00134",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00135",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 30354800
+      },
+      {
+        "order_id": "O00136",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 13545600
+      },
+      {
+        "order_id": "O00137",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00138",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 7420400
+      },
+      {
+        "order_id": "O00139",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 9237700
+      },
+      {
+        "order_id": "O00140",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 4279900
+      },
+      {
+        "order_id": "O00141",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 14460600
+      },
+      {
+        "order_id": "O00142",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00143",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00144",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00145",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00146",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 23585700
+      },
+      {
+        "order_id": "O00147",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 23767900
+      },
+      {
+        "order_id": "O00148",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00149",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 6452400
+      },
+      {
+        "order_id": "O00150",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00151",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00152",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 3017700
+      },
+      {
+        "order_id": "O00153",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 9773700
+      },
+      {
+        "order_id": "O00154",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00155",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 17834800
+      },
+      {
+        "order_id": "O00156",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 8411200
+      },
+      {
+        "order_id": "O00157",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 25157200
+      },
+      {
+        "order_id": "O00158",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 24359000
+      },
+      {
+        "order_id": "O00159",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00160",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 17321000
+      },
+      {
+        "order_id": "O00161",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 17839900
+      },
+      {
+        "order_id": "O00162",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 24159500
+      },
+      {
+        "order_id": "O00163",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 17422900
+      },
+      {
+        "order_id": "O00164",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 8440400
+      },
+      {
+        "order_id": "O00165",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 33460900
+      },
+      {
+        "order_id": "O00166",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 30305400
+      },
+      {
+        "order_id": "O00167",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 2037900
+      },
+      {
+        "order_id": "O00168",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 10523100
+      },
+      {
+        "order_id": "O00169",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 4617800
+      },
+      {
+        "order_id": "O00170",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00171",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00172",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 32410500
+      },
+      {
+        "order_id": "O00173",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 18692500
+      },
+      {
+        "order_id": "O00174",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 23658900
+      },
+      {
+        "order_id": "O00175",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 27955400
+      },
+      {
+        "order_id": "O00176",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00177",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 9936300
+      },
+      {
+        "order_id": "O00178",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00179",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 18238300
+      },
+      {
+        "order_id": "O00180",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00181",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00182",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 28610900
+      },
+      {
+        "order_id": "O00183",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 25812900
+      },
+      {
+        "order_id": "O00184",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 32801100
+      },
+      {
+        "order_id": "O00185",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 25593900
+      },
+      {
+        "order_id": "O00186",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 9984500
+      },
+      {
+        "order_id": "O00187",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 18380800
+      },
+      {
+        "order_id": "O00188",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 15563000
+      },
+      {
+        "order_id": "O00189",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00190",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 13155300
+      },
+      {
+        "order_id": "O00191",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 28418900
+      },
+      {
+        "order_id": "O00192",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00193",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00194",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 4359000
+      },
+      {
+        "order_id": "O00195",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 28403200
+      },
+      {
+        "order_id": "O00196",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 25175300
+      },
+      {
+        "order_id": "O00197",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 3748100
+      },
+      {
+        "order_id": "O00198",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 30053300
+      },
+      {
+        "order_id": "O00199",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 27971400
+      },
+      {
+        "order_id": "O00200",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 10281900
+      },
+      {
+        "order_id": "O00201",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 33967300
+      },
+      {
+        "order_id": "O00202",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 21908500
+      },
+      {
+        "order_id": "O00203",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 18916900
+      },
+      {
+        "order_id": "O00204",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00205",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00206",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 19906400
+      },
+      {
+        "order_id": "O00207",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00208",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00209",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 9291400
+      },
+      {
+        "order_id": "O00210",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 23738500
+      },
+      {
+        "order_id": "O00211",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 27780600
+      },
+      {
+        "order_id": "O00212",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 31083200
+      },
+      {
+        "order_id": "O00213",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00214",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00215",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00216",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00217",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 18728300
+      },
+      {
+        "order_id": "O00218",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00219",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 34278800
+      },
+      {
+        "order_id": "O00220",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 4562400
+      },
+      {
+        "order_id": "O00221",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 15279500
+      },
+      {
+        "order_id": "O00222",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 28471100
+      },
+      {
+        "order_id": "O00223",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 19211200
+      },
+      {
+        "order_id": "O00224",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00225",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 30890300
+      },
+      {
+        "order_id": "O00226",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 6342200
+      },
+      {
+        "order_id": "O00227",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00228",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 21683400
+      },
+      {
+        "order_id": "O00229",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00230",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 20099300
+      },
+      {
+        "order_id": "O00231",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 3706000
+      },
+      {
+        "order_id": "O00232",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 13287900
+      },
+      {
+        "order_id": "O00233",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 24384900
+      },
+      {
+        "order_id": "O00234",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00235",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 25558800
+      },
+      {
+        "order_id": "O00236",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 10480700
+      },
+      {
+        "order_id": "O00237",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00238",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 12796000
+      },
+      {
+        "order_id": "O00239",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 31159500
+      },
+      {
+        "order_id": "O00240",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 5756900
+      },
+      {
+        "order_id": "O00241",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 6396100
+      },
+      {
+        "order_id": "O00242",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 17174900
+      },
+      {
+        "order_id": "O00243",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 12502600
+      },
+      {
+        "order_id": "O00244",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00245",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 5146300
+      },
+      {
+        "order_id": "O00246",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 31139300
+      },
+      {
+        "order_id": "O00247",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 3866900
+      },
+      {
+        "order_id": "O00248",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 31177300
+      },
+      {
+        "order_id": "O00249",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 22388200
+      },
+      {
+        "order_id": "O00250",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 17620400
+      },
+      {
+        "order_id": "O00251",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 32633400
+      },
+      {
+        "order_id": "O00252",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 5050700
+      },
+      {
+        "order_id": "O00253",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 9600800
+      },
+      {
+        "order_id": "O00254",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00255",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00256",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 24023900
+      },
+      {
+        "order_id": "O00257",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 17040800
+      },
+      {
+        "order_id": "O00258",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 28569400
+      },
+      {
+        "order_id": "O00259",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 7461300
+      },
+      {
+        "order_id": "O00260",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 31460100
+      },
+      {
+        "order_id": "O00261",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 2804300
+      },
+      {
+        "order_id": "O00262",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 3565300
+      },
+      {
+        "order_id": "O00263",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 13275900
+      },
+      {
+        "order_id": "O00264",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 18876500
+      },
+      {
+        "order_id": "O00265",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00266",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00267",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00268",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 17256100
+      },
+      {
+        "order_id": "O00269",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 6506400
+      },
+      {
+        "order_id": "O00270",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 25586400
+      },
+      {
+        "order_id": "O00271",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00272",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 12667700
+      },
+      {
+        "order_id": "O00273",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 19417000
+      },
+      {
+        "order_id": "O00274",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00275",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 14846300
+      },
+      {
+        "order_id": "O00276",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 13695300
+      },
+      {
+        "order_id": "O00277",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 32722400
+      },
+      {
+        "order_id": "O00278",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 30614800
+      },
+      {
+        "order_id": "O00279",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 24392900
+      },
+      {
+        "order_id": "O00280",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00281",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 26896000
+      },
+      {
+        "order_id": "O00282",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 33050400
+      },
+      {
+        "order_id": "O00283",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 9536800
+      },
+      {
+        "order_id": "O00284",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 23972500
+      },
+      {
+        "order_id": "O00285",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 20030100
+      },
+      {
+        "order_id": "O00286",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00287",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00288",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 24119100
+      },
+      {
+        "order_id": "O00289",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00290",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 16409700
+      },
+      {
+        "order_id": "O00291",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 14976400
+      },
+      {
+        "order_id": "O00292",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00293",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 7644300
+      },
+      {
+        "order_id": "O00294",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 25519700
+      },
+      {
+        "order_id": "O00295",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 10242200
+      },
+      {
+        "order_id": "O00296",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 14105100
+      },
+      {
+        "order_id": "O00297",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00298",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00299",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00300",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 34420000
+      },
+      {
+        "order_id": "O00301",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 24048400
+      },
+      {
+        "order_id": "O00302",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 5827200
+      },
+      {
+        "order_id": "O00303",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00304",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00305",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00306",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 2977700
+      },
+      {
+        "order_id": "O00307",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00308",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00309",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00310",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 27238100
+      },
+      {
+        "order_id": "O00311",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 27676500
+      },
+      {
+        "order_id": "O00312",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 7820000
+      },
+      {
+        "order_id": "O00313",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00314",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 10374700
+      },
+      {
+        "order_id": "O00315",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 23256500
+      },
+      {
+        "order_id": "O00316",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 31657000
+      },
+      {
+        "order_id": "O00317",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00318",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 12751400
+      },
+      {
+        "order_id": "O00319",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00320",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 20028400
+      },
+      {
+        "order_id": "O00321",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 28129700
+      },
+      {
+        "order_id": "O00322",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 29337400
+      },
+      {
+        "order_id": "O00323",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 12325700
+      },
+      {
+        "order_id": "O00324",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 26225900
+      },
+      {
+        "order_id": "O00325",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 22715300
+      },
+      {
+        "order_id": "O00326",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 2834200
+      },
+      {
+        "order_id": "O00327",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 30968500
+      },
+      {
+        "order_id": "O00328",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00329",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 4271500
+      },
+      {
+        "order_id": "O00330",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 27642800
+      },
+      {
+        "order_id": "O00331",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 10721000
+      },
+      {
+        "order_id": "O00332",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 20124500
+      },
+      {
+        "order_id": "O00333",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 14887900
+      },
+      {
+        "order_id": "O00334",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00335",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 19893000
+      },
+      {
+        "order_id": "O00336",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00337",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 7925800
+      },
+      {
+        "order_id": "O00338",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 17592300
+      },
+      {
+        "order_id": "O00339",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 8052500
+      },
+      {
+        "order_id": "O00340",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00341",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 19878300
+      },
+      {
+        "order_id": "O00342",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 18411500
+      },
+      {
+        "order_id": "O00343",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00344",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 27827600
+      },
+      {
+        "order_id": "O00345",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 3016600
+      },
+      {
+        "order_id": "O00346",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 6455600
+      },
+      {
+        "order_id": "O00347",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 31835700
+      },
+      {
+        "order_id": "O00348",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 9198400
+      },
+      {
+        "order_id": "O00349",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 16017300
+      },
+      {
+        "order_id": "O00350",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00351",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00352",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 33065800
+      },
+      {
+        "order_id": "O00353",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00354",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 20476000
+      },
+      {
+        "order_id": "O00355",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 13702700
+      },
+      {
+        "order_id": "O00356",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 21877800
+      },
+      {
+        "order_id": "O00357",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 4396900
+      },
+      {
+        "order_id": "O00358",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 13664400
+      },
+      {
+        "order_id": "O00359",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 33824300
+      },
+      {
+        "order_id": "O00360",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 24932500
+      },
+      {
+        "order_id": "O00361",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 34636500
+      },
+      {
+        "order_id": "O00362",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00363",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 13167900
+      },
+      {
+        "order_id": "O00364",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00365",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 29635800
+      },
+      {
+        "order_id": "O00366",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 32889200
+      },
+      {
+        "order_id": "O00367",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00368",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 32799700
+      },
+      {
+        "order_id": "O00369",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 19660200
+      },
+      {
+        "order_id": "O00370",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 11423800
+      },
+      {
+        "order_id": "O00371",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 25518400
+      },
+      {
+        "order_id": "O00372",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 22436400
+      },
+      {
+        "order_id": "O00373",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 22976300
+      },
+      {
+        "order_id": "O00374",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 25416300
+      },
+      {
+        "order_id": "O00375",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00376",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 11296000
+      },
+      {
+        "order_id": "O00377",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 33006500
+      },
+      {
+        "order_id": "O00378",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 3591300
+      },
+      {
+        "order_id": "O00379",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00380",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 3236900
+      },
+      {
+        "order_id": "O00381",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 27702800
+      },
+      {
+        "order_id": "O00382",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00383",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 16926500
+      },
+      {
+        "order_id": "O00384",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00385",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00386",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 24534200
+      },
+      {
+        "order_id": "O00387",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 11019100
+      },
+      {
+        "order_id": "O00388",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 10403000
+      },
+      {
+        "order_id": "O00389",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 17060800
+      },
+      {
+        "order_id": "O00390",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 17729100
+      },
+      {
+        "order_id": "O00391",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00392",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00393",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00394",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 34980500
+      },
+      {
+        "order_id": "O00395",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 18815200
+      },
+      {
+        "order_id": "O00396",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 30138600
+      },
+      {
+        "order_id": "O00397",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 22343200
+      },
+      {
+        "order_id": "O00398",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 6769300
+      },
+      {
+        "order_id": "O00399",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 29625300
+      },
+      {
+        "order_id": "O00400",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 18036300
+      },
+      {
+        "order_id": "O00401",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00402",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 25233400
+      },
+      {
+        "order_id": "O00403",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 22856000
+      },
+      {
+        "order_id": "O00404",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 23194500
+      },
+      {
+        "order_id": "O00405",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 23313600
+      },
+      {
+        "order_id": "O00406",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 8948500
+      },
+      {
+        "order_id": "O00407",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 20100800
+      },
+      {
+        "order_id": "O00408",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 30581700
+      },
+      {
+        "order_id": "O00409",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 26436500
+      },
+      {
+        "order_id": "O00410",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 19136700
+      },
+      {
+        "order_id": "O00411",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 15004600
+      },
+      {
+        "order_id": "O00412",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 24460000
+      },
+      {
+        "order_id": "O00413",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 23653600
+      },
+      {
+        "order_id": "O00414",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00415",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 22352100
+      },
+      {
+        "order_id": "O00416",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 4728300
+      },
+      {
+        "order_id": "O00417",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00418",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 10792200
+      },
+      {
+        "order_id": "O00419",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 2412000
+      },
+      {
+        "order_id": "O00420",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 32140900
+      },
+      {
+        "order_id": "O00421",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 32949900
+      },
+      {
+        "order_id": "O00422",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 6211100
+      },
+      {
+        "order_id": "O00423",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 34000000
+      },
+      {
+        "order_id": "O00424",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 28302100
+      },
+      {
+        "order_id": "O00425",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00426",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00427",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 17955500
+      },
+      {
+        "order_id": "O00428",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 18525000
+      },
+      {
+        "order_id": "O00429",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 3400800
+      },
+      {
+        "order_id": "O00430",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 2069700
+      },
+      {
+        "order_id": "O00431",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 15181500
+      },
+      {
+        "order_id": "O00432",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 28797600
+      },
+      {
+        "order_id": "O00433",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 10907000
+      },
+      {
+        "order_id": "O00434",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 3549900
+      },
+      {
+        "order_id": "O00435",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 15628300
+      },
+      {
+        "order_id": "O00436",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00437",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 2259200
+      },
+      {
+        "order_id": "O00438",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 9808800
+      },
+      {
+        "order_id": "O00439",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00440",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 9428300
+      },
+      {
+        "order_id": "O00441",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 11400700
+      },
+      {
+        "order_id": "O00442",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 7126800
+      },
+      {
+        "order_id": "O00443",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00444",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 6685400
+      },
+      {
+        "order_id": "O00445",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 18725500
+      },
+      {
+        "order_id": "O00446",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00447",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 18132200
+      },
+      {
+        "order_id": "O00448",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00449",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 20658600
+      },
+      {
+        "order_id": "O00450",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 30167900
+      },
+      {
+        "order_id": "O00451",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 28070200
+      },
+      {
+        "order_id": "O00452",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00453",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 31744100
+      },
+      {
+        "order_id": "O00454",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 15942300
+      },
+      {
+        "order_id": "O00455",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 32252200
+      },
+      {
+        "order_id": "O00456",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 17009800
+      },
+      {
+        "order_id": "O00457",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00458",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 5920700
+      },
+      {
+        "order_id": "O00459",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00460",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 2243100
+      },
+      {
+        "order_id": "O00461",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 21662400
+      },
+      {
+        "order_id": "O00462",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 14535700
+      },
+      {
+        "order_id": "O00463",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 28708900
+      },
+      {
+        "order_id": "O00464",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 11094200
+      },
+      {
+        "order_id": "O00465",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 27662400
+      },
+      {
+        "order_id": "O00466",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 33454300
+      },
+      {
+        "order_id": "O00467",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 21195200
+      },
+      {
+        "order_id": "O00468",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00469",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 20864400
+      },
+      {
+        "order_id": "O00470",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 11514500
+      },
+      {
+        "order_id": "O00471",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 19689700
+      },
+      {
+        "order_id": "O00472",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 15091300
+      },
+      {
+        "order_id": "O00473",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 16366200
+      },
+      {
+        "order_id": "O00474",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 18552100
+      },
+      {
+        "order_id": "O00475",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00476",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 33050100
+      },
+      {
+        "order_id": "O00477",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 29111600
+      },
+      {
+        "order_id": "O00478",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00479",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00480",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 15373200
+      },
+      {
+        "order_id": "O00481",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00482",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 24497700
+      },
+      {
+        "order_id": "O00483",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 5360600
+      },
+      {
+        "order_id": "O00484",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 29727700
+      },
+      {
+        "order_id": "O00485",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00486",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 23691700
+      },
+      {
+        "order_id": "O00487",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00488",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 22394400
+      },
+      {
+        "order_id": "O00489",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 18731800
+      },
+      {
+        "order_id": "O00490",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00491",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 28234000
+      },
+      {
+        "order_id": "O00492",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 18319800
+      },
+      {
+        "order_id": "O00493",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 14183400
+      },
+      {
+        "order_id": "O00494",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 7049800
+      },
+      {
+        "order_id": "O00495",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00496",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 16849400
+      },
+      {
+        "order_id": "O00497",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 34035500
+      },
+      {
+        "order_id": "O00498",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00499",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 13999000
+      },
+      {
+        "order_id": "O00500",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 27599200
+      },
+      {
+        "order_id": "O00501",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00502",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00503",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 7253500
+      },
+      {
+        "order_id": "O00504",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 5102300
+      },
+      {
+        "order_id": "O00505",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 31267400
+      },
+      {
+        "order_id": "O00506",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 16774200
+      },
+      {
+        "order_id": "O00507",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 16450400
+      },
+      {
+        "order_id": "O00508",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 9229100
+      },
+      {
+        "order_id": "O00509",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 13647200
+      },
+      {
+        "order_id": "O00510",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 15815400
+      },
+      {
+        "order_id": "O00511",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 10181100
+      },
+      {
+        "order_id": "O00512",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00513",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 34893000
+      },
+      {
+        "order_id": "O00514",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 19113600
+      },
+      {
+        "order_id": "O00515",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 28337800
+      },
+      {
+        "order_id": "O00516",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00517",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 8208400
+      },
+      {
+        "order_id": "O00518",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 14777800
+      },
+      {
+        "order_id": "O00519",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 22980200
+      },
+      {
+        "order_id": "O00520",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 12513700
+      },
+      {
+        "order_id": "O00521",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 29319300
+      },
+      {
+        "order_id": "O00522",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 10444200
+      },
+      {
+        "order_id": "O00523",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00524",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 34974100
+      },
+      {
+        "order_id": "O00525",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00526",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 21107500
+      },
+      {
+        "order_id": "O00527",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00528",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 5549000
+      },
+      {
+        "order_id": "O00529",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 20349700
+      },
+      {
+        "order_id": "O00530",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 21617300
+      },
+      {
+        "order_id": "O00531",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00532",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 7717900
+      },
+      {
+        "order_id": "O00533",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 33129100
+      },
+      {
+        "order_id": "O00534",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00535",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 6783300
+      },
+      {
+        "order_id": "O00536",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 25517000
+      },
+      {
+        "order_id": "O00537",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00538",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 14894300
+      },
+      {
+        "order_id": "O00539",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 20473600
+      },
+      {
+        "order_id": "O00540",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00541",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 34238800
+      },
+      {
+        "order_id": "O00542",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 13068400
+      },
+      {
+        "order_id": "O00543",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 27711100
+      },
+      {
+        "order_id": "O00544",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 28370200
+      },
+      {
+        "order_id": "O00545",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 16265600
+      },
+      {
+        "order_id": "O00546",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 31117600
+      },
+      {
+        "order_id": "O00547",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 21783300
+      },
+      {
+        "order_id": "O00548",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 31405700
+      },
+      {
+        "order_id": "O00549",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 10029700
+      },
+      {
+        "order_id": "O00550",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00551",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 24543400
+      },
+      {
+        "order_id": "O00552",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 5713500
+      },
+      {
+        "order_id": "O00553",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00554",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 18439300
+      },
+      {
+        "order_id": "O00555",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00556",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 17543600
+      },
+      {
+        "order_id": "O00557",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 12298800
+      },
+      {
+        "order_id": "O00558",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 20067600
+      },
+      {
+        "order_id": "O00559",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 28108800
+      },
+      {
+        "order_id": "O00560",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 23768800
+      },
+      {
+        "order_id": "O00561",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 12446200
+      },
+      {
+        "order_id": "O00562",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 14939400
+      },
+      {
+        "order_id": "O00563",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00564",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00565",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00566",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00567",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 3061500
+      },
+      {
+        "order_id": "O00568",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 7683700
+      },
+      {
+        "order_id": "O00569",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00570",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00571",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 14789500
+      },
+      {
+        "order_id": "O00572",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 30103000
+      },
+      {
+        "order_id": "O00573",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00574",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 19719900
+      },
+      {
+        "order_id": "O00575",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 4570400
+      },
+      {
+        "order_id": "O00576",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 4878200
+      },
+      {
+        "order_id": "O00577",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00578",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 34456100
+      },
+      {
+        "order_id": "O00579",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 29079000
+      },
+      {
+        "order_id": "O00580",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 16532500
+      },
+      {
+        "order_id": "O00581",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 34426900
+      },
+      {
+        "order_id": "O00582",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 3998600
+      },
+      {
+        "order_id": "O00583",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 23838700
+      },
+      {
+        "order_id": "O00584",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 27929500
+      },
+      {
+        "order_id": "O00585",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 9678300
+      },
+      {
+        "order_id": "O00586",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 24025100
+      },
+      {
+        "order_id": "O00587",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00588",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00589",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 29736200
+      },
+      {
+        "order_id": "O00590",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 11426600
+      },
+      {
+        "order_id": "O00591",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 10210900
+      },
+      {
+        "order_id": "O00592",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 2427400
+      },
+      {
+        "order_id": "O00593",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 33815100
+      },
+      {
+        "order_id": "O00594",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 17439600
+      },
+      {
+        "order_id": "O00595",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 25801300
+      },
+      {
+        "order_id": "O00596",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 32001000
+      },
+      {
+        "order_id": "O00597",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 24575400
+      },
+      {
+        "order_id": "O00598",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00599",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00600",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 13205600
+      },
+      {
+        "order_id": "O00601",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 31996800
+      },
+      {
+        "order_id": "O00602",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 33762300
+      },
+      {
+        "order_id": "O00603",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 3571300
+      },
+      {
+        "order_id": "O00604",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 4708000
+      },
+      {
+        "order_id": "O00605",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00606",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 29034000
+      },
+      {
+        "order_id": "O00607",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 33408100
+      },
+      {
+        "order_id": "O00608",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 26922000
+      },
+      {
+        "order_id": "O00609",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 17340700
+      },
+      {
+        "order_id": "O00610",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 7885100
+      },
+      {
+        "order_id": "O00611",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 8267600
+      },
+      {
+        "order_id": "O00612",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 28806900
+      },
+      {
+        "order_id": "O00613",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00614",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 5879700
+      },
+      {
+        "order_id": "O00615",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00616",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 17182100
+      },
+      {
+        "order_id": "O00617",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00618",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 6122300
+      },
+      {
+        "order_id": "O00619",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 14542800
+      },
+      {
+        "order_id": "O00620",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 27894800
+      },
+      {
+        "order_id": "O00621",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 10826800
+      },
+      {
+        "order_id": "O00622",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00623",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 21214300
+      },
+      {
+        "order_id": "O00624",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 15949300
+      },
+      {
+        "order_id": "O00625",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 15879500
+      },
+      {
+        "order_id": "O00626",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 20316000
+      },
+      {
+        "order_id": "O00627",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 16000800
+      },
+      {
+        "order_id": "O00628",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 15871700
+      },
+      {
+        "order_id": "O00629",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 32993000
+      },
+      {
+        "order_id": "O00630",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00631",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00632",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00633",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00634",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00635",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00636",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00637",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00638",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00639",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00640",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00641",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00642",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 10628500
+      },
+      {
+        "order_id": "O00643",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00644",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00645",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00646",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 24534900
+      },
+      {
+        "order_id": "O00647",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 26846600
+      },
+      {
+        "order_id": "O00648",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00649",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00650",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 19075500
+      },
+      {
+        "order_id": "O00651",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "O00652",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      }
+    ],
+    "corrections.csv": [
+      {
+        "ref_id": "N-01",
+        "corrected_value": "600"
+      },
+      {
+        "ref_id": "N-02",
+        "corrected_value": "40"
+      },
+      {
+        "ref_id": "N-03",
+        "corrected_value": "8000"
+      }
+    ]
+  },
+  "json": {
+    "summary.json": {
+      "dealer_count": 60,
+      "total_basis_cents": 8988179657,
+      "total_rebate_cents": 237534330,
+      "capped_dealer_ids": [
+        "D001"
+      ]
+    }
+  }
+}

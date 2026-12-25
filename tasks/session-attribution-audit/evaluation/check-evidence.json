@@ -1,0 +1,97 @@
+{
+  "verified": true,
+  "reference.py": {
+    "passed": true,
+    "earned": 8,
+    "possible": 8,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "inputs file set and bytes match"
+      },
+      {
+        "id": "fact_corrections",
+        "passed": true,
+        "detail": "corrections match"
+      },
+      {
+        "id": "session_partition",
+        "passed": true,
+        "detail": "session boundaries/counts match"
+      },
+      {
+        "id": "last_touch_attribution",
+        "passed": true,
+        "detail": "last-touch channel matches"
+      },
+      {
+        "id": "billing_day",
+        "passed": true,
+        "detail": "billing_day matches"
+      },
+      {
+        "id": "account_summary",
+        "passed": true,
+        "detail": "account summary matches"
+      },
+      {
+        "id": "summary_json",
+        "passed": true,
+        "detail": "summary.json matches"
+      },
+      {
+        "id": "cross_artifact_consistency",
+        "passed": true,
+        "detail": "cross-artifact totals and file set consistent"
+      }
+    ]
+  },
+  "negative.py": {
+    "passed": false,
+    "earned": 7,
+    "possible": 8,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "inputs file set and bytes match"
+      },
+      {
+        "id": "fact_corrections",
+        "passed": true,
+        "detail": "corrections match"
+      },
+      {
+        "id": "session_partition",
+        "passed": true,
+        "detail": "session boundaries/counts match"
+      },
+      {
+        "id": "last_touch_attribution",
+        "passed": false,
+        "detail": "attributed_channel mismatch"
+      },
+      {
+        "id": "billing_day",
+        "passed": true,
+        "detail": "billing_day matches"
+      },
+      {
+        "id": "account_summary",
+        "passed": true,
+        "detail": "account summary matches"
+      },
+      {
+        "id": "summary_json",
+        "passed": true,
+        "detail": "summary.json matches"
+      },
+      {
+        "id": "cross_artifact_consistency",
+        "passed": true,
+        "detail": "cross-artifact totals and file set consistent"
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "id": "lesson-refund-audit",
+  "revision": 1,
+  "title": "教培消课台账重建与退费清算",
+  "deliverable": "CSV消课台账与退费明细、JSON汇总、客观事实纠正表",
+  "tags": ["台账重建", "规则部分覆盖", "去重与排序", "退费计算"],
+  "negative_check": "sick_leave_exemption"
+}

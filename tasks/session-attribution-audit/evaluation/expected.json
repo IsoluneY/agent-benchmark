@@ -1,0 +1,4429 @@
+{
+  "sessions": [
+    {
+      "session_id": "ACC-001-S001",
+      "account_id": "ACC-001",
+      "start_utc": "2026-11-10T05:00:00Z",
+      "end_utc": "2026-11-10T05:30:00Z",
+      "touch_count": 2,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-10"
+    },
+    {
+      "session_id": "ACC-001-S002",
+      "account_id": "ACC-001",
+      "start_utc": "2026-11-10T06:00:01Z",
+      "end_utc": "2026-11-10T06:00:01Z",
+      "touch_count": 2,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-10"
+    },
+    {
+      "session_id": "ACC-002-S001",
+      "account_id": "ACC-002",
+      "start_utc": "2026-11-15T14:00:00Z",
+      "end_utc": "2026-11-15T15:00:00Z",
+      "touch_count": 3,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-15"
+    },
+    {
+      "session_id": "ACC-002-S002",
+      "account_id": "ACC-002",
+      "start_utc": "2026-11-15T16:00:00Z",
+      "end_utc": "2026-11-15T16:00:00Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-16"
+    },
+    {
+      "session_id": "ACC-002-S003",
+      "account_id": "ACC-002",
+      "start_utc": "2026-11-15T16:30:01Z",
+      "end_utc": "2026-11-15T16:30:01Z",
+      "touch_count": 1,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-16"
+    },
+    {
+      "session_id": "ACC-003-S001",
+      "account_id": "ACC-003",
+      "start_utc": "2026-11-12T10:00:00Z",
+      "end_utc": "2026-11-12T10:30:00Z",
+      "touch_count": 2,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-003-S002",
+      "account_id": "ACC-003",
+      "start_utc": "2026-11-12T11:00:01Z",
+      "end_utc": "2026-11-12T11:00:01Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-004-S001",
+      "account_id": "ACC-004",
+      "start_utc": "2026-11-10T21:38:34Z",
+      "end_utc": "2026-11-10T21:38:34Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-004-S002",
+      "account_id": "ACC-004",
+      "start_utc": "2026-11-10T23:38:34Z",
+      "end_utc": "2026-11-10T23:38:34Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-004-S003",
+      "account_id": "ACC-004",
+      "start_utc": "2026-11-11T05:41:54Z",
+      "end_utc": "2026-11-11T05:41:54Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-004-S004",
+      "account_id": "ACC-004",
+      "start_utc": "2026-11-11T07:29:54Z",
+      "end_utc": "2026-11-11T07:29:54Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-004-S005",
+      "account_id": "ACC-004",
+      "start_utc": "2026-11-11T09:29:54Z",
+      "end_utc": "2026-11-11T09:29:54Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-004-S006",
+      "account_id": "ACC-004",
+      "start_utc": "2026-11-11T10:09:54Z",
+      "end_utc": "2026-11-11T10:29:54Z",
+      "touch_count": 3,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-004-S007",
+      "account_id": "ACC-004",
+      "start_utc": "2026-11-11T13:09:54Z",
+      "end_utc": "2026-11-11T13:09:54Z",
+      "touch_count": 1,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-004-S008",
+      "account_id": "ACC-004",
+      "start_utc": "2026-11-11T15:09:54Z",
+      "end_utc": "2026-11-11T15:39:54Z",
+      "touch_count": 3,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-004-S009",
+      "account_id": "ACC-004",
+      "start_utc": "2026-11-11T21:13:44Z",
+      "end_utc": "2026-11-11T22:04:14Z",
+      "touch_count": 5,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-004-S010",
+      "account_id": "ACC-004",
+      "start_utc": "2026-11-12T05:43:34Z",
+      "end_utc": "2026-11-12T05:43:34Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-004-S011",
+      "account_id": "ACC-004",
+      "start_utc": "2026-11-12T07:43:34Z",
+      "end_utc": "2026-11-12T07:43:34Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-004-S012",
+      "account_id": "ACC-004",
+      "start_utc": "2026-11-14T00:00:00Z",
+      "end_utc": "2026-11-14T00:00:00Z",
+      "touch_count": 2,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-006-S001",
+      "account_id": "ACC-006",
+      "start_utc": "2026-11-10T07:29:46Z",
+      "end_utc": "2026-11-10T07:29:46Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-10"
+    },
+    {
+      "session_id": "ACC-006-S002",
+      "account_id": "ACC-006",
+      "start_utc": "2026-11-10T08:09:46Z",
+      "end_utc": "2026-11-10T08:46:16Z",
+      "touch_count": 4,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-10"
+    },
+    {
+      "session_id": "ACC-006-S003",
+      "account_id": "ACC-006",
+      "start_utc": "2026-11-10T09:36:46Z",
+      "end_utc": "2026-11-10T09:36:46Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-10"
+    },
+    {
+      "session_id": "ACC-006-S004",
+      "account_id": "ACC-006",
+      "start_utc": "2026-11-10T10:41:46Z",
+      "end_utc": "2026-11-10T10:42:16Z",
+      "touch_count": 2,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-10"
+    },
+    {
+      "session_id": "ACC-006-S005",
+      "account_id": "ACC-006",
+      "start_utc": "2026-11-10T16:40:36Z",
+      "end_utc": "2026-11-10T16:40:36Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-006-S006",
+      "account_id": "ACC-006",
+      "start_utc": "2026-11-10T22:13:56Z",
+      "end_utc": "2026-11-10T22:13:56Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-006-S007",
+      "account_id": "ACC-006",
+      "start_utc": "2026-11-10T22:53:56Z",
+      "end_utc": "2026-11-10T22:53:56Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-006-S008",
+      "account_id": "ACC-006",
+      "start_utc": "2026-11-11T00:58:56Z",
+      "end_utc": "2026-11-11T01:18:56Z",
+      "touch_count": 3,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-006-S009",
+      "account_id": "ACC-006",
+      "start_utc": "2026-11-11T01:58:56Z",
+      "end_utc": "2026-11-11T01:58:56Z",
+      "touch_count": 1,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-006-S010",
+      "account_id": "ACC-006",
+      "start_utc": "2026-11-11T02:38:56Z",
+      "end_utc": "2026-11-11T02:38:56Z",
+      "touch_count": 1,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-006-S011",
+      "account_id": "ACC-006",
+      "start_utc": "2026-11-11T03:18:56Z",
+      "end_utc": "2026-11-11T03:18:56Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-006-S012",
+      "account_id": "ACC-006",
+      "start_utc": "2026-11-11T10:52:46Z",
+      "end_utc": "2026-11-11T10:52:46Z",
+      "touch_count": 1,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-006-S013",
+      "account_id": "ACC-006",
+      "start_utc": "2026-11-11T14:03:46Z",
+      "end_utc": "2026-11-11T14:03:46Z",
+      "touch_count": 1,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-006-S014",
+      "account_id": "ACC-006",
+      "start_utc": "2026-11-11T14:43:46Z",
+      "end_utc": "2026-11-11T14:43:46Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-006-S015",
+      "account_id": "ACC-006",
+      "start_utc": "2026-11-14T01:23:20Z",
+      "end_utc": "2026-11-14T01:23:20Z",
+      "touch_count": 2,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-007-S001",
+      "account_id": "ACC-007",
+      "start_utc": "2026-11-10T21:31:03Z",
+      "end_utc": "2026-11-10T21:31:03Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-007-S002",
+      "account_id": "ACC-007",
+      "start_utc": "2026-11-10T23:46:03Z",
+      "end_utc": "2026-11-10T23:46:03Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-007-S003",
+      "account_id": "ACC-007",
+      "start_utc": "2026-11-11T01:46:03Z",
+      "end_utc": "2026-11-11T01:51:33Z",
+      "touch_count": 3,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-007-S004",
+      "account_id": "ACC-007",
+      "start_utc": "2026-11-11T02:31:33Z",
+      "end_utc": "2026-11-11T03:13:33Z",
+      "touch_count": 5,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-007-S005",
+      "account_id": "ACC-007",
+      "start_utc": "2026-11-11T08:51:53Z",
+      "end_utc": "2026-11-11T09:16:53Z",
+      "touch_count": 2,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-007-S006",
+      "account_id": "ACC-007",
+      "start_utc": "2026-11-11T14:50:13Z",
+      "end_utc": "2026-11-11T14:50:13Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-007-S007",
+      "account_id": "ACC-007",
+      "start_utc": "2026-11-11T16:50:13Z",
+      "end_utc": "2026-11-11T16:50:13Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-007-S008",
+      "account_id": "ACC-007",
+      "start_utc": "2026-11-11T22:23:33Z",
+      "end_utc": "2026-11-11T22:23:33Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-007-S009",
+      "account_id": "ACC-007",
+      "start_utc": "2026-11-12T03:56:53Z",
+      "end_utc": "2026-11-12T03:56:53Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-007-S010",
+      "account_id": "ACC-007",
+      "start_utc": "2026-11-12T04:36:53Z",
+      "end_utc": "2026-11-12T04:37:23Z",
+      "touch_count": 2,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-007-S011",
+      "account_id": "ACC-007",
+      "start_utc": "2026-11-12T08:17:23Z",
+      "end_utc": "2026-11-12T08:17:23Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-007-S012",
+      "account_id": "ACC-007",
+      "start_utc": "2026-11-12T15:50:43Z",
+      "end_utc": "2026-11-12T15:50:43Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-007-S013",
+      "account_id": "ACC-007",
+      "start_utc": "2026-11-12T21:24:03Z",
+      "end_utc": "2026-11-12T21:24:03Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-007-S014",
+      "account_id": "ACC-007",
+      "start_utc": "2026-11-14T02:46:40Z",
+      "end_utc": "2026-11-14T02:46:40Z",
+      "touch_count": 2,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-008-S001",
+      "account_id": "ACC-008",
+      "start_utc": "2026-11-10T07:39:18Z",
+      "end_utc": "2026-11-10T07:39:18Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-10"
+    },
+    {
+      "session_id": "ACC-008-S002",
+      "account_id": "ACC-008",
+      "start_utc": "2026-11-10T09:39:18Z",
+      "end_utc": "2026-11-10T10:10:18Z",
+      "touch_count": 3,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-10"
+    },
+    {
+      "session_id": "ACC-008-S003",
+      "account_id": "ACC-008",
+      "start_utc": "2026-11-10T16:09:38Z",
+      "end_utc": "2026-11-10T16:09:38Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-008-S004",
+      "account_id": "ACC-008",
+      "start_utc": "2026-11-10T18:24:38Z",
+      "end_utc": "2026-11-10T18:24:38Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-008-S005",
+      "account_id": "ACC-008",
+      "start_utc": "2026-11-10T19:20:08Z",
+      "end_utc": "2026-11-10T19:25:08Z",
+      "touch_count": 2,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-008-S006",
+      "account_id": "ACC-008",
+      "start_utc": "2026-11-11T02:08:28Z",
+      "end_utc": "2026-11-11T02:08:28Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-008-S007",
+      "account_id": "ACC-008",
+      "start_utc": "2026-11-11T02:53:28Z",
+      "end_utc": "2026-11-11T02:53:58Z",
+      "touch_count": 2,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-008-S008",
+      "account_id": "ACC-008",
+      "start_utc": "2026-11-11T03:34:58Z",
+      "end_utc": "2026-11-11T03:34:58Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-008-S009",
+      "account_id": "ACC-008",
+      "start_utc": "2026-11-11T05:35:58Z",
+      "end_utc": "2026-11-11T05:35:58Z",
+      "touch_count": 1,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-008-S010",
+      "account_id": "ACC-008",
+      "start_utc": "2026-11-11T08:00:58Z",
+      "end_utc": "2026-11-11T08:05:58Z",
+      "touch_count": 2,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-008-S011",
+      "account_id": "ACC-008",
+      "start_utc": "2026-11-14T04:10:00Z",
+      "end_utc": "2026-11-14T04:10:00Z",
+      "touch_count": 2,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-009-S001",
+      "account_id": "ACC-009",
+      "start_utc": "2026-11-12T04:31:35Z",
+      "end_utc": "2026-11-12T04:31:35Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-009-S002",
+      "account_id": "ACC-009",
+      "start_utc": "2026-11-12T10:29:55Z",
+      "end_utc": "2026-11-12T10:55:25Z",
+      "touch_count": 3,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-009-S003",
+      "account_id": "ACC-009",
+      "start_utc": "2026-11-12T16:28:45Z",
+      "end_utc": "2026-11-12T16:28:45Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-009-S004",
+      "account_id": "ACC-009",
+      "start_utc": "2026-11-12T17:34:15Z",
+      "end_utc": "2026-11-12T17:34:15Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-009-S005",
+      "account_id": "ACC-009",
+      "start_utc": "2026-11-12T18:59:15Z",
+      "end_utc": "2026-11-12T18:59:15Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-009-S006",
+      "account_id": "ACC-009",
+      "start_utc": "2026-11-13T06:10:55Z",
+      "end_utc": "2026-11-13T06:10:55Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-009-S007",
+      "account_id": "ACC-009",
+      "start_utc": "2026-11-13T07:35:55Z",
+      "end_utc": "2026-11-13T07:35:55Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-009-S008",
+      "account_id": "ACC-009",
+      "start_utc": "2026-11-13T09:35:55Z",
+      "end_utc": "2026-11-13T09:40:55Z",
+      "touch_count": 2,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-009-S009",
+      "account_id": "ACC-009",
+      "start_utc": "2026-11-13T10:25:55Z",
+      "end_utc": "2026-11-13T11:15:55Z",
+      "touch_count": 4,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-009-S010",
+      "account_id": "ACC-009",
+      "start_utc": "2026-11-13T11:55:55Z",
+      "end_utc": "2026-11-13T12:50:55Z",
+      "touch_count": 3,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-009-S011",
+      "account_id": "ACC-009",
+      "start_utc": "2026-11-13T15:30:55Z",
+      "end_utc": "2026-11-13T15:30:55Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-009-S012",
+      "account_id": "ACC-009",
+      "start_utc": "2026-11-13T16:01:25Z",
+      "end_utc": "2026-11-13T16:01:25Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-009-S013",
+      "account_id": "ACC-009",
+      "start_utc": "2026-11-14T05:33:20Z",
+      "end_utc": "2026-11-14T05:33:20Z",
+      "touch_count": 2,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-010-S001",
+      "account_id": "ACC-010",
+      "start_utc": "2026-11-08T00:00:00Z",
+      "end_utc": "2026-11-08T00:30:00Z",
+      "touch_count": 2,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-08"
+    },
+    {
+      "session_id": "ACC-010-S002",
+      "account_id": "ACC-010",
+      "start_utc": "2026-11-08T01:00:01Z",
+      "end_utc": "2026-11-08T01:00:01Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-08"
+    },
+    {
+      "session_id": "ACC-010-S003",
+      "account_id": "ACC-010",
+      "start_utc": "2026-11-11T11:07:53Z",
+      "end_utc": "2026-11-11T11:12:53Z",
+      "touch_count": 2,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-010-S004",
+      "account_id": "ACC-010",
+      "start_utc": "2026-11-11T11:53:23Z",
+      "end_utc": "2026-11-11T11:53:23Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-010-S005",
+      "account_id": "ACC-010",
+      "start_utc": "2026-11-11T14:23:23Z",
+      "end_utc": "2026-11-11T14:23:23Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-010-S006",
+      "account_id": "ACC-010",
+      "start_utc": "2026-11-11T20:07:13Z",
+      "end_utc": "2026-11-11T20:24:43Z",
+      "touch_count": 3,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-010-S007",
+      "account_id": "ACC-010",
+      "start_utc": "2026-11-11T22:24:43Z",
+      "end_utc": "2026-11-11T22:24:43Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-010-S008",
+      "account_id": "ACC-010",
+      "start_utc": "2026-11-11T23:04:43Z",
+      "end_utc": "2026-11-11T23:04:43Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-010-S009",
+      "account_id": "ACC-010",
+      "start_utc": "2026-11-12T04:38:03Z",
+      "end_utc": "2026-11-12T04:38:03Z",
+      "touch_count": 1,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-010-S010",
+      "account_id": "ACC-010",
+      "start_utc": "2026-11-12T05:09:03Z",
+      "end_utc": "2026-11-12T05:24:03Z",
+      "touch_count": 2,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-010-S011",
+      "account_id": "ACC-010",
+      "start_utc": "2026-11-12T11:38:23Z",
+      "end_utc": "2026-11-12T11:38:23Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-010-S012",
+      "account_id": "ACC-010",
+      "start_utc": "2026-11-12T17:11:43Z",
+      "end_utc": "2026-11-12T17:11:43Z",
+      "touch_count": 1,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-010-S013",
+      "account_id": "ACC-010",
+      "start_utc": "2026-11-13T05:08:23Z",
+      "end_utc": "2026-11-13T05:08:23Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-010-S014",
+      "account_id": "ACC-010",
+      "start_utc": "2026-11-14T06:56:40Z",
+      "end_utc": "2026-11-14T06:56:40Z",
+      "touch_count": 2,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-012-S001",
+      "account_id": "ACC-012",
+      "start_utc": "2026-11-06T00:00:00Z",
+      "end_utc": "2026-11-06T00:30:00Z",
+      "touch_count": 2,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-06"
+    },
+    {
+      "session_id": "ACC-012-S002",
+      "account_id": "ACC-012",
+      "start_utc": "2026-11-06T01:00:01Z",
+      "end_utc": "2026-11-06T01:00:01Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-06"
+    },
+    {
+      "session_id": "ACC-012-S003",
+      "account_id": "ACC-012",
+      "start_utc": "2026-11-11T15:16:53Z",
+      "end_utc": "2026-11-11T15:16:53Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-012-S004",
+      "account_id": "ACC-012",
+      "start_utc": "2026-11-11T17:16:53Z",
+      "end_utc": "2026-11-11T17:16:53Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-012-S005",
+      "account_id": "ACC-012",
+      "start_utc": "2026-11-11T22:51:13Z",
+      "end_utc": "2026-11-11T22:58:13Z",
+      "touch_count": 3,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-012-S006",
+      "account_id": "ACC-012",
+      "start_utc": "2026-11-12T04:32:03Z",
+      "end_utc": "2026-11-12T04:32:03Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-012-S007",
+      "account_id": "ACC-012",
+      "start_utc": "2026-11-12T10:05:23Z",
+      "end_utc": "2026-11-12T10:06:23Z",
+      "touch_count": 2,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-012-S008",
+      "account_id": "ACC-012",
+      "start_utc": "2026-11-12T11:26:23Z",
+      "end_utc": "2026-11-12T11:31:23Z",
+      "touch_count": 2,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-012-S009",
+      "account_id": "ACC-012",
+      "start_utc": "2026-11-12T19:05:13Z",
+      "end_utc": "2026-11-12T19:30:43Z",
+      "touch_count": 5,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-012-S010",
+      "account_id": "ACC-012",
+      "start_utc": "2026-11-12T20:10:43Z",
+      "end_utc": "2026-11-12T20:16:43Z",
+      "touch_count": 3,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-012-S011",
+      "account_id": "ACC-012",
+      "start_utc": "2026-11-13T02:05:03Z",
+      "end_utc": "2026-11-13T02:05:03Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-012-S012",
+      "account_id": "ACC-012",
+      "start_utc": "2026-11-13T07:38:23Z",
+      "end_utc": "2026-11-13T07:39:23Z",
+      "touch_count": 2,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-012-S013",
+      "account_id": "ACC-012",
+      "start_utc": "2026-11-13T11:40:23Z",
+      "end_utc": "2026-11-13T12:06:23Z",
+      "touch_count": 3,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-012-S014",
+      "account_id": "ACC-012",
+      "start_utc": "2026-11-14T08:20:00Z",
+      "end_utc": "2026-11-14T08:20:00Z",
+      "touch_count": 2,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-013-S001",
+      "account_id": "ACC-013",
+      "start_utc": "2026-11-05T00:00:00Z",
+      "end_utc": "2026-11-05T00:30:00Z",
+      "touch_count": 2,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-05"
+    },
+    {
+      "session_id": "ACC-013-S002",
+      "account_id": "ACC-013",
+      "start_utc": "2026-11-05T01:00:01Z",
+      "end_utc": "2026-11-05T01:00:01Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-05"
+    },
+    {
+      "session_id": "ACC-013-S003",
+      "account_id": "ACC-013",
+      "start_utc": "2026-11-12T23:50:02Z",
+      "end_utc": "2026-11-13T00:35:32Z",
+      "touch_count": 5,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-013-S004",
+      "account_id": "ACC-013",
+      "start_utc": "2026-11-13T03:10:32Z",
+      "end_utc": "2026-11-13T03:10:32Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-013-S005",
+      "account_id": "ACC-013",
+      "start_utc": "2026-11-13T08:43:52Z",
+      "end_utc": "2026-11-13T09:00:22Z",
+      "touch_count": 3,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-013-S006",
+      "account_id": "ACC-013",
+      "start_utc": "2026-11-13T09:40:22Z",
+      "end_utc": "2026-11-13T09:40:22Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-013-S007",
+      "account_id": "ACC-013",
+      "start_utc": "2026-11-13T10:45:22Z",
+      "end_utc": "2026-11-13T10:45:52Z",
+      "touch_count": 2,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-013-S008",
+      "account_id": "ACC-013",
+      "start_utc": "2026-11-13T11:25:52Z",
+      "end_utc": "2026-11-13T11:25:52Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-013-S009",
+      "account_id": "ACC-013",
+      "start_utc": "2026-11-13T12:05:52Z",
+      "end_utc": "2026-11-13T12:30:52Z",
+      "touch_count": 2,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-013-S010",
+      "account_id": "ACC-013",
+      "start_utc": "2026-11-13T18:04:12Z",
+      "end_utc": "2026-11-13T18:47:12Z",
+      "touch_count": 5,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-013-S011",
+      "account_id": "ACC-013",
+      "start_utc": "2026-11-13T19:27:42Z",
+      "end_utc": "2026-11-13T19:27:42Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-013-S012",
+      "account_id": "ACC-013",
+      "start_utc": "2026-11-13T21:52:42Z",
+      "end_utc": "2026-11-13T21:57:42Z",
+      "touch_count": 2,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-013-S013",
+      "account_id": "ACC-013",
+      "start_utc": "2026-11-14T03:32:02Z",
+      "end_utc": "2026-11-14T03:32:02Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-013-S014",
+      "account_id": "ACC-013",
+      "start_utc": "2026-11-14T09:43:20Z",
+      "end_utc": "2026-11-14T09:43:20Z",
+      "touch_count": 2,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-014-S001",
+      "account_id": "ACC-014",
+      "start_utc": "2026-11-04T00:00:00Z",
+      "end_utc": "2026-11-04T00:30:00Z",
+      "touch_count": 2,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-04"
+    },
+    {
+      "session_id": "ACC-014-S002",
+      "account_id": "ACC-014",
+      "start_utc": "2026-11-04T01:00:01Z",
+      "end_utc": "2026-11-04T01:00:01Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-04"
+    },
+    {
+      "session_id": "ACC-014-S003",
+      "account_id": "ACC-014",
+      "start_utc": "2026-11-11T02:12:40Z",
+      "end_utc": "2026-11-11T02:12:40Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-014-S004",
+      "account_id": "ACC-014",
+      "start_utc": "2026-11-11T02:52:40Z",
+      "end_utc": "2026-11-11T02:52:40Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-014-S005",
+      "account_id": "ACC-014",
+      "start_utc": "2026-11-11T08:26:00Z",
+      "end_utc": "2026-11-11T08:26:00Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-014-S006",
+      "account_id": "ACC-014",
+      "start_utc": "2026-11-11T10:26:00Z",
+      "end_utc": "2026-11-11T10:26:00Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-014-S007",
+      "account_id": "ACC-014",
+      "start_utc": "2026-11-11T11:11:00Z",
+      "end_utc": "2026-11-11T11:11:30Z",
+      "touch_count": 2,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-014-S008",
+      "account_id": "ACC-014",
+      "start_utc": "2026-11-11T12:16:30Z",
+      "end_utc": "2026-11-11T12:21:30Z",
+      "touch_count": 2,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-014-S009",
+      "account_id": "ACC-014",
+      "start_utc": "2026-11-11T14:46:30Z",
+      "end_utc": "2026-11-11T14:46:30Z",
+      "touch_count": 1,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-014-S010",
+      "account_id": "ACC-014",
+      "start_utc": "2026-11-11T16:46:30Z",
+      "end_utc": "2026-11-11T16:46:30Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-014-S011",
+      "account_id": "ACC-014",
+      "start_utc": "2026-11-11T23:01:20Z",
+      "end_utc": "2026-11-11T23:01:20Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-014-S012",
+      "account_id": "ACC-014",
+      "start_utc": "2026-11-12T01:01:20Z",
+      "end_utc": "2026-11-12T01:01:20Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-014-S013",
+      "account_id": "ACC-014",
+      "start_utc": "2026-11-12T03:56:50Z",
+      "end_utc": "2026-11-12T04:01:50Z",
+      "touch_count": 2,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-014-S014",
+      "account_id": "ACC-014",
+      "start_utc": "2026-11-12T09:35:10Z",
+      "end_utc": "2026-11-12T09:35:10Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-014-S015",
+      "account_id": "ACC-014",
+      "start_utc": "2026-11-12T10:15:10Z",
+      "end_utc": "2026-11-12T10:40:40Z",
+      "touch_count": 2,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-014-S016",
+      "account_id": "ACC-014",
+      "start_utc": "2026-11-12T11:26:40Z",
+      "end_utc": "2026-11-12T11:26:40Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-014-S017",
+      "account_id": "ACC-014",
+      "start_utc": "2026-11-12T17:00:00Z",
+      "end_utc": "2026-11-12T17:00:00Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-014-S018",
+      "account_id": "ACC-014",
+      "start_utc": "2026-11-12T19:55:00Z",
+      "end_utc": "2026-11-12T20:25:00Z",
+      "touch_count": 2,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-014-S019",
+      "account_id": "ACC-014",
+      "start_utc": "2026-11-14T11:06:40Z",
+      "end_utc": "2026-11-14T11:06:40Z",
+      "touch_count": 2,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-015-S001",
+      "account_id": "ACC-015",
+      "start_utc": "2026-11-03T00:00:00Z",
+      "end_utc": "2026-11-03T00:30:00Z",
+      "touch_count": 2,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-03"
+    },
+    {
+      "session_id": "ACC-015-S002",
+      "account_id": "ACC-015",
+      "start_utc": "2026-11-03T01:00:01Z",
+      "end_utc": "2026-11-03T01:00:01Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-03"
+    },
+    {
+      "session_id": "ACC-015-S003",
+      "account_id": "ACC-015",
+      "start_utc": "2026-11-11T01:59:39Z",
+      "end_utc": "2026-11-11T01:59:39Z",
+      "touch_count": 1,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-015-S004",
+      "account_id": "ACC-015",
+      "start_utc": "2026-11-11T03:59:39Z",
+      "end_utc": "2026-11-11T04:24:39Z",
+      "touch_count": 2,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-015-S005",
+      "account_id": "ACC-015",
+      "start_utc": "2026-11-11T06:44:39Z",
+      "end_utc": "2026-11-11T06:44:39Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-015-S006",
+      "account_id": "ACC-015",
+      "start_utc": "2026-11-11T08:50:09Z",
+      "end_utc": "2026-11-11T08:50:09Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-015-S007",
+      "account_id": "ACC-015",
+      "start_utc": "2026-11-11T10:50:09Z",
+      "end_utc": "2026-11-11T10:50:09Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-015-S008",
+      "account_id": "ACC-015",
+      "start_utc": "2026-11-11T17:28:29Z",
+      "end_utc": "2026-11-11T18:18:29Z",
+      "touch_count": 3,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-015-S009",
+      "account_id": "ACC-015",
+      "start_utc": "2026-11-11T21:10:29Z",
+      "end_utc": "2026-11-11T21:10:59Z",
+      "touch_count": 2,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-015-S010",
+      "account_id": "ACC-015",
+      "start_utc": "2026-11-12T01:50:59Z",
+      "end_utc": "2026-11-12T02:21:59Z",
+      "touch_count": 3,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-015-S011",
+      "account_id": "ACC-015",
+      "start_utc": "2026-11-12T04:21:59Z",
+      "end_utc": "2026-11-12T04:21:59Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-015-S012",
+      "account_id": "ACC-015",
+      "start_utc": "2026-11-12T16:08:39Z",
+      "end_utc": "2026-11-12T16:10:39Z",
+      "touch_count": 4,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-015-S013",
+      "account_id": "ACC-015",
+      "start_utc": "2026-11-14T12:30:00Z",
+      "end_utc": "2026-11-14T12:30:00Z",
+      "touch_count": 2,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-016-S001",
+      "account_id": "ACC-016",
+      "start_utc": "2026-11-12T08:47:53Z",
+      "end_utc": "2026-11-12T08:47:53Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-016-S002",
+      "account_id": "ACC-016",
+      "start_utc": "2026-11-12T09:27:53Z",
+      "end_utc": "2026-11-12T09:52:53Z",
+      "touch_count": 2,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-016-S003",
+      "account_id": "ACC-016",
+      "start_utc": "2026-11-12T10:32:53Z",
+      "end_utc": "2026-11-12T10:58:53Z",
+      "touch_count": 5,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-016-S004",
+      "account_id": "ACC-016",
+      "start_utc": "2026-11-12T12:58:53Z",
+      "end_utc": "2026-11-12T12:58:53Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-016-S005",
+      "account_id": "ACC-016",
+      "start_utc": "2026-11-12T18:33:13Z",
+      "end_utc": "2026-11-12T18:58:13Z",
+      "touch_count": 2,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-016-S006",
+      "account_id": "ACC-016",
+      "start_utc": "2026-11-13T06:04:53Z",
+      "end_utc": "2026-11-13T06:10:23Z",
+      "touch_count": 2,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-016-S007",
+      "account_id": "ACC-016",
+      "start_utc": "2026-11-13T07:16:53Z",
+      "end_utc": "2026-11-13T07:38:23Z",
+      "touch_count": 5,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-016-S008",
+      "account_id": "ACC-016",
+      "start_utc": "2026-11-13T13:12:13Z",
+      "end_utc": "2026-11-13T13:13:13Z",
+      "touch_count": 2,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-016-S009",
+      "account_id": "ACC-016",
+      "start_utc": "2026-11-13T15:13:43Z",
+      "end_utc": "2026-11-13T15:13:43Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-016-S010",
+      "account_id": "ACC-016",
+      "start_utc": "2026-11-13T20:47:03Z",
+      "end_utc": "2026-11-13T20:47:03Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-016-S011",
+      "account_id": "ACC-016",
+      "start_utc": "2026-11-14T02:40:23Z",
+      "end_utc": "2026-11-14T02:40:23Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-016-S012",
+      "account_id": "ACC-016",
+      "start_utc": "2026-11-14T03:20:23Z",
+      "end_utc": "2026-11-14T03:36:23Z",
+      "touch_count": 3,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-016-S013",
+      "account_id": "ACC-016",
+      "start_utc": "2026-11-14T13:53:20Z",
+      "end_utc": "2026-11-14T13:53:20Z",
+      "touch_count": 2,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-017-S001",
+      "account_id": "ACC-017",
+      "start_utc": "2026-11-11T02:37:41Z",
+      "end_utc": "2026-11-11T02:37:41Z",
+      "touch_count": 1,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-017-S002",
+      "account_id": "ACC-017",
+      "start_utc": "2026-11-11T04:52:41Z",
+      "end_utc": "2026-11-11T04:52:41Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-017-S003",
+      "account_id": "ACC-017",
+      "start_utc": "2026-11-11T10:26:01Z",
+      "end_utc": "2026-11-11T10:41:01Z",
+      "touch_count": 2,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-017-S004",
+      "account_id": "ACC-017",
+      "start_utc": "2026-11-11T21:47:41Z",
+      "end_utc": "2026-11-11T21:47:41Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-017-S005",
+      "account_id": "ACC-017",
+      "start_utc": "2026-11-11T23:47:41Z",
+      "end_utc": "2026-11-11T23:49:11Z",
+      "touch_count": 2,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-017-S006",
+      "account_id": "ACC-017",
+      "start_utc": "2026-11-12T01:49:11Z",
+      "end_utc": "2026-11-12T02:15:11Z",
+      "touch_count": 3,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-017-S007",
+      "account_id": "ACC-017",
+      "start_utc": "2026-11-12T07:48:31Z",
+      "end_utc": "2026-11-12T08:03:31Z",
+      "touch_count": 2,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-017-S008",
+      "account_id": "ACC-017",
+      "start_utc": "2026-11-12T10:04:01Z",
+      "end_utc": "2026-11-12T10:04:01Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-017-S009",
+      "account_id": "ACC-017",
+      "start_utc": "2026-11-12T12:44:01Z",
+      "end_utc": "2026-11-12T14:15:01Z",
+      "touch_count": 5,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-017-S010",
+      "account_id": "ACC-017",
+      "start_utc": "2026-11-12T14:55:01Z",
+      "end_utc": "2026-11-12T14:55:01Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-017-S011",
+      "account_id": "ACC-017",
+      "start_utc": "2026-11-12T15:41:31Z",
+      "end_utc": "2026-11-12T15:42:31Z",
+      "touch_count": 2,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-017-S012",
+      "account_id": "ACC-017",
+      "start_utc": "2026-11-14T15:16:40Z",
+      "end_utc": "2026-11-14T15:16:40Z",
+      "touch_count": 2,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-018-S001",
+      "account_id": "ACC-018",
+      "start_utc": "2026-11-12T08:29:26Z",
+      "end_utc": "2026-11-12T08:29:26Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-018-S002",
+      "account_id": "ACC-018",
+      "start_utc": "2026-11-12T09:09:26Z",
+      "end_utc": "2026-11-12T09:09:26Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-018-S003",
+      "account_id": "ACC-018",
+      "start_utc": "2026-11-12T11:09:26Z",
+      "end_utc": "2026-11-12T11:09:26Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-018-S004",
+      "account_id": "ACC-018",
+      "start_utc": "2026-11-12T12:54:56Z",
+      "end_utc": "2026-11-12T12:54:56Z",
+      "touch_count": 1,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-018-S005",
+      "account_id": "ACC-018",
+      "start_utc": "2026-11-12T13:35:26Z",
+      "end_utc": "2026-11-12T13:50:26Z",
+      "touch_count": 2,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-018-S006",
+      "account_id": "ACC-018",
+      "start_utc": "2026-11-13T01:02:06Z",
+      "end_utc": "2026-11-13T01:02:06Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-018-S007",
+      "account_id": "ACC-018",
+      "start_utc": "2026-11-13T01:42:06Z",
+      "end_utc": "2026-11-13T01:42:06Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-018-S008",
+      "account_id": "ACC-018",
+      "start_utc": "2026-11-13T02:48:06Z",
+      "end_utc": "2026-11-13T02:54:06Z",
+      "touch_count": 2,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-018-S009",
+      "account_id": "ACC-018",
+      "start_utc": "2026-11-13T03:44:06Z",
+      "end_utc": "2026-11-13T04:09:06Z",
+      "touch_count": 3,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-018-S010",
+      "account_id": "ACC-018",
+      "start_utc": "2026-11-13T06:09:06Z",
+      "end_utc": "2026-11-13T06:14:06Z",
+      "touch_count": 2,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-018-S011",
+      "account_id": "ACC-018",
+      "start_utc": "2026-11-13T09:09:06Z",
+      "end_utc": "2026-11-13T09:24:06Z",
+      "touch_count": 2,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-018-S012",
+      "account_id": "ACC-018",
+      "start_utc": "2026-11-13T10:59:06Z",
+      "end_utc": "2026-11-13T10:59:06Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-018-S013",
+      "account_id": "ACC-018",
+      "start_utc": "2026-11-14T16:40:00Z",
+      "end_utc": "2026-11-14T16:40:00Z",
+      "touch_count": 2,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-15"
+    },
+    {
+      "session_id": "ACC-020-S001",
+      "account_id": "ACC-020",
+      "start_utc": "2026-11-11T21:00:31Z",
+      "end_utc": "2026-11-11T21:25:31Z",
+      "touch_count": 2,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-020-S002",
+      "account_id": "ACC-020",
+      "start_utc": "2026-11-11T22:05:31Z",
+      "end_utc": "2026-11-11T22:11:31Z",
+      "touch_count": 2,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-020-S003",
+      "account_id": "ACC-020",
+      "start_utc": "2026-11-12T03:45:51Z",
+      "end_utc": "2026-11-12T03:45:51Z",
+      "touch_count": 1,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-020-S004",
+      "account_id": "ACC-020",
+      "start_utc": "2026-11-12T05:45:51Z",
+      "end_utc": "2026-11-12T05:45:51Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-020-S005",
+      "account_id": "ACC-020",
+      "start_utc": "2026-11-12T12:00:11Z",
+      "end_utc": "2026-11-12T12:00:11Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-020-S006",
+      "account_id": "ACC-020",
+      "start_utc": "2026-11-12T12:40:11Z",
+      "end_utc": "2026-11-12T12:40:11Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-020-S007",
+      "account_id": "ACC-020",
+      "start_utc": "2026-11-12T13:20:11Z",
+      "end_utc": "2026-11-12T13:21:11Z",
+      "touch_count": 2,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-020-S008",
+      "account_id": "ACC-020",
+      "start_utc": "2026-11-12T18:54:31Z",
+      "end_utc": "2026-11-12T18:54:31Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-020-S009",
+      "account_id": "ACC-020",
+      "start_utc": "2026-11-12T20:54:31Z",
+      "end_utc": "2026-11-12T21:30:31Z",
+      "touch_count": 3,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-020-S010",
+      "account_id": "ACC-020",
+      "start_utc": "2026-11-13T03:08:51Z",
+      "end_utc": "2026-11-13T03:08:51Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-020-S011",
+      "account_id": "ACC-020",
+      "start_utc": "2026-11-13T08:42:11Z",
+      "end_utc": "2026-11-13T08:42:11Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-020-S012",
+      "account_id": "ACC-020",
+      "start_utc": "2026-11-13T14:15:31Z",
+      "end_utc": "2026-11-13T14:15:31Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-020-S013",
+      "account_id": "ACC-020",
+      "start_utc": "2026-11-13T19:48:51Z",
+      "end_utc": "2026-11-13T19:48:51Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-020-S014",
+      "account_id": "ACC-020",
+      "start_utc": "2026-11-13T20:43:51Z",
+      "end_utc": "2026-11-13T20:58:51Z",
+      "touch_count": 2,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-020-S015",
+      "account_id": "ACC-020",
+      "start_utc": "2026-11-13T22:58:51Z",
+      "end_utc": "2026-11-13T22:58:51Z",
+      "touch_count": 1,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-020-S016",
+      "account_id": "ACC-020",
+      "start_utc": "2026-11-14T05:57:11Z",
+      "end_utc": "2026-11-14T05:57:11Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-020-S017",
+      "account_id": "ACC-020",
+      "start_utc": "2026-11-14T18:03:20Z",
+      "end_utc": "2026-11-14T18:03:20Z",
+      "touch_count": 2,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-15"
+    },
+    {
+      "session_id": "ACC-021-S001",
+      "account_id": "ACC-021",
+      "start_utc": "2026-11-10T16:54:38Z",
+      "end_utc": "2026-11-10T16:54:38Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-021-S002",
+      "account_id": "ACC-021",
+      "start_utc": "2026-11-10T19:35:08Z",
+      "end_utc": "2026-11-10T20:00:08Z",
+      "touch_count": 2,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-021-S003",
+      "account_id": "ACC-021",
+      "start_utc": "2026-11-10T22:15:08Z",
+      "end_utc": "2026-11-10T22:56:08Z",
+      "touch_count": 3,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-021-S004",
+      "account_id": "ACC-021",
+      "start_utc": "2026-11-11T00:56:08Z",
+      "end_utc": "2026-11-11T01:23:08Z",
+      "touch_count": 4,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-021-S005",
+      "account_id": "ACC-021",
+      "start_utc": "2026-11-11T04:09:08Z",
+      "end_utc": "2026-11-11T04:09:08Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-021-S006",
+      "account_id": "ACC-021",
+      "start_utc": "2026-11-11T06:09:08Z",
+      "end_utc": "2026-11-11T06:09:08Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-021-S007",
+      "account_id": "ACC-021",
+      "start_utc": "2026-11-11T07:54:08Z",
+      "end_utc": "2026-11-11T07:54:08Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-021-S008",
+      "account_id": "ACC-021",
+      "start_utc": "2026-11-12T02:59:08Z",
+      "end_utc": "2026-11-12T02:59:08Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-021-S009",
+      "account_id": "ACC-021",
+      "start_utc": "2026-11-12T09:12:28Z",
+      "end_utc": "2026-11-12T09:12:28Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-021-S010",
+      "account_id": "ACC-021",
+      "start_utc": "2026-11-12T14:45:48Z",
+      "end_utc": "2026-11-12T14:45:48Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-021-S011",
+      "account_id": "ACC-021",
+      "start_utc": "2026-11-12T15:25:48Z",
+      "end_utc": "2026-11-12T15:40:48Z",
+      "touch_count": 2,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-021-S012",
+      "account_id": "ACC-021",
+      "start_utc": "2026-11-14T19:26:40Z",
+      "end_utc": "2026-11-14T19:26:40Z",
+      "touch_count": 2,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-15"
+    },
+    {
+      "session_id": "ACC-022-S001",
+      "account_id": "ACC-022",
+      "start_utc": "2026-11-10T06:17:31Z",
+      "end_utc": "2026-11-10T06:42:31Z",
+      "touch_count": 2,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-10"
+    },
+    {
+      "session_id": "ACC-022-S002",
+      "account_id": "ACC-022",
+      "start_utc": "2026-11-10T07:28:31Z",
+      "end_utc": "2026-11-10T07:28:31Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-10"
+    },
+    {
+      "session_id": "ACC-022-S003",
+      "account_id": "ACC-022",
+      "start_utc": "2026-11-10T09:29:31Z",
+      "end_utc": "2026-11-10T09:45:31Z",
+      "touch_count": 2,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-10"
+    },
+    {
+      "session_id": "ACC-022-S004",
+      "account_id": "ACC-022",
+      "start_utc": "2026-11-10T11:45:31Z",
+      "end_utc": "2026-11-10T11:50:31Z",
+      "touch_count": 2,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-10"
+    },
+    {
+      "session_id": "ACC-022-S005",
+      "account_id": "ACC-022",
+      "start_utc": "2026-11-10T12:21:01Z",
+      "end_utc": "2026-11-10T12:21:01Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-10"
+    },
+    {
+      "session_id": "ACC-022-S006",
+      "account_id": "ACC-022",
+      "start_utc": "2026-11-10T18:20:21Z",
+      "end_utc": "2026-11-10T18:20:21Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-022-S007",
+      "account_id": "ACC-022",
+      "start_utc": "2026-11-10T22:25:21Z",
+      "end_utc": "2026-11-10T23:11:21Z",
+      "touch_count": 4,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-022-S008",
+      "account_id": "ACC-022",
+      "start_utc": "2026-11-11T01:11:21Z",
+      "end_utc": "2026-11-11T01:11:21Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-022-S009",
+      "account_id": "ACC-022",
+      "start_utc": "2026-11-11T01:56:21Z",
+      "end_utc": "2026-11-11T02:31:51Z",
+      "touch_count": 4,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-022-S010",
+      "account_id": "ACC-022",
+      "start_utc": "2026-11-11T03:11:51Z",
+      "end_utc": "2026-11-11T03:36:51Z",
+      "touch_count": 4,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-022-S011",
+      "account_id": "ACC-022",
+      "start_utc": "2026-11-14T20:50:00Z",
+      "end_utc": "2026-11-14T20:50:00Z",
+      "touch_count": 2,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-15"
+    },
+    {
+      "session_id": "ACC-023-S001",
+      "account_id": "ACC-023",
+      "start_utc": "2026-11-12T15:47:32Z",
+      "end_utc": "2026-11-12T15:48:02Z",
+      "touch_count": 2,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-023-S002",
+      "account_id": "ACC-023",
+      "start_utc": "2026-11-12T23:21:52Z",
+      "end_utc": "2026-11-12T23:21:52Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-023-S003",
+      "account_id": "ACC-023",
+      "start_utc": "2026-11-13T01:26:52Z",
+      "end_utc": "2026-11-13T02:07:22Z",
+      "touch_count": 4,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-023-S004",
+      "account_id": "ACC-023",
+      "start_utc": "2026-11-13T04:07:52Z",
+      "end_utc": "2026-11-13T04:18:52Z",
+      "touch_count": 3,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-023-S005",
+      "account_id": "ACC-023",
+      "start_utc": "2026-11-13T04:58:52Z",
+      "end_utc": "2026-11-13T04:58:52Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-023-S006",
+      "account_id": "ACC-023",
+      "start_utc": "2026-11-13T06:58:52Z",
+      "end_utc": "2026-11-13T08:39:52Z",
+      "touch_count": 6,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-023-S007",
+      "account_id": "ACC-023",
+      "start_utc": "2026-11-13T09:19:52Z",
+      "end_utc": "2026-11-13T09:19:52Z",
+      "touch_count": 1,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-023-S008",
+      "account_id": "ACC-023",
+      "start_utc": "2026-11-13T10:24:52Z",
+      "end_utc": "2026-11-13T10:24:52Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-023-S009",
+      "account_id": "ACC-023",
+      "start_utc": "2026-11-13T17:33:42Z",
+      "end_utc": "2026-11-13T17:33:42Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-023-S010",
+      "account_id": "ACC-023",
+      "start_utc": "2026-11-14T22:13:20Z",
+      "end_utc": "2026-11-14T22:13:20Z",
+      "touch_count": 2,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-15"
+    },
+    {
+      "session_id": "ACC-024-S001",
+      "account_id": "ACC-024",
+      "start_utc": "2026-11-12T17:44:02Z",
+      "end_utc": "2026-11-12T17:44:02Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-024-S002",
+      "account_id": "ACC-024",
+      "start_utc": "2026-11-13T05:33:22Z",
+      "end_utc": "2026-11-13T05:34:22Z",
+      "touch_count": 2,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-024-S003",
+      "account_id": "ACC-024",
+      "start_utc": "2026-11-13T06:39:22Z",
+      "end_utc": "2026-11-13T06:39:22Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-024-S004",
+      "account_id": "ACC-024",
+      "start_utc": "2026-11-13T07:19:22Z",
+      "end_utc": "2026-11-13T07:44:52Z",
+      "touch_count": 3,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-024-S005",
+      "account_id": "ACC-024",
+      "start_utc": "2026-11-13T09:44:52Z",
+      "end_utc": "2026-11-13T09:45:52Z",
+      "touch_count": 2,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-024-S006",
+      "account_id": "ACC-024",
+      "start_utc": "2026-11-13T10:43:22Z",
+      "end_utc": "2026-11-13T10:43:22Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-024-S007",
+      "account_id": "ACC-024",
+      "start_utc": "2026-11-13T14:43:22Z",
+      "end_utc": "2026-11-13T15:08:52Z",
+      "touch_count": 3,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-024-S008",
+      "account_id": "ACC-024",
+      "start_utc": "2026-11-13T20:42:12Z",
+      "end_utc": "2026-11-13T20:43:12Z",
+      "touch_count": 2,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-024-S009",
+      "account_id": "ACC-024",
+      "start_utc": "2026-11-13T23:28:12Z",
+      "end_utc": "2026-11-13T23:48:42Z",
+      "touch_count": 2,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-024-S010",
+      "account_id": "ACC-024",
+      "start_utc": "2026-11-14T05:38:02Z",
+      "end_utc": "2026-11-14T05:38:02Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-024-S011",
+      "account_id": "ACC-024",
+      "start_utc": "2026-11-14T23:36:40Z",
+      "end_utc": "2026-11-14T23:36:40Z",
+      "touch_count": 2,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-15"
+    },
+    {
+      "session_id": "ACC-025-S001",
+      "account_id": "ACC-025",
+      "start_utc": "2026-11-12T07:26:41Z",
+      "end_utc": "2026-11-12T07:26:41Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-025-S002",
+      "account_id": "ACC-025",
+      "start_utc": "2026-11-12T09:52:11Z",
+      "end_utc": "2026-11-12T09:52:11Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-025-S003",
+      "account_id": "ACC-025",
+      "start_utc": "2026-11-12T10:57:11Z",
+      "end_utc": "2026-11-12T11:29:41Z",
+      "touch_count": 6,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-025-S004",
+      "account_id": "ACC-025",
+      "start_utc": "2026-11-12T12:09:41Z",
+      "end_utc": "2026-11-12T12:19:41Z",
+      "touch_count": 2,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-025-S005",
+      "account_id": "ACC-025",
+      "start_utc": "2026-11-12T22:04:01Z",
+      "end_utc": "2026-11-12T22:21:01Z",
+      "touch_count": 3,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-025-S006",
+      "account_id": "ACC-025",
+      "start_utc": "2026-11-13T03:54:21Z",
+      "end_utc": "2026-11-13T04:19:21Z",
+      "touch_count": 2,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-025-S007",
+      "account_id": "ACC-025",
+      "start_utc": "2026-11-13T05:05:51Z",
+      "end_utc": "2026-11-13T05:05:51Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-025-S008",
+      "account_id": "ACC-025",
+      "start_utc": "2026-11-13T07:05:51Z",
+      "end_utc": "2026-11-13T07:35:51Z",
+      "touch_count": 2,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-026-S001",
+      "account_id": "ACC-026",
+      "start_utc": "2026-11-11T23:57:30Z",
+      "end_utc": "2026-11-11T23:57:30Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-026-S002",
+      "account_id": "ACC-026",
+      "start_utc": "2026-11-12T00:37:30Z",
+      "end_utc": "2026-11-12T00:42:30Z",
+      "touch_count": 2,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-026-S003",
+      "account_id": "ACC-026",
+      "start_utc": "2026-11-12T01:23:00Z",
+      "end_utc": "2026-11-12T01:23:30Z",
+      "touch_count": 2,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-026-S004",
+      "account_id": "ACC-026",
+      "start_utc": "2026-11-12T02:03:30Z",
+      "end_utc": "2026-11-12T02:03:30Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-026-S005",
+      "account_id": "ACC-026",
+      "start_utc": "2026-11-12T02:43:30Z",
+      "end_utc": "2026-11-12T03:26:00Z",
+      "touch_count": 4,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-026-S006",
+      "account_id": "ACC-026",
+      "start_utc": "2026-11-12T09:00:20Z",
+      "end_utc": "2026-11-12T09:05:20Z",
+      "touch_count": 2,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-026-S007",
+      "account_id": "ACC-026",
+      "start_utc": "2026-11-12T11:45:20Z",
+      "end_utc": "2026-11-12T12:06:50Z",
+      "touch_count": 3,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-026-S008",
+      "account_id": "ACC-026",
+      "start_utc": "2026-11-12T13:43:20Z",
+      "end_utc": "2026-11-12T13:48:20Z",
+      "touch_count": 2,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-026-S009",
+      "account_id": "ACC-026",
+      "start_utc": "2026-11-12T14:28:20Z",
+      "end_utc": "2026-11-12T14:33:50Z",
+      "touch_count": 3,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-026-S010",
+      "account_id": "ACC-026",
+      "start_utc": "2026-11-12T15:13:50Z",
+      "end_utc": "2026-11-12T15:28:50Z",
+      "touch_count": 2,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-026-S011",
+      "account_id": "ACC-026",
+      "start_utc": "2026-11-12T17:28:50Z",
+      "end_utc": "2026-11-12T17:28:50Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-026-S012",
+      "account_id": "ACC-026",
+      "start_utc": "2026-11-12T19:28:50Z",
+      "end_utc": "2026-11-12T19:28:50Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-028-S001",
+      "account_id": "ACC-028",
+      "start_utc": "2026-11-11T02:16:48Z",
+      "end_utc": "2026-11-11T02:22:48Z",
+      "touch_count": 2,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-028-S002",
+      "account_id": "ACC-028",
+      "start_utc": "2026-11-11T04:22:48Z",
+      "end_utc": "2026-11-11T05:08:48Z",
+      "touch_count": 4,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-028-S003",
+      "account_id": "ACC-028",
+      "start_utc": "2026-11-11T05:48:48Z",
+      "end_utc": "2026-11-11T05:48:48Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-028-S004",
+      "account_id": "ACC-028",
+      "start_utc": "2026-11-11T06:33:48Z",
+      "end_utc": "2026-11-11T06:33:48Z",
+      "touch_count": 1,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-028-S005",
+      "account_id": "ACC-028",
+      "start_utc": "2026-11-11T08:33:48Z",
+      "end_utc": "2026-11-11T09:13:48Z",
+      "touch_count": 4,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-028-S006",
+      "account_id": "ACC-028",
+      "start_utc": "2026-11-11T09:53:48Z",
+      "end_utc": "2026-11-11T09:53:48Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-028-S007",
+      "account_id": "ACC-028",
+      "start_utc": "2026-11-11T15:32:08Z",
+      "end_utc": "2026-11-11T15:32:08Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-028-S008",
+      "account_id": "ACC-028",
+      "start_utc": "2026-11-11T17:57:08Z",
+      "end_utc": "2026-11-11T17:57:08Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-028-S009",
+      "account_id": "ACC-028",
+      "start_utc": "2026-11-12T01:30:28Z",
+      "end_utc": "2026-11-12T01:30:28Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-028-S010",
+      "account_id": "ACC-028",
+      "start_utc": "2026-11-12T03:31:28Z",
+      "end_utc": "2026-11-12T03:31:28Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-028-S011",
+      "account_id": "ACC-028",
+      "start_utc": "2026-11-12T11:14:48Z",
+      "end_utc": "2026-11-12T11:14:48Z",
+      "touch_count": 1,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-029-S001",
+      "account_id": "ACC-029",
+      "start_utc": "2026-11-11T22:53:07Z",
+      "end_utc": "2026-11-11T22:53:07Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-029-S002",
+      "account_id": "ACC-029",
+      "start_utc": "2026-11-12T06:32:27Z",
+      "end_utc": "2026-11-12T06:52:27Z",
+      "touch_count": 2,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-029-S003",
+      "account_id": "ACC-029",
+      "start_utc": "2026-11-12T14:25:47Z",
+      "end_utc": "2026-11-12T15:20:47Z",
+      "touch_count": 4,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-029-S004",
+      "account_id": "ACC-029",
+      "start_utc": "2026-11-12T16:01:47Z",
+      "end_utc": "2026-11-12T16:01:47Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-029-S005",
+      "account_id": "ACC-029",
+      "start_utc": "2026-11-12T21:35:07Z",
+      "end_utc": "2026-11-12T22:15:07Z",
+      "touch_count": 3,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-029-S006",
+      "account_id": "ACC-029",
+      "start_utc": "2026-11-13T00:46:37Z",
+      "end_utc": "2026-11-13T01:01:37Z",
+      "touch_count": 2,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-029-S007",
+      "account_id": "ACC-029",
+      "start_utc": "2026-11-13T03:02:07Z",
+      "end_utc": "2026-11-13T03:02:07Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-029-S008",
+      "account_id": "ACC-029",
+      "start_utc": "2026-11-13T03:42:07Z",
+      "end_utc": "2026-11-13T03:42:37Z",
+      "touch_count": 2,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-029-S009",
+      "account_id": "ACC-029",
+      "start_utc": "2026-11-13T05:33:37Z",
+      "end_utc": "2026-11-13T05:33:37Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-029-S010",
+      "account_id": "ACC-029",
+      "start_utc": "2026-11-13T07:34:07Z",
+      "end_utc": "2026-11-13T07:34:07Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-029-S011",
+      "account_id": "ACC-029",
+      "start_utc": "2026-11-13T09:49:07Z",
+      "end_utc": "2026-11-13T09:49:07Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-030-S001",
+      "account_id": "ACC-030",
+      "start_utc": "2026-11-10T07:07:15Z",
+      "end_utc": "2026-11-10T07:43:45Z",
+      "touch_count": 4,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-10"
+    },
+    {
+      "session_id": "ACC-030-S002",
+      "account_id": "ACC-030",
+      "start_utc": "2026-11-10T09:43:45Z",
+      "end_utc": "2026-11-10T09:44:15Z",
+      "touch_count": 2,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-10"
+    },
+    {
+      "session_id": "ACC-030-S003",
+      "account_id": "ACC-030",
+      "start_utc": "2026-11-10T11:45:15Z",
+      "end_utc": "2026-11-10T12:00:15Z",
+      "touch_count": 2,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-10"
+    },
+    {
+      "session_id": "ACC-030-S004",
+      "account_id": "ACC-030",
+      "start_utc": "2026-11-10T17:48:35Z",
+      "end_utc": "2026-11-10T17:48:35Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-030-S005",
+      "account_id": "ACC-030",
+      "start_utc": "2026-11-10T21:48:35Z",
+      "end_utc": "2026-11-10T21:48:35Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-030-S006",
+      "account_id": "ACC-030",
+      "start_utc": "2026-11-10T22:28:35Z",
+      "end_utc": "2026-11-10T22:28:35Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-030-S007",
+      "account_id": "ACC-030",
+      "start_utc": "2026-11-11T00:55:05Z",
+      "end_utc": "2026-11-11T00:55:05Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-030-S008",
+      "account_id": "ACC-030",
+      "start_utc": "2026-11-11T03:35:05Z",
+      "end_utc": "2026-11-11T03:35:05Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-030-S009",
+      "account_id": "ACC-030",
+      "start_utc": "2026-11-11T04:15:05Z",
+      "end_utc": "2026-11-11T04:16:05Z",
+      "touch_count": 2,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-030-S010",
+      "account_id": "ACC-030",
+      "start_utc": "2026-11-11T05:46:05Z",
+      "end_utc": "2026-11-11T05:46:05Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-030-S011",
+      "account_id": "ACC-030",
+      "start_utc": "2026-11-11T07:46:05Z",
+      "end_utc": "2026-11-11T07:46:05Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-030-S012",
+      "account_id": "ACC-030",
+      "start_utc": "2026-11-11T09:46:05Z",
+      "end_utc": "2026-11-11T10:06:05Z",
+      "touch_count": 2,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-030-S013",
+      "account_id": "ACC-030",
+      "start_utc": "2026-11-11T15:39:25Z",
+      "end_utc": "2026-11-11T15:39:25Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-031-S001",
+      "account_id": "ACC-031",
+      "start_utc": "2026-11-10T12:40:09Z",
+      "end_utc": "2026-11-10T12:55:09Z",
+      "touch_count": 2,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-10"
+    },
+    {
+      "session_id": "ACC-031-S002",
+      "account_id": "ACC-031",
+      "start_utc": "2026-11-10T18:29:29Z",
+      "end_utc": "2026-11-10T19:15:29Z",
+      "touch_count": 4,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-031-S003",
+      "account_id": "ACC-031",
+      "start_utc": "2026-11-10T21:15:29Z",
+      "end_utc": "2026-11-10T21:15:29Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-031-S004",
+      "account_id": "ACC-031",
+      "start_utc": "2026-11-10T21:56:59Z",
+      "end_utc": "2026-11-10T21:56:59Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-031-S005",
+      "account_id": "ACC-031",
+      "start_utc": "2026-11-10T22:41:59Z",
+      "end_utc": "2026-11-10T22:41:59Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-031-S006",
+      "account_id": "ACC-031",
+      "start_utc": "2026-11-10T23:46:59Z",
+      "end_utc": "2026-11-10T23:47:59Z",
+      "touch_count": 2,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-031-S007",
+      "account_id": "ACC-031",
+      "start_utc": "2026-11-11T10:54:39Z",
+      "end_utc": "2026-11-11T10:54:39Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-031-S008",
+      "account_id": "ACC-031",
+      "start_utc": "2026-11-11T16:27:59Z",
+      "end_utc": "2026-11-11T16:43:59Z",
+      "touch_count": 3,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-031-S009",
+      "account_id": "ACC-031",
+      "start_utc": "2026-11-11T22:17:19Z",
+      "end_utc": "2026-11-11T22:17:19Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-031-S010",
+      "account_id": "ACC-031",
+      "start_utc": "2026-11-12T00:17:19Z",
+      "end_utc": "2026-11-12T00:17:19Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-031-S011",
+      "account_id": "ACC-031",
+      "start_utc": "2026-11-12T13:25:29Z",
+      "end_utc": "2026-11-12T13:31:29Z",
+      "touch_count": 3,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-032-S001",
+      "account_id": "ACC-032",
+      "start_utc": "2026-11-11T12:06:20Z",
+      "end_utc": "2026-11-11T12:06:20Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-032-S002",
+      "account_id": "ACC-032",
+      "start_utc": "2026-11-11T14:12:20Z",
+      "end_utc": "2026-11-11T14:38:20Z",
+      "touch_count": 3,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-032-S003",
+      "account_id": "ACC-032",
+      "start_utc": "2026-11-11T20:11:40Z",
+      "end_utc": "2026-11-11T20:27:10Z",
+      "touch_count": 3,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-032-S004",
+      "account_id": "ACC-032",
+      "start_utc": "2026-11-12T02:00:30Z",
+      "end_utc": "2026-11-12T02:00:30Z",
+      "touch_count": 1,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-032-S005",
+      "account_id": "ACC-032",
+      "start_utc": "2026-11-12T07:38:50Z",
+      "end_utc": "2026-11-12T07:38:50Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-032-S006",
+      "account_id": "ACC-032",
+      "start_utc": "2026-11-12T09:38:50Z",
+      "end_utc": "2026-11-12T09:43:50Z",
+      "touch_count": 2,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-032-S007",
+      "account_id": "ACC-032",
+      "start_utc": "2026-11-12T10:23:50Z",
+      "end_utc": "2026-11-12T11:41:50Z",
+      "touch_count": 8,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-032-S008",
+      "account_id": "ACC-032",
+      "start_utc": "2026-11-12T19:00:10Z",
+      "end_utc": "2026-11-12T19:26:10Z",
+      "touch_count": 3,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-033-S001",
+      "account_id": "ACC-033",
+      "start_utc": "2026-11-11T21:50:20Z",
+      "end_utc": "2026-11-11T21:50:20Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-033-S002",
+      "account_id": "ACC-033",
+      "start_utc": "2026-11-12T09:37:00Z",
+      "end_utc": "2026-11-12T10:12:30Z",
+      "touch_count": 4,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-033-S003",
+      "account_id": "ACC-033",
+      "start_utc": "2026-11-12T10:52:30Z",
+      "end_utc": "2026-11-12T11:07:30Z",
+      "touch_count": 2,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-033-S004",
+      "account_id": "ACC-033",
+      "start_utc": "2026-11-12T13:07:30Z",
+      "end_utc": "2026-11-12T13:37:30Z",
+      "touch_count": 2,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-033-S005",
+      "account_id": "ACC-033",
+      "start_utc": "2026-11-12T19:26:50Z",
+      "end_utc": "2026-11-12T19:27:20Z",
+      "touch_count": 2,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-033-S006",
+      "account_id": "ACC-033",
+      "start_utc": "2026-11-13T01:01:40Z",
+      "end_utc": "2026-11-13T01:17:10Z",
+      "touch_count": 2,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-033-S007",
+      "account_id": "ACC-033",
+      "start_utc": "2026-11-13T06:50:30Z",
+      "end_utc": "2026-11-13T06:50:30Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-033-S008",
+      "account_id": "ACC-033",
+      "start_utc": "2026-11-13T12:23:50Z",
+      "end_utc": "2026-11-13T12:23:50Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-033-S009",
+      "account_id": "ACC-033",
+      "start_utc": "2026-11-13T17:57:10Z",
+      "end_utc": "2026-11-13T17:57:10Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-033-S010",
+      "account_id": "ACC-033",
+      "start_utc": "2026-11-13T19:57:10Z",
+      "end_utc": "2026-11-13T19:58:10Z",
+      "touch_count": 2,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-033-S011",
+      "account_id": "ACC-033",
+      "start_utc": "2026-11-14T02:36:30Z",
+      "end_utc": "2026-11-14T02:37:00Z",
+      "touch_count": 2,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-033-S012",
+      "account_id": "ACC-033",
+      "start_utc": "2026-11-14T04:37:00Z",
+      "end_utc": "2026-11-14T04:37:00Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-033-S013",
+      "account_id": "ACC-033",
+      "start_utc": "2026-11-14T05:17:00Z",
+      "end_utc": "2026-11-14T05:17:00Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-033-S014",
+      "account_id": "ACC-033",
+      "start_utc": "2026-11-14T05:57:30Z",
+      "end_utc": "2026-11-14T05:57:30Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-034-S001",
+      "account_id": "ACC-034",
+      "start_utc": "2026-11-10T14:10:11Z",
+      "end_utc": "2026-11-10T14:10:11Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-10"
+    },
+    {
+      "session_id": "ACC-034-S002",
+      "account_id": "ACC-034",
+      "start_utc": "2026-11-10T19:58:31Z",
+      "end_utc": "2026-11-10T20:09:01Z",
+      "touch_count": 3,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-034-S003",
+      "account_id": "ACC-034",
+      "start_utc": "2026-11-11T01:42:21Z",
+      "end_utc": "2026-11-11T02:02:51Z",
+      "touch_count": 2,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-034-S004",
+      "account_id": "ACC-034",
+      "start_utc": "2026-11-11T04:03:51Z",
+      "end_utc": "2026-11-11T04:19:21Z",
+      "touch_count": 2,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-034-S005",
+      "account_id": "ACC-034",
+      "start_utc": "2026-11-11T05:00:21Z",
+      "end_utc": "2026-11-11T05:00:21Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-034-S006",
+      "account_id": "ACC-034",
+      "start_utc": "2026-11-11T07:00:51Z",
+      "end_utc": "2026-11-11T07:00:51Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-034-S007",
+      "account_id": "ACC-034",
+      "start_utc": "2026-11-11T12:39:11Z",
+      "end_utc": "2026-11-11T13:19:41Z",
+      "touch_count": 4,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-034-S008",
+      "account_id": "ACC-034",
+      "start_utc": "2026-11-11T15:44:41Z",
+      "end_utc": "2026-11-11T15:44:41Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-034-S009",
+      "account_id": "ACC-034",
+      "start_utc": "2026-11-11T16:24:41Z",
+      "end_utc": "2026-11-11T16:55:11Z",
+      "touch_count": 3,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-034-S010",
+      "account_id": "ACC-034",
+      "start_utc": "2026-11-11T18:55:41Z",
+      "end_utc": "2026-11-11T18:55:41Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-034-S011",
+      "account_id": "ACC-034",
+      "start_utc": "2026-11-12T00:54:01Z",
+      "end_utc": "2026-11-12T00:59:01Z",
+      "touch_count": 2,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-034-S012",
+      "account_id": "ACC-034",
+      "start_utc": "2026-11-12T02:59:01Z",
+      "end_utc": "2026-11-12T02:59:01Z",
+      "touch_count": 1,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-035-S001",
+      "account_id": "ACC-035",
+      "start_utc": "2026-11-11T15:27:23Z",
+      "end_utc": "2026-11-11T15:42:23Z",
+      "touch_count": 2,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-035-S002",
+      "account_id": "ACC-035",
+      "start_utc": "2026-11-12T03:04:03Z",
+      "end_utc": "2026-11-12T03:29:03Z",
+      "touch_count": 2,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-035-S003",
+      "account_id": "ACC-035",
+      "start_utc": "2026-11-12T05:29:03Z",
+      "end_utc": "2026-11-12T05:59:03Z",
+      "touch_count": 4,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-035-S004",
+      "account_id": "ACC-035",
+      "start_utc": "2026-11-12T10:39:03Z",
+      "end_utc": "2026-11-12T10:39:03Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-035-S005",
+      "account_id": "ACC-035",
+      "start_utc": "2026-11-12T12:39:03Z",
+      "end_utc": "2026-11-12T12:45:33Z",
+      "touch_count": 3,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-035-S006",
+      "account_id": "ACC-035",
+      "start_utc": "2026-11-12T15:26:33Z",
+      "end_utc": "2026-11-12T15:31:33Z",
+      "touch_count": 2,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-035-S007",
+      "account_id": "ACC-035",
+      "start_utc": "2026-11-12T21:04:53Z",
+      "end_utc": "2026-11-12T21:04:53Z",
+      "touch_count": 1,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-035-S008",
+      "account_id": "ACC-035",
+      "start_utc": "2026-11-13T02:38:13Z",
+      "end_utc": "2026-11-13T02:38:13Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-035-S009",
+      "account_id": "ACC-035",
+      "start_utc": "2026-11-13T03:23:13Z",
+      "end_utc": "2026-11-13T03:23:13Z",
+      "touch_count": 1,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-035-S010",
+      "account_id": "ACC-035",
+      "start_utc": "2026-11-13T05:23:13Z",
+      "end_utc": "2026-11-13T05:24:13Z",
+      "touch_count": 2,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-035-S011",
+      "account_id": "ACC-035",
+      "start_utc": "2026-11-13T07:39:13Z",
+      "end_utc": "2026-11-13T07:39:13Z",
+      "touch_count": 1,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-036-S001",
+      "account_id": "ACC-036",
+      "start_utc": "2026-11-10T11:28:22Z",
+      "end_utc": "2026-11-10T11:28:22Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-10"
+    },
+    {
+      "session_id": "ACC-036-S002",
+      "account_id": "ACC-036",
+      "start_utc": "2026-11-10T17:01:42Z",
+      "end_utc": "2026-11-10T17:01:42Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-036-S003",
+      "account_id": "ACC-036",
+      "start_utc": "2026-11-11T00:35:02Z",
+      "end_utc": "2026-11-11T00:35:02Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-036-S004",
+      "account_id": "ACC-036",
+      "start_utc": "2026-11-11T01:40:02Z",
+      "end_utc": "2026-11-11T01:40:02Z",
+      "touch_count": 1,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-036-S005",
+      "account_id": "ACC-036",
+      "start_utc": "2026-11-11T02:20:02Z",
+      "end_utc": "2026-11-11T02:20:02Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-036-S006",
+      "account_id": "ACC-036",
+      "start_utc": "2026-11-11T13:27:42Z",
+      "end_utc": "2026-11-11T13:27:42Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-036-S007",
+      "account_id": "ACC-036",
+      "start_utc": "2026-11-11T15:27:42Z",
+      "end_utc": "2026-11-11T15:27:42Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-036-S008",
+      "account_id": "ACC-036",
+      "start_utc": "2026-11-11T21:01:02Z",
+      "end_utc": "2026-11-11T21:06:02Z",
+      "touch_count": 2,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-036-S009",
+      "account_id": "ACC-036",
+      "start_utc": "2026-11-12T04:39:22Z",
+      "end_utc": "2026-11-12T04:39:22Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-036-S010",
+      "account_id": "ACC-036",
+      "start_utc": "2026-11-12T05:20:22Z",
+      "end_utc": "2026-11-12T05:20:22Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-036-S011",
+      "account_id": "ACC-036",
+      "start_utc": "2026-11-12T07:20:52Z",
+      "end_utc": "2026-11-12T07:26:22Z",
+      "touch_count": 3,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-036-S012",
+      "account_id": "ACC-036",
+      "start_utc": "2026-11-12T09:27:22Z",
+      "end_utc": "2026-11-12T09:27:22Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-036-S013",
+      "account_id": "ACC-036",
+      "start_utc": "2026-11-12T10:07:22Z",
+      "end_utc": "2026-11-12T10:07:22Z",
+      "touch_count": 1,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-036-S014",
+      "account_id": "ACC-036",
+      "start_utc": "2026-11-12T11:37:22Z",
+      "end_utc": "2026-11-12T11:38:52Z",
+      "touch_count": 2,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-036-S015",
+      "account_id": "ACC-036",
+      "start_utc": "2026-11-12T12:18:52Z",
+      "end_utc": "2026-11-12T12:18:52Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-036-S016",
+      "account_id": "ACC-036",
+      "start_utc": "2026-11-12T14:23:52Z",
+      "end_utc": "2026-11-12T14:25:22Z",
+      "touch_count": 2,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-036-S017",
+      "account_id": "ACC-036",
+      "start_utc": "2026-11-12T16:25:22Z",
+      "end_utc": "2026-11-12T16:25:22Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-037-S001",
+      "account_id": "ACC-037",
+      "start_utc": "2026-11-10T00:28:11Z",
+      "end_utc": "2026-11-10T00:39:11Z",
+      "touch_count": 3,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-10"
+    },
+    {
+      "session_id": "ACC-037-S002",
+      "account_id": "ACC-037",
+      "start_utc": "2026-11-10T06:12:31Z",
+      "end_utc": "2026-11-10T06:29:31Z",
+      "touch_count": 5,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-10"
+    },
+    {
+      "session_id": "ACC-037-S003",
+      "account_id": "ACC-037",
+      "start_utc": "2026-11-10T07:09:31Z",
+      "end_utc": "2026-11-10T07:10:01Z",
+      "touch_count": 2,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-10"
+    },
+    {
+      "session_id": "ACC-037-S004",
+      "account_id": "ACC-037",
+      "start_utc": "2026-11-10T09:10:01Z",
+      "end_utc": "2026-11-10T09:10:01Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-10"
+    },
+    {
+      "session_id": "ACC-037-S005",
+      "account_id": "ACC-037",
+      "start_utc": "2026-11-10T16:43:21Z",
+      "end_utc": "2026-11-10T16:56:21Z",
+      "touch_count": 6,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-037-S006",
+      "account_id": "ACC-037",
+      "start_utc": "2026-11-10T18:56:21Z",
+      "end_utc": "2026-11-10T18:56:21Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-037-S007",
+      "account_id": "ACC-037",
+      "start_utc": "2026-11-10T22:16:21Z",
+      "end_utc": "2026-11-10T22:46:21Z",
+      "touch_count": 2,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-037-S008",
+      "account_id": "ACC-037",
+      "start_utc": "2026-11-11T04:19:41Z",
+      "end_utc": "2026-11-11T04:49:41Z",
+      "touch_count": 3,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-037-S009",
+      "account_id": "ACC-037",
+      "start_utc": "2026-11-11T10:38:01Z",
+      "end_utc": "2026-11-11T11:04:31Z",
+      "touch_count": 2,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-038-S001",
+      "account_id": "ACC-038",
+      "start_utc": "2026-11-11T12:49:35Z",
+      "end_utc": "2026-11-11T13:11:35Z",
+      "touch_count": 4,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-038-S002",
+      "account_id": "ACC-038",
+      "start_utc": "2026-11-11T21:24:55Z",
+      "end_utc": "2026-11-11T21:44:55Z",
+      "touch_count": 3,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-038-S003",
+      "account_id": "ACC-038",
+      "start_utc": "2026-11-11T22:35:55Z",
+      "end_utc": "2026-11-11T22:35:55Z",
+      "touch_count": 1,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-038-S004",
+      "account_id": "ACC-038",
+      "start_utc": "2026-11-12T04:14:15Z",
+      "end_utc": "2026-11-12T04:30:15Z",
+      "touch_count": 2,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-038-S005",
+      "account_id": "ACC-038",
+      "start_utc": "2026-11-12T06:30:15Z",
+      "end_utc": "2026-11-12T06:30:15Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-038-S006",
+      "account_id": "ACC-038",
+      "start_utc": "2026-11-12T07:10:15Z",
+      "end_utc": "2026-11-12T07:10:15Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-038-S007",
+      "account_id": "ACC-038",
+      "start_utc": "2026-11-12T09:15:15Z",
+      "end_utc": "2026-11-12T10:11:45Z",
+      "touch_count": 5,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-038-S008",
+      "account_id": "ACC-038",
+      "start_utc": "2026-11-12T12:27:45Z",
+      "end_utc": "2026-11-12T12:28:45Z",
+      "touch_count": 2,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-038-S009",
+      "account_id": "ACC-038",
+      "start_utc": "2026-11-12T18:02:05Z",
+      "end_utc": "2026-11-12T18:02:05Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-038-S010",
+      "account_id": "ACC-038",
+      "start_utc": "2026-11-12T20:02:05Z",
+      "end_utc": "2026-11-12T20:08:05Z",
+      "touch_count": 3,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-039-S001",
+      "account_id": "ACC-039",
+      "start_utc": "2026-11-12T08:50:54Z",
+      "end_utc": "2026-11-12T08:50:54Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-039-S002",
+      "account_id": "ACC-039",
+      "start_utc": "2026-11-12T11:12:24Z",
+      "end_utc": "2026-11-12T11:12:24Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-039-S003",
+      "account_id": "ACC-039",
+      "start_utc": "2026-11-12T13:12:24Z",
+      "end_utc": "2026-11-12T13:12:24Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-039-S004",
+      "account_id": "ACC-039",
+      "start_utc": "2026-11-12T18:45:44Z",
+      "end_utc": "2026-11-12T18:45:44Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-039-S005",
+      "account_id": "ACC-039",
+      "start_utc": "2026-11-12T20:45:44Z",
+      "end_utc": "2026-11-12T20:45:44Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-039-S006",
+      "account_id": "ACC-039",
+      "start_utc": "2026-11-12T21:25:44Z",
+      "end_utc": "2026-11-12T21:26:44Z",
+      "touch_count": 2,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-039-S007",
+      "account_id": "ACC-039",
+      "start_utc": "2026-11-12T23:27:14Z",
+      "end_utc": "2026-11-12T23:27:14Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-039-S008",
+      "account_id": "ACC-039",
+      "start_utc": "2026-11-13T01:27:44Z",
+      "end_utc": "2026-11-13T01:27:44Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-039-S009",
+      "account_id": "ACC-039",
+      "start_utc": "2026-11-13T03:27:44Z",
+      "end_utc": "2026-11-13T03:28:14Z",
+      "touch_count": 2,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-039-S010",
+      "account_id": "ACC-039",
+      "start_utc": "2026-11-13T05:28:14Z",
+      "end_utc": "2026-11-13T05:28:14Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-039-S011",
+      "account_id": "ACC-039",
+      "start_utc": "2026-11-13T11:42:04Z",
+      "end_utc": "2026-11-13T11:42:04Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-039-S012",
+      "account_id": "ACC-039",
+      "start_utc": "2026-11-13T13:42:34Z",
+      "end_utc": "2026-11-13T13:42:34Z",
+      "touch_count": 1,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-039-S013",
+      "account_id": "ACC-039",
+      "start_utc": "2026-11-13T14:22:34Z",
+      "end_utc": "2026-11-13T14:47:34Z",
+      "touch_count": 2,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-039-S014",
+      "account_id": "ACC-039",
+      "start_utc": "2026-11-13T20:20:54Z",
+      "end_utc": "2026-11-13T20:20:54Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-039-S015",
+      "account_id": "ACC-039",
+      "start_utc": "2026-11-13T21:00:54Z",
+      "end_utc": "2026-11-13T21:00:54Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-039-S016",
+      "account_id": "ACC-039",
+      "start_utc": "2026-11-14T02:34:14Z",
+      "end_utc": "2026-11-14T03:00:14Z",
+      "touch_count": 3,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-039-S017",
+      "account_id": "ACC-039",
+      "start_utc": "2026-11-14T03:55:14Z",
+      "end_utc": "2026-11-14T03:55:14Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-039-S018",
+      "account_id": "ACC-039",
+      "start_utc": "2026-11-14T06:50:14Z",
+      "end_utc": "2026-11-14T06:50:14Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-14"
+    },
+    {
+      "session_id": "ACC-041-S001",
+      "account_id": "ACC-041",
+      "start_utc": "2026-11-11T02:22:39Z",
+      "end_utc": "2026-11-11T02:22:39Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-041-S002",
+      "account_id": "ACC-041",
+      "start_utc": "2026-11-11T04:22:39Z",
+      "end_utc": "2026-11-11T04:22:39Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-041-S003",
+      "account_id": "ACC-041",
+      "start_utc": "2026-11-11T05:17:39Z",
+      "end_utc": "2026-11-11T05:37:39Z",
+      "touch_count": 3,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-041-S004",
+      "account_id": "ACC-041",
+      "start_utc": "2026-11-11T07:37:39Z",
+      "end_utc": "2026-11-11T07:37:39Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-041-S005",
+      "account_id": "ACC-041",
+      "start_utc": "2026-11-11T13:10:59Z",
+      "end_utc": "2026-11-11T13:10:59Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-041-S006",
+      "account_id": "ACC-041",
+      "start_utc": "2026-11-11T16:15:59Z",
+      "end_utc": "2026-11-11T16:15:59Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-041-S007",
+      "account_id": "ACC-041",
+      "start_utc": "2026-11-11T18:15:59Z",
+      "end_utc": "2026-11-11T18:15:59Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-041-S008",
+      "account_id": "ACC-041",
+      "start_utc": "2026-11-11T23:49:19Z",
+      "end_utc": "2026-11-11T23:49:19Z",
+      "touch_count": 1,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-041-S009",
+      "account_id": "ACC-041",
+      "start_utc": "2026-11-12T05:47:39Z",
+      "end_utc": "2026-11-12T05:47:39Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-041-S010",
+      "account_id": "ACC-041",
+      "start_utc": "2026-11-12T08:27:39Z",
+      "end_utc": "2026-11-12T08:27:39Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-041-S011",
+      "account_id": "ACC-041",
+      "start_utc": "2026-11-12T10:27:39Z",
+      "end_utc": "2026-11-12T10:27:39Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-041-S012",
+      "account_id": "ACC-041",
+      "start_utc": "2026-11-12T16:00:59Z",
+      "end_utc": "2026-11-12T16:00:59Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-041-S013",
+      "account_id": "ACC-041",
+      "start_utc": "2026-11-12T18:01:29Z",
+      "end_utc": "2026-11-12T20:05:29Z",
+      "touch_count": 9,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-042-S001",
+      "account_id": "ACC-042",
+      "start_utc": "2026-11-11T21:35:39Z",
+      "end_utc": "2026-11-11T21:50:39Z",
+      "touch_count": 2,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-042-S002",
+      "account_id": "ACC-042",
+      "start_utc": "2026-11-11T22:30:39Z",
+      "end_utc": "2026-11-11T22:30:39Z",
+      "touch_count": 1,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-042-S003",
+      "account_id": "ACC-042",
+      "start_utc": "2026-11-11T23:11:39Z",
+      "end_utc": "2026-11-11T23:11:39Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-042-S004",
+      "account_id": "ACC-042",
+      "start_utc": "2026-11-11T23:51:39Z",
+      "end_utc": "2026-11-12T00:17:09Z",
+      "touch_count": 3,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-042-S005",
+      "account_id": "ACC-042",
+      "start_utc": "2026-11-12T05:51:29Z",
+      "end_utc": "2026-11-12T05:51:29Z",
+      "touch_count": 1,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-042-S006",
+      "account_id": "ACC-042",
+      "start_utc": "2026-11-12T11:24:49Z",
+      "end_utc": "2026-11-12T11:24:49Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-042-S007",
+      "account_id": "ACC-042",
+      "start_utc": "2026-11-12T12:05:19Z",
+      "end_utc": "2026-11-12T12:05:19Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-042-S008",
+      "account_id": "ACC-042",
+      "start_utc": "2026-11-12T14:10:19Z",
+      "end_utc": "2026-11-12T14:10:19Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-042-S009",
+      "account_id": "ACC-042",
+      "start_utc": "2026-11-12T14:50:19Z",
+      "end_utc": "2026-11-12T14:51:19Z",
+      "touch_count": 2,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-042-S010",
+      "account_id": "ACC-042",
+      "start_utc": "2026-11-12T20:24:39Z",
+      "end_utc": "2026-11-12T20:50:39Z",
+      "touch_count": 3,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-042-S011",
+      "account_id": "ACC-042",
+      "start_utc": "2026-11-13T04:23:59Z",
+      "end_utc": "2026-11-13T04:44:29Z",
+      "touch_count": 2,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-042-S012",
+      "account_id": "ACC-042",
+      "start_utc": "2026-11-13T06:44:29Z",
+      "end_utc": "2026-11-13T06:44:29Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-042-S013",
+      "account_id": "ACC-042",
+      "start_utc": "2026-11-13T08:44:29Z",
+      "end_utc": "2026-11-13T08:44:29Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-042-S014",
+      "account_id": "ACC-042",
+      "start_utc": "2026-11-13T09:24:29Z",
+      "end_utc": "2026-11-13T09:24:29Z",
+      "touch_count": 1,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-042-S015",
+      "account_id": "ACC-042",
+      "start_utc": "2026-11-13T10:30:29Z",
+      "end_utc": "2026-11-13T10:30:29Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-042-S016",
+      "account_id": "ACC-042",
+      "start_utc": "2026-11-13T11:10:29Z",
+      "end_utc": "2026-11-13T11:11:59Z",
+      "touch_count": 2,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-042-S017",
+      "account_id": "ACC-042",
+      "start_utc": "2026-11-13T11:51:59Z",
+      "end_utc": "2026-11-13T11:51:59Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-043-S001",
+      "account_id": "ACC-043",
+      "start_utc": "2026-11-11T00:26:37Z",
+      "end_utc": "2026-11-11T00:27:37Z",
+      "touch_count": 2,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-043-S002",
+      "account_id": "ACC-043",
+      "start_utc": "2026-11-11T02:28:07Z",
+      "end_utc": "2026-11-11T02:28:07Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-043-S003",
+      "account_id": "ACC-043",
+      "start_utc": "2026-11-11T10:01:57Z",
+      "end_utc": "2026-11-11T10:01:57Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-043-S004",
+      "account_id": "ACC-043",
+      "start_utc": "2026-11-11T11:06:57Z",
+      "end_utc": "2026-11-11T11:06:57Z",
+      "touch_count": 1,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-043-S005",
+      "account_id": "ACC-043",
+      "start_utc": "2026-11-11T17:05:17Z",
+      "end_utc": "2026-11-11T17:05:17Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-043-S006",
+      "account_id": "ACC-043",
+      "start_utc": "2026-11-11T19:45:17Z",
+      "end_utc": "2026-11-11T19:45:17Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-043-S007",
+      "account_id": "ACC-043",
+      "start_utc": "2026-11-12T03:58:37Z",
+      "end_utc": "2026-11-12T03:58:37Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-043-S008",
+      "account_id": "ACC-043",
+      "start_utc": "2026-11-12T04:43:37Z",
+      "end_utc": "2026-11-12T04:43:37Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-043-S009",
+      "account_id": "ACC-043",
+      "start_utc": "2026-11-12T10:16:57Z",
+      "end_utc": "2026-11-12T10:16:57Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-043-S010",
+      "account_id": "ACC-043",
+      "start_utc": "2026-11-12T15:50:17Z",
+      "end_utc": "2026-11-12T16:05:17Z",
+      "touch_count": 2,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-043-S011",
+      "account_id": "ACC-043",
+      "start_utc": "2026-11-12T21:38:37Z",
+      "end_utc": "2026-11-12T22:28:37Z",
+      "touch_count": 3,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-043-S012",
+      "account_id": "ACC-043",
+      "start_utc": "2026-11-12T23:08:37Z",
+      "end_utc": "2026-11-12T23:24:37Z",
+      "touch_count": 3,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-043-S013",
+      "account_id": "ACC-043",
+      "start_utc": "2026-11-13T00:04:37Z",
+      "end_utc": "2026-11-13T00:04:37Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-043-S014",
+      "account_id": "ACC-043",
+      "start_utc": "2026-11-13T01:04:37Z",
+      "end_utc": "2026-11-13T01:04:37Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-043-S015",
+      "account_id": "ACC-043",
+      "start_utc": "2026-11-13T06:37:57Z",
+      "end_utc": "2026-11-13T06:37:57Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-043-S016",
+      "account_id": "ACC-043",
+      "start_utc": "2026-11-13T09:03:27Z",
+      "end_utc": "2026-11-13T09:03:27Z",
+      "touch_count": 1,
+      "attributed_channel": "chat",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-043-S017",
+      "account_id": "ACC-043",
+      "start_utc": "2026-11-13T11:03:27Z",
+      "end_utc": "2026-11-13T11:03:27Z",
+      "touch_count": 1,
+      "attributed_channel": "email",
+      "billing_day": "2026-11-13"
+    },
+    {
+      "session_id": "ACC-044-S001",
+      "account_id": "ACC-044",
+      "start_utc": "2026-11-10T17:49:34Z",
+      "end_utc": "2026-11-10T17:49:34Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-044-S002",
+      "account_id": "ACC-044",
+      "start_utc": "2026-11-10T23:22:54Z",
+      "end_utc": "2026-11-10T23:29:54Z",
+      "touch_count": 3,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-044-S003",
+      "account_id": "ACC-044",
+      "start_utc": "2026-11-11T00:09:54Z",
+      "end_utc": "2026-11-11T00:09:54Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-044-S004",
+      "account_id": "ACC-044",
+      "start_utc": "2026-11-11T06:03:44Z",
+      "end_utc": "2026-11-11T06:03:44Z",
+      "touch_count": 1,
+      "attributed_channel": "ads",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-044-S005",
+      "account_id": "ACC-044",
+      "start_utc": "2026-11-11T08:04:14Z",
+      "end_utc": "2026-11-11T08:04:14Z",
+      "touch_count": 1,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-044-S006",
+      "account_id": "ACC-044",
+      "start_utc": "2026-11-11T10:29:14Z",
+      "end_utc": "2026-11-11T10:59:14Z",
+      "touch_count": 2,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-11"
+    },
+    {
+      "session_id": "ACC-044-S007",
+      "account_id": "ACC-044",
+      "start_utc": "2026-11-11T22:05:54Z",
+      "end_utc": "2026-11-11T22:35:54Z",
+      "touch_count": 3,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-044-S008",
+      "account_id": "ACC-044",
+      "start_utc": "2026-11-12T00:35:54Z",
+      "end_utc": "2026-11-12T00:35:54Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-044-S009",
+      "account_id": "ACC-044",
+      "start_utc": "2026-11-12T02:37:24Z",
+      "end_utc": "2026-11-12T02:37:24Z",
+      "touch_count": 1,
+      "attributed_channel": "app",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-044-S010",
+      "account_id": "ACC-044",
+      "start_utc": "2026-11-12T05:02:24Z",
+      "end_utc": "2026-11-12T05:02:24Z",
+      "touch_count": 1,
+      "attributed_channel": "web",
+      "billing_day": "2026-11-12"
+    },
+    {
+      "session_id": "ACC-044-S011",
+      "account_id": "ACC-044",
+      "start_utc": "2026-11-12T10:51:44Z",
+      "end_utc": "2026-11-12T11:23:44Z",
+      "touch_count": 5,
+      "attributed_channel": "phone",
+      "billing_day": "2026-11-12"
+    }
+  ],
+  "account_summary": [
+    {
+      "account_id": "ACC-001",
+      "session_count": 2,
+      "event_count": 4
+    },
+    {
+      "account_id": "ACC-002",
+      "session_count": 3,
+      "event_count": 5
+    },
+    {
+      "account_id": "ACC-003",
+      "session_count": 2,
+      "event_count": 3
+    },
+    {
+      "account_id": "ACC-004",
+      "session_count": 12,
+      "event_count": 21
+    },
+    {
+      "account_id": "ACC-006",
+      "session_count": 15,
+      "event_count": 22
+    },
+    {
+      "account_id": "ACC-007",
+      "session_count": 14,
+      "event_count": 23
+    },
+    {
+      "account_id": "ACC-008",
+      "session_count": 11,
+      "event_count": 17
+    },
+    {
+      "account_id": "ACC-009",
+      "session_count": 13,
+      "event_count": 22
+    },
+    {
+      "account_id": "ACC-010",
+      "session_count": 14,
+      "event_count": 20
+    },
+    {
+      "account_id": "ACC-012",
+      "session_count": 14,
+      "event_count": 29
+    },
+    {
+      "account_id": "ACC-013",
+      "session_count": 14,
+      "event_count": 29
+    },
+    {
+      "account_id": "ACC-014",
+      "session_count": 19,
+      "event_count": 26
+    },
+    {
+      "account_id": "ACC-015",
+      "session_count": 13,
+      "event_count": 24
+    },
+    {
+      "account_id": "ACC-016",
+      "session_count": 13,
+      "event_count": 28
+    },
+    {
+      "account_id": "ACC-017",
+      "session_count": 12,
+      "event_count": 23
+    },
+    {
+      "account_id": "ACC-018",
+      "session_count": 13,
+      "event_count": 20
+    },
+    {
+      "account_id": "ACC-020",
+      "session_count": 17,
+      "event_count": 24
+    },
+    {
+      "account_id": "ACC-021",
+      "session_count": 12,
+      "event_count": 20
+    },
+    {
+      "account_id": "ACC-022",
+      "session_count": 11,
+      "event_count": 24
+    },
+    {
+      "account_id": "ACC-023",
+      "session_count": 10,
+      "event_count": 22
+    },
+    {
+      "account_id": "ACC-024",
+      "session_count": 11,
+      "event_count": 20
+    },
+    {
+      "account_id": "ACC-025",
+      "session_count": 8,
+      "event_count": 18
+    },
+    {
+      "account_id": "ACC-026",
+      "session_count": 12,
+      "event_count": 24
+    },
+    {
+      "account_id": "ACC-028",
+      "session_count": 11,
+      "event_count": 18
+    },
+    {
+      "account_id": "ACC-029",
+      "session_count": 11,
+      "event_count": 19
+    },
+    {
+      "account_id": "ACC-030",
+      "session_count": 13,
+      "event_count": 20
+    },
+    {
+      "account_id": "ACC-031",
+      "session_count": 11,
+      "event_count": 20
+    },
+    {
+      "account_id": "ACC-032",
+      "session_count": 8,
+      "event_count": 22
+    },
+    {
+      "account_id": "ACC-033",
+      "session_count": 14,
+      "event_count": 23
+    },
+    {
+      "account_id": "ACC-034",
+      "session_count": 12,
+      "event_count": 22
+    },
+    {
+      "account_id": "ACC-035",
+      "session_count": 11,
+      "event_count": 20
+    },
+    {
+      "account_id": "ACC-036",
+      "session_count": 17,
+      "event_count": 22
+    },
+    {
+      "account_id": "ACC-037",
+      "session_count": 9,
+      "event_count": 25
+    },
+    {
+      "account_id": "ACC-038",
+      "session_count": 10,
+      "event_count": 23
+    },
+    {
+      "account_id": "ACC-039",
+      "session_count": 18,
+      "event_count": 23
+    },
+    {
+      "account_id": "ACC-040",
+      "session_count": 0,
+      "event_count": 0
+    },
+    {
+      "account_id": "ACC-041",
+      "session_count": 13,
+      "event_count": 23
+    },
+    {
+      "account_id": "ACC-042",
+      "session_count": 17,
+      "event_count": 25
+    },
+    {
+      "account_id": "ACC-043",
+      "session_count": 17,
+      "event_count": 23
+    },
+    {
+      "account_id": "ACC-044",
+      "session_count": 11,
+      "event_count": 20
+    }
+  ],
+  "summary": {
+    "session_count": 468,
+    "account_count": 40,
+    "total_events": 816,
+    "max_session_events": 9
+  },
+  "corrections": {
+    "N-01": "1800",
+    "N-02": "1200",
+    "N-03": "28800"
+  }
+}

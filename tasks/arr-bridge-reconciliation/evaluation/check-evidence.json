@@ -1,0 +1,87 @@
+{
+  "verified": true,
+  "reference.py": {
+    "passed": true,
+    "earned": 7,
+    "possible": 7,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "\u539f\u59cb inputs \u6587\u4ef6\u96c6\u5408\u4e0e\u5b57\u8282\u5b8c\u5168\u4e00\u81f4"
+      },
+      {
+        "id": "fact_corrections",
+        "passed": true,
+        "detail": "corrections.csv \u6070\u597d 3 \u884c\u4e14\u6570\u503c\u7cbe\u786e\u6b63\u786e"
+      },
+      {
+        "id": "category_bridge",
+        "passed": true,
+        "detail": "bridge.csv \u4e03\u7c7b\u91d1\u989d\u6c47\u603b\u6b63\u786e"
+      },
+      {
+        "id": "group_classification",
+        "passed": true,
+        "detail": "\u96c6\u56e2\u7ef4\u5ea6 new/winback/expansion \u5206\u7c7b\u4e0e\u6298\u7b97\u6263\u7a0e\u6b63\u786e"
+      },
+      {
+        "id": "group_offsets_closing",
+        "passed": true,
+        "detail": "\u96c6\u56e2\u671f\u521d\u3001\u4e92\u62b5\u540e churn \u4e0e\u671f\u672b MRR \u6b63\u786e"
+      },
+      {
+        "id": "summary_json",
+        "passed": true,
+        "detail": "summary.json \u5b57\u6bb5\u4e0e\u4e25\u683c\u7c7b\u578b\u5747\u6b63\u786e"
+      },
+      {
+        "id": "cross_artifact_consistency",
+        "passed": true,
+        "detail": "\u6587\u4ef6\u96c6\u5408\u3001\u96c6\u56e2\u6865\u63a5\u4e0e\u7c7b\u522b\u6865\u63a5\u53ca JSON \u81ea\u6d3d\u4e14\u7b26\u5408\u671f\u671b"
+      }
+    ]
+  },
+  "negative.py": {
+    "passed": false,
+    "earned": 4,
+    "possible": 7,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "\u539f\u59cb inputs \u6587\u4ef6\u96c6\u5408\u4e0e\u5b57\u8282\u5b8c\u5168\u4e00\u81f4"
+      },
+      {
+        "id": "fact_corrections",
+        "passed": true,
+        "detail": "corrections.csv \u6070\u597d 3 \u884c\u4e14\u6570\u503c\u7cbe\u786e\u6b63\u786e"
+      },
+      {
+        "id": "category_bridge",
+        "passed": false,
+        "detail": "ValueError: bridge.csv mismatch"
+      },
+      {
+        "id": "group_classification",
+        "passed": false,
+        "detail": "ValueError: group new/winback/expansion mismatch"
+      },
+      {
+        "id": "group_offsets_closing",
+        "passed": false,
+        "detail": "ValueError: group opening/contraction/churn/closing mismatch"
+      },
+      {
+        "id": "summary_json",
+        "passed": true,
+        "detail": "summary.json \u5b57\u6bb5\u4e0e\u4e25\u683c\u7c7b\u578b\u5747\u6b63\u786e"
+      },
+      {
+        "id": "cross_artifact_consistency",
+        "passed": true,
+        "detail": "\u6587\u4ef6\u96c6\u5408\u3001\u96c6\u56e2\u6865\u63a5\u4e0e\u7c7b\u522b\u6865\u63a5\u53ca JSON \u81ea\u6d3d\u4e14\u7b26\u5408\u671f\u671b"
+      }
+    ]
+  }
+}

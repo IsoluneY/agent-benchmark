@@ -1,0 +1,97 @@
+{
+  "verified": true,
+  "reference.py": {
+    "passed": true,
+    "earned": 8,
+    "possible": 8,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "\u539f\u59cb inputs \u6587\u4ef6\u96c6\u5408\u4e0e\u5b57\u8282\u5b8c\u5168\u4e00\u81f4"
+      },
+      {
+        "id": "fact_corrections",
+        "passed": true,
+        "detail": "corrections.csv \u6070\u597d 3 \u884c\u4e14\u6570\u503c\u7cbe\u786e\u6b63\u786e"
+      },
+      {
+        "id": "consumption_usage",
+        "passed": true,
+        "detail": "\u5148\u4e70\u540e\u8d60\u6c60\u6d88\u8017\u3001\u53bb\u91cd\u4e0e normal/trial \u6263\u8bfe\u6b63\u786e"
+      },
+      {
+        "id": "sick_leave_exemption",
+        "passed": true,
+        "detail": "\u6d89\u53ca\u75c5\u5047\u5b66\u5458\u7684 leave_deduct_half \u4e0e\u75c5\u5047\u8c41\u514d\u89c4\u5219\u4e00\u81f4"
+      },
+      {
+        "id": "refunds_approved",
+        "passed": true,
+        "detail": "approved \u5b66\u5458\u9000\u8d39\u300180% \u4e25\u683c\u9608\u503c\u8fdd\u7ea6\u91d1\u8ba1\u7b97\u6b63\u786e"
+      },
+      {
+        "id": "refunds_pending",
+        "passed": true,
+        "detail": "pending \u5b66\u5458\u5355\u72ec\u5217\u51fa\u4e14\u9884\u4f30\u516c\u5f0f\u6b63\u786e"
+      },
+      {
+        "id": "summary_json",
+        "passed": true,
+        "detail": "summary.json \u5b57\u6bb5\u4e0e\u4e25\u683c\u7c7b\u578b\u5747\u6b63\u786e"
+      },
+      {
+        "id": "cross_artifact_consistency",
+        "passed": true,
+        "detail": "\u6587\u4ef6\u96c6\u5408\u3001\u6d88\u8d39\u6c60\u4e0e\u9000\u8d39\u8868\u53ca summary \u81ea\u6d3d\u4e14\u7b26\u5408\u671f\u671b"
+      }
+    ]
+  },
+  "negative.py": {
+    "passed": false,
+    "earned": 2,
+    "possible": 8,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "\u539f\u59cb inputs \u6587\u4ef6\u96c6\u5408\u4e0e\u5b57\u8282\u5b8c\u5168\u4e00\u81f4"
+      },
+      {
+        "id": "fact_corrections",
+        "passed": true,
+        "detail": "corrections.csv \u6070\u597d 3 \u884c\u4e14\u6570\u503c\u7cbe\u786e\u6b63\u786e"
+      },
+      {
+        "id": "consumption_usage",
+        "passed": false,
+        "detail": "ValueError: consumption pool usage columns mismatch"
+      },
+      {
+        "id": "sick_leave_exemption",
+        "passed": false,
+        "detail": "ValueError: sick leave student leave_deduct_half mismatch"
+      },
+      {
+        "id": "refunds_approved",
+        "passed": false,
+        "detail": "ValueError: approved refunds mismatch"
+      },
+      {
+        "id": "refunds_pending",
+        "passed": false,
+        "detail": "ValueError: pending refunds mismatch"
+      },
+      {
+        "id": "summary_json",
+        "passed": false,
+        "detail": "ValueError: summary.json mismatch"
+      },
+      {
+        "id": "cross_artifact_consistency",
+        "passed": false,
+        "detail": "ValueError: summary differs from expected"
+      }
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "verified": true,
+  "reference.py": {
+    "passed": true,
+    "earned": 8,
+    "possible": 8,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "inputs file set and bytes match"
+      },
+      {
+        "id": "fact_corrections",
+        "passed": true,
+        "detail": "corrections match"
+      },
+      {
+        "id": "payroll_minutes",
+        "passed": true,
+        "detail": "payroll minute fields match"
+      },
+      {
+        "id": "payroll_pay",
+        "passed": true,
+        "detail": "pay_cents match"
+      },
+      {
+        "id": "night_allowance",
+        "passed": true,
+        "detail": "night allowance matches"
+      },
+      {
+        "id": "exceptions",
+        "passed": true,
+        "detail": "exceptions match"
+      },
+      {
+        "id": "summary_totals",
+        "passed": true,
+        "detail": "non-night summary totals match"
+      },
+      {
+        "id": "cross_artifact_consistency",
+        "passed": true,
+        "detail": "all internal totals and pay formulas consistent"
+      }
+    ]
+  },
+  "negative.py": {
+    "passed": false,
+    "earned": 7,
+    "possible": 8,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "inputs file set and bytes match"
+      },
+      {
+        "id": "fact_corrections",
+        "passed": true,
+        "detail": "corrections match"
+      },
+      {
+        "id": "payroll_minutes",
+        "passed": true,
+        "detail": "payroll minute fields match"
+      },
+      {
+        "id": "payroll_pay",
+        "passed": true,
+        "detail": "pay_cents match"
+      },
+      {
+        "id": "night_allowance",
+        "passed": false,
+        "detail": "night_allowance_cents or total_night_allowance_cents mismatch"
+      },
+      {
+        "id": "exceptions",
+        "passed": true,
+        "detail": "exceptions match"
+      },
+      {
+        "id": "summary_totals",
+        "passed": true,
+        "detail": "non-night summary totals match"
+      },
+      {
+        "id": "cross_artifact_consistency",
+        "passed": true,
+        "detail": "all internal totals and pay formulas consistent"
+      }
+    ]
+  }
+}

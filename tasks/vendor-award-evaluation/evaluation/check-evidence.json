@@ -1,0 +1,97 @@
+{
+  "verified": true,
+  "reference.py": {
+    "passed": true,
+    "earned": 8,
+    "possible": 8,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "inputs/ \u6587\u4ef6\u96c6\u5408\u4e0e\u5b57\u8282\u4fdd\u6301\u539f\u6837"
+      },
+      {
+        "id": "deliverable_schema",
+        "passed": true,
+        "detail": "\u4ea4\u4ed8\u6587\u4ef6\u96c6\u5408\u3001CSV \u8868\u5934\u53ca summary.json \u952e\u96c6\u5408\u4e0e\u7c7b\u578b\u5408\u6cd5"
+      },
+      {
+        "id": "excl_tax_and_qualification",
+        "passed": true,
+        "detail": "\u5168\u90e8 250 \u884c\u4e0d\u542b\u7a0e\u62a5\u4ef7\u4e0e\u8d44\u683c\u5426\u51b3\u7ed3\u8bba\u6b63\u786e"
+      },
+      {
+        "id": "score_formula",
+        "passed": true,
+        "detail": "\u5168\u90e8 total_score_cp \u7efc\u5408\u5206\uff08\u542b\u88ab\u5426\u51b3\u884c 0\uff09\u7cbe\u786e\u6b63\u786e"
+      },
+      {
+        "id": "award_and_related",
+        "passed": true,
+        "detail": "\u4e2d\u6807\u4eba\u96c6\u5408\u3001\u5173\u8054\u56de\u907f\u53ca rank \u6392\u5e8f\u5168\u90e8\u6b63\u786e"
+      },
+      {
+        "id": "share_split",
+        "passed": true,
+        "detail": "\u5404\u65b9\u5411 share_pct \u6bd4\u4f8b\u4e0e\u4efd\u989d\u5408\u8ba1\u6b63\u786e"
+      },
+      {
+        "id": "fact_corrections",
+        "passed": true,
+        "detail": "N-01/N-02/N-03 \u4e09\u5904\u7ea0\u6b63\u503c\u7cbe\u786e\u6b63\u786e"
+      },
+      {
+        "id": "summary_consistency",
+        "passed": true,
+        "detail": "summary.json \u4e0e\u671f\u671b\u53ca\u5019\u9009\u660e\u7ec6\u5747\u4e00\u81f4"
+      }
+    ]
+  },
+  "negative.py": {
+    "passed": false,
+    "earned": 7,
+    "possible": 8,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "inputs/ \u6587\u4ef6\u96c6\u5408\u4e0e\u5b57\u8282\u4fdd\u6301\u539f\u6837"
+      },
+      {
+        "id": "deliverable_schema",
+        "passed": true,
+        "detail": "\u4ea4\u4ed8\u6587\u4ef6\u96c6\u5408\u3001CSV \u8868\u5934\u53ca summary.json \u952e\u96c6\u5408\u4e0e\u7c7b\u578b\u5408\u6cd5"
+      },
+      {
+        "id": "excl_tax_and_qualification",
+        "passed": true,
+        "detail": "\u5168\u90e8 250 \u884c\u4e0d\u542b\u7a0e\u62a5\u4ef7\u4e0e\u8d44\u683c\u5426\u51b3\u7ed3\u8bba\u6b63\u786e"
+      },
+      {
+        "id": "score_formula",
+        "passed": true,
+        "detail": "\u5168\u90e8 total_score_cp \u7efc\u5408\u5206\uff08\u542b\u88ab\u5426\u51b3\u884c 0\uff09\u7cbe\u786e\u6b63\u786e"
+      },
+      {
+        "id": "award_and_related",
+        "passed": true,
+        "detail": "\u4e2d\u6807\u4eba\u96c6\u5408\u3001\u5173\u8054\u56de\u907f\u53ca rank \u6392\u5e8f\u5168\u90e8\u6b63\u786e"
+      },
+      {
+        "id": "share_split",
+        "passed": false,
+        "detail": "('java', 'S001') share_pct \u9519\u8bef: got 50 expected 70"
+      },
+      {
+        "id": "fact_corrections",
+        "passed": true,
+        "detail": "N-01/N-02/N-03 \u4e09\u5904\u7ea0\u6b63\u503c\u7cbe\u786e\u6b63\u786e"
+      },
+      {
+        "id": "summary_consistency",
+        "passed": true,
+        "detail": "summary.json \u4e0e\u671f\u671b\u53ca\u5019\u9009\u660e\u7ec6\u5747\u4e00\u81f4"
+      }
+    ]
+  }
+}

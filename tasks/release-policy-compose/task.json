@@ -1,0 +1,8 @@
+{
+  "id": "release-policy-compose",
+  "revision": 1,
+  "title": "活动支付风控与灰度发布声明式规则包",
+  "deliverable": "声明式JSON策略、公开向量实跑结果、规则变更台账与事实纠错表",
+  "tags": ["规则合并", "声明式DSL", "事实纠错", "测试向量验证"],
+  "negative_check": "cross_artifact_consistency"
+}

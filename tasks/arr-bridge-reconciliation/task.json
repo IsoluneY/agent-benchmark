@@ -1,0 +1,8 @@
+{
+  "id": "arr-bridge-reconciliation",
+  "revision": 1,
+  "title": "SaaS 月度收入桥接报表核对",
+  "deliverable": "CSV桥接汇总与集团明细、JSON汇总、客观事实纠正表",
+  "tags": ["收入桥接", "多源规则合并", "汇率与税额换算", "数据勾稽"],
+  "negative_check": "category_bridge"
+}

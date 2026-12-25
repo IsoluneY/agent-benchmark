@@ -1,0 +1,13 @@
+{
+  "id": "wave-dispatch-cutoff",
+  "revision": 1,
+  "title": "仓库波次拣货与冷链截单排程",
+  "deliverable": "波次分配CSV、未分配CSV与JSON舱单",
+  "tags": [
+    "贪心排程",
+    "规则部分覆盖",
+    "时区边界",
+    "事实纠错"
+  ],
+  "negative_check": "merge_scope"
+}

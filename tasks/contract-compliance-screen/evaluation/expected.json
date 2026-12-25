@@ -1,0 +1,275 @@
+{
+  "findings": [
+    {
+      "contract_id": "CT-002",
+      "rule_code": "payment_days",
+      "severity": "high",
+      "waived": "false"
+    },
+    {
+      "contract_id": "CT-003",
+      "rule_code": "prepay_ratio",
+      "severity": "high",
+      "waived": "false"
+    },
+    {
+      "contract_id": "CT-004",
+      "rule_code": "penalty_cap",
+      "severity": "high",
+      "waived": "false"
+    },
+    {
+      "contract_id": "CT-005",
+      "rule_code": "penalty_cap",
+      "severity": "high",
+      "waived": "false"
+    },
+    {
+      "contract_id": "CT-006",
+      "rule_code": "payment_days",
+      "severity": "high",
+      "waived": "false"
+    },
+    {
+      "contract_id": "CT-007",
+      "rule_code": "payment_days",
+      "severity": "high",
+      "waived": "true"
+    },
+    {
+      "contract_id": "CT-008",
+      "rule_code": "prepay_ratio",
+      "severity": "high",
+      "waived": "false"
+    },
+    {
+      "contract_id": "CT-009",
+      "rule_code": "warranty",
+      "severity": "medium",
+      "waived": "true"
+    },
+    {
+      "contract_id": "CT-010",
+      "rule_code": "warranty",
+      "severity": "medium",
+      "waived": "false"
+    },
+    {
+      "contract_id": "CT-011",
+      "rule_code": "auto_renew",
+      "severity": "medium",
+      "waived": "false"
+    },
+    {
+      "contract_id": "CT-013",
+      "rule_code": "auto_renew",
+      "severity": "medium",
+      "waived": "false"
+    },
+    {
+      "contract_id": "CT-014",
+      "rule_code": "data_export",
+      "severity": "block",
+      "waived": "false"
+    },
+    {
+      "contract_id": "CT-014",
+      "rule_code": "prepay_ratio",
+      "severity": "high",
+      "waived": "true"
+    },
+    {
+      "contract_id": "CT-015",
+      "rule_code": "data_export",
+      "severity": "block",
+      "waived": "false"
+    },
+    {
+      "contract_id": "CT-016",
+      "rule_code": "prepay_ratio",
+      "severity": "high",
+      "waived": "true"
+    },
+    {
+      "contract_id": "CT-017",
+      "rule_code": "prepay_ratio",
+      "severity": "high",
+      "waived": "true"
+    },
+    {
+      "contract_id": "CT-018",
+      "rule_code": "prepay_ratio",
+      "severity": "high",
+      "waived": "false"
+    },
+    {
+      "contract_id": "CT-019",
+      "rule_code": "payment_days",
+      "severity": "high",
+      "waived": "true"
+    },
+    {
+      "contract_id": "CT-020",
+      "rule_code": "payment_days",
+      "severity": "high",
+      "waived": "false"
+    },
+    {
+      "contract_id": "CT-020",
+      "rule_code": "penalty_cap",
+      "severity": "high",
+      "waived": "false"
+    },
+    {
+      "contract_id": "CT-020",
+      "rule_code": "warranty",
+      "severity": "medium",
+      "waived": "false"
+    },
+    {
+      "contract_id": "CT-021",
+      "rule_code": "data_export",
+      "severity": "block",
+      "waived": "false"
+    },
+    {
+      "contract_id": "CT-021",
+      "rule_code": "warranty",
+      "severity": "medium",
+      "waived": "false"
+    },
+    {
+      "contract_id": "CT-023",
+      "rule_code": "payment_days",
+      "severity": "high",
+      "waived": "true"
+    },
+    {
+      "contract_id": "CT-023",
+      "rule_code": "warranty",
+      "severity": "medium",
+      "waived": "false"
+    },
+    {
+      "contract_id": "CT-025",
+      "rule_code": "penalty_cap",
+      "severity": "high",
+      "waived": "true"
+    },
+    {
+      "contract_id": "CT-025",
+      "rule_code": "prepay_ratio",
+      "severity": "high",
+      "waived": "false"
+    },
+    {
+      "contract_id": "CT-026",
+      "rule_code": "auto_renew",
+      "severity": "medium",
+      "waived": "false"
+    },
+    {
+      "contract_id": "CT-028",
+      "rule_code": "data_export",
+      "severity": "block",
+      "waived": "false"
+    },
+    {
+      "contract_id": "CT-028",
+      "rule_code": "prepay_ratio",
+      "severity": "high",
+      "waived": "true"
+    },
+    {
+      "contract_id": "CT-029",
+      "rule_code": "payment_days",
+      "severity": "high",
+      "waived": "true"
+    },
+    {
+      "contract_id": "CT-030",
+      "rule_code": "penalty_cap",
+      "severity": "high",
+      "waived": "false"
+    },
+    {
+      "contract_id": "CT-031",
+      "rule_code": "warranty",
+      "severity": "medium",
+      "waived": "false"
+    },
+    {
+      "contract_id": "CT-032",
+      "rule_code": "auto_renew",
+      "severity": "medium",
+      "waived": "true"
+    },
+    {
+      "contract_id": "CT-034",
+      "rule_code": "data_export",
+      "severity": "block",
+      "waived": "false"
+    },
+    {
+      "contract_id": "CT-034",
+      "rule_code": "penalty_cap",
+      "severity": "high",
+      "waived": "true"
+    },
+    {
+      "contract_id": "CT-034",
+      "rule_code": "prepay_ratio",
+      "severity": "high",
+      "waived": "true"
+    },
+    {
+      "contract_id": "CT-034",
+      "rule_code": "warranty",
+      "severity": "medium",
+      "waived": "false"
+    },
+    {
+      "contract_id": "CT-035",
+      "rule_code": "payment_days",
+      "severity": "high",
+      "waived": "true"
+    }
+  ],
+  "summary": {
+    "total_findings": 39,
+    "active_violation_count": 25,
+    "high_count": 11,
+    "medium_count": 9,
+    "block_count": 5,
+    "unwaivable_contract_ids": [
+      "CT-014",
+      "CT-015",
+      "CT-021",
+      "CT-028",
+      "CT-034"
+    ],
+    "cleared_contract_count": 15
+  },
+  "cleared_contract_ids": [
+    "CT-001",
+    "CT-007",
+    "CT-009",
+    "CT-012",
+    "CT-016",
+    "CT-017",
+    "CT-019",
+    "CT-022",
+    "CT-024",
+    "CT-027",
+    "CT-029",
+    "CT-032",
+    "CT-033",
+    "CT-035",
+    "CT-036"
+  ],
+  "corrections": {
+    "N-01": "3000",
+    "N-02": "1000",
+    "N-03": "1440"
+  }
+}

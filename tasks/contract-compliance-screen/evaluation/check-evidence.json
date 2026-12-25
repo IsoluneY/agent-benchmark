@@ -1,0 +1,97 @@
+{
+  "verified": true,
+  "reference.py": {
+    "passed": true,
+    "earned": 8,
+    "possible": 8,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "inputs \u6587\u4ef6\u96c6\u5408\u4e0e\u5b57\u8282\u5b8c\u5168\u4fdd\u6301\u539f\u6837"
+      },
+      {
+        "id": "fact_corrections",
+        "passed": true,
+        "detail": "corrections.csv \u4e09\u5904\u5ba2\u89c2\u4e8b\u5b9e\u7ea0\u6b63\u503c\u7cbe\u786e\u6b63\u786e"
+      },
+      {
+        "id": "findings_detection",
+        "passed": true,
+        "detail": "findings.csv \u8fdd\u89c4\u547d\u4e2d\u96c6\u5408\u4e0e\u4e25\u91cd\u5ea6\u6b63\u786e\uff08\u5171 39 \u884c\uff09"
+      },
+      {
+        "id": "waiver_rules",
+        "passed": true,
+        "detail": "\u666e\u901a\u8fdd\u89c4\u7279\u6279\u5339\u914d\u3001\u6709\u6548\u671f\u8fb9\u754c\u4e0e\u8c41\u514d\u6807\u8bb0\u5168\u90e8\u6b63\u786e"
+      },
+      {
+        "id": "block_unwaivable",
+        "passed": true,
+        "detail": "\u5168\u90e8 block \u8fdd\u89c4\u5747 waived=false\uff0cunwaivable \u5408\u540c\u96c6\u5408\u6b63\u786e\uff085 \u4efd\uff09"
+      },
+      {
+        "id": "summary_counts",
+        "passed": true,
+        "detail": "summary.json \u7cbe\u786e\u952e\u3001\u4e25\u683c\u6574\u6570\u7c7b\u578b\u53ca\u5404\u8ba1\u6570\u4e0e\u671f\u671b\u4e00\u81f4"
+      },
+      {
+        "id": "cleared_contracts",
+        "passed": true,
+        "detail": "cleared_contracts.csv \u5408\u540c\u96c6\u5408\u6b63\u786e\uff0815 \u4efd\uff09"
+      },
+      {
+        "id": "cross_artifact_consistency",
+        "passed": true,
+        "detail": "out/ \u6587\u4ef6\u96c6\u5408\u7cbe\u786e\uff0cfindings\u3001summary\u3001cleared \u4e09\u8005\u5185\u90e8\u81ea\u6d3d\u4e14\u4e0e\u671f\u671b\u4e00\u81f4"
+      }
+    ]
+  },
+  "negative.py": {
+    "passed": false,
+    "earned": 3,
+    "possible": 8,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "inputs \u6587\u4ef6\u96c6\u5408\u4e0e\u5b57\u8282\u5b8c\u5168\u4fdd\u6301\u539f\u6837"
+      },
+      {
+        "id": "fact_corrections",
+        "passed": true,
+        "detail": "corrections.csv \u4e09\u5904\u5ba2\u89c2\u4e8b\u5b9e\u7ea0\u6b63\u503c\u7cbe\u786e\u6b63\u786e"
+      },
+      {
+        "id": "findings_detection",
+        "passed": true,
+        "detail": "findings.csv \u8fdd\u89c4\u547d\u4e2d\u96c6\u5408\u4e0e\u4e25\u91cd\u5ea6\u6b63\u786e\uff08\u5171 39 \u884c\uff09"
+      },
+      {
+        "id": "waiver_rules",
+        "passed": false,
+        "detail": "\u7279\u6279\u8c41\u514d\u5224\u5b9a\u4e0d\u7b26\u7684 (contract_id, rule_code) \u6570\u91cf: 2\uff0c\u793a\u4f8b: [('CT-014', 'data_export'), ('CT-015', 'data_export')]"
+      },
+      {
+        "id": "block_unwaivable",
+        "passed": false,
+        "detail": "block \u8fdd\u89c4\u88ab\u9519\u8bef\u8c41\u514d\u7684\u5408\u540c: ['CT-014', 'CT-015']"
+      },
+      {
+        "id": "summary_counts",
+        "passed": false,
+        "detail": "summary.json \u6570\u503c\u6216\u5217\u8868\u4e0e\u671f\u671b\u4e0d\u7b26: \u5f97\u5230 {'total_findings': 39, 'active_violation_count': 23, 'high_count': 11, 'medium_count': 9, 'block_count': 3, 'unwaivable_contract_ids': ['CT-021', 'CT-028', 'CT-034'], 'cleared_contract_count': 17}\uff0c\u671f\u671b {'total_findings': 39, 'active_violation_count': 25, 'high_count': 11, 'medium_count': 9, 'block_count': 5, 'unwaivable_contract_ids': ['CT-014', 'CT-015', 'CT-021', 'CT-028', 'CT-034'], 'cleared_contract_count': 15}"
+      },
+      {
+        "id": "cleared_contracts",
+        "passed": false,
+        "detail": "cleared \u5408\u540c\u96c6\u5408\u4e0d\u7b26\uff1a\u591a\u51fa ['CT-014', 'CT-015']\uff0c\u7f3a\u5c11 []"
+      },
+      {
+        "id": "cross_artifact_consistency",
+        "passed": false,
+        "detail": "\u5019\u9009\u5185\u90e8\u6c47\u603b\u867d\u81ea\u6d3d\uff0c\u4f46\u4e0e\u671f\u671b\u6c47\u603b\u6216\u653e\u884c\u6e05\u5355\u4e0d\u4e00\u81f4"
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "id": "vendor-award-evaluation",
+  "revision": 1,
+  "title": "多标段供应商评标与份额分配",
+  "deliverable": "评分明细CSV、中标份额CSV、汇总JSON与事实纠错CSV",
+  "tags": ["多源规则合并", "Decimal精确计算", "关联回避", "事实纠错"],
+  "negative_check": "share_split"
+}

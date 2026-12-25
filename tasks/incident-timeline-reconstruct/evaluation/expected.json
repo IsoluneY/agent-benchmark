@@ -1,0 +1,91 @@
+{
+  "incident": {
+    "t0_utc": "2026-11-20T03:12:05Z",
+    "t_deploy_utc": "2026-11-20T02:12:05Z",
+    "t_rb_utc": "2026-11-20T04:30:00Z",
+    "t3_utc": "2026-11-20T04:30:40Z",
+    "mttr_seconds": 4715,
+    "root_cause_deploy_id": "DEP-BOUNDARY-3600",
+    "error_rate_bp": 100,
+    "p_level": "P3"
+  },
+  "alerts_clean": [
+    {
+      "fingerprint": "fp_bg_0",
+      "alert_count": 4,
+      "first_seen_utc": "2026-11-20T05:00:00Z",
+      "last_seen_utc": "2026-11-20T07:06:00Z"
+    },
+    {
+      "fingerprint": "fp_bg_1",
+      "alert_count": 4,
+      "first_seen_utc": "2026-11-20T05:07:00Z",
+      "last_seen_utc": "2026-11-20T07:13:00Z"
+    },
+    {
+      "fingerprint": "fp_bg_2",
+      "alert_count": 3,
+      "first_seen_utc": "2026-11-20T05:14:00Z",
+      "last_seen_utc": "2026-11-20T06:38:00Z"
+    },
+    {
+      "fingerprint": "fp_bg_3",
+      "alert_count": 3,
+      "first_seen_utc": "2026-11-20T05:21:00Z",
+      "last_seen_utc": "2026-11-20T06:45:00Z"
+    },
+    {
+      "fingerprint": "fp_bg_4",
+      "alert_count": 3,
+      "first_seen_utc": "2026-11-20T05:28:00Z",
+      "last_seen_utc": "2026-11-20T06:52:00Z"
+    },
+    {
+      "fingerprint": "fp_bg_5",
+      "alert_count": 3,
+      "first_seen_utc": "2026-11-20T05:35:00Z",
+      "last_seen_utc": "2026-11-20T06:59:00Z"
+    },
+    {
+      "fingerprint": "fp_db_timeout",
+      "alert_count": 3,
+      "first_seen_utc": "2026-11-20T03:50:00Z",
+      "last_seen_utc": "2026-11-20T04:20:00Z"
+    },
+    {
+      "fingerprint": "fp_end_mw_crit",
+      "alert_count": 1,
+      "first_seen_utc": "2026-11-20T03:30:00Z",
+      "last_seen_utc": "2026-11-20T03:30:00Z"
+    },
+    {
+      "fingerprint": "fp_gateway_5xx",
+      "alert_count": 3,
+      "first_seen_utc": "2026-11-20T03:12:05Z",
+      "last_seen_utc": "2026-11-20T04:12:00Z"
+    },
+    {
+      "fingerprint": "fp_late_maint_crit",
+      "alert_count": 1,
+      "first_seen_utc": "2026-11-20T12:20:00Z",
+      "last_seen_utc": "2026-11-20T12:20:00Z"
+    },
+    {
+      "fingerprint": "fp_m2_end_crit",
+      "alert_count": 1,
+      "first_seen_utc": "2026-11-20T13:00:00Z",
+      "last_seen_utc": "2026-11-20T13:00:00Z"
+    },
+    {
+      "fingerprint": "fp_t0_tie_crit",
+      "alert_count": 1,
+      "first_seen_utc": "2026-11-20T03:12:05Z",
+      "last_seen_utc": "2026-11-20T03:12:05Z"
+    }
+  ],
+  "corrections": {
+    "N-01": "28800",
+    "N-02": "100",
+    "N-03": "3600"
+  }
+}

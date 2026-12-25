@@ -1,0 +1,8 @@
+{
+  "id": "incident-timeline-reconstruct",
+  "revision": 1,
+  "title": "多源日志故障时间线还原与复盘一致性",
+  "deliverable": "JSON事故时间线、CSV告警聚合、Markdown复盘报告及事实纠正表",
+  "tags": ["多源对齐", "时区换算", "区间边界", "复盘一致性"],
+  "negative_check": "maintenance_filter"
+}

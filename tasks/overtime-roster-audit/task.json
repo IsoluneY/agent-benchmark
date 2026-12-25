@@ -1,0 +1,13 @@
+{
+  "id": "overtime-roster-audit",
+  "revision": 1,
+  "title": "跨零点排班工时与加班费核算",
+  "deliverable": "薪酬CSV、异常CSV与JSON汇总",
+  "tags": [
+    "工时核算",
+    "跨零点处理",
+    "规则部分覆盖",
+    "事实纠错"
+  ],
+  "negative_check": "night_allowance"
+}

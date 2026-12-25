@@ -1,0 +1,442 @@
+[
+  {
+    "case_id": "C001",
+    "input": {
+      "risk_score": 80,
+      "amount_cents": 10000,
+      "vip_level": 0,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": false
+    }
+  },
+  {
+    "case_id": "C002",
+    "input": {
+      "risk_score": 85,
+      "amount_cents": 10000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": false
+    }
+  },
+  {
+    "case_id": "C003",
+    "input": {
+      "risk_score": 79,
+      "amount_cents": 50000,
+      "vip_level": 2,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": false
+    }
+  },
+  {
+    "case_id": "C004",
+    "input": {
+      "risk_score": 50,
+      "amount_cents": 50000,
+      "vip_level": 0,
+      "fail_cnt_24h": 1,
+      "region": "华南",
+      "is_staff": false
+    }
+  },
+  {
+    "case_id": "C005",
+    "input": {
+      "risk_score": 50,
+      "amount_cents": 49999,
+      "vip_level": 0,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": false
+    }
+  },
+  {
+    "case_id": "C006",
+    "input": {
+      "risk_score": 49,
+      "amount_cents": 999999,
+      "vip_level": 0,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": false
+    }
+  },
+  {
+    "case_id": "C007",
+    "input": {
+      "risk_score": 60,
+      "amount_cents": 199999,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": false
+    }
+  },
+  {
+    "case_id": "C008",
+    "input": {
+      "risk_score": 60,
+      "amount_cents": 200000,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": false
+    }
+  },
+  {
+    "case_id": "C009",
+    "input": {
+      "risk_score": 60,
+      "amount_cents": 200001,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": false
+    }
+  },
+  {
+    "case_id": "C010",
+    "input": {
+      "risk_score": 60,
+      "amount_cents": 50000,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": false
+    }
+  },
+  {
+    "case_id": "C011",
+    "input": {
+      "risk_score": 10,
+      "amount_cents": 100,
+      "vip_level": 5,
+      "fail_cnt_24h": 3,
+      "region": "华东",
+      "is_staff": false
+    }
+  },
+  {
+    "case_id": "C012",
+    "input": {
+      "risk_score": 60,
+      "amount_cents": 200000,
+      "vip_level": 3,
+      "fail_cnt_24h": 2,
+      "region": "华南",
+      "is_staff": false
+    }
+  },
+  {
+    "case_id": "C013",
+    "input": {
+      "risk_score": 60,
+      "amount_cents": 5000,
+      "vip_level": 0,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": false
+    }
+  },
+  {
+    "case_id": "C014",
+    "input": {
+      "risk_score": 60,
+      "amount_cents": 10000,
+      "vip_level": 0,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": false
+    }
+  },
+  {
+    "case_id": "C015",
+    "input": {
+      "risk_score": 60,
+      "amount_cents": 20000,
+      "vip_level": 0,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": false
+    }
+  },
+  {
+    "case_id": "C016",
+    "input": {
+      "risk_score": 60,
+      "amount_cents": 49999,
+      "vip_level": 0,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": false
+    }
+  },
+  {
+    "case_id": "C017",
+    "input": {
+      "risk_score": 65,
+      "amount_cents": 50000,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": false
+    }
+  },
+  {
+    "case_id": "C018",
+    "input": {
+      "risk_score": 65,
+      "amount_cents": 60000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": false
+    }
+  },
+  {
+    "case_id": "C019",
+    "input": {
+      "risk_score": 75,
+      "amount_cents": 60000,
+      "vip_level": 0,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": false
+    }
+  },
+  {
+    "case_id": "C020",
+    "input": {
+      "risk_score": 79,
+      "amount_cents": 49999,
+      "vip_level": 0,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": false
+    }
+  },
+  {
+    "case_id": "C021",
+    "input": {
+      "risk_score": 60,
+      "amount_cents": 50000,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": true
+    }
+  },
+  {
+    "case_id": "C022",
+    "input": {
+      "risk_score": 60,
+      "amount_cents": 1000,
+      "vip_level": 0,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": true
+    }
+  },
+  {
+    "case_id": "C023",
+    "input": {
+      "risk_score": 90,
+      "amount_cents": 1000,
+      "vip_level": 0,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": true
+    }
+  },
+  {
+    "case_id": "C024",
+    "input": {
+      "risk_score": 40,
+      "amount_cents": 1000,
+      "vip_level": 5,
+      "fail_cnt_24h": 4,
+      "region": "华北",
+      "is_staff": false
+    }
+  },
+  {
+    "case_id": "C025",
+    "input": {
+      "risk_score": 40,
+      "amount_cents": 1000,
+      "vip_level": 0,
+      "fail_cnt_24h": 2,
+      "region": "华南",
+      "is_staff": false
+    }
+  },
+  {
+    "case_id": "C026",
+    "input": {
+      "risk_score": 50,
+      "amount_cents": 50000,
+      "vip_level": 5,
+      "fail_cnt_24h": 0,
+      "region": "西南",
+      "is_staff": false
+    }
+  },
+  {
+    "case_id": "C027",
+    "input": {
+      "risk_score": 79,
+      "amount_cents": 50000,
+      "vip_level": 0,
+      "fail_cnt_24h": 0,
+      "region": "境外",
+      "is_staff": false
+    }
+  },
+  {
+    "case_id": "C028",
+    "input": {
+      "risk_score": 30,
+      "amount_cents": 80000,
+      "vip_level": 2,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": false
+    }
+  },
+  {
+    "case_id": "C029",
+    "input": {
+      "risk_score": 0,
+      "amount_cents": 0,
+      "vip_level": 0,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": false
+    }
+  },
+  {
+    "case_id": "C030",
+    "input": {
+      "risk_score": 100,
+      "amount_cents": 50000,
+      "vip_level": 3,
+      "fail_cnt_24h": 3,
+      "region": "华南",
+      "is_staff": false
+    }
+  },
+  {
+    "case_id": "C031",
+    "input": {
+      "risk_score": 80,
+      "amount_cents": 200000,
+      "vip_level": 5,
+      "fail_cnt_24h": 4,
+      "region": "华北",
+      "is_staff": true
+    }
+  },
+  {
+    "case_id": "C032",
+    "input": {
+      "risk_score": 55,
+      "amount_cents": 150000,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": false
+    }
+  },
+  {
+    "case_id": "C033",
+    "input": {
+      "risk_score": 55,
+      "amount_cents": 200000,
+      "vip_level": 2,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": false
+    }
+  },
+  {
+    "case_id": "C034",
+    "input": {
+      "risk_score": 50,
+      "amount_cents": 20000,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": false
+    }
+  },
+  {
+    "case_id": "C035",
+    "input": {
+      "risk_score": 50,
+      "amount_cents": 10000,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": false
+    }
+  },
+  {
+    "case_id": "C036",
+    "input": {
+      "risk_score": 78,
+      "amount_cents": 99999,
+      "vip_level": 1,
+      "fail_cnt_24h": 1,
+      "region": "华北",
+      "is_staff": false
+    }
+  },
+  {
+    "case_id": "C037",
+    "input": {
+      "risk_score": 52,
+      "amount_cents": 75000,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": false
+    }
+  },
+  {
+    "case_id": "C038",
+    "input": {
+      "risk_score": 81,
+      "amount_cents": 1000,
+      "vip_level": 0,
+      "fail_cnt_24h": 0,
+      "region": "境外",
+      "is_staff": false
+    }
+  },
+  {
+    "case_id": "C039",
+    "input": {
+      "risk_score": 45,
+      "amount_cents": 30000,
+      "vip_level": 0,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": false
+    }
+  },
+  {
+    "case_id": "C040",
+    "input": {
+      "risk_score": 49,
+      "amount_cents": 20000,
+      "vip_level": 3,
+      "fail_cnt_24h": 2,
+      "region": "华南",
+      "is_staff": false
+    }
+  }
+]
