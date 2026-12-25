@@ -1,0 +1,12 @@
+[
+  {"id":"e1","record":"V1","kind":"edit","set":{"status":"hold","items":[{"label":"new","status":"ok"}]},"remove":[]},
+  {"id":"e2","record":"V2","kind":"edit","set":{"status":"open","outcome":""},"remove":["items"]},
+  {"id":"e3","record":"V7","kind":"receipt","payload":{"status":"ok","asset":"eq2"},"status":"sent"},
+  {"id":"e4","record":"V3","kind":"edit","set":{"status":"ok","origin":{"status":"open"}},"remove":["outcome"]},
+  {"id":"e5","record":"V1","kind":"edit","set":{"asset":"eq7r"},"remove":["status"]},
+  {"id":"e6","record":"V4","kind":"edit","set":{"status":null},"remove":[]},
+  {"id":"e7","record":"V5","kind":"edit","set":{"inspection":{"status":"ok"},"status":""},"remove":[]},
+  {"id":"e8","record":"V2","kind":"edit","set":{"outcome":null},"remove":["status"]},
+  {"id":"e9","record":"V7","kind":"edit","set":{"status":""},"remove":[]},
+  {"id":"e10","record":"V4","kind":"receipt","payload":{"status":"ok"},"status":"sent"}
+]

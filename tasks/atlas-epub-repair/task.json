@@ -1,0 +1,12 @@
+{
+  "id": "atlas-epub-repair",
+  "revision": 2,
+  "title": "合订潮间带电子书并迁移两台设备的重叠划线",
+  "deliverable": "EPUB 归档与跨设备划线恢复清单",
+  "tags": [
+    "规划与依赖处理",
+    "信息整合与推理",
+    "验证与完整交付"
+  ],
+  "negative_check": "coverage"
+}

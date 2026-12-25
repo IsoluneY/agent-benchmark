@@ -1,0 +1,13 @@
+{
+  "id": "atlas-web-localization",
+  "revision": 4,
+  "title": "博物馆法语预约页的分表单交接",
+  "deliverable": "可独立提交的静态 XHTML 页面",
+  "tags": [
+    "需求理解与约束遵循",
+    "信息整合与推理",
+    "状态与异常处理",
+    "验证与完整交付"
+  ],
+  "negative_check": "implicit"
+}

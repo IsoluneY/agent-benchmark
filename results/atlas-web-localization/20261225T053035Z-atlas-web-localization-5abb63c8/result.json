@@ -1,0 +1,61 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": true,
+    "earned": 7,
+    "possible": 7,
+    "checks": [
+      {
+        "id": "signed",
+        "passed": true,
+        "detail": "界面、字段、文案及可修改范围"
+      },
+      {
+        "id": "navigation",
+        "passed": true,
+        "detail": "业务导航、点按标签及邮箱提示语的引用关系"
+      },
+      {
+        "id": "direct",
+        "passed": true,
+        "detail": "直接点击五个业务入口的路由及初始有序字段"
+      },
+      {
+        "id": "edits",
+        "passed": true,
+        "detail": "独立编辑、单选组、重复字段与跨表单归属"
+      },
+      {
+        "id": "validation",
+        "passed": true,
+        "detail": "单独清空每项必填值后的正常提交与免校验分支"
+      },
+      {
+        "id": "reset",
+        "passed": true,
+        "detail": "各自的重置操作只恢复本业务，包括外部控件"
+      },
+      {
+        "id": "implicit",
+        "passed": true,
+        "detail": "三处邮箱使用回车时的默认动作"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 10,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 6816,
+      "output": 13697,
+      "cacheRead": 53376,
+      "cacheWrite": 0
+    },
+    "usage_events": 6
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 70.312
+}

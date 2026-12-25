@@ -1,0 +1,7 @@
+form,source,heading,formatter
+inspection,asset,asset,code
+inspection,status,status,status
+inspection,origin.status,previous status,status
+inspection,items[].status,item status,list
+handover,status,status,status
+handover,inspection.status,inspection.status,status

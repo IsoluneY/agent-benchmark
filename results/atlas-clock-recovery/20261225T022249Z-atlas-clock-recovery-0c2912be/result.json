@@ -1,0 +1,61 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": true,
+    "earned": 7,
+    "possible": 7,
+    "checks": [
+      {
+        "id": "counter_recovery",
+        "passed": true,
+        "detail": "ticks"
+      },
+      {
+        "id": "matched",
+        "passed": true,
+        "detail": "matched"
+      },
+      {
+        "id": "error_us",
+        "passed": true,
+        "detail": "error_us"
+      },
+      {
+        "id": "solutions",
+        "passed": true,
+        "detail": "solutions"
+      },
+      {
+        "id": "clock_counts",
+        "passed": true,
+        "detail": "optimal clock models and their multiplicities"
+      },
+      {
+        "id": "pair_support",
+        "passed": true,
+        "detail": "jobs"
+      },
+      {
+        "id": "unmatched_support",
+        "passed": true,
+        "detail": "unmatched"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 11,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 11819,
+      "output": 21993,
+      "cacheRead": 194048,
+      "cacheWrite": 0
+    },
+    "usage_events": 12
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 102.641
+}

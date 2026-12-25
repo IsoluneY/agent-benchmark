@@ -1,0 +1,8 @@
+{
+  "id": "atlas-clock-recovery",
+  "revision": 4,
+  "title": "换季夜班相机纠时与承运商重报",
+  "deliverable": "复核台快照、承运商清单及差量重报包",
+  "tags": ["多文档规则整合", "时间校正", "业务状态迁移", "跨产物对账", "时区切换", "费用分摊"],
+  "negative_check": "timing"
+}

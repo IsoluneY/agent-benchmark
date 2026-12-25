@@ -1,0 +1,18 @@
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <title data-msg="page">Museum booking</title>
+  <style>body{max-width:58rem;margin:auto} fieldset{margin-block:1em} :focus{outline:3px solid currentColor}</style>
+</head>
+<body>
+  <h1 id="title" data-msg="page">Museum booking</h1>
+  <p id="hint" data-msg="help">Choose a session.</p>
+  <form id="booking" method="post" action="/museum/book" aria-labelledby="title">
+    <input type="hidden" name="locale" value="en"/>
+    <div id="slots"/>
+    <button type="submit" id="save" name="action" value="save" accesskey="s" data-msg="save">Save</button>
+    <button type="submit" id="send" name="action" value="send" accesskey="v" data-msg="send">Confirm</button>
+  </form>
+  <input type="checkbox" form="booking" id="copy" name="copy" value="yes" checked="checked"/>
+  <label for="copy" data-msg="copy">Email a copy</label>
+</body>
+</html>

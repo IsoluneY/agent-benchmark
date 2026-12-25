@@ -1,0 +1,81 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": true,
+    "earned": 11,
+    "possible": 11,
+    "checks": [
+      {
+        "id": "live",
+        "passed": true,
+        "detail": "单次调用、优先级、独立票据与实际返回值"
+      },
+      {
+        "id": "inspection",
+        "passed": true,
+        "detail": "核对单格式、函数身份、登记顺序及选项取值时机"
+      },
+      {
+        "id": "keys",
+        "passed": true,
+        "detail": "多个键与现场跨通道共享次数，重复按键没有空位"
+      },
+      {
+        "id": "detached",
+        "passed": true,
+        "detail": "手工撤销和清台保留旧键，重新登记同一函数互不占用"
+      },
+      {
+        "id": "entry",
+        "passed": true,
+        "detail": "回调入口前完成注销，包含同笔登记经旧键重入"
+      },
+      {
+        "id": "overlap",
+        "passed": true,
+        "detail": "外层排队期间，嵌套提示可先用掉同一笔通配登记"
+      },
+      {
+        "id": "throw",
+        "passed": true,
+        "detail": "错误原样抛出，已调用的消耗，后续未调用的仍可用"
+      },
+      {
+        "id": "copy",
+        "passed": true,
+        "detail": "独立排练台及二次复制保留单次设置、原函数和次序"
+      },
+      {
+        "id": "snapshot",
+        "passed": true,
+        "detail": "当轮名单不被手工清台或新增改写，后取的名单看到新状态"
+      },
+      {
+        "id": "receiver",
+        "passed": true,
+        "detail": "灯控程序以普通函数接入，默认灯带和已绑定灯带都能工作"
+      },
+      {
+        "id": "legacy",
+        "passed": true,
+        "detail": "常驻登记、取消、重复按键及错误约定保持兼容"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 9,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 5843,
+      "output": 8513,
+      "cacheRead": 71296,
+      "cacheWrite": 0
+    },
+    "usage_events": 9
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 46.266
+}

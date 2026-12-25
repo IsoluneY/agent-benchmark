@@ -1,0 +1,96 @@
+{
+  "mode": "live",
+  "task": {
+    "id": "atlas-clock-recovery",
+    "revision": 4,
+    "title": "换季夜班相机纠时与承运商重报",
+    "deliverable": "复核台快照、承运商清单及差量重报包",
+    "tags": [
+      "多文档规则整合",
+      "时间校正",
+      "业务状态迁移",
+      "跨产物对账",
+      "时区切换",
+      "费用分摊"
+    ],
+    "negative_check": "timing"
+  },
+  "started_at_utc": "2026-12-25T05:26:36+00:00",
+  "provider": "deepseek",
+  "api_model": "deepseek-flash",
+  "api_endpoint": "https://api.deepseek.com/chat/completions",
+  "model_resolution": "provider_alias",
+  "task_sha256": "f5d805a3c3fbcb41aa0cab4d92da02cc59dc415aa2ac6161582ce93a61db9ca8",
+  "pi_observed_version": "1.5.0",
+  "node": "v24.24.0",
+  "python": "3.12.10",
+  "platform": "Windows",
+  "machine_architecture": "AMD64",
+  "baseline": {
+    "pi_version": "1.5.0",
+    "model": "deepseek-v4.1-flash-1017",
+    "api_model": "deepseek-flash",
+    "context_window": 1000000,
+    "thinking": "high",
+    "max_output_tokens": 65536,
+    "max_requests": 128,
+    "timeout_seconds": 300,
+    "tools": [
+      "read",
+      "bash",
+      "edit",
+      "write"
+    ],
+    "windows_shell_tool": "powershell"
+  },
+  "cli_flags": [
+    "--print",
+    "--mode",
+    "json",
+    "--no-session",
+    "--no-extensions",
+    "--no-mcp",
+    "--no-skills",
+    "--no-prompt-templates",
+    "--no-context-files",
+    "--no-approve",
+    "--offline",
+    "--model",
+    "hw3/deepseek-v4.1-flash-1017",
+    "--thinking",
+    "high",
+    "--tools",
+    "read,powershell,edit,write"
+  ],
+  "revision": {
+    "commit": "0990c9aedd977bfd6a69c0f7cee71a17f3f5ff87",
+    "working_tree_changed": false
+  },
+  "pi_model": {
+    "id": "deepseek-v4.1-flash-1017",
+    "name": "deepseek-v4.1-flash-1017",
+    "reasoning": true,
+    "input": [
+      "text"
+    ],
+    "contextWindow": 1000000,
+    "maxTokens": 65536,
+    "compat": {
+      "thinkingFormat": "deepseek",
+      "supportsDeveloperRole": false,
+      "requiresReasoningContentOnAssistantMessages": true,
+      "maxTokensField": "max_tokens",
+      "supportsStore": false,
+      "supportsStrictMode": false
+    }
+  },
+  "settings": {
+    "quietStartup": true,
+    "retry": {
+      "enabled": false
+    },
+    "compaction": {
+      "enabled": false
+    }
+  }
+}

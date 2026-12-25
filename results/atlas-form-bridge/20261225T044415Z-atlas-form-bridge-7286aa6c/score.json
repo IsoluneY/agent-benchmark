@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "earned": 10,
+  "possible": 10,
+  "checks": [
+    {
+      "id": "package",
+      "passed": true,
+      "detail": "完整文件清单和共享组件定义"
+    },
+    {
+      "id": "standard",
+      "passed": true,
+      "detail": "标准版模型、读写兼容性与其他配置"
+    },
+    {
+      "id": "depot",
+      "passed": true,
+      "detail": "站场覆盖配置与别名优先级"
+    },
+    {
+      "id": "offline",
+      "passed": true,
+      "detail": "站场离线回退配置、显式清空与旧网关兼容"
+    },
+    {
+      "id": "wide",
+      "passed": true,
+      "detail": "wide 页面引用、嵌套作用域和原有属性"
+    },
+    {
+      "id": "pocket",
+      "passed": true,
+      "detail": "pocket 页面引用、嵌套作用域和原有属性"
+    },
+    {
+      "id": "reports",
+      "passed": true,
+      "detail": "外部报表列与文案字典"
+    },
+    {
+      "id": "drafts",
+      "passed": true,
+      "detail": "草稿字段迁移、缺失与显式空值"
+    },
+    {
+      "id": "queue",
+      "passed": true,
+      "detail": "队列中的编辑、删除、封存回执和顺序"
+    },
+    {
+      "id": "search",
+      "passed": true,
+      "detail": "重放全部待发编辑，核验离线启动索引"
+    }
+  ]
+}

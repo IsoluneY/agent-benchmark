@@ -1,0 +1,15 @@
+flag,reel,start,end
+F12,sign,6,21
+F12,pier,8,17
+F12,pier,11,20
+F12,lights,38,57
+F17,wall,91,99
+F17,sign,124,134
+F21,lights,86,92
+F21,pier,180,196
+F32,pier,56,79
+F38,wall,12,64
+F38,lights,21,33
+F38,wall,39,78
+F44,lights,199,208
+F44,sign,0,4

@@ -1,0 +1,14 @@
+{
+  "station": "west",
+  "cutoff": "2026-11-02T09:00:00-05:00",
+  "station_offsets": [
+    {"from": "2026-10-01T00:00:00Z", "minutes": -240},
+    {"from": "2026-11-01T06:00:00Z", "minutes": -300}
+  ],
+  "clock_rules": [
+    {"camera": "N1", "from": "2026-10-01T00:00:00-04:00", "seconds": 2},
+    {"camera": "N1", "from": "2026-10-31T00:00:00-04:00", "seconds": -2},
+    {"camera": "N2", "from": "2026-10-01T00:00:00-04:00", "seconds": -3},
+    {"camera": "N3", "from": "2026-10-01T00:00:00-04:00", "seconds": 0}
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "earned": 8,
+  "possible": 8,
+  "checks": [
+    {
+      "id": "pure",
+      "detail": "吸附值、原稿冻结与默认步长",
+      "passed": true
+    },
+    {
+      "id": "extension",
+      "detail": "吸附后点和图层的扩展属性独立可写",
+      "passed": true
+    },
+    {
+      "id": "errors",
+      "detail": "旧参数校验与其他变换",
+      "passed": true
+    },
+    {
+      "id": "editor",
+      "detail": "导航器与属性面板保留引用",
+      "passed": true
+    },
+    {
+      "id": "macros",
+      "detail": "原操作记录连用和重复执行",
+      "passed": true
+    },
+    {
+      "id": "history",
+      "detail": "历史回放、撤销与重做",
+      "passed": true
+    },
+    {
+      "id": "plot",
+      "detail": "切割机按原指令出片且原稿不变",
+      "passed": true
+    },
+    {
+      "id": "legacy",
+      "detail": "其他绘图功能和旧文件导入",
+      "passed": true
+    }
+  ]
+}

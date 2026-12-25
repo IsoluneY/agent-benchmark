@@ -1,0 +1,8 @@
+{
+  "id": "atlas-form-bridge",
+  "revision": 4,
+  "title": "巡检表单的离线升级与双版本兼容",
+  "deliverable": "可直接装载的配置包、迁移后的草稿与待发事务、重建的检索索引",
+  "tags": ["跨文件兼容", "需求理解与约束遵循", "状态与异常处理", "验证与完整交付"],
+  "negative_check": "offline"
+}

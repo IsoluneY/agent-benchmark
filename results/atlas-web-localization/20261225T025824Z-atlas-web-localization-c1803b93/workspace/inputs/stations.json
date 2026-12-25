@@ -1,0 +1,43 @@
+{
+  "desk": {
+    "blocked": "",
+    "host": null,
+    "to": [
+      "scan",
+      "assist"
+    ]
+  },
+  "scan": {
+    "blocked": "cd",
+    "host": "S8-memo",
+    "to": [
+      "desk",
+      "print"
+    ]
+  },
+  "assist": {
+    "blocked": "gr",
+    "host": "S2-tour",
+    "to": [
+      "scan",
+      "audio"
+    ]
+  },
+  "audio": {
+    "blocked": "tu",
+    "host": "S8-tour",
+    "to": [
+      "desk",
+      "print"
+    ]
+  },
+  "print": {
+    "blocked": "cr",
+    "host": "N8-memo",
+    "to": [
+      "audio",
+      "desk",
+      "assist"
+    ]
+  }
+}

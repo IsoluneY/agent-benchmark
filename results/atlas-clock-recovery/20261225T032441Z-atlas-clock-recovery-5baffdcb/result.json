@@ -1,0 +1,71 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": true,
+    "earned": 9,
+    "possible": 9,
+    "checks": [
+      {
+        "id": "groups",
+        "passed": true,
+        "detail": "canonical frame sets and parcel assignments"
+      },
+      {
+        "id": "timing",
+        "passed": true,
+        "detail": "corrected intervals and operating days"
+      },
+      {
+        "id": "lanes",
+        "passed": true,
+        "detail": "entry and exit assignments"
+      },
+      {
+        "id": "decisions",
+        "passed": true,
+        "detail": "migrated votes and review states"
+      },
+      {
+        "id": "daily",
+        "passed": true,
+        "detail": "operational counters and unique approved parcels"
+      },
+      {
+        "id": "carrier",
+        "passed": true,
+        "detail": "partner carrier by closing day and parcel"
+      },
+      {
+        "id": "proof",
+        "passed": true,
+        "detail": "partner proof by closing day and parcel"
+      },
+      {
+        "id": "fees",
+        "passed": true,
+        "detail": "partner fees by closing day and parcel"
+      },
+      {
+        "id": "repost",
+        "passed": true,
+        "detail": "exact minimal corrections to acknowledged deliveries"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 6,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 13101,
+      "output": 44035,
+      "cacheRead": 153472,
+      "cacheWrite": 0
+    },
+    "usage_events": 6
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 155.453
+}

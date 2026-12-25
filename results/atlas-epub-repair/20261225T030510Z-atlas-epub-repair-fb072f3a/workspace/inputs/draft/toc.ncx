@@ -1,0 +1,17 @@
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1" xml:lang="zh">
+  <head>
+    <meta name="dtb:uid" content="urn:atlas:coast:1"/>
+    <meta name="dtb:depth" content="2"/>
+    <meta name="dtb:totalPageCount" content="0"/>
+    <meta name="dtb:maxPageNumber" content="0"/>
+  </head>
+  <docTitle><text>潮间带手记</text></docTitle>
+  <navMap>
+    <navPoint id="pt1" playOrder="1">
+      <navLabel><text>卷标题</text></navLabel><content src="Text/south.xhtml"/>
+      <navPoint id="pt2" playOrder="2">
+        <navLabel><text>文章标题</text></navLabel><content src="Text/south.xhtml#entry"/>
+      </navPoint>
+    </navPoint>
+  </navMap>
+</ncx>

@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "earned": 7,
+  "possible": 7,
+  "checks": [
+    {
+      "id": "counter_recovery",
+      "passed": true,
+      "detail": "ticks"
+    },
+    {
+      "id": "matched",
+      "passed": true,
+      "detail": "matched"
+    },
+    {
+      "id": "error_us",
+      "passed": true,
+      "detail": "error_us"
+    },
+    {
+      "id": "solutions",
+      "passed": true,
+      "detail": "solutions"
+    },
+    {
+      "id": "clock_counts",
+      "passed": true,
+      "detail": "optimal clock models and their multiplicities"
+    },
+    {
+      "id": "pair_support",
+      "passed": true,
+      "detail": "jobs"
+    },
+    {
+      "id": "unmatched_support",
+      "passed": true,
+      "detail": "unmatched"
+    }
+  ]
+}

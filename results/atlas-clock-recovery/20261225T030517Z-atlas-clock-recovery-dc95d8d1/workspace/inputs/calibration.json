@@ -1,0 +1,13 @@
+{
+  "modulus": 128,
+  "band_width_ticks": 100,
+  "tick_us": 1000,
+  "bias_ticks": {
+    "L": 3,
+    "R": -2,
+    "C": 4
+  },
+  "max_error_us": 4000,
+  "slew_steps": 22,
+  "left_total": 39
+}

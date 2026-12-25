@@ -1,0 +1,71 @@
+{
+  "status": "timeout",
+  "score": {
+    "passed": false,
+    "earned": 0,
+    "possible": 9,
+    "checks": [
+      {
+        "id": "matched",
+        "passed": false,
+        "detail": "matched must equal 106"
+      },
+      {
+        "id": "peak_us",
+        "passed": false,
+        "detail": "peak_us must equal 2000"
+      },
+      {
+        "id": "error_us",
+        "passed": false,
+        "detail": "error_us must equal 78000"
+      },
+      {
+        "id": "full_count",
+        "passed": false,
+        "detail": "full_count must equal 342007974446062316924696545909266186240"
+      },
+      {
+        "id": "photo_count",
+        "passed": false,
+        "detail": "photo_count must equal 1026965057507574638795953036072058880"
+      },
+      {
+        "id": "route_count",
+        "passed": false,
+        "detail": "route_count must equal 6032846855926920136473735856128"
+      },
+      {
+        "id": "photos",
+        "passed": false,
+        "detail": "incorrect photos row J001"
+      },
+      {
+        "id": "routes",
+        "passed": false,
+        "detail": "incorrect routes row J001"
+      },
+      {
+        "id": "phase_routes",
+        "passed": false,
+        "detail": "incorrect phase_routes row 1"
+      }
+    ]
+  },
+  "pi_exit_code": 1,
+  "trace": {
+    "agent_end": false,
+    "assistant_stop": "toolUse",
+    "tool_calls": 19,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 56158,
+      "output": 34026,
+      "cacheRead": 1022848,
+      "cacheWrite": 0
+    },
+    "usage_events": 20
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 304.203
+}

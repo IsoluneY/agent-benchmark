@@ -1,0 +1,94 @@
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr-CA" xml:lang="fr-CA">
+<head>
+  <title>Réserver une visite</title>
+  <style>body{max-width:58rem;margin:auto} fieldset{margin-block:1em} :focus{outline:3px solid currentColor}</style>
+</head>
+<body>
+  <h1 id="title">Réserver une visite</h1>
+  <p id="hint">Choisissez vos séances et vérifiez les places.</p>
+  <form id="booking" method="post" action="/museum/book" aria-labelledby="title">
+    <input type="hidden" name="locale" value="fr-CA"/>
+    <div id="slots">
+<fieldset xmlns="http://www.w3.org/1999/xhtml" id="S2-slot" aria-describedby="hint S2-note">
+  <legend><input type="hidden" name="offer" value="S2"/><span id="S2-caption">Maquettes à 09:30 (S2)</span></legend>
+  <p id="S2-note">À 09:30, salle Maquettes.</p>
+  <label id="S2-qty-title" for="S2-qty">Places disponibles</label>
+  <select id="S2-qty" accesskey="p" name="visits[S2][qty]" aria-labelledby="S2-caption S2-qty-title" aria-describedby="S2-note hint">
+    <option value="0">Aucune</option>
+    <option value="1">1</option>
+    <option value="2" selected="selected">2</option>
+  </select>
+  <input id="S2-tour" accesskey="g" type="checkbox" name="visits[S2][tour]" value="guide" checked="checked" aria-describedby="S2-note"/>
+  <label for="S2-tour">Visite guidée</label>
+  <label id="S2-memo-title" for="S2-memo">Remarques</label>
+  <input id="S2-memo" accesskey="r" name="visits[S2][memo]" type="text" value="A &amp; B" placeholder="Facultatif" aria-labelledby="S2-caption S2-memo-title"/>
+  <a href="#S2-qty">Retour aux places</a>
+</fieldset>
+<fieldset xmlns="http://www.w3.org/1999/xhtml" id="W1-slot" aria-describedby="hint W1-note" disabled="disabled">
+  <legend><input type="hidden" name="offer" value="W1"/><span id="W1-caption">Rivière à 10:45 (W1)</span></legend>
+  <p id="W1-note">Les réservations de 10:45 sont closes.</p>
+  <label id="W1-qty-title" for="W1-qty">Nombre de places</label>
+  <select id="W1-qty" name="visits[W1][qty]" aria-labelledby="W1-caption W1-qty-title" aria-describedby="W1-note hint">
+    <option value="0">Aucune</option>
+    <option value="1" selected="selected">1</option>
+    <option value="2">2</option>
+  </select>
+  <input id="W1-tour" type="checkbox" name="visits[W1][tour]" value="guide" aria-describedby="W1-note"/>
+  <label for="W1-tour">Visite guidée</label>
+  <label id="W1-memo-title" for="W1-memo">Remarques</label>
+  <input id="W1-memo" name="visits[W1][memo]" type="text" value="Rappel" placeholder="Facultatif" aria-labelledby="W1-caption W1-memo-title"/>
+  <a href="#W1-qty">Retour aux places</a>
+</fieldset>
+<fieldset xmlns="http://www.w3.org/1999/xhtml" id="N8-slot" aria-describedby="hint N8-note">
+  <legend><input type="hidden" name="offer" value="N8"/><span id="N8-caption">Minéraux à 12:30 (N8)</span></legend>
+  <p id="N8-note">Accueil à 12:30 — galerie Minéraux.</p>
+  <label id="N8-qty-title" for="N8-qty">Places disponibles</label>
+  <select id="N8-qty" accesskey="l" name="visits[N8][qty]" aria-labelledby="N8-caption N8-qty-title" aria-describedby="N8-note hint">
+    <option value="0">Aucune</option>
+    <option value="1" selected="selected">1</option>
+    <option value="2">2</option>
+  </select>
+  <input id="N8-tour" accesskey="t" type="checkbox" name="visits[N8][tour]" value="guide" aria-describedby="N8-note"/>
+  <label for="N8-tour">Visite guidée</label>
+  <label id="N8-memo-title" for="N8-memo">Remarques</label>
+  <input id="N8-memo" accesskey="c" name="visits[N8][memo]" type="text" value="" placeholder="Facultatif" aria-labelledby="N8-caption N8-memo-title"/>
+  <a href="#N8-qty">Retour aux places</a>
+</fieldset>
+<fieldset xmlns="http://www.w3.org/1999/xhtml" id="N2-slot" aria-describedby="hint N2-note">
+  <legend><input type="hidden" name="offer" value="N2"/><span id="N2-caption">Herbier à 13:30 (N2)</span></legend>
+  <p id="N2-note">Visite libre uniquement à 13:30.</p>
+  <label id="N2-qty-title" for="N2-qty">Nombre de places</label>
+  <select id="N2-qty" accesskey="n" name="visits[N2][qty]" aria-labelledby="N2-caption N2-qty-title" aria-describedby="N2-note hint">
+    <option value="0" selected="selected">Aucune</option>
+    <option value="1">1</option>
+    <option value="2">2</option>
+  </select>
+  <input id="N2-tour" type="checkbox" name="visits[N2][tour]" value="guide" disabled="disabled" aria-describedby="N2-note"/>
+  <label for="N2-tour">Guide indisponible</label>
+  <label id="N2-memo-title" for="N2-memo">Remarques</label>
+  <input id="N2-memo" accesskey="m" name="visits[N2][memo]" type="text" value="FR-CA &amp; QC" readonly="readonly" aria-labelledby="N2-caption N2-memo-title"/>
+  <a href="#N2-qty">Retour aux places</a>
+</fieldset>
+<fieldset xmlns="http://www.w3.org/1999/xhtml" id="S8-slot" aria-describedby="hint S8-note">
+  <legend><input type="hidden" name="offer" value="S8"/><span id="S8-caption">Maquettes — dernière séance à 15:15</span></legend>
+  <p id="S8-note">À 15:15, salle Maquettes.</p>
+  <label id="S8-qty-title" for="S8-qty">Places disponibles</label>
+  <select id="S8-qty" accesskey="b" name="visits[S8][qty]" aria-labelledby="S8-caption S8-qty-title" aria-describedby="S8-note hint">
+    <option value="0">Aucune</option>
+    <option value="1" selected="selected">1</option>
+    <option value="2">2</option>
+  </select>
+  <input id="S8-tour" accesskey="u" type="checkbox" name="visits[S8][tour]" value="guide" checked="checked" aria-describedby="S8-note"/>
+  <label for="S8-tour">Visite guidée</label>
+  <label id="S8-memo-title" for="S8-memo">Remarques</label>
+  <input id="S8-memo" accesskey="a" name="visits[S8][memo]" type="text" value="" placeholder="Indication pour la dernière séance" aria-labelledby="S8-caption S8-memo-title"/>
+  <a href="#S8-qty">Retour aux places</a>
+</fieldset>
+    </div>
+    <button type="submit" id="save" name="action" value="save" accesskey="s">Enregistrer</button>
+    <button type="submit" id="send" name="action" value="send" accesskey="v">Valider</button>
+  </form>
+  <input type="checkbox" form="booking" id="copy" name="copy" value="yes" checked="checked"/>
+  <label for="copy">Recevoir une copie par courriel</label>
+</body>
+</html>

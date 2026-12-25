@@ -1,0 +1,15 @@
+<layout>
+  <screen form="inspection" name="inspection">
+    <use widget="pill" />
+    <line id="status" bind="/status" when="origin.status" equals="status" />
+    <repeat bind="items" when="status" equals="hold">
+      <use widget="pill" bind="../status" />
+      <use widget="pill" />
+      <line bind="status" when="/status" equals="open" />
+      <line bind="../status" when="status" equals="ok" />
+    </repeat>
+  </screen>
+  <screen form="handover" name="status">
+    <line bind="inspection.status" when="status" equals="hold" />
+  </screen>
+</layout>

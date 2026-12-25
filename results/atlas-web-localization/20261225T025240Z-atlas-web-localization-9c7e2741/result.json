@@ -1,0 +1,81 @@
+{
+  "status": "timeout",
+  "score": {
+    "passed": false,
+    "earned": 10,
+    "possible": 11,
+    "checks": [
+      {
+        "id": "structure",
+        "passed": true,
+        "detail": "静态页面的层次、控件顺序、样式和命名空间"
+      },
+      {
+        "id": "language",
+        "passed": false,
+        "detail": "终校法语文案、作用域回退、空属性及场次占位符"
+      },
+      {
+        "id": "references",
+        "passed": true,
+        "detail": "局部 ID、标签、片段及无障碍引用的范围和顺序"
+      },
+      {
+        "id": "state",
+        "passed": true,
+        "detail": "服务端字段、默认值、选项、只读和禁用状态"
+      },
+      {
+        "id": "submission",
+        "passed": true,
+        "detail": "两种交互下提交的有序字段，包括禁用行首个 legend 和表单外的副本选项"
+      },
+      {
+        "id": "domain",
+        "passed": true,
+        "detail": "各站绑定合法且覆盖恰好全部启用字段，首页绑定和启动节点一致"
+      },
+      {
+        "id": "routes",
+        "passed": true,
+        "detail": "状态图覆盖全部去向，无悬空边或不可达节点"
+      },
+      {
+        "id": "locks",
+        "passed": true,
+        "detail": "每跳最多改三键，任何相邻两跳的改键字段不重复"
+      },
+      {
+        "id": "credits",
+        "passed": true,
+        "detail": "任意转接历史下均有足够额度且按交接顺序扣减和回充"
+      },
+      {
+        "id": "fairness",
+        "passed": true,
+        "detail": "最坏站点损失及启动节点总损失均最优"
+      },
+      {
+        "id": "history",
+        "passed": true,
+        "detail": "真实页面控件、热键、焦点、托管及草稿回放产生正确提交记录"
+      }
+    ]
+  },
+  "pi_exit_code": 1,
+  "trace": {
+    "agent_end": false,
+    "assistant_stop": "toolUse",
+    "tool_calls": 29,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 21672,
+      "output": 57394,
+      "cacheRead": 891520,
+      "cacheWrite": 0
+    },
+    "usage_events": 22
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 302.297
+}

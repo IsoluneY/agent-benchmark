@@ -1,0 +1,86 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": true,
+    "earned": 12,
+    "possible": 12,
+    "checks": [
+      {
+        "id": "visible_frames",
+        "passed": true,
+        "detail": "all visible frame IDs, exactly once"
+      },
+      {
+        "id": "nested_mix",
+        "passed": true,
+        "detail": "exact composite weights, first mismatches []"
+      },
+      {
+        "id": "review",
+        "passed": true,
+        "detail": "merged QC intervals computed from trusted footage"
+      },
+      {
+        "id": "reel_limits",
+        "passed": true,
+        "detail": "aligned disjoint orders within capacity"
+      },
+      {
+        "id": "handles",
+        "passed": true,
+        "detail": "all needed pages including handles"
+      },
+      {
+        "id": "minimum_cost",
+        "passed": true,
+        "detail": "accurate quote at minimum feasible cost"
+      },
+      {
+        "id": "resident",
+        "passed": true,
+        "detail": "every reused page has a previous and current demand"
+      },
+      {
+        "id": "slots",
+        "passed": true,
+        "detail": "include retained pages between uses"
+      },
+      {
+        "id": "reads",
+        "passed": true,
+        "detail": "per-batch cold reads within limits"
+      },
+      {
+        "id": "decode_cost",
+        "passed": true,
+        "detail": "exact total and globally minimal loading cost"
+      },
+      {
+        "id": "infeasible",
+        "passed": true,
+        "detail": "identify all and only infeasible reductions"
+      },
+      {
+        "id": "replan",
+        "passed": true,
+        "detail": "re-optimize the full queue after each feasible reduction"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 7,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 22276,
+      "output": 32013,
+      "cacheRead": 162688,
+      "cacheWrite": 0
+    },
+    "usage_events": 8
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 169.922
+}

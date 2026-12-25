@@ -1,0 +1,1850 @@
+{
+  "start": "n0",
+  "states": {
+    "n0": {
+      "station": "desk",
+      "bind": {
+        "N8-qty": "l",
+        "N8-tour": "t",
+        "N8-memo": "c",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "S2-memo": "r",
+        "N2-qty": "n",
+        "N2-memo": "m",
+        "S8-qty": "b",
+        "S8-tour": "u",
+        "S8-memo": "a"
+      },
+      "to": {
+        "scan": "n1",
+        "assist": "n2"
+      }
+    },
+    "n1": {
+      "station": "scan",
+      "bind": {
+        "N8-tour": "t",
+        "N8-memo": "a",
+        "S2-tour": "g",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "S2-memo": "r",
+        "N2-qty": "n",
+        "S8-qty": "b"
+      },
+      "to": {
+        "desk": "n3",
+        "print": "n4"
+      }
+    },
+    "n2": {
+      "station": "assist",
+      "bind": {
+        "N8-tour": "t",
+        "N8-memo": "c",
+        "S2-memo": "o",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "S8-memo": "a",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "N2-qty": "n",
+        "S8-qty": "b"
+      },
+      "to": {
+        "scan": "n5",
+        "audio": "n6"
+      }
+    },
+    "n3": {
+      "station": "desk",
+      "bind": {
+        "N8-qty": "l",
+        "N8-tour": "t",
+        "N8-memo": "a",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "S2-memo": "r",
+        "N2-qty": "n",
+        "N2-memo": "m",
+        "S8-qty": "b",
+        "S8-tour": "u",
+        "S8-memo": "c"
+      },
+      "to": {
+        "scan": "n7",
+        "assist": "n8"
+      }
+    },
+    "n4": {
+      "station": "print",
+      "bind": {
+        "N2-memo": "m",
+        "S8-memo": "a",
+        "S2-memo": "o",
+        "N8-qty": "l",
+        "N8-tour": "t",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "N2-qty": "n",
+        "S8-qty": "b",
+        "S8-tour": "u"
+      },
+      "to": {
+        "audio": "n9",
+        "desk": "n10",
+        "assist": "n11"
+      }
+    },
+    "n5": {
+      "station": "scan",
+      "bind": {
+        "N8-tour": "t",
+        "N8-memo": "a",
+        "S2-tour": "g",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "S2-memo": "o",
+        "N2-qty": "n",
+        "S8-qty": "b"
+      },
+      "to": {
+        "desk": "n12",
+        "print": "n13"
+      }
+    },
+    "n6": {
+      "station": "audio",
+      "bind": {
+        "N8-tour": "d",
+        "S2-tour": "g",
+        "N8-qty": "l",
+        "N8-memo": "r",
+        "S2-qty": "p",
+        "S2-memo": "o",
+        "N2-qty": "n",
+        "N2-memo": "m",
+        "S8-qty": "b",
+        "S8-memo": "a"
+      },
+      "to": {
+        "desk": "n14",
+        "print": "n15"
+      }
+    },
+    "n7": {
+      "station": "scan",
+      "bind": {
+        "N8-tour": "t",
+        "N8-memo": "a",
+        "S2-tour": "g",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "S2-memo": "r",
+        "N2-qty": "n",
+        "S8-qty": "b"
+      },
+      "to": {
+        "desk": "n3",
+        "print": "n4"
+      }
+    },
+    "n8": {
+      "station": "assist",
+      "bind": {
+        "N8-tour": "t",
+        "N8-memo": "a",
+        "S2-memo": "o",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "S8-memo": "c",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "N2-qty": "n",
+        "S8-qty": "b"
+      },
+      "to": {
+        "scan": "n16",
+        "audio": "n17"
+      }
+    },
+    "n9": {
+      "station": "audio",
+      "bind": {
+        "N8-tour": "d",
+        "S2-tour": "g",
+        "N8-qty": "l",
+        "N8-memo": "r",
+        "S2-qty": "p",
+        "S2-memo": "o",
+        "N2-qty": "n",
+        "N2-memo": "m",
+        "S8-qty": "b",
+        "S8-memo": "a"
+      },
+      "to": {
+        "desk": "n18",
+        "print": "n19"
+      }
+    },
+    "n10": {
+      "station": "desk",
+      "bind": {
+        "N8-qty": "l",
+        "N8-tour": "t",
+        "N8-memo": "c",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-tour": "u",
+        "S8-memo": "a"
+      },
+      "to": {
+        "scan": "n20",
+        "assist": "n21"
+      }
+    },
+    "n11": {
+      "station": "assist",
+      "bind": {
+        "N8-tour": "t",
+        "N8-memo": "c",
+        "S2-memo": "o",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "S8-memo": "a",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "N2-qty": "n",
+        "S8-qty": "b"
+      },
+      "to": {
+        "scan": "n5",
+        "audio": "n6"
+      }
+    },
+    "n12": {
+      "station": "desk",
+      "bind": {
+        "N8-qty": "l",
+        "N8-tour": "t",
+        "N8-memo": "a",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "S2-memo": "o",
+        "N2-qty": "n",
+        "N2-memo": "m",
+        "S8-qty": "b",
+        "S8-tour": "u",
+        "S8-memo": "r"
+      },
+      "to": {
+        "scan": "n16",
+        "assist": "n22"
+      }
+    },
+    "n13": {
+      "station": "print",
+      "bind": {
+        "N2-memo": "m",
+        "S8-memo": "a",
+        "S2-memo": "o",
+        "N8-qty": "l",
+        "N8-tour": "t",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "N2-qty": "n",
+        "S8-qty": "b",
+        "S8-tour": "u"
+      },
+      "to": {
+        "audio": "n9",
+        "desk": "n10",
+        "assist": "n11"
+      }
+    },
+    "n14": {
+      "station": "desk",
+      "bind": {
+        "N8-qty": "l",
+        "N8-tour": "d",
+        "N8-memo": "r",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-tour": "u",
+        "S8-memo": "a"
+      },
+      "to": {
+        "scan": "n23",
+        "assist": "n24"
+      }
+    },
+    "n15": {
+      "station": "print",
+      "bind": {
+        "N2-memo": "m",
+        "S8-memo": "a",
+        "S2-memo": "o",
+        "N8-qty": "l",
+        "N8-tour": "d",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "N2-qty": "b",
+        "S8-qty": "n",
+        "S8-tour": "u"
+      },
+      "to": {
+        "audio": "n25",
+        "desk": "n26",
+        "assist": "n27"
+      }
+    },
+    "n16": {
+      "station": "scan",
+      "bind": {
+        "N8-tour": "t",
+        "N8-memo": "a",
+        "S2-tour": "g",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "S2-memo": "o",
+        "N2-qty": "n",
+        "S8-qty": "b"
+      },
+      "to": {
+        "desk": "n12",
+        "print": "n13"
+      }
+    },
+    "n17": {
+      "station": "audio",
+      "bind": {
+        "N8-tour": "d",
+        "S2-tour": "g",
+        "N8-qty": "l",
+        "N8-memo": "r",
+        "S2-qty": "p",
+        "S2-memo": "o",
+        "N2-qty": "n",
+        "N2-memo": "m",
+        "S8-qty": "b",
+        "S8-memo": "c"
+      },
+      "to": {
+        "desk": "n28",
+        "print": "n29"
+      }
+    },
+    "n18": {
+      "station": "desk",
+      "bind": {
+        "N8-qty": "l",
+        "N8-tour": "d",
+        "N8-memo": "r",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-tour": "u",
+        "S8-memo": "a"
+      },
+      "to": {
+        "scan": "n30",
+        "assist": "n31"
+      }
+    },
+    "n19": {
+      "station": "print",
+      "bind": {
+        "N2-memo": "m",
+        "S8-memo": "a",
+        "S2-memo": "o",
+        "N8-qty": "l",
+        "N8-tour": "d",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "N2-qty": "b",
+        "S8-qty": "n",
+        "S8-tour": "u"
+      },
+      "to": {
+        "audio": "n32",
+        "desk": "n33",
+        "assist": "n34"
+      }
+    },
+    "n20": {
+      "station": "scan",
+      "bind": {
+        "N8-tour": "t",
+        "N8-memo": "a",
+        "S2-tour": "g",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "S8-qty": "n"
+      },
+      "to": {
+        "desk": "n35",
+        "print": "n36"
+      }
+    },
+    "n21": {
+      "station": "assist",
+      "bind": {
+        "N8-tour": "t",
+        "N8-memo": "c",
+        "S2-memo": "o",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "S8-memo": "a",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "N2-qty": "b",
+        "S8-qty": "n"
+      },
+      "to": {
+        "scan": "n37",
+        "audio": "n38"
+      }
+    },
+    "n22": {
+      "station": "assist",
+      "bind": {
+        "N8-tour": "t",
+        "N8-memo": "a",
+        "S2-memo": "o",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "S8-memo": "c",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "N2-qty": "n",
+        "S8-qty": "b"
+      },
+      "to": {
+        "scan": "n16",
+        "audio": "n17"
+      }
+    },
+    "n23": {
+      "station": "scan",
+      "bind": {
+        "N8-tour": "t",
+        "N8-memo": "r",
+        "S2-tour": "g",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "S8-qty": "n"
+      },
+      "to": {
+        "desk": "n39",
+        "print": "n40"
+      }
+    },
+    "n24": {
+      "station": "assist",
+      "bind": {
+        "N8-tour": "d",
+        "N8-memo": "a",
+        "S2-memo": "o",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "S8-memo": "c",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "N2-qty": "b",
+        "S8-qty": "n"
+      },
+      "to": {
+        "scan": "n41",
+        "audio": "n42"
+      }
+    },
+    "n25": {
+      "station": "audio",
+      "bind": {
+        "N8-tour": "d",
+        "S2-tour": "g",
+        "N8-qty": "l",
+        "N8-memo": "r",
+        "S2-qty": "p",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-memo": "a"
+      },
+      "to": {
+        "desk": "n33",
+        "print": "n43"
+      }
+    },
+    "n26": {
+      "station": "desk",
+      "bind": {
+        "N8-qty": "l",
+        "N8-tour": "d",
+        "N8-memo": "r",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-tour": "u",
+        "S8-memo": "a"
+      },
+      "to": {
+        "scan": "n30",
+        "assist": "n31"
+      }
+    },
+    "n27": {
+      "station": "assist",
+      "bind": {
+        "N8-tour": "d",
+        "N8-memo": "c",
+        "S2-memo": "o",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "S8-memo": "a",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "N2-qty": "b",
+        "S8-qty": "n"
+      },
+      "to": {
+        "scan": "n44",
+        "audio": "n45"
+      }
+    },
+    "n28": {
+      "station": "desk",
+      "bind": {
+        "N8-qty": "l",
+        "N8-tour": "d",
+        "N8-memo": "r",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-tour": "u",
+        "S8-memo": "c"
+      },
+      "to": {
+        "scan": "n23",
+        "assist": "n46"
+      }
+    },
+    "n29": {
+      "station": "print",
+      "bind": {
+        "N2-memo": "m",
+        "S8-memo": "a",
+        "S2-memo": "o",
+        "N8-qty": "l",
+        "N8-tour": "d",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "N2-qty": "b",
+        "S8-qty": "n",
+        "S8-tour": "u"
+      },
+      "to": {
+        "audio": "n47",
+        "desk": "n48",
+        "assist": "n49"
+      }
+    },
+    "n30": {
+      "station": "scan",
+      "bind": {
+        "N8-tour": "t",
+        "N8-memo": "r",
+        "S2-tour": "g",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "S8-qty": "n"
+      },
+      "to": {
+        "desk": "n50",
+        "print": "n36"
+      }
+    },
+    "n31": {
+      "station": "assist",
+      "bind": {
+        "N8-tour": "d",
+        "N8-memo": "a",
+        "S2-memo": "o",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "S8-memo": "c",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "N2-qty": "b",
+        "S8-qty": "n"
+      },
+      "to": {
+        "scan": "n51",
+        "audio": "n52"
+      }
+    },
+    "n32": {
+      "station": "audio",
+      "bind": {
+        "N8-tour": "d",
+        "S2-tour": "g",
+        "N8-qty": "l",
+        "N8-memo": "r",
+        "S2-qty": "p",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-memo": "a"
+      },
+      "to": {
+        "desk": "n33",
+        "print": "n43"
+      }
+    },
+    "n33": {
+      "station": "desk",
+      "bind": {
+        "N8-qty": "l",
+        "N8-tour": "d",
+        "N8-memo": "r",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-tour": "u",
+        "S8-memo": "a"
+      },
+      "to": {
+        "scan": "n53",
+        "assist": "n54"
+      }
+    },
+    "n34": {
+      "station": "assist",
+      "bind": {
+        "N8-tour": "d",
+        "N8-memo": "c",
+        "S2-memo": "o",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "S8-memo": "a",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "N2-qty": "b",
+        "S8-qty": "n"
+      },
+      "to": {
+        "scan": "n55",
+        "audio": "n45"
+      }
+    },
+    "n35": {
+      "station": "desk",
+      "bind": {
+        "N8-qty": "l",
+        "N8-tour": "t",
+        "N8-memo": "a",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-tour": "u",
+        "S8-memo": "r"
+      },
+      "to": {
+        "scan": "n56",
+        "assist": "n57"
+      }
+    },
+    "n36": {
+      "station": "print",
+      "bind": {
+        "N2-memo": "m",
+        "S8-memo": "a",
+        "S2-memo": "o",
+        "N8-qty": "l",
+        "N8-tour": "t",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "N2-qty": "b",
+        "S8-qty": "n",
+        "S8-tour": "u"
+      },
+      "to": {
+        "audio": "n58",
+        "desk": "n59",
+        "assist": "n21"
+      }
+    },
+    "n37": {
+      "station": "scan",
+      "bind": {
+        "N8-tour": "t",
+        "N8-memo": "a",
+        "S2-tour": "g",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "S8-qty": "n"
+      },
+      "to": {
+        "desk": "n35",
+        "print": "n36"
+      }
+    },
+    "n38": {
+      "station": "audio",
+      "bind": {
+        "N8-tour": "d",
+        "S2-tour": "g",
+        "N8-qty": "l",
+        "N8-memo": "r",
+        "S2-qty": "p",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-memo": "a"
+      },
+      "to": {
+        "desk": "n33",
+        "print": "n43"
+      }
+    },
+    "n39": {
+      "station": "desk",
+      "bind": {
+        "N8-qty": "l",
+        "N8-tour": "t",
+        "N8-memo": "a",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-tour": "u",
+        "S8-memo": "r"
+      },
+      "to": {
+        "scan": "n60",
+        "assist": "n61"
+      }
+    },
+    "n40": {
+      "station": "print",
+      "bind": {
+        "N2-memo": "m",
+        "S8-memo": "a",
+        "S2-memo": "o",
+        "N8-qty": "l",
+        "N8-tour": "t",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "N2-qty": "b",
+        "S8-qty": "n",
+        "S8-tour": "u"
+      },
+      "to": {
+        "audio": "n62",
+        "desk": "n59",
+        "assist": "n21"
+      }
+    },
+    "n41": {
+      "station": "scan",
+      "bind": {
+        "N8-tour": "t",
+        "N8-memo": "a",
+        "S2-tour": "g",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "S8-qty": "n"
+      },
+      "to": {
+        "desk": "n63",
+        "print": "n64"
+      }
+    },
+    "n42": {
+      "station": "audio",
+      "bind": {
+        "N8-tour": "d",
+        "S2-tour": "g",
+        "N8-qty": "l",
+        "N8-memo": "a",
+        "S2-qty": "p",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-memo": "c"
+      },
+      "to": {
+        "desk": "n65",
+        "print": "n66"
+      }
+    },
+    "n43": {
+      "station": "print",
+      "bind": {
+        "N2-memo": "m",
+        "S8-memo": "a",
+        "S2-memo": "o",
+        "N8-qty": "l",
+        "N8-tour": "d",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "N2-qty": "b",
+        "S8-qty": "n",
+        "S8-tour": "u"
+      },
+      "to": {
+        "audio": "n32",
+        "desk": "n33",
+        "assist": "n34"
+      }
+    },
+    "n44": {
+      "station": "scan",
+      "bind": {
+        "N8-tour": "t",
+        "N8-memo": "a",
+        "S2-tour": "g",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "S8-qty": "n"
+      },
+      "to": {
+        "desk": "n67",
+        "print": "n40"
+      }
+    },
+    "n45": {
+      "station": "audio",
+      "bind": {
+        "N8-tour": "d",
+        "S2-tour": "g",
+        "N8-qty": "l",
+        "N8-memo": "c",
+        "S2-qty": "p",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-memo": "a"
+      },
+      "to": {
+        "desk": "n68",
+        "print": "n43"
+      }
+    },
+    "n46": {
+      "station": "assist",
+      "bind": {
+        "N8-tour": "d",
+        "N8-memo": "a",
+        "S2-memo": "o",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "S8-memo": "c",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "N2-qty": "b",
+        "S8-qty": "n"
+      },
+      "to": {
+        "scan": "n51",
+        "audio": "n52"
+      }
+    },
+    "n47": {
+      "station": "audio",
+      "bind": {
+        "N8-tour": "d",
+        "S2-tour": "g",
+        "N8-qty": "l",
+        "N8-memo": "r",
+        "S2-qty": "p",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-memo": "a"
+      },
+      "to": {
+        "desk": "n26",
+        "print": "n69"
+      }
+    },
+    "n48": {
+      "station": "desk",
+      "bind": {
+        "N8-qty": "l",
+        "N8-tour": "d",
+        "N8-memo": "r",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-tour": "u",
+        "S8-memo": "a"
+      },
+      "to": {
+        "scan": "n23",
+        "assist": "n24"
+      }
+    },
+    "n49": {
+      "station": "assist",
+      "bind": {
+        "N8-tour": "d",
+        "N8-memo": "c",
+        "S2-memo": "o",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "S8-memo": "a",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "N2-qty": "b",
+        "S8-qty": "n"
+      },
+      "to": {
+        "scan": "n70",
+        "audio": "n71"
+      }
+    },
+    "n50": {
+      "station": "desk",
+      "bind": {
+        "N8-qty": "l",
+        "N8-tour": "t",
+        "N8-memo": "a",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-tour": "u",
+        "S8-memo": "r"
+      },
+      "to": {
+        "scan": "n56",
+        "assist": "n72"
+      }
+    },
+    "n51": {
+      "station": "scan",
+      "bind": {
+        "N8-tour": "t",
+        "N8-memo": "a",
+        "S2-tour": "g",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "S8-qty": "n"
+      },
+      "to": {
+        "desk": "n67",
+        "print": "n40"
+      }
+    },
+    "n52": {
+      "station": "audio",
+      "bind": {
+        "N8-tour": "d",
+        "S2-tour": "g",
+        "N8-qty": "l",
+        "N8-memo": "a",
+        "S2-qty": "p",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-memo": "c"
+      },
+      "to": {
+        "desk": "n73",
+        "print": "n74"
+      }
+    },
+    "n53": {
+      "station": "scan",
+      "bind": {
+        "N8-tour": "t",
+        "N8-memo": "r",
+        "S2-tour": "g",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "S8-qty": "n"
+      },
+      "to": {
+        "desk": "n75",
+        "print": "n36"
+      }
+    },
+    "n54": {
+      "station": "assist",
+      "bind": {
+        "N8-tour": "d",
+        "N8-memo": "a",
+        "S2-memo": "o",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "S8-memo": "c",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "N2-qty": "b",
+        "S8-qty": "n"
+      },
+      "to": {
+        "scan": "n76",
+        "audio": "n77"
+      }
+    },
+    "n55": {
+      "station": "scan",
+      "bind": {
+        "N8-tour": "t",
+        "N8-memo": "a",
+        "S2-tour": "g",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "S8-qty": "n"
+      },
+      "to": {
+        "desk": "n35",
+        "print": "n36"
+      }
+    },
+    "n56": {
+      "station": "scan",
+      "bind": {
+        "N8-tour": "t",
+        "N8-memo": "a",
+        "S2-tour": "g",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "S8-qty": "n"
+      },
+      "to": {
+        "desk": "n35",
+        "print": "n36"
+      }
+    },
+    "n57": {
+      "station": "assist",
+      "bind": {
+        "N8-tour": "t",
+        "N8-memo": "a",
+        "S2-memo": "o",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "S8-memo": "c",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "N2-qty": "b",
+        "S8-qty": "n"
+      },
+      "to": {
+        "scan": "n56",
+        "audio": "n78"
+      }
+    },
+    "n58": {
+      "station": "audio",
+      "bind": {
+        "N8-tour": "d",
+        "S2-tour": "g",
+        "N8-qty": "l",
+        "N8-memo": "r",
+        "S2-qty": "p",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-memo": "a"
+      },
+      "to": {
+        "desk": "n33",
+        "print": "n43"
+      }
+    },
+    "n59": {
+      "station": "desk",
+      "bind": {
+        "N8-qty": "l",
+        "N8-tour": "t",
+        "N8-memo": "c",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-tour": "u",
+        "S8-memo": "a"
+      },
+      "to": {
+        "scan": "n37",
+        "assist": "n21"
+      }
+    },
+    "n60": {
+      "station": "scan",
+      "bind": {
+        "N8-tour": "t",
+        "N8-memo": "a",
+        "S2-tour": "g",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "S8-qty": "n"
+      },
+      "to": {
+        "desk": "n35",
+        "print": "n36"
+      }
+    },
+    "n61": {
+      "station": "assist",
+      "bind": {
+        "N8-tour": "t",
+        "N8-memo": "a",
+        "S2-memo": "o",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "S8-memo": "c",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "N2-qty": "b",
+        "S8-qty": "n"
+      },
+      "to": {
+        "scan": "n60",
+        "audio": "n79"
+      }
+    },
+    "n62": {
+      "station": "audio",
+      "bind": {
+        "N8-tour": "d",
+        "S2-tour": "g",
+        "N8-qty": "l",
+        "N8-memo": "r",
+        "S2-qty": "p",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-memo": "a"
+      },
+      "to": {
+        "desk": "n33",
+        "print": "n43"
+      }
+    },
+    "n63": {
+      "station": "desk",
+      "bind": {
+        "N8-qty": "l",
+        "N8-tour": "t",
+        "N8-memo": "a",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-tour": "u",
+        "S8-memo": "r"
+      },
+      "to": {
+        "scan": "n60",
+        "assist": "n61"
+      }
+    },
+    "n64": {
+      "station": "print",
+      "bind": {
+        "N2-memo": "m",
+        "S8-memo": "a",
+        "S2-memo": "o",
+        "N8-qty": "l",
+        "N8-tour": "t",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "N2-qty": "b",
+        "S8-qty": "n",
+        "S8-tour": "u"
+      },
+      "to": {
+        "audio": "n80",
+        "desk": "n81",
+        "assist": "n61"
+      }
+    },
+    "n65": {
+      "station": "desk",
+      "bind": {
+        "N8-qty": "l",
+        "N8-tour": "t",
+        "N8-memo": "a",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-tour": "u",
+        "S8-memo": "c"
+      },
+      "to": {
+        "scan": "n60",
+        "assist": "n82"
+      }
+    },
+    "n66": {
+      "station": "print",
+      "bind": {
+        "N2-memo": "m",
+        "S8-memo": "a",
+        "S2-memo": "o",
+        "N8-qty": "l",
+        "N8-tour": "d",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "N2-qty": "b",
+        "S8-qty": "n",
+        "S8-tour": "u"
+      },
+      "to": {
+        "audio": "n25",
+        "desk": "n26",
+        "assist": "n27"
+      }
+    },
+    "n67": {
+      "station": "desk",
+      "bind": {
+        "N8-qty": "l",
+        "N8-tour": "t",
+        "N8-memo": "a",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-tour": "u",
+        "S8-memo": "r"
+      },
+      "to": {
+        "scan": "n56",
+        "assist": "n72"
+      }
+    },
+    "n68": {
+      "station": "desk",
+      "bind": {
+        "N8-qty": "l",
+        "N8-tour": "t",
+        "N8-memo": "c",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-tour": "u",
+        "S8-memo": "a"
+      },
+      "to": {
+        "scan": "n37",
+        "assist": "n21"
+      }
+    },
+    "n69": {
+      "station": "print",
+      "bind": {
+        "N2-memo": "m",
+        "S8-memo": "a",
+        "S2-memo": "o",
+        "N8-qty": "l",
+        "N8-tour": "d",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "N2-qty": "b",
+        "S8-qty": "n",
+        "S8-tour": "u"
+      },
+      "to": {
+        "audio": "n32",
+        "desk": "n33",
+        "assist": "n34"
+      }
+    },
+    "n70": {
+      "station": "scan",
+      "bind": {
+        "N8-tour": "t",
+        "N8-memo": "a",
+        "S2-tour": "g",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "S8-qty": "n"
+      },
+      "to": {
+        "desk": "n63",
+        "print": "n64"
+      }
+    },
+    "n71": {
+      "station": "audio",
+      "bind": {
+        "N8-tour": "d",
+        "S2-tour": "g",
+        "N8-qty": "l",
+        "N8-memo": "c",
+        "S2-qty": "p",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-memo": "a"
+      },
+      "to": {
+        "desk": "n83",
+        "print": "n43"
+      }
+    },
+    "n72": {
+      "station": "assist",
+      "bind": {
+        "N8-tour": "t",
+        "N8-memo": "a",
+        "S2-memo": "o",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "S8-memo": "c",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "N2-qty": "b",
+        "S8-qty": "n"
+      },
+      "to": {
+        "scan": "n56",
+        "audio": "n84"
+      }
+    },
+    "n73": {
+      "station": "desk",
+      "bind": {
+        "N8-qty": "l",
+        "N8-tour": "t",
+        "N8-memo": "a",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-tour": "u",
+        "S8-memo": "c"
+      },
+      "to": {
+        "scan": "n56",
+        "assist": "n85"
+      }
+    },
+    "n74": {
+      "station": "print",
+      "bind": {
+        "N2-memo": "m",
+        "S8-memo": "a",
+        "S2-memo": "o",
+        "N8-qty": "l",
+        "N8-tour": "d",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "N2-qty": "b",
+        "S8-qty": "n",
+        "S8-tour": "u"
+      },
+      "to": {
+        "audio": "n32",
+        "desk": "n33",
+        "assist": "n34"
+      }
+    },
+    "n75": {
+      "station": "desk",
+      "bind": {
+        "N8-qty": "l",
+        "N8-tour": "t",
+        "N8-memo": "a",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-tour": "u",
+        "S8-memo": "r"
+      },
+      "to": {
+        "scan": "n56",
+        "assist": "n57"
+      }
+    },
+    "n76": {
+      "station": "scan",
+      "bind": {
+        "N8-tour": "t",
+        "N8-memo": "a",
+        "S2-tour": "g",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "S8-qty": "n"
+      },
+      "to": {
+        "desk": "n35",
+        "print": "n36"
+      }
+    },
+    "n77": {
+      "station": "audio",
+      "bind": {
+        "N8-tour": "d",
+        "S2-tour": "g",
+        "N8-qty": "l",
+        "N8-memo": "a",
+        "S2-qty": "p",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-memo": "c"
+      },
+      "to": {
+        "desk": "n86",
+        "print": "n87"
+      }
+    },
+    "n78": {
+      "station": "audio",
+      "bind": {
+        "N8-tour": "d",
+        "S2-tour": "g",
+        "N8-qty": "l",
+        "N8-memo": "r",
+        "S2-qty": "p",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-memo": "c"
+      },
+      "to": {
+        "desk": "n88",
+        "print": "n74"
+      }
+    },
+    "n79": {
+      "station": "audio",
+      "bind": {
+        "N8-tour": "d",
+        "S2-tour": "g",
+        "N8-qty": "l",
+        "N8-memo": "r",
+        "S2-qty": "p",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-memo": "c"
+      },
+      "to": {
+        "desk": "n89",
+        "print": "n90"
+      }
+    },
+    "n80": {
+      "station": "audio",
+      "bind": {
+        "N8-tour": "d",
+        "S2-tour": "g",
+        "N8-qty": "l",
+        "N8-memo": "r",
+        "S2-qty": "p",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-memo": "a"
+      },
+      "to": {
+        "desk": "n26",
+        "print": "n69"
+      }
+    },
+    "n81": {
+      "station": "desk",
+      "bind": {
+        "N8-qty": "l",
+        "N8-tour": "t",
+        "N8-memo": "c",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-tour": "u",
+        "S8-memo": "a"
+      },
+      "to": {
+        "scan": "n20",
+        "assist": "n21"
+      }
+    },
+    "n82": {
+      "station": "assist",
+      "bind": {
+        "N8-tour": "t",
+        "N8-memo": "a",
+        "S2-memo": "o",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "S8-memo": "c",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "N2-qty": "b",
+        "S8-qty": "n"
+      },
+      "to": {
+        "scan": "n56",
+        "audio": "n84"
+      }
+    },
+    "n83": {
+      "station": "desk",
+      "bind": {
+        "N8-qty": "l",
+        "N8-tour": "t",
+        "N8-memo": "c",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-tour": "u",
+        "S8-memo": "a"
+      },
+      "to": {
+        "scan": "n20",
+        "assist": "n21"
+      }
+    },
+    "n84": {
+      "station": "audio",
+      "bind": {
+        "N8-tour": "d",
+        "S2-tour": "g",
+        "N8-qty": "l",
+        "N8-memo": "r",
+        "S2-qty": "p",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-memo": "c"
+      },
+      "to": {
+        "desk": "n91",
+        "print": "n66"
+      }
+    },
+    "n85": {
+      "station": "assist",
+      "bind": {
+        "N8-tour": "t",
+        "N8-memo": "a",
+        "S2-memo": "o",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "S8-memo": "c",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "N2-qty": "b",
+        "S8-qty": "n"
+      },
+      "to": {
+        "scan": "n56",
+        "audio": "n78"
+      }
+    },
+    "n86": {
+      "station": "desk",
+      "bind": {
+        "N8-qty": "l",
+        "N8-tour": "t",
+        "N8-memo": "a",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-tour": "u",
+        "S8-memo": "c"
+      },
+      "to": {
+        "scan": "n56",
+        "assist": "n85"
+      }
+    },
+    "n87": {
+      "station": "print",
+      "bind": {
+        "N2-memo": "m",
+        "S8-memo": "a",
+        "S2-memo": "o",
+        "N8-qty": "l",
+        "N8-tour": "d",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "N2-qty": "b",
+        "S8-qty": "n",
+        "S8-tour": "u"
+      },
+      "to": {
+        "audio": "n32",
+        "desk": "n33",
+        "assist": "n34"
+      }
+    },
+    "n88": {
+      "station": "desk",
+      "bind": {
+        "N8-qty": "l",
+        "N8-tour": "d",
+        "N8-memo": "r",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-tour": "u",
+        "S8-memo": "c"
+      },
+      "to": {
+        "scan": "n53",
+        "assist": "n92"
+      }
+    },
+    "n89": {
+      "station": "desk",
+      "bind": {
+        "N8-qty": "l",
+        "N8-tour": "d",
+        "N8-memo": "r",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-tour": "u",
+        "S8-memo": "c"
+      },
+      "to": {
+        "scan": "n23",
+        "assist": "n46"
+      }
+    },
+    "n90": {
+      "station": "print",
+      "bind": {
+        "N2-memo": "m",
+        "S8-memo": "a",
+        "S2-memo": "o",
+        "N8-qty": "l",
+        "N8-tour": "d",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "N2-qty": "b",
+        "S8-qty": "n",
+        "S8-tour": "u"
+      },
+      "to": {
+        "audio": "n47",
+        "desk": "n48",
+        "assist": "n49"
+      }
+    },
+    "n91": {
+      "station": "desk",
+      "bind": {
+        "N8-qty": "l",
+        "N8-tour": "d",
+        "N8-memo": "r",
+        "S2-qty": "p",
+        "S2-tour": "g",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "N2-memo": "m",
+        "S8-qty": "n",
+        "S8-tour": "u",
+        "S8-memo": "c"
+      },
+      "to": {
+        "scan": "n30",
+        "assist": "n93"
+      }
+    },
+    "n92": {
+      "station": "assist",
+      "bind": {
+        "N8-tour": "d",
+        "N8-memo": "a",
+        "S2-memo": "o",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "S8-memo": "c",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "N2-qty": "b",
+        "S8-qty": "n"
+      },
+      "to": {
+        "scan": "n94",
+        "audio": "n77"
+      }
+    },
+    "n93": {
+      "station": "assist",
+      "bind": {
+        "N8-tour": "d",
+        "N8-memo": "a",
+        "S2-memo": "o",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "S8-memo": "c",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "N2-qty": "b",
+        "S8-qty": "n"
+      },
+      "to": {
+        "scan": "n76",
+        "audio": "n77"
+      }
+    },
+    "n94": {
+      "station": "scan",
+      "bind": {
+        "N8-tour": "t",
+        "N8-memo": "a",
+        "S2-tour": "g",
+        "N2-memo": "m",
+        "S8-tour": "u",
+        "N8-qty": "l",
+        "S2-qty": "p",
+        "S2-memo": "o",
+        "N2-qty": "b",
+        "S8-qty": "n"
+      },
+      "to": {
+        "desk": "n35",
+        "print": "n36"
+      }
+    }
+  }
+}

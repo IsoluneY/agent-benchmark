@@ -1,0 +1,9 @@
+button,business,event,method,path,check_required,enter
+Conserver,reserve,submit,POST,/fr/drafts,no,yes
+Confirmer,reserve,submit,POST,/fr/book,yes,no
+Rejoindre,wait,submit,POST,/fr/wait,yes,yes
+Aperçu,wait,submit,GET,/fr/wait/preview,no,no
+Abonner,news,submit,POST,/fr/news,yes,yes
+Effacer la réservation,reserve,reset,,,,
+Effacer la liste,wait,reset,,,,
+Effacer l’infolettre,news,reset,,,,

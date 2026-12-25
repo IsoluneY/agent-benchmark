@@ -1,0 +1,8 @@
+{
+  "id": "atlas-reel-conform",
+  "revision": 2,
+  "title": "多层原片回套与显存调度",
+  "deliverable": "逐帧来源清单、质检影响区间与最低成本的原片调取单、渲染机复用计划及降配评估",
+  "tags": ["信息整合与推理", "状态与异常处理", "规划与依赖处理", "验证与完整交付"],
+  "negative_check": "replan"
+}

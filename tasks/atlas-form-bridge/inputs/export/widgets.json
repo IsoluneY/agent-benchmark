@@ -1,0 +1,17 @@
+{
+  "pill": {
+    "defaultField": "status",
+    "formatter": "status",
+    "label": "status"
+  },
+  "reason": {
+    "defaultField": "origin.status",
+    "formatter": "status",
+    "label": "retry"
+  },
+  "assetCell": {
+    "defaultField": "asset",
+    "formatter": "code",
+    "label": "asset"
+  }
+}

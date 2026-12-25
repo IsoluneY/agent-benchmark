@@ -1,0 +1,86 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": true,
+    "earned": 12,
+    "possible": 12,
+    "checks": [
+      {
+        "id": "package",
+        "passed": true,
+        "detail": "ZIP 首项、文件清单、容器及插图原件"
+      },
+      {
+        "id": "spine",
+        "passed": true,
+        "detail": "出版元数据、资源声明及线性阅读顺序"
+      },
+      {
+        "id": "body",
+        "passed": true,
+        "detail": "卷标题、选文顺序、原文与锚点命名"
+      },
+      {
+        "id": "links",
+        "passed": true,
+        "detail": "旧链接重定向、卷内外引用和图像定位"
+      },
+      {
+        "id": "notes",
+        "passed": true,
+        "detail": "脚注归卷、正文调用编号与实际目标"
+      },
+      {
+        "id": "backlinks",
+        "passed": true,
+        "detail": "逐条脚注能按顺序返回所有调用点"
+      },
+      {
+        "id": "toc",
+        "passed": true,
+        "detail": "新版双层目录和按正文出现顺序的页码表"
+      },
+      {
+        "id": "ncx",
+        "passed": true,
+        "detail": "旧版两级目录与先序播放编号"
+      },
+      {
+        "id": "matches",
+        "passed": true,
+        "detail": "各设备与各篇终校正文的最大配对数"
+      },
+      {
+        "id": "variants",
+        "passed": true,
+        "detail": "全部设备合并后按可见结果去重的精确数量"
+      },
+      {
+        "id": "coverage",
+        "passed": true,
+        "detail": "所有码点上各颜色在不同合并结果中的支持数"
+      },
+      {
+        "id": "samples",
+        "passed": true,
+        "detail": "三个代表样本的逐色 UTF-16 极大区间"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 23,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 23830,
+      "output": 59960,
+      "cacheRead": 951936,
+      "cacheWrite": 0
+    },
+    "usage_events": 22
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 290.921
+}
