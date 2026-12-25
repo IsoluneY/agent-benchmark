@@ -12,6 +12,7 @@ def main():
     commands = parser.add_subparsers(dest="command", required=True)
     auth = commands.add_parser("auth", help="保存、查看状态或清除本机 DeepSeek 凭据")
     auth.add_argument("action", choices=("set", "status", "clear"))
+    commands.add_parser("summary", help="分开汇总正式题、候选题、超时探索及其他记录")
     export = commands.add_parser("export", help="将本机运行结果整理到 results/，随题目提交")
     export.add_argument("run_directory", type=Path)
     descriptions = {
@@ -32,6 +33,11 @@ def main():
             from benchmark.credentials import manage_credentials
 
             return manage_credentials(args.action)
+        if args.command == "summary":
+            from benchmark.summary import summarize
+
+            print(json.dumps(summarize(), ensure_ascii=True, indent=2))
+            return 0
         if args.command == "export":
             from benchmark.results import export_run
 

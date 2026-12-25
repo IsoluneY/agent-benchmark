@@ -178,10 +178,12 @@ def run_baseline(task, spec, mock):
             workspace = Path(temp) / "workspace"
             agent_dir = Path(temp) / "pi-config"
             home = Path(temp) / "home"
-            for directory in (workspace, agent_dir, home):
+            scratch = Path(temp) / "scratch"
+            for directory in (workspace, agent_dir, home, scratch):
                 directory.mkdir()
             env = {**tool_env(), "PI_CODING_AGENT_DIR": str(agent_dir), "PI_TELEMETRY": "off",
-                   "HOME": str(home), "USERPROFILE": str(home)}
+                   "HOME": str(home), "USERPROFILE": str(home),
+                   "TMP": str(scratch), "TEMP": str(scratch), "TMPDIR": str(scratch)}
             observed = subprocess.check_output([node, str(PI), "--version"], cwd=workspace,
                                                env=env, text=True, timeout=20).strip()
             if observed != config["pi_version"]:
