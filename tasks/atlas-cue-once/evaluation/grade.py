@@ -45,7 +45,7 @@ const row = list[0]
 const valid = list.length === 2 && row.handler === fn && row.cue === '*' &&
   row.rank === 1 && list[1].rank === 5 &&
   list.every(x => eq(Reflect.ownKeys(x).sort(), ['cue','handler','rank']))
-row.handler = null
+if (!Object.isFrozen(row)) row.handler = null
 export default valid && eq(d.send('go',1),[2,2]) && d.entries().length === 1
 """),
     "keys": ("多个键与现场跨通道共享次数，重复按键没有空位", """
@@ -128,6 +128,30 @@ d.on('A', () => 'fixed')
 const other = bindKey(d,'B')
 export default eq(d.send('A',0), [[3,['new']],'old','fixed']) &&
   eq(d.send('A',0),[]) && eq(other(0),[])
+"""),
+    "receiver": ("灯控程序以普通函数接入，默认灯带和已绑定灯带都能工作", """
+const log = []
+function strip(name) {
+  return { show(value, cue) { log.push([name, cue, value]); return name } }
+}
+const main = strip('house')
+const booth = strip('booth')
+function light(value, cue) {
+  return (this ?? main).show(value, cue)
+}
+d.on('open', light)
+d.on('open', light.bind(booth))
+d.on('open', light, once)
+const key = bindKey(d, 'open')
+const copy = rehearse(d)
+export default eq(key(3), ['house','booth','house']) &&
+  eq(d.send('open', 6), ['house','booth']) &&
+  eq(copy.send('open', 8), ['house','booth','house']) &&
+  eq(log, [
+    ['house','open',3],['booth','open',3],['house','open',3],
+    ['house','open',6],['booth','open',6],
+    ['house','open',8],['booth','open',8],['house','open',8]
+  ])
 """),
     "legacy": ("常驻登记、取消、重复按键及错误约定保持兼容", """
 const fn = (v, c) => c + v

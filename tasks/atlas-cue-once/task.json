@@ -1,8 +1,8 @@
 {
   "id": "atlas-cue-once",
-  "revision": 1,
+  "revision": 2,
   "title": "剧场提示台的单次触发与排练隔离",
   "deliverable": "支持单次登记的提示台 ES 模块",
   "tags": ["代码开发", "事件重入", "状态隔离", "快照语义", "回归验证"],
-  "negative_check": "overlap"
+  "negative_check": "receiver"
 }
