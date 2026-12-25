@@ -37,6 +37,10 @@ def summarize(root=ROOT):
     for folder in sorted((root / "results").glob("*/*")):
         if not folder.is_dir():
             continue
+        # Git can leave nested empty workspace directories after switching branches.
+        # Still report incomplete exports when any files are present.
+        if not (folder / "config.json").exists() and not any(p.is_file() for p in folder.rglob("*")):
+            continue
         config = read_json(folder / "config.json")
         result = read_json(folder / "result.json")
         task_id = folder.parent.name

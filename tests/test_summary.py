@@ -31,6 +31,18 @@ class SummaryTests(unittest.TestCase):
         self.assertEqual(self.group(90, task=dict(self.spec, revision=2)), "excluded")
         self.assertEqual(self.group(90, baseline={"timeout_seconds": 1000}), "excluded")
 
+    def test_empty_workspace_left_after_checkout_is_not_an_export(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "configs").mkdir()
+            (root / "configs/baseline.json").write_text(json.dumps(self.base), encoding="utf-8")
+            run = root / "results/proof/old-run"
+            (run / "workspace/out").mkdir(parents=True)
+            self.assertEqual(summarize(root)["formal_runs"], 0)
+            (run / "result.json").write_text("{}", encoding="utf-8")
+            with self.assertRaises(FileNotFoundError):
+                summarize(root)
+
     def test_every_valid_run_counts_and_no_slow_run_counts(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
