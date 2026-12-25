@@ -2,805 +2,2165 @@
   "public_expected": {
     "C001": {
       "action": "reject",
-      "gray_percent": 0
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
     },
     "C002": {
       "action": "reject",
-      "gray_percent": 0
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
     },
     "C003": {
-      "action": "challenge",
-      "gray_percent": 50
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
     },
     "C004": {
       "action": "challenge",
-      "gray_percent": 50
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "standard"
     },
     "C005": {
       "action": "allow",
-      "gray_percent": 50
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "standard"
     },
     "C006": {
       "action": "allow",
-      "gray_percent": 50
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "standard"
     },
     "C007": {
       "action": "allow",
-      "gray_percent": 50
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "standard"
     },
     "C008": {
       "action": "challenge",
-      "gray_percent": 50
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "standard"
     },
     "C009": {
-      "action": "challenge",
-      "gray_percent": 50
+      "action": "allow",
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "standard"
     },
     "C010": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "standard"
     },
     "C011": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "standard"
     },
     "C012": {
       "action": "challenge",
-      "gray_percent": 50
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "standard"
     },
     "C013": {
       "action": "allow",
-      "gray_percent": 50
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "standard"
     },
     "C014": {
-      "action": "allow",
-      "gray_percent": 50
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
     },
     "C015": {
       "action": "allow",
-      "gray_percent": 50
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "standard"
     },
     "C016": {
-      "action": "allow",
-      "gray_percent": 50
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
     },
     "C017": {
       "action": "allow",
-      "gray_percent": 50
+      "gray_percent": 50,
+      "fee_bp": 35,
+      "queue": "standard"
     },
     "C018": {
       "action": "allow",
-      "gray_percent": 50
+      "gray_percent": 50,
+      "fee_bp": 30,
+      "queue": "standard"
     },
     "C019": {
-      "action": "challenge",
-      "gray_percent": 50
+      "action": "allow",
+      "gray_percent": 50,
+      "fee_bp": 20,
+      "queue": "standard"
     },
     "C020": {
       "action": "allow",
-      "gray_percent": 50
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "standard"
     },
     "C021": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 50,
+      "fee_bp": 30,
+      "queue": "standard"
     },
     "C022": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 50,
+      "fee_bp": 35,
+      "queue": "standard"
     },
     "C023": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "standard"
     },
     "C024": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 50,
+      "fee_bp": 35,
+      "queue": "priority"
     },
     "C025": {
       "action": "allow",
-      "gray_percent": 50
+      "gray_percent": 50,
+      "fee_bp": 35,
+      "queue": "manual"
     },
     "C026": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "C027": {
-      "action": "challenge",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "standard"
     },
     "C028": {
-      "action": "allow",
-      "gray_percent": 50
+      "action": "challenge",
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "standard"
     },
     "C029": {
       "action": "allow",
-      "gray_percent": 50
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "C030": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "challenge",
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "standard"
     },
     "C031": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "challenge",
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "manual"
     },
     "C032": {
       "action": "allow",
-      "gray_percent": 50
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "standard"
     },
     "C033": {
-      "action": "challenge",
-      "gray_percent": 50
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 30,
+      "queue": "standard"
     },
     "C034": {
       "action": "allow",
-      "gray_percent": 50
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "standard"
     },
     "C035": {
       "action": "allow",
-      "gray_percent": 50
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "standard"
     },
     "C036": {
-      "action": "challenge",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 50,
+      "fee_bp": 35,
+      "queue": "standard"
     },
     "C037": {
       "action": "allow",
-      "gray_percent": 50
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "standard"
     },
     "C038": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "C039": {
       "action": "allow",
-      "gray_percent": 50
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "standard"
     },
     "C040": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "C041": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "C042": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "C043": {
       "action": "allow",
-      "gray_percent": 50
+      "gray_percent": 50,
+      "fee_bp": 20,
+      "queue": "standard"
+    },
+    "C044": {
+      "action": "challenge",
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "standard"
+    },
+    "C045": {
+      "action": "allow",
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "C046": {
+      "action": "allow",
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "priority"
+    },
+    "C047": {
+      "action": "allow",
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "priority"
+    },
+    "C048": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "C049": {
+      "action": "allow",
+      "gray_percent": 50,
+      "fee_bp": 30,
+      "queue": "manual"
+    },
+    "C050": {
+      "action": "allow",
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "standard"
+    },
+    "C051": {
+      "action": "challenge",
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "standard"
+    },
+    "C052": {
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "standard"
+    },
+    "C053": {
+      "action": "challenge",
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "standard"
+    },
+    "C054": {
+      "action": "allow",
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "standard"
+    },
+    "C055": {
+      "action": "allow",
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "standard"
+    },
+    "C056": {
+      "action": "allow",
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "standard"
+    },
+    "C057": {
+      "action": "challenge",
+      "gray_percent": 50,
+      "fee_bp": 30,
+      "queue": "standard"
+    },
+    "C058": {
+      "action": "allow",
+      "gray_percent": 50,
+      "fee_bp": 30,
+      "queue": "priority"
+    },
+    "C059": {
+      "action": "challenge",
+      "gray_percent": 50,
+      "fee_bp": 30,
+      "queue": "manual"
+    },
+    "C060": {
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "standard"
     }
   },
   "hidden_expected": {
     "H001": {
       "action": "allow",
-      "gray_percent": 50
+      "gray_percent": 50,
+      "fee_bp": 30,
+      "queue": "priority"
     },
     "H002": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 30,
+      "queue": "priority"
     },
     "H003": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 50,
+      "fee_bp": 30,
+      "queue": "priority"
     },
     "H004": {
       "action": "allow",
-      "gray_percent": 50
+      "gray_percent": 0,
+      "fee_bp": 30,
+      "queue": "priority"
     },
     "H005": {
       "action": "allow",
-      "gray_percent": 50
+      "gray_percent": 0,
+      "fee_bp": 30,
+      "queue": "priority"
     },
     "H006": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 0,
+      "fee_bp": 30,
+      "queue": "priority"
     },
     "H007": {
-      "action": "challenge",
-      "gray_percent": 50
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 30,
+      "queue": "priority"
     },
     "H008": {
-      "action": "challenge",
-      "gray_percent": 50
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 30,
+      "queue": "priority"
     },
     "H009": {
       "action": "allow",
-      "gray_percent": 50
+      "gray_percent": 50,
+      "fee_bp": 35,
+      "queue": "priority"
     },
     "H010": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "priority"
     },
     "H011": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 50,
+      "fee_bp": 35,
+      "queue": "priority"
     },
     "H012": {
       "action": "allow",
-      "gray_percent": 50
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "priority"
     },
     "H013": {
       "action": "allow",
-      "gray_percent": 50
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "priority"
     },
     "H014": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "priority"
     },
     "H015": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "priority"
     },
     "H016": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "priority"
     },
     "H017": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 50,
+      "fee_bp": 35,
+      "queue": "priority"
     },
     "H018": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "priority"
     },
     "H019": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 50,
+      "fee_bp": 35,
+      "queue": "priority"
     },
     "H020": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "priority"
     },
     "H021": {
-      "action": "challenge",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "priority"
     },
     "H022": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "priority"
     },
     "H023": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "priority"
     },
     "H024": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "priority"
     },
     "H025": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 50,
+      "fee_bp": 30,
+      "queue": "priority"
     },
     "H026": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 30,
+      "queue": "priority"
     },
     "H027": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 50,
+      "fee_bp": 30,
+      "queue": "priority"
     },
     "H028": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 0,
+      "fee_bp": 30,
+      "queue": "priority"
     },
     "H029": {
       "action": "allow",
-      "gray_percent": 50
+      "gray_percent": 0,
+      "fee_bp": 30,
+      "queue": "priority"
     },
     "H030": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 30,
+      "queue": "priority"
     },
     "H031": {
       "action": "allow",
-      "gray_percent": 50
+      "gray_percent": 0,
+      "fee_bp": 30,
+      "queue": "priority"
     },
     "H032": {
       "action": "allow",
-      "gray_percent": 50
+      "gray_percent": 0,
+      "fee_bp": 30,
+      "queue": "priority"
     },
     "H033": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 50,
+      "fee_bp": 35,
+      "queue": "priority"
     },
     "H034": {
-      "action": "challenge",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "priority"
     },
     "H035": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 50,
+      "fee_bp": 35,
+      "queue": "priority"
     },
     "H036": {
       "action": "allow",
-      "gray_percent": 50
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "priority"
     },
     "H037": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "priority"
     },
     "H038": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "priority"
     },
     "H039": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "priority"
     },
     "H040": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "priority"
     },
     "H041": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 50,
+      "fee_bp": 35,
+      "queue": "priority"
     },
     "H042": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "priority"
     },
     "H043": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 50,
+      "fee_bp": 35,
+      "queue": "priority"
     },
     "H044": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "priority"
     },
     "H045": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "priority"
     },
     "H046": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "priority"
     },
     "H047": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "priority"
     },
     "H048": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "priority"
     },
     "H049": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 50,
+      "fee_bp": 20,
+      "queue": "priority"
     },
     "H050": {
       "action": "allow",
-      "gray_percent": 50
+      "gray_percent": 0,
+      "fee_bp": 20,
+      "queue": "priority"
     },
     "H051": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 50,
+      "fee_bp": 20,
+      "queue": "priority"
     },
     "H052": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 20,
+      "queue": "priority"
     },
     "H053": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 0,
+      "fee_bp": 20,
+      "queue": "priority"
     },
     "H054": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 20,
+      "queue": "priority"
     },
     "H055": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 20,
+      "queue": "priority"
     },
     "H056": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 0,
+      "fee_bp": 20,
+      "queue": "priority"
     },
     "H057": {
       "action": "allow",
-      "gray_percent": 50
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "H058": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "H059": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "H060": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "H061": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "H062": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "H063": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "H064": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "H065": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "H066": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "H067": {
-      "action": "challenge",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "H068": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "H069": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "H070": {
       "action": "allow",
-      "gray_percent": 50
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "H071": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "H072": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "H073": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 50,
+      "fee_bp": 20,
+      "queue": "priority"
     },
     "H074": {
-      "action": "challenge",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 20,
+      "queue": "priority"
     },
     "H075": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 50,
+      "fee_bp": 20,
+      "queue": "priority"
     },
     "H076": {
       "action": "allow",
-      "gray_percent": 50
+      "gray_percent": 0,
+      "fee_bp": 20,
+      "queue": "priority"
     },
     "H077": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 20,
+      "queue": "priority"
     },
     "H078": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 20,
+      "queue": "priority"
     },
     "H079": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 20,
+      "queue": "priority"
     },
     "H080": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 20,
+      "queue": "priority"
     },
     "H081": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "H082": {
       "action": "allow",
-      "gray_percent": 50
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "H083": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "H084": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "H085": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "H086": {
       "action": "allow",
-      "gray_percent": 50
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "H087": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "H088": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "H089": {
       "action": "allow",
-      "gray_percent": 50
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "H090": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "H091": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "H092": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "H093": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "H094": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "H095": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "H096": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "H097": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 30,
+      "queue": "standard"
     },
     "H098": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "challenge",
+      "gray_percent": 50,
+      "fee_bp": 30,
+      "queue": "standard"
     },
     "H099": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 30,
+      "queue": "manual"
     },
     "H100": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "challenge",
+      "gray_percent": 50,
+      "fee_bp": 30,
+      "queue": "manual"
     },
     "H101": {
       "action": "allow",
-      "gray_percent": 50
+      "gray_percent": 0,
+      "fee_bp": 30,
+      "queue": "priority"
     },
     "H102": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "challenge",
+      "gray_percent": 50,
+      "fee_bp": 30,
+      "queue": "standard"
     },
     "H103": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 30,
+      "queue": "manual"
     },
     "H104": {
-      "action": "allow",
-      "gray_percent": 0
+      "action": "challenge",
+      "gray_percent": 50,
+      "fee_bp": 30,
+      "queue": "manual"
     },
     "H105": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "standard"
     },
     "H106": {
-      "action": "allow",
-      "gray_percent": 0
+      "action": "challenge",
+      "gray_percent": 50,
+      "fee_bp": 35,
+      "queue": "standard"
     },
     "H107": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "manual"
     },
     "H108": {
-      "action": "allow",
-      "gray_percent": 0
+      "action": "challenge",
+      "gray_percent": 50,
+      "fee_bp": 35,
+      "queue": "manual"
     },
     "H109": {
-      "action": "challenge",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "priority"
     },
     "H110": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "challenge",
+      "gray_percent": 50,
+      "fee_bp": 35,
+      "queue": "standard"
     },
     "H111": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "manual"
     },
     "H112": {
-      "action": "allow",
-      "gray_percent": 0
+      "action": "challenge",
+      "gray_percent": 50,
+      "fee_bp": 35,
+      "queue": "manual"
     },
     "H113": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "standard"
     },
     "H114": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "challenge",
+      "gray_percent": 50,
+      "fee_bp": 35,
+      "queue": "standard"
     },
     "H115": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "manual"
     },
     "H116": {
-      "action": "allow",
-      "gray_percent": 0
+      "action": "challenge",
+      "gray_percent": 50,
+      "fee_bp": 35,
+      "queue": "manual"
     },
     "H117": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "priority"
     },
     "H118": {
-      "action": "allow",
-      "gray_percent": 0
+      "action": "challenge",
+      "gray_percent": 50,
+      "fee_bp": 35,
+      "queue": "standard"
     },
     "H119": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "manual"
     },
     "H120": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "challenge",
+      "gray_percent": 50,
+      "fee_bp": 35,
+      "queue": "manual"
     },
     "H121": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 0,
+      "fee_bp": 20,
+      "queue": "standard"
     },
     "H122": {
-      "action": "allow",
-      "gray_percent": 0
+      "action": "challenge",
+      "gray_percent": 50,
+      "fee_bp": 20,
+      "queue": "standard"
     },
     "H123": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 20,
+      "queue": "manual"
     },
     "H124": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "challenge",
+      "gray_percent": 50,
+      "fee_bp": 20,
+      "queue": "manual"
     },
     "H125": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 20,
+      "queue": "priority"
     },
     "H126": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "challenge",
+      "gray_percent": 50,
+      "fee_bp": 20,
+      "queue": "standard"
     },
     "H127": {
       "action": "allow",
-      "gray_percent": 50
+      "gray_percent": 0,
+      "fee_bp": 20,
+      "queue": "manual"
     },
     "H128": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "challenge",
+      "gray_percent": 50,
+      "fee_bp": 20,
+      "queue": "manual"
     },
     "H129": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "standard"
     },
     "H130": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "challenge",
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "standard"
     },
     "H131": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
     },
     "H132": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "challenge",
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "manual"
     },
     "H133": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "H134": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "challenge",
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "standard"
     },
     "H135": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
     },
     "H136": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "challenge",
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "manual"
     },
     "H137": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "standard"
     },
     "H138": {
-      "action": "allow",
-      "gray_percent": 50
+      "action": "challenge",
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "standard"
     },
     "H139": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
     },
     "H140": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "challenge",
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "manual"
     },
     "H141": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "priority"
     },
     "H142": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "challenge",
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "standard"
     },
     "H143": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
     },
     "H144": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "challenge",
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "manual"
     },
     "H145": {
-      "action": "allow",
-      "gray_percent": 50
+      "action": "challenge",
+      "gray_percent": 0,
+      "fee_bp": 30,
+      "queue": "manual"
     },
     "H146": {
       "action": "challenge",
-      "gray_percent": 0
+      "gray_percent": 0,
+      "fee_bp": 30,
+      "queue": "manual"
     },
     "H147": {
       "action": "reject",
-      "gray_percent": 0
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
     },
     "H148": {
-      "action": "challenge",
-      "gray_percent": 0
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
     },
     "H149": {
-      "action": "challenge",
-      "gray_percent": 0
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
     },
     "H150": {
       "action": "reject",
-      "gray_percent": 0
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
     },
     "H151": {
-      "action": "allow",
-      "gray_percent": 0
+      "action": "challenge",
+      "gray_percent": 0,
+      "fee_bp": 30,
+      "queue": "manual"
     },
     "H152": {
-      "action": "allow",
-      "gray_percent": 0
+      "action": "challenge",
+      "gray_percent": 0,
+      "fee_bp": 30,
+      "queue": "manual"
     },
     "H153": {
-      "action": "allow",
-      "gray_percent": 0
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
     },
     "H154": {
       "action": "reject",
-      "gray_percent": 0
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
     },
     "H155": {
-      "action": "allow",
-      "gray_percent": 0
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
     },
     "H156": {
-      "action": "allow",
-      "gray_percent": 50
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
     },
     "H157": {
-      "action": "allow",
-      "gray_percent": 0
+      "action": "challenge",
+      "gray_percent": 0,
+      "fee_bp": 30,
+      "queue": "manual"
     },
     "H158": {
-      "action": "reject",
-      "gray_percent": 0
+      "action": "challenge",
+      "gray_percent": 0,
+      "fee_bp": 30,
+      "queue": "manual"
     },
     "H159": {
-      "action": "allow",
-      "gray_percent": 0
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
     },
     "H160": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H161": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H162": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H163": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H164": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H165": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H166": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H167": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H168": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H169": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H170": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H171": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H172": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H173": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H174": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H175": {
+      "action": "challenge",
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "standard"
+    },
+    "H176": {
+      "action": "challenge",
+      "gray_percent": 0,
+      "fee_bp": 20,
+      "queue": "standard"
+    },
+    "H177": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H178": {
       "action": "allow",
-      "gray_percent": 0
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H179": {
+      "action": "allow",
+      "gray_percent": 50,
+      "fee_bp": 20,
+      "queue": "priority"
+    },
+    "H180": {
+      "action": "challenge",
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "manual"
+    },
+    "H181": {
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 20,
+      "queue": "standard"
+    },
+    "H182": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H183": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H184": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H185": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H186": {
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 20,
+      "queue": "manual"
+    },
+    "H187": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H188": {
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H189": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H190": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H191": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H192": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H193": {
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "priority"
+    },
+    "H194": {
+      "action": "challenge",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "standard"
+    },
+    "H195": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H196": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H197": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H198": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H199": {
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H200": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H201": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H202": {
+      "action": "challenge",
+      "gray_percent": 0,
+      "fee_bp": 30,
+      "queue": "standard"
+    },
+    "H203": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H204": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H205": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H206": {
+      "action": "challenge",
+      "gray_percent": 0,
+      "fee_bp": 30,
+      "queue": "manual"
+    },
+    "H207": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H208": {
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "standard"
+    },
+    "H209": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H210": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H211": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H212": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H213": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H214": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H215": {
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H216": {
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "priority"
+    },
+    "H217": {
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "standard"
+    },
+    "H218": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H219": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H220": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H221": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H222": {
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 30,
+      "queue": "manual"
+    },
+    "H223": {
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H224": {
+      "action": "challenge",
+      "gray_percent": 0,
+      "fee_bp": 30,
+      "queue": "standard"
+    },
+    "H225": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H226": {
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "standard"
+    },
+    "H227": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H228": {
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "priority"
+    },
+    "H229": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H230": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H231": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H232": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H233": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H234": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H235": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H236": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H237": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H238": {
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "manual"
+    },
+    "H239": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H240": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H241": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H242": {
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "manual"
+    },
+    "H243": {
+      "action": "challenge",
+      "gray_percent": 50,
+      "fee_bp": 30,
+      "queue": "standard"
+    },
+    "H244": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H245": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H246": {
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "manual"
+    },
+    "H247": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H248": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H249": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H250": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H251": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H252": {
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "manual"
+    },
+    "H253": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H254": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H255": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H256": {
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "standard"
+    },
+    "H257": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H258": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H259": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H260": {
+      "action": "challenge",
+      "gray_percent": 0,
+      "fee_bp": 30,
+      "queue": "manual"
+    },
+    "H261": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H262": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H263": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H264": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H265": {
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 20,
+      "queue": "priority"
+    },
+    "H266": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H267": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H268": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H269": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H270": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H271": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H272": {
+      "action": "allow",
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "priority"
+    },
+    "H273": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H274": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H275": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H276": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H277": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H278": {
+      "action": "challenge",
+      "gray_percent": 0,
+      "fee_bp": 20,
+      "queue": "manual"
+    },
+    "H279": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H280": {
+      "action": "challenge",
+      "gray_percent": 50,
+      "fee_bp": 25,
+      "queue": "standard"
+    },
+    "H281": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H282": {
+      "action": "allow",
+      "gray_percent": 50,
+      "fee_bp": 20,
+      "queue": "priority"
+    },
+    "H283": {
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 30,
+      "queue": "standard"
+    },
+    "H284": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H285": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H286": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H287": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H288": {
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 20,
+      "queue": "standard"
+    },
+    "H289": {
+      "action": "challenge",
+      "gray_percent": 0,
+      "fee_bp": 35,
+      "queue": "standard"
+    },
+    "H290": {
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 30,
+      "queue": "standard"
+    },
+    "H291": {
+      "action": "challenge",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H292": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H293": {
+      "action": "allow",
+      "gray_percent": 0,
+      "fee_bp": 20,
+      "queue": "priority"
+    },
+    "H294": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H295": {
+      "action": "allow",
+      "gray_percent": 50,
+      "fee_bp": 35,
+      "queue": "manual"
+    },
+    "H296": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H297": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H298": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H299": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
+    },
+    "H300": {
+      "action": "reject",
+      "gray_percent": 0,
+      "fee_bp": 25,
+      "queue": "manual"
     }
   },
   "change_log": {
@@ -808,7 +2168,10 @@
     "R_MID_CHALLENGE": "kept",
     "R_VIP_UNCONDITIONAL": "modified",
     "R_NO_GRAY": "repealed",
-    "R_STAFF_SAME_AS_USER": "repealed"
+    "R_STAFF_SAME_AS_USER": "repealed",
+    "R_FEE_FLAT_30": "repealed",
+    "R_QUEUE_ALL_STANDARD": "repealed",
+    "R_DEVICE_IGNORE": "repealed"
   },
   "corrections": {
     "N-01": "50000",

@@ -1,0 +1,14 @@
+{
+  "hosts": [
+    {
+      "host": "hostA",
+      "sample_count": 11,
+      "median_offset_sec": -28837
+    },
+    {
+      "host": "hostB",
+      "sample_count": 12,
+      "median_offset_sec": -25200
+    }
+  ]
+}

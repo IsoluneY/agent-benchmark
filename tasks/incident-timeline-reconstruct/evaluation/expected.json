@@ -9,6 +9,20 @@
     "error_rate_bp": 100,
     "p_level": "P3"
   },
+  "clock_offsets": {
+    "hosts": [
+      {
+        "host": "hostA",
+        "sample_count": 11,
+        "median_offset_sec": -28837
+      },
+      {
+        "host": "hostB",
+        "sample_count": 12,
+        "median_offset_sec": -25200
+      }
+    ]
+  },
   "alerts_clean": [
     {
       "fingerprint": "fp_bg_0",
@@ -84,7 +98,7 @@
     }
   ],
   "corrections": {
-    "N-01": "28800",
+    "N-01": "300",
     "N-02": "100",
     "N-03": "3600"
   }

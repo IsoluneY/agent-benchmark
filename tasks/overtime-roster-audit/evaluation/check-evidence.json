@@ -2,13 +2,13 @@
   "verified": true,
   "reference.py": {
     "passed": true,
-    "earned": 8,
-    "possible": 8,
+    "earned": 9,
+    "possible": 9,
     "checks": [
       {
         "id": "inputs_preserved",
         "passed": true,
-        "detail": "inputs file set and bytes match"
+        "detail": "inputs preserved"
       },
       {
         "id": "fact_corrections",
@@ -18,7 +18,7 @@
       {
         "id": "payroll_minutes",
         "passed": true,
-        "detail": "payroll minute fields match"
+        "detail": "payroll minutes and missing-punch exceptions match"
       },
       {
         "id": "payroll_pay",
@@ -28,34 +28,39 @@
       {
         "id": "night_allowance",
         "passed": true,
-        "detail": "night allowance matches"
+        "detail": "night allowances match"
       },
       {
-        "id": "exceptions",
+        "id": "backfill_feasibility",
         "passed": true,
-        "detail": "exceptions match"
+        "detail": "all backfill hard constraints and row costs valid"
+      },
+      {
+        "id": "backfill_optimal_cost",
+        "passed": true,
+        "detail": "candidate and summary equal independent minimum 115560"
       },
       {
         "id": "summary_totals",
         "passed": true,
-        "detail": "non-night summary totals match"
+        "detail": "payroll summary totals match"
       },
       {
         "id": "cross_artifact_consistency",
         "passed": true,
-        "detail": "all internal totals and pay formulas consistent"
+        "detail": "all artifacts internally consistent; payroll and backfill costs remain separate"
       }
     ]
   },
   "negative.py": {
     "passed": false,
-    "earned": 7,
-    "possible": 8,
+    "earned": 8,
+    "possible": 9,
     "checks": [
       {
         "id": "inputs_preserved",
         "passed": true,
-        "detail": "inputs file set and bytes match"
+        "detail": "inputs preserved"
       },
       {
         "id": "fact_corrections",
@@ -65,7 +70,7 @@
       {
         "id": "payroll_minutes",
         "passed": true,
-        "detail": "payroll minute fields match"
+        "detail": "payroll minutes and missing-punch exceptions match"
       },
       {
         "id": "payroll_pay",
@@ -74,23 +79,28 @@
       },
       {
         "id": "night_allowance",
-        "passed": false,
-        "detail": "night_allowance_cents or total_night_allowance_cents mismatch"
+        "passed": true,
+        "detail": "night allowances match"
       },
       {
-        "id": "exceptions",
+        "id": "backfill_feasibility",
         "passed": true,
-        "detail": "exceptions match"
+        "detail": "all backfill hard constraints and row costs valid"
+      },
+      {
+        "id": "backfill_optimal_cost",
+        "passed": false,
+        "detail": "candidate/summary 157200/157200 != minimum 115560"
       },
       {
         "id": "summary_totals",
         "passed": true,
-        "detail": "non-night summary totals match"
+        "detail": "payroll summary totals match"
       },
       {
         "id": "cross_artifact_consistency",
         "passed": true,
-        "detail": "all internal totals and pay formulas consistent"
+        "detail": "all artifacts internally consistent; payroll and backfill costs remain separate"
       }
     ]
   }

@@ -1,0 +1,61 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": false,
+    "earned": 6,
+    "possible": 7,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "inputs/ 文件集合与字节保持原样"
+      },
+      {
+        "id": "deliverable_schema",
+        "passed": true,
+        "detail": "交付文件集合、policy DSL 结构与 CSV/JSON 结构合法"
+      },
+      {
+        "id": "policy_public_vectors",
+        "passed": true,
+        "detail": "公开向量 全部 40 个向量决策正确"
+      },
+      {
+        "id": "policy_hidden_vectors",
+        "passed": true,
+        "detail": "隐藏向量 全部 160 个向量决策正确"
+      },
+      {
+        "id": "change_log_status",
+        "passed": false,
+        "detail": "rule_id=R_STAFF_SAME_AS_USER status 错误: repealed"
+      },
+      {
+        "id": "fact_corrections",
+        "passed": true,
+        "detail": "3 处客观事实错误纠正值全部精确正确"
+      },
+      {
+        "id": "cross_artifact_consistency",
+        "passed": true,
+        "detail": "test_results.json 与候选 policy 对公开集实跑结果完全一致"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 2,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 7985,
+      "output": 3599,
+      "cacheRead": 16384,
+      "cacheWrite": 0
+    },
+    "usage_events": 3
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 14.425
+}

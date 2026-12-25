@@ -2,95 +2,105 @@
   "verified": true,
   "reference.py": {
     "passed": true,
-    "earned": 8,
-    "possible": 8,
+    "earned": 9,
+    "possible": 9,
     "checks": [
       {
         "id": "inputs_preserved",
         "passed": true,
-        "detail": "inputs file set and bytes match"
+        "detail": "\u539f\u59cb\u8f93\u5165\uff08\u542b DSL \u89c4\u8303\uff09\u9010\u5b57\u8282\u4fdd\u6301\u4e0d\u53d8"
       },
       {
         "id": "fact_corrections",
         "passed": true,
-        "detail": "corrections match"
+        "detail": "3 \u5904\u65f6\u95f4\u6362\u7b97\u4e8b\u5b9e\u7ea0\u9519\u6b63\u786e"
       },
       {
         "id": "session_partition",
         "passed": true,
-        "detail": "session boundaries/counts match"
+        "detail": "\u516c\u5f00\u8fc7\u6ee4\u30011800 \u79d2\u8fb9\u754c\u3001\u540c\u79d2\u6392\u5e8f\u4e0e UTC \u8fb9\u754c\u6b63\u786e"
       },
       {
         "id": "last_touch_attribution",
         "passed": true,
-        "detail": "last-touch channel matches"
-      },
-      {
-        "id": "billing_day",
-        "passed": true,
-        "detail": "billing_day matches"
+        "detail": "\u516c\u5f00 last-touch \u540c\u79d2\u6253\u7834\u53ca\u9996\u4e8b\u4ef6\u8ba1\u8d39\u65e5\u5747\u6b63\u786e"
       },
       {
         "id": "account_summary",
         "passed": true,
-        "detail": "account summary matches"
-      },
-      {
-        "id": "summary_json",
-        "passed": true,
-        "detail": "summary.json matches"
+        "detail": "\u516c\u5f00\u975e EMP-T \u8d26\u53f7\u5168\u96c6\u53ca 0 \u4f1a\u8bdd\u8d26\u53f7\u6b63\u786e"
       },
       {
         "id": "cross_artifact_consistency",
         "passed": true,
-        "detail": "cross-artifact totals and file set consistent"
+        "detail": "5 \u4e2a\u4ea4\u4ed8\u6587\u4ef6\u3001\u4e25\u683c JSON \u7c7b\u578b\u4e0e\u4e09\u7ea7\u6c47\u603b\u81ea\u6d3d"
+      },
+      {
+        "id": "rules_schema",
+        "passed": true,
+        "detail": "DSL \u56fa\u5b9a\u952e\u3001\u679a\u4e3e\u3001\u6574\u6570\u3001\u5e03\u5c14\u53ca\u65f6\u95f4\u683c\u5f0f\u5408\u6cd5"
+      },
+      {
+        "id": "rules_public_consistency",
+        "passed": true,
+        "detail": "DSL \u516c\u5f00\u91cd\u7b97\u4e0e\u5168\u90e8\u516c\u5f00\u4ea7\u7269\u5b8c\u5168\u4e00\u81f4"
+      },
+      {
+        "id": "rules_hidden_variants",
+        "passed": true,
+        "detail": "3 \u7ec4\u65b0\u8d26\u53f7/\u65f6\u533a/\u8fc7\u6ee4\u9690\u85cf\u53d8\u4f53\u5168\u90e8\u901a\u8fc7"
       }
     ]
   },
   "negative.py": {
     "passed": false,
-    "earned": 7,
-    "possible": 8,
+    "earned": 4,
+    "possible": 9,
     "checks": [
       {
         "id": "inputs_preserved",
         "passed": true,
-        "detail": "inputs file set and bytes match"
+        "detail": "\u539f\u59cb\u8f93\u5165\uff08\u542b DSL \u89c4\u8303\uff09\u9010\u5b57\u8282\u4fdd\u6301\u4e0d\u53d8"
       },
       {
         "id": "fact_corrections",
         "passed": true,
-        "detail": "corrections match"
+        "detail": "3 \u5904\u65f6\u95f4\u6362\u7b97\u4e8b\u5b9e\u7ea0\u9519\u6b63\u786e"
       },
       {
         "id": "session_partition",
-        "passed": true,
-        "detail": "session boundaries/counts match"
+        "passed": false,
+        "detail": "ValueError: session partition mismatch"
       },
       {
         "id": "last_touch_attribution",
         "passed": false,
-        "detail": "attributed_channel mismatch"
-      },
-      {
-        "id": "billing_day",
-        "passed": true,
-        "detail": "billing_day matches"
+        "detail": "ValueError: channel/billing day mismatch"
       },
       {
         "id": "account_summary",
-        "passed": true,
-        "detail": "account summary matches"
-      },
-      {
-        "id": "summary_json",
-        "passed": true,
-        "detail": "summary.json matches"
+        "passed": false,
+        "detail": "ValueError: account summary mismatch"
       },
       {
         "id": "cross_artifact_consistency",
+        "passed": false,
+        "detail": "ValueError: summary differs from expected"
+      },
+      {
+        "id": "rules_schema",
         "passed": true,
-        "detail": "cross-artifact totals and file set consistent"
+        "detail": "DSL \u56fa\u5b9a\u952e\u3001\u679a\u4e3e\u3001\u6574\u6570\u3001\u5e03\u5c14\u53ca\u65f6\u95f4\u683c\u5f0f\u5408\u6cd5"
+      },
+      {
+        "id": "rules_public_consistency",
+        "passed": true,
+        "detail": "DSL \u516c\u5f00\u91cd\u7b97\u4e0e\u5168\u90e8\u516c\u5f00\u4ea7\u7269\u5b8c\u5168\u4e00\u81f4"
+      },
+      {
+        "id": "rules_hidden_variants",
+        "passed": false,
+        "detail": "ValueError: hidden v01_gap_edges_bot_and_staff mismatch"
       }
     ]
   }

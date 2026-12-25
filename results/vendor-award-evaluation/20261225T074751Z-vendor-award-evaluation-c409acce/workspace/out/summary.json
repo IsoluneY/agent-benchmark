@@ -1,0 +1,15 @@
+{
+  "track_count": 4,
+  "awarded_track_count": 3,
+  "failed_tracks": [
+    "ops"
+  ],
+  "total_awardee_rows": 3,
+  "objective_value_cp": 2900000,
+  "per_track_value_cp": {
+    "java": 970000,
+    "frontend": 960000,
+    "qa": 970000,
+    "ops": 0
+  }
+}

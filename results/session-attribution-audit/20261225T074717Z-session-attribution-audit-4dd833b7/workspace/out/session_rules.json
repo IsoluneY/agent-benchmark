@@ -1,0 +1,18 @@
+{
+  "gap_seconds": 1800,
+  "gap_inclusive": true,
+  "attribution": "last_touch",
+  "attribution_tiebreak": "event_id_max",
+  "filters": {
+    "bot_flag": "1",
+    "staff_prefix": "EMP-T",
+    "user_tag_suffix": "_test"
+  },
+  "billing_day_offset_seconds": 28800,
+  "billing_day_anchor": "first_event",
+  "zero_session_accounts": true,
+  "timestamp_formats": [
+    "YYYY-MM-DDTHH:MM:SSZ",
+    "YYYY-MM-DDTHH:MM:SS+08:00"
+  ]
+}

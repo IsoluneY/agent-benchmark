@@ -2,41 +2,47 @@
 
 ## 出题动机
 
-教培消课与退费涉及多版本教务规则叠加与精细边界：打卡去重（先 `teacher_signed=="true"`，再最早 `checkin_time`，再 `checkin_id` 字典序，且未签退胜出记录扣 0）、临时请假与提前分钟开闭边界、病假凭证豁免（含空白凭证处理）、A→B→C 的扣课池顺序反复（先买后赠 → 先赠后买 → 恢复先买后赠）与时间序逐条消耗购买/赠送池、服务费元转分与按购买半课时摊分单价、以及 80% 严格超过才收违约金的整数交叉相乘判定与 `approved`/`pending` 分表。三份正式通知 `N-01`、`N-02`、`N-03` 分别含 `1 元=10 分`、`5%=50 bp`、4 小时=`120 分钟` 的括号换算错误，半成品则按先赠后买、病假也扣和错误去重生成。全部学员与打卡记录均为原创合成数据，无真实私人信息，可公开分享。使用 AI 辅助生成输入与脚本，经独立脚本和 `bench.py check` 验证。
+教培消课与退费需要合并多版本规则，并处理签退优先去重、病假凭证空白、240 分钟临界、购买/赠送池按时间序消耗、服务费元转分、80% 严格阈值和 approved/pending 分流。rev2 要求把这些终态规则编码为固定 schema DSL，再同时交付公开计算产物，防止只对约 1500 行公开打卡硬算。全部学员、课包与打卡均为原创合成数据，无真实私人信息；使用 AI 辅助生成输入与脚本，经独立脚本和 `bench.py check` 验证。
 
 ## 验收设计
 
-`task.json` 的 `negative_check` 为 `sick_leave_exemption`。`grade.py` 共 8 个 check（独立 `try/except Exception` 包裹，不 import `reference`，不执行候选脚本）：
+`grade.py` 自带独立求值器，不 import reference。共 9 个 check：
 
-1. `inputs_preserved`：`workspace/inputs` 文件集合与字节和原 `inputs/` 完全一致。
-2. `fact_corrections`：`corrections.csv` 恰好 3 行、`ref_id` 集合恰为 `{"N-01","N-02","N-03"}` 且无重复，`corrected_value` 精确等于 `"100"`、`"500"`、`"240"` 且无前导零/正号。同时纳入规定 `out/` 文件集合。
-3. `consumption_usage`：`consumption.csv` 的 `student_id, purchased_total_half, used_purchased_half, used_gift_half, remaining_purchased_half, remaining_gift_half` 与期望一致（检验去重、`normal`/`trial` 扣减、先买后赠及按时间序消耗两个池）。
-4. `sick_leave_exemption`（`negative_check`）：独立筛出输入中所有含病假记录（`leave_type=="sick"`）的学员集合（共 53 人，夹具断言不少于 10 人），校验其 `consumption.csv` 中 `student_id, leave_deduct_half` 与期望一致，独立检验病假豁免与凭证 `strip()` 判空规则。
-5. `refunds_approved`：`refunds_approved.csv` 全部 4 列与期望一致（检验仅 approved 入选、单价元转分与 `ROUND_HALF_UP`、80% 严格超过违约金触发与计算）。
-6. `refunds_pending`：`refunds_pending.csv` 全部 4 列与期望一致（检验 pending 单独列示并按同一公式预估）。
-7. `summary_json`：`summary.json` 与期望 `strict_equal`（严格类型、精确键集合），拒绝重复 JSON 键。
-8. `cross_artifact_consistency`：`out/` 下条目集合恰为 5 个规定文件；`consumption.csv` 剩余池与总池/已耗自洽且非负；`refunds_approved.csv`/`refunds_pending.csv` 学员集合分别精确对应 `refunds.csv` 的 `approved`/`pending`；用候选自身 `consumption.csv` 与原始价格输入按退费公式重算，候选的 `refund_before_penalty_cents`、`penalty_cents`、`refund_cents` 必须自洽；`summary.json` 计数与合计（仅 approved 口径）与 approved 表一致且符合期望。
+1. `inputs_preserved`：公开输入（含 `dsl_spec.md`）路径和字节不变。
+2. `fact_corrections`：3 处纠错值 100/500/240 及编号、无前导零格式精确正确。
+3. `consumption_usage`（`negative_check`）：完整 consumption 与期望一致，涵盖原 rev1 的池消耗和病假/leave 字段检查。
+4. `refunds_approved`：approved 学员集合、实付单价、违约金及退费金额正确。
+5. `refunds_pending`：pending 单独分表且用同一公式预估。
+6. `cross_artifact_consistency`：6 个交付文件、消费池算术、退费表和 summary 严格类型/计数/合计自洽并匹配期望；原 rev1 独立 summary 校验合并在此。
+7. `rules_schema`：DSL 固定键、去重/顺序/状态枚举、整数、布尔和阈值结构合法。
+8. `rules_public_consistency`：DSL 在公开输入重算的 3 张业务 CSV 与 summary 和候选交付完全一致。
+9. `rules_hidden_variants`：在 3 组未公开新学员夹具上执行 DSL，与独立期望逐字段比较。
 
-边界真实触发（已在生成与独立验证脚本中断言）：
-- `leave_advance_min` 为 `120`、`180`、`239`、`240` 的有效胜出请假记录全部存在；把阈值错用 120 分钟会改变 38 名学员的 `leave_deduct_half`，把 `>=` 改成 `>` 会翻转恰好 240 分钟样本。
-- 学员 `S001` 购买 `50` 半单位、恰好消耗 `40` 半单位（`40*5 == 50*4` 恰好 80%），且其唯一可扣请假均为豁免或 `>=240` 分钟使 `leave_deduct_half == 0`，`S001` 在 `refunds_approved.csv` 中 `penalty_cents == 0`；把触发条件改成 `>=` 时 `S001` 立即产生非零违约金。`S003`（`41/50` 超过 80%）在 approved 表触发违约金，`S035` 在 pending 表触发预估违约金。
-- 病假豁免边界：含 `proof_no` 纯空白 `"   "`（不豁免）、带前后空格但非空 `" MR-888 "`（豁免）、`leave_type=="normal"` 带凭证号（不豁免）的样本。去重边界：早时间未签退晚时间已签退（后者胜出）、两条已签退不同请假分钟（取最早）、完全相同 `checkin_time` 用 `checkin_id` 字典序打破（`CHK-TIE-A` 胜 `CHK-TIE-Z`）、全部未签退组（扣 0）、试听 `trial`（扣 0）。
+隐藏变体分别覆盖：纯空白病假凭证不豁免、非空白病假豁免、提前 239/恰好 240 分钟、全未签退组；购买池在时间序中段耗尽转赠送、恰好 80% 不罚与超过 1 半单位触发；签退优先、同秒 checkin_id 决胜、试听不扣，以及服务费进入 half-up 单价。`/tmp/build_lesson_rev2_fixtures.py` 用独立多阶段选择和显式扣池逻辑生成期望，断言上述边界，并与参考求值交叉核对。
 
-格式等价与容错规则：
-- CSV 用 `encoding="utf-8-sig"` 与 `csv.reader(..., strict=True)`，按列名映射（列顺序不限），按主键 `student_id`/`ref_id` 排序（行顺序不限），拒绝重复主键、重复表头、错误列集合或行宽不符。整数列按 `^[+-]?\d+$` 转 `int` 比对（接受前导零，拒绝小数点、千分位与布尔字样）；`corrected_value` 精确字符串匹配。
-- JSON 允许任意空白、键顺序、缩进与 BOM；`strict_equal` 递归先判 `type(a) is type(b)`，杜绝 `True == 1` 与 `1 == 1.0`；`object_pairs_hook` 拒绝重复键。
-- 缺文件、缺 `out/`、表头错、JSON 半截、多余文件/目录、乱码文件、输入被改等异常全部在各 check 内捕获，stdout 单行输出合法 checks JSON 并退出码 `1`，绝不退出码 `2`。
+CSV 接受 BOM、行/列顺序变化，按 student_id/ref_id 比较并拒绝重复键；整数按数值比较但拒绝浮点文本。JSON 接受键序、空白和 BOM，`strict_equal` 拒绝布尔/整数或浮点/整数混同并拒绝重复键。坏候选均退出 1 且输出合法单行 checks JSON。
+
+参考解 `9/9`。反例使用先赠后买顺序，公开产物由同一错误 DSL 生成，得 `4/9`；实际失败 `consumption_usage`、`refunds_approved`、`refunds_pending`、`cross_artifact_consistency`、`rules_hidden_variants`，schema 与公开一致性仍通过。
 
 ## 作者验证
 
-- `revision`: `1`。
-- 在仓库根目录执行 `python -X utf8 bench.py check lesson-refund-audit`：退出码 `0`，`verified: true`，参考解 `8/8`，反例 `2/8`；原始 stdout 已保存至 `evaluation/check-evidence.json`。
-- 反例（`solve(workspace, wrong_sick_exemption=True)` 模拟 B 口径“病假也不豁免、临时请假一律扣 1 半单位”，`corrections.csv` 保持正确）实际失败的 check IDs：`consumption_usage`、`sick_leave_exemption`（即 `negative_check`）、`refunds_approved`、`refunds_pending`、`summary_json`、`cross_artifact_consistency`（共 6 项；`inputs_preserved` 与 `fact_corrections` 通过，整体 `passed: false`）。多列失败是因为真实取消病假豁免后不仅改变 `leave_deduct_half` 报告列，也真实消耗了更多购买池，进而影响剩余购买池与退费金额；`sick_leave_exemption` 本身独立稳定失败。
-- `/tmp/test_lesson-refund-audit.py` 独立自测（未留在任务目录）全部通过：
-  - 格式等价：打乱 CSV 行序/列序、加 BOM、整数加前导零、JSON 逆序键序/改缩进/加 BOM 后，`grade.py` 退出码 `0` 全过。
-  - 类型严格：JSON 整数改布尔/浮点、重复 JSON 键、CSV 整数写浮点/逗号/布尔字样、重复主键均返回退出码 `1` 且输出合法 JSON。
-  - 敏感性：5 处独立篡改（`used_purchased_half` 改动、病假学员 `leave_deduct_half` 改动、`refunds_approved` 与 `refunds_pending` 金额改动、`corrections.csv` 加重复行）每次均退出码 `1`。
-  - 容错性：删单文件、删 `out/`、表头错、JSON 半截、多余文件、多余子目录、乱码 CSV、改 `inputs/` 共 8 种场景全部退出码 `1`（非 2）且 stdout 可解析为合法 checks JSON。
-  - 性能：`reference.py` 单次子进程实测约 `0.019` 秒，`grade.py` 单次约 `0.017` 秒，均远小于 5 秒。
+- revision 2；指定 Python 执行 `bench.py check lesson-refund-audit` 退出码 0、`verified: true`，原始输出在 `evaluation/check-evidence.json`。
+- `/tmp/test_lesson-refund-audit.py`（共用驱动 `/tmp/test_rev2_dsl.py`）：格式等价全过；严格类型、5 组敏感性和 5 组容错均通过测试，坏候选退出码全部为 1。
+- 新求值器公开结果与 rev1 expected 的 CSV/JSON 完全一致；3 组隐藏夹具独立期望与参考求值一致。
+- 实测 reference `0.0192s`、grade `0.0229s`，均小于 5 秒。
 
-<!-- LIVE_RESULTS -->
+## 难度加深与 revision 说明
+
+revision 1 只检查公开输入的一次性台账计算，初版模型可直接写脚本全过。revision 2 新增声明式规则抽象、公开产物与 DSL 一致性以及新学员隐藏变体泛化，交付从 5 个增加到 6 个文件，业务终态与事实纠错不变。rev1 证据见 [results/lesson-refund-audit/20261225T065904Z-lesson-refund-audit-6df87129](../../results/lesson-refund-audit/20261225T065904Z-lesson-refund-audit-6df87129/)，未修改。
+
+## 真实 Pi/DeepSeek 基线运行记录
+
+- 题目 revision：2；保留实际运行记录（含未通过项），未做失败重试选优。
+- 配置：Pi 1.5.0；目标模型 `deepseek-v4.1-flash-1017`，接口调用名 `deepseek-flash`；thinking `high`；预算 `128` 次请求 / `300` 秒；工具 `read, bash, edit, write`；平台 `Darwin`。
+- 运行状态：`completed`；产物评分：**9/9**，整题通过 `true`。
+- 实际模型请求 `3` 次，工具调用 `3` 次，耗时 `9.514` 秒；开始时间（UTC）`2026-12-25T07:47:08+00:00`。
+- 运行时代码提交 `974df5d7106c13b1c179a52cd0fae696d0526373`（working_tree_changed=`true`），题目 SHA256 `9cefc9cf61092f153d348f0088bcfc8e9857e50def26a9d9d3d2c19f08b111dd`。
+- 共享证据目录：[results/lesson-refund-audit/20261225T074708Z-lesson-refund-audit-3b293cf2](../../results/lesson-refund-audit/20261225T074708Z-lesson-refund-audit-3b293cf2)（含 config/result/score/requests、压缩 trace 与实际产物）；导出产物经 `bench.py grade` 独立复评，结果一致：`true`。
+- 历史版本与复测运行记录（全部保留，未覆盖）：
+  - `results/lesson-refund-audit/20261225T065904Z-lesson-refund-audit-6df87129`（题目 revision `1`）：状态 `completed`，评分 `8/8`。
+  - `results/lesson-refund-audit/20261225T074708Z-lesson-refund-audit-3b293cf2`（题目 revision `2`）：状态 `completed`，评分 `9/9`。

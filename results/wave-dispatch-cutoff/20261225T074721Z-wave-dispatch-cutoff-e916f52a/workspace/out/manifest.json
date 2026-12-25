@@ -1,0 +1,47 @@
+{
+  "opened_shift_ids": [
+    "SH-04",
+    "SH-05"
+  ],
+  "total_cost_cents": 142721,
+  "assigned_count": 21,
+  "unassigned_count": 1,
+  "shift_usage": [
+    {
+      "shift_id": "SH-01",
+      "used_ambient": 0,
+      "used_chilled": 0,
+      "used_frozen": 0
+    },
+    {
+      "shift_id": "SH-02",
+      "used_ambient": 0,
+      "used_chilled": 0,
+      "used_frozen": 0
+    },
+    {
+      "shift_id": "SH-03",
+      "used_ambient": 0,
+      "used_chilled": 0,
+      "used_frozen": 0
+    },
+    {
+      "shift_id": "SH-04",
+      "used_ambient": 5,
+      "used_chilled": 4,
+      "used_frozen": 3
+    },
+    {
+      "shift_id": "SH-05",
+      "used_ambient": 2,
+      "used_chilled": 4,
+      "used_frozen": 3
+    },
+    {
+      "shift_id": "SH-06",
+      "used_ambient": 0,
+      "used_chilled": 0,
+      "used_frozen": 0
+    }
+  ]
+}

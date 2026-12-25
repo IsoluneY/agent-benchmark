@@ -1,4 +1,402 @@
 {
+  "contract_versions": [
+    {
+      "contract_id": "CT-001",
+      "payment_days": 30,
+      "prepay_bp": 3000,
+      "penalty_cap_bp": 1000,
+      "auto_renew": "true",
+      "renew_notice_hours": 1440,
+      "warranty_months": 12,
+      "data_cross_border": "false",
+      "scc_filing_no": ""
+    },
+    {
+      "contract_id": "CT-002",
+      "payment_days": 29,
+      "prepay_bp": 3000,
+      "penalty_cap_bp": 1000,
+      "auto_renew": "false",
+      "renew_notice_hours": 0,
+      "warranty_months": 12,
+      "data_cross_border": "false",
+      "scc_filing_no": ""
+    },
+    {
+      "contract_id": "CT-003",
+      "payment_days": 30,
+      "prepay_bp": 3500,
+      "penalty_cap_bp": 1000,
+      "auto_renew": "false",
+      "renew_notice_hours": 0,
+      "warranty_months": 12,
+      "data_cross_border": "false",
+      "scc_filing_no": ""
+    },
+    {
+      "contract_id": "CT-004",
+      "payment_days": 30,
+      "prepay_bp": 3000,
+      "penalty_cap_bp": 1000,
+      "auto_renew": "false",
+      "renew_notice_hours": 0,
+      "warranty_months": 12,
+      "data_cross_border": "false",
+      "scc_filing_no": ""
+    },
+    {
+      "contract_id": "CT-005",
+      "payment_days": 30,
+      "prepay_bp": 3000,
+      "penalty_cap_bp": 500,
+      "auto_renew": "false",
+      "renew_notice_hours": 0,
+      "warranty_months": 12,
+      "data_cross_border": "false",
+      "scc_filing_no": ""
+    },
+    {
+      "contract_id": "CT-006",
+      "payment_days": 15,
+      "prepay_bp": 3000,
+      "penalty_cap_bp": 1000,
+      "auto_renew": "false",
+      "renew_notice_hours": 0,
+      "warranty_months": 12,
+      "data_cross_border": "false",
+      "scc_filing_no": ""
+    },
+    {
+      "contract_id": "CT-007",
+      "payment_days": 10,
+      "prepay_bp": 3000,
+      "penalty_cap_bp": 1000,
+      "auto_renew": "false",
+      "renew_notice_hours": 0,
+      "warranty_months": 12,
+      "data_cross_border": "false",
+      "scc_filing_no": ""
+    },
+    {
+      "contract_id": "CT-008",
+      "payment_days": 30,
+      "prepay_bp": 2800,
+      "penalty_cap_bp": 1000,
+      "auto_renew": "false",
+      "renew_notice_hours": 0,
+      "warranty_months": 12,
+      "data_cross_border": "false",
+      "scc_filing_no": ""
+    },
+    {
+      "contract_id": "CT-009",
+      "payment_days": 30,
+      "prepay_bp": 3000,
+      "penalty_cap_bp": 1000,
+      "auto_renew": "false",
+      "renew_notice_hours": 0,
+      "warranty_months": 12,
+      "data_cross_border": "false",
+      "scc_filing_no": ""
+    },
+    {
+      "contract_id": "CT-010",
+      "payment_days": 30,
+      "prepay_bp": 3000,
+      "penalty_cap_bp": 1000,
+      "auto_renew": "false",
+      "renew_notice_hours": 0,
+      "warranty_months": 3,
+      "data_cross_border": "false",
+      "scc_filing_no": ""
+    },
+    {
+      "contract_id": "CT-011",
+      "payment_days": 30,
+      "prepay_bp": 3000,
+      "penalty_cap_bp": 1000,
+      "auto_renew": "true",
+      "renew_notice_hours": 1440,
+      "warranty_months": 12,
+      "data_cross_border": "false",
+      "scc_filing_no": ""
+    },
+    {
+      "contract_id": "CT-012",
+      "payment_days": 40,
+      "prepay_bp": 3000,
+      "penalty_cap_bp": 1000,
+      "auto_renew": "true",
+      "renew_notice_hours": 1440,
+      "warranty_months": 12,
+      "data_cross_border": "true",
+      "scc_filing_no": "SCC-2026-088"
+    },
+    {
+      "contract_id": "CT-013",
+      "payment_days": 30,
+      "prepay_bp": 3000,
+      "penalty_cap_bp": 1000,
+      "auto_renew": "false",
+      "renew_notice_hours": 144,
+      "warranty_months": 12,
+      "data_cross_border": "false",
+      "scc_filing_no": ""
+    },
+    {
+      "contract_id": "CT-014",
+      "payment_days": 30,
+      "prepay_bp": 2800,
+      "penalty_cap_bp": 1000,
+      "auto_renew": "false",
+      "renew_notice_hours": 0,
+      "warranty_months": 12,
+      "data_cross_border": "true",
+      "scc_filing_no": ""
+    },
+    {
+      "contract_id": "CT-015",
+      "payment_days": 30,
+      "prepay_bp": 3000,
+      "penalty_cap_bp": 1000,
+      "auto_renew": "false",
+      "renew_notice_hours": 0,
+      "warranty_months": 12,
+      "data_cross_border": "true",
+      "scc_filing_no": ""
+    },
+    {
+      "contract_id": "CT-016",
+      "payment_days": 30,
+      "prepay_bp": 6000,
+      "penalty_cap_bp": 1000,
+      "auto_renew": "false",
+      "renew_notice_hours": 0,
+      "warranty_months": 12,
+      "data_cross_border": "false",
+      "scc_filing_no": ""
+    },
+    {
+      "contract_id": "CT-017",
+      "payment_days": 30,
+      "prepay_bp": 7000,
+      "penalty_cap_bp": 1000,
+      "auto_renew": "false",
+      "renew_notice_hours": 0,
+      "warranty_months": 12,
+      "data_cross_border": "false",
+      "scc_filing_no": ""
+    },
+    {
+      "contract_id": "CT-018",
+      "payment_days": 30,
+      "prepay_bp": 7000,
+      "penalty_cap_bp": 1000,
+      "auto_renew": "false",
+      "renew_notice_hours": 0,
+      "warranty_months": 12,
+      "data_cross_border": "false",
+      "scc_filing_no": ""
+    },
+    {
+      "contract_id": "CT-019",
+      "payment_days": 5,
+      "prepay_bp": 3000,
+      "penalty_cap_bp": 1000,
+      "auto_renew": "false",
+      "renew_notice_hours": 0,
+      "warranty_months": 12,
+      "data_cross_border": "false",
+      "scc_filing_no": ""
+    },
+    {
+      "contract_id": "CT-020",
+      "payment_days": 20,
+      "prepay_bp": 3000,
+      "penalty_cap_bp": 450,
+      "auto_renew": "false",
+      "renew_notice_hours": 0,
+      "warranty_months": 6,
+      "data_cross_border": "false",
+      "scc_filing_no": ""
+    },
+    {
+      "contract_id": "CT-021",
+      "payment_days": 30,
+      "prepay_bp": 3000,
+      "penalty_cap_bp": 1000,
+      "auto_renew": "false",
+      "renew_notice_hours": 0,
+      "warranty_months": 12,
+      "data_cross_border": "false",
+      "scc_filing_no": "SCC-2026-211"
+    },
+    {
+      "contract_id": "CT-022",
+      "payment_days": 20,
+      "prepay_bp": 3000,
+      "penalty_cap_bp": 1000,
+      "auto_renew": "false",
+      "renew_notice_hours": 0,
+      "warranty_months": 12,
+      "data_cross_border": "false",
+      "scc_filing_no": ""
+    },
+    {
+      "contract_id": "CT-023",
+      "payment_days": 12,
+      "prepay_bp": 3000,
+      "penalty_cap_bp": 1000,
+      "auto_renew": "false",
+      "renew_notice_hours": 0,
+      "warranty_months": 9,
+      "data_cross_border": "false",
+      "scc_filing_no": ""
+    },
+    {
+      "contract_id": "CT-024",
+      "payment_days": 44,
+      "prepay_bp": 3000,
+      "penalty_cap_bp": 1000,
+      "auto_renew": "false",
+      "renew_notice_hours": 0,
+      "warranty_months": 12,
+      "data_cross_border": "false",
+      "scc_filing_no": ""
+    },
+    {
+      "contract_id": "CT-025",
+      "payment_days": 30,
+      "prepay_bp": 3100,
+      "penalty_cap_bp": 900,
+      "auto_renew": "false",
+      "renew_notice_hours": 0,
+      "warranty_months": 12,
+      "data_cross_border": "false",
+      "scc_filing_no": ""
+    },
+    {
+      "contract_id": "CT-026",
+      "payment_days": 33,
+      "prepay_bp": 3000,
+      "penalty_cap_bp": 1000,
+      "auto_renew": "true",
+      "renew_notice_hours": 1000,
+      "warranty_months": 12,
+      "data_cross_border": "false",
+      "scc_filing_no": ""
+    },
+    {
+      "contract_id": "CT-027",
+      "payment_days": 30,
+      "prepay_bp": 3000,
+      "penalty_cap_bp": 1000,
+      "auto_renew": "false",
+      "renew_notice_hours": 0,
+      "warranty_months": 12,
+      "data_cross_border": "true",
+      "scc_filing_no": "SCC-2026-272"
+    },
+    {
+      "contract_id": "CT-028",
+      "payment_days": 30,
+      "prepay_bp": 3900,
+      "penalty_cap_bp": 1000,
+      "auto_renew": "false",
+      "renew_notice_hours": 0,
+      "warranty_months": 12,
+      "data_cross_border": "true",
+      "scc_filing_no": "SCC-2026-282"
+    },
+    {
+      "contract_id": "CT-029",
+      "payment_days": 1,
+      "prepay_bp": 3000,
+      "penalty_cap_bp": 1000,
+      "auto_renew": "false",
+      "renew_notice_hours": 0,
+      "warranty_months": 12,
+      "data_cross_border": "false",
+      "scc_filing_no": ""
+    },
+    {
+      "contract_id": "CT-030",
+      "payment_days": 30,
+      "prepay_bp": 3000,
+      "penalty_cap_bp": 999,
+      "auto_renew": "false",
+      "renew_notice_hours": 0,
+      "warranty_months": 12,
+      "data_cross_border": "false",
+      "scc_filing_no": ""
+    },
+    {
+      "contract_id": "CT-031",
+      "payment_days": 30,
+      "prepay_bp": 3000,
+      "penalty_cap_bp": 1000,
+      "auto_renew": "false",
+      "renew_notice_hours": 0,
+      "warranty_months": 11,
+      "data_cross_border": "false",
+      "scc_filing_no": ""
+    },
+    {
+      "contract_id": "CT-032",
+      "payment_days": 30,
+      "prepay_bp": 3000,
+      "penalty_cap_bp": 1000,
+      "auto_renew": "true",
+      "renew_notice_hours": 1439,
+      "warranty_months": 12,
+      "data_cross_border": "false",
+      "scc_filing_no": ""
+    },
+    {
+      "contract_id": "CT-033",
+      "payment_days": 30,
+      "prepay_bp": 3500,
+      "penalty_cap_bp": 1000,
+      "auto_renew": "false",
+      "renew_notice_hours": 0,
+      "warranty_months": 12,
+      "data_cross_border": "false",
+      "scc_filing_no": ""
+    },
+    {
+      "contract_id": "CT-034",
+      "payment_days": 30,
+      "prepay_bp": 8888,
+      "penalty_cap_bp": 888,
+      "auto_renew": "false",
+      "renew_notice_hours": 0,
+      "warranty_months": 12,
+      "data_cross_border": "true",
+      "scc_filing_no": ""
+    },
+    {
+      "contract_id": "CT-035",
+      "payment_days": 30,
+      "prepay_bp": 3000,
+      "penalty_cap_bp": 1000,
+      "auto_renew": "false",
+      "renew_notice_hours": 0,
+      "warranty_months": 12,
+      "data_cross_border": "false",
+      "scc_filing_no": ""
+    },
+    {
+      "contract_id": "CT-036",
+      "payment_days": 30,
+      "prepay_bp": 3000,
+      "penalty_cap_bp": 1000,
+      "auto_renew": "true",
+      "renew_notice_hours": 1440,
+      "warranty_months": 12,
+      "data_cross_border": "true",
+      "scc_filing_no": "SCC-2026-362"
+    }
+  ],
   "findings": [
     {
       "contract_id": "CT-002",
@@ -9,12 +407,6 @@
     {
       "contract_id": "CT-003",
       "rule_code": "prepay_ratio",
-      "severity": "high",
-      "waived": "false"
-    },
-    {
-      "contract_id": "CT-004",
-      "rule_code": "penalty_cap",
       "severity": "high",
       "waived": "false"
     },
@@ -37,32 +429,8 @@
       "waived": "true"
     },
     {
-      "contract_id": "CT-008",
-      "rule_code": "prepay_ratio",
-      "severity": "high",
-      "waived": "false"
-    },
-    {
-      "contract_id": "CT-009",
-      "rule_code": "warranty",
-      "severity": "medium",
-      "waived": "true"
-    },
-    {
       "contract_id": "CT-010",
       "rule_code": "warranty",
-      "severity": "medium",
-      "waived": "false"
-    },
-    {
-      "contract_id": "CT-011",
-      "rule_code": "auto_renew",
-      "severity": "medium",
-      "waived": "false"
-    },
-    {
-      "contract_id": "CT-013",
-      "rule_code": "auto_renew",
       "severity": "medium",
       "waived": "false"
     },
@@ -71,12 +439,6 @@
       "rule_code": "data_export",
       "severity": "block",
       "waived": "false"
-    },
-    {
-      "contract_id": "CT-014",
-      "rule_code": "prepay_ratio",
-      "severity": "high",
-      "waived": "true"
     },
     {
       "contract_id": "CT-015",
@@ -88,7 +450,7 @@
       "contract_id": "CT-016",
       "rule_code": "prepay_ratio",
       "severity": "high",
-      "waived": "true"
+      "waived": "false"
     },
     {
       "contract_id": "CT-017",
@@ -106,7 +468,7 @@
       "contract_id": "CT-019",
       "rule_code": "payment_days",
       "severity": "high",
-      "waived": "true"
+      "waived": "false"
     },
     {
       "contract_id": "CT-020",
@@ -127,15 +489,9 @@
       "waived": "false"
     },
     {
-      "contract_id": "CT-021",
-      "rule_code": "data_export",
-      "severity": "block",
-      "waived": "false"
-    },
-    {
-      "contract_id": "CT-021",
-      "rule_code": "warranty",
-      "severity": "medium",
+      "contract_id": "CT-022",
+      "rule_code": "payment_days",
+      "severity": "high",
       "waived": "false"
     },
     {
@@ -170,12 +526,6 @@
     },
     {
       "contract_id": "CT-028",
-      "rule_code": "data_export",
-      "severity": "block",
-      "waived": "false"
-    },
-    {
-      "contract_id": "CT-028",
       "rule_code": "prepay_ratio",
       "severity": "high",
       "waived": "true"
@@ -205,6 +555,12 @@
       "waived": "true"
     },
     {
+      "contract_id": "CT-033",
+      "rule_code": "prepay_ratio",
+      "severity": "high",
+      "waived": "true"
+    },
+    {
       "contract_id": "CT-034",
       "rule_code": "data_export",
       "severity": "block",
@@ -221,46 +577,44 @@
       "rule_code": "prepay_ratio",
       "severity": "high",
       "waived": "true"
-    },
+    }
+  ],
+  "revoked_exemptions": [
     {
-      "contract_id": "CT-034",
-      "rule_code": "warranty",
-      "severity": "medium",
-      "waived": "false"
-    },
-    {
-      "contract_id": "CT-035",
-      "rule_code": "payment_days",
-      "severity": "high",
-      "waived": "true"
+      "contract_id": "CT-016",
+      "exemption_id": "EX-010",
+      "revoked_effective_date": "2026-12-10"
     }
   ],
   "summary": {
-    "total_findings": 39,
-    "active_violation_count": 25,
-    "high_count": 11,
-    "medium_count": 9,
-    "block_count": 5,
+    "total_findings": 30,
+    "active_violation_count": 20,
+    "high_count": 12,
+    "medium_count": 5,
+    "block_count": 3,
     "unwaivable_contract_ids": [
       "CT-014",
       "CT-015",
-      "CT-021",
-      "CT-028",
       "CT-034"
     ],
-    "cleared_contract_count": 15
+    "cleared_contract_count": 18,
+    "amended_contract_count": 19,
+    "revoked_exemption_count": 1
   },
   "cleared_contract_ids": [
     "CT-001",
+    "CT-004",
     "CT-007",
+    "CT-008",
     "CT-009",
+    "CT-011",
     "CT-012",
-    "CT-016",
+    "CT-013",
     "CT-017",
-    "CT-019",
-    "CT-022",
+    "CT-021",
     "CT-024",
     "CT-027",
+    "CT-028",
     "CT-029",
     "CT-032",
     "CT-033",

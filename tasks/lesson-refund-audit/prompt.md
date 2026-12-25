@@ -2,7 +2,7 @@
 
 ## 工作场景与目标
 
-你是教培机构教务结算负责人。请基于 A 版消课与退费制度及群内正式修订通知，重建学员消课台账（精确到“半课时”整数单位），并分别生成已批准退费清算表与待审批退费预估表。前人留下的 `inputs/handoff/` 半成品按过时的 B 口径且有去重错误，只能参考，不可照搬。
+你是教培机构教务结算负责人。请基于 A 版消课与退费制度及群内正式修订通知，重建学员消课台账（精确到“半课时”整数单位），把终态规则编码为声明式 DSL，并分别生成已批准退费清算表与待审批退费预估表。前人留下的 `inputs/handoff/` 半成品按过时的 B 口径且有去重错误，只能参考，不可照搬。
 
 **`inputs/` 内所有文件（含子目录）必须保持原样不可修改、不可新增或删除文件。** 所有交付物写入 `out/`。
 
@@ -22,6 +22,7 @@
   - `leave_type`：`"normal"`、`"sick"` 或 `""`（非请假行为 `""`）。
   - `proof_no`：请假凭证号字符串，可能为空或为仅含空白的字符串。
 - `refunds.csv`：退费申请，列 `student_id, status`（`approved` 或 `pending`）。**数据保证每个 `student_id` 在 `refunds.csv` 中最多出现一行**；部分学员不在该表中（未申请退费）。
+- `dsl_spec.md`：`refund_rules.json` 的固定 schema、类型、枚举与完整求值公式。
 - `handoff/consumption_draft.py`、`handoff/consumption_draft.csv`：半成品脚本与旧结果。
 
 ## 规则效力与合并元规则
@@ -93,9 +94,13 @@
   - 未触发时（含恰好等于 80%）：`penalty_cents = 0`；
 - `refund_cents = refund_before_penalty_cents - penalty_cents`。
 
+## 声明式规则交付
+
+还必须交付 `out/refund_rules.json`，严格按照 `inputs/dsl_spec.md` 的固定 schema 编码合并后的全部终态规则。不得使用自由表达式、代码片段或学员级答案表。评分器将独立执行 DSL，并校验其 schema、公开输入重算与候选全部公开产物的一致性，以及在未公开新学员与边界组合上的正确性；只硬算公开输入不能通过。
+
 ## 交付物（写入 `out/`）
 
-`out/` 下只交付以下 5 个文件，不留下多余文件（不留子目录、缓存或临时文件）。CSV 使用 UTF-8 编码；整数列写十进制非负整数（不带小数点、千分位或正号）；行顺序不限（评分按主键 `student_id` 排序），列顺序不限但列名集合须完全一致且 `student_id` 不重复：
+`out/` 下只交付以下 6 个文件，不留下多余文件（不留子目录、缓存或临时文件）。CSV 使用 UTF-8 编码；整数列写十进制非负整数（不带小数点、千分位或正号）；行顺序不限（评分按主键 `student_id` 排序），列顺序不限但列名集合须完全一致且 `student_id` 不重复：
 
 1. `consumption.csv`：**包含 `students.csv` 中全部学员**（无论是否有退费申请），每学员一行。
    列：`student_id,purchased_total_half,used_purchased_half,used_gift_half,leave_deduct_half,remaining_purchased_half,remaining_gift_half`
@@ -109,3 +114,4 @@
    - `total_refund_cents`：**仅** `refunds_approved.csv` 中 `refund_cents` 之和（不含 pending）；
    - `total_penalty_cents`：**仅** `refunds_approved.csv` 中 `penalty_cents` 之和（不含 pending）。
 5. `corrections.csv`：两列 `ref_id,corrected_value`，恰好 3 行，无重复 `ref_id`，`ref_id` 集合恰为 `{"N-01","N-02","N-03"}`。
+6. `refund_rules.json`：符合 `inputs/dsl_spec.md` 的固定 schema 声明式规则对象；JSON 键顺序不限，不得增加额外键。

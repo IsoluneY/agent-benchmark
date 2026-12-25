@@ -1,0 +1,6 @@
+rule_id,status,note
+R_RISK_80,kept,N-02 曾下调至75但被N-03否决恢复，终态风险分>=80拦截且灰度0与原文一致。
+R_MID_CHALLENGE,kept,挑战门槛主文500元按1元=100分换算为50000分，终态条件与原文一致。
+R_VIP_UNCONDITIONAL,modified,N-03新增VIP豁免金额上限：需金额低于2000元即200000分才可豁免。
+R_NO_GRAY,repealed,N-02/N-03开启华东华南非员工灰度50%，原所有交易灰度恒为0的规则被废止取代。
+R_STAFF_SAME_AS_USER,repealed,N-03规定内部员工不参与灰度分流且灰度恒为0，不再与普通用户适用相同灰度规则。

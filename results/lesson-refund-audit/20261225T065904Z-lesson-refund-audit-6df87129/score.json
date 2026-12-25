@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "earned": 8,
+  "possible": 8,
+  "checks": [
+    {
+      "id": "inputs_preserved",
+      "passed": true,
+      "detail": "原始 inputs 文件集合与字节完全一致"
+    },
+    {
+      "id": "fact_corrections",
+      "passed": true,
+      "detail": "corrections.csv 恰好 3 行且数值精确正确"
+    },
+    {
+      "id": "consumption_usage",
+      "passed": true,
+      "detail": "先买后赠池消耗、去重与 normal/trial 扣课正确"
+    },
+    {
+      "id": "sick_leave_exemption",
+      "passed": true,
+      "detail": "涉及病假学员的 leave_deduct_half 与病假豁免规则一致"
+    },
+    {
+      "id": "refunds_approved",
+      "passed": true,
+      "detail": "approved 学员退费、80% 严格阈值违约金计算正确"
+    },
+    {
+      "id": "refunds_pending",
+      "passed": true,
+      "detail": "pending 学员单独列出且预估公式正确"
+    },
+    {
+      "id": "summary_json",
+      "passed": true,
+      "detail": "summary.json 字段与严格类型均正确"
+    },
+    {
+      "id": "cross_artifact_consistency",
+      "passed": true,
+      "detail": "文件集合、消费池与退费表及 summary 自洽且符合期望"
+    }
+  ]
+}

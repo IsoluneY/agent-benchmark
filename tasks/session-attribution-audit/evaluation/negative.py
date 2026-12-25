@@ -1,13 +1,10 @@
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-from reference import solve
+from reference import default_rules, solve
 
-
-def create_near_miss(workspace):
-    solve(workspace, attribution_mode="first")
-
-
-if __name__ == "__main__":
-    create_near_miss(Path(sys.argv[1]))
+# Self-consistent wrong 20-minute gap: both the DSL and every public artifact
+# come from the same evaluator, while the partition and hidden variants fail.
+rules = default_rules()
+rules["gap_seconds"] = 1200
+solve(Path(sys.argv[1]), dsl_override=rules)

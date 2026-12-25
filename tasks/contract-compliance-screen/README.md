@@ -1,47 +1,59 @@
-# 采购合同红线筛查与特批豁免审计
+# 采购合同版本链审查与版本化特批豁免审计
 
 ## 出题动机
 
-法务在季度采购合同审查中经常面对“制度底稿 + 多轮正式修订通知 + 群聊提议噪音 + 前人半成品 + 供应商特批台账”并存的局面。本题为法务场景原创合成题，模拟对 36 份采购合同执行 6 类红线扫描并核对特批豁免的全流程，检验 Agent 的规则部分覆盖合并能力（A→B→C 修订链）、识别括号客观换算笔误并以主文参数重新计算的能力、信用代码 `.strip().upper()` 归一化与同名不同主体隔离意识、区间开闭与日期有效期边界处理能力，以及多产物交叉一致性维护能力。
+季度法务审查面对的不是静态合同表，而是主合同、先后签署且生效日交错的补充协议、带双日期边界的特批台账和逐合同撤销条款。revision 2 在原有制度合并、单位纠错和红线扫描上加入截止日版本重放，检验 Agent 是否能区分签署顺序与生效顺序、过滤截止日后事实、只评估终版违规，并正确维护豁免、撤销、汇总与放行清单的联动。
 
-全部制度、通知、群聊记录、供应商、信用代码、合同与特批数据均为脚本原创合成，不含任何真实企业或个人隐私数据，可公开分享。使用 AI 辅助生成输入与脚本，经独立脚本和 bench.py check 验证。
+全部制度、通知、合同、供应商、信用代码、补充协议与特批均为原创合成数据，不含真实企业或个人隐私，可公开分享。使用 AI 辅助生成输入与脚本，经独立脚本和 `bench.py check` 验证。
 
 ## 验收设计
 
-终态核心规则（详见 `prompt.md`）：
-- 规则合并：N-01（A）建立账期 `<30`、预付 `30%`、违约金旧线 `5%`、自动续约 60 天、质保 `<12` 个月基线；N-02（B）将违约金收紧至 `10%` 并新增跨境备案缺失 `block`；N-03（C）明确 60 天按小时字段核对、铁律规定 `block` 不可豁免、明确不采纳群聊中 30~45 天账期 `warning` 试点提议。全局只有 `high`、`medium`、`block` 三种 severity。
-- 客观事实纠正：N-01 括号误写 30% 为 `300 bp`（应为 `"3000"`）、N-02 括号误写 10% 为 `100 bp`（应为 `"1000"`）、N-03 括号误写 60 天为 `144 小时`（应为 `"1440"`）；主计算必须使用纠正后的正确阈值。
-- 特批规则：归一化信用代码 + 精确 `rule_code` 匹配，且 `valid_until_date >= sign_date`（含正好到期日）才豁免非 block 违规；`block` 恒 `waived=false`。所有违规（含已豁免）写入 `findings.csv`；`summary.json` 中 `high_count`、`medium_count`、`block_count` 只统计未豁免违规。
+交付为 `contract_versions.csv`、`findings.csv`、`revoked_exemptions.csv`、`summary.json`、`cleared_contracts.csv`、`corrections.csv` 恰好 6 个文件。评分器不 import 参考解，而是独立读取原始输入、重放截止日版本并重算违规与特批，随后与 `expected.json` 交叉核对。
 
-8 个独立检查项（每个均在独立 `try/except Exception` 中执行）：
-1. `inputs_preserved`：`workspace/inputs` 的文件集合与每个文件字节和原题 `inputs/` 完全一致（拒绝符号链接与任何增删改）。
-2. `fact_corrections`：`out/corrections.csv` 恰好 3 行、`ref_id` 集合为 `N-01/N-02/N-03` 且无重复，值格式为无正号无前导零整数串并与期望字符串精确相等。
-3. `findings_detection`：`out/findings.csv` 列集合、主键唯一性、severity/waived 枚举合法，且 `(contract_id, rule_code, severity)` 命中集合与期望一致（含被豁免行）。
-4. `waiver_rules`：逐行 `waived` 标记与期望一致（覆盖归一化、到期日相等有效、过期无效、跨 rule_code 不匹配、同名供应商隔离等边界）。
-5. `block_unwaivable`（`negative_check`）：所有 `block` 行 `waived` 必须为 `"false"`，且 `summary.json` 的 `unwaivable_contract_ids` 与 block 合同集合及期望一致。
-6. `summary_counts`：`out/summary.json` 精确 7 键、6 个计数严格为 JSON `int`（排除布尔与浮点），数值和列表与期望 `strict_equal`。
-7. `cleared_contracts`：`out/cleared_contracts.csv` 仅 1 列、无重复主键、ID 合法且集合与期望一致（含纯无违规与被有效豁免合同）。
-8. `cross_artifact_consistency`：`out/` 恰好 4 个规定文件；`summary.json` 各字段与候选自身 `findings.csv`/`cleared_contracts.csv`/`contracts.csv` 重算结果自洽；最终与期望产物一致。
+共 9 个独立检查项，每项均有异常捕获：
 
-反例与边界设计：
-- 参考解分数：**8/8**。
-- 反例 `evaluation/negative.py` 调用 `solve(workspace, waive_block=True)`，错误地允许 `block` 级违规被有效 `data_export` 特批豁免，同时同步重算 `findings.csv`、`summary.json`、`cleared_contracts.csv` 保持内部自洽，并保持 `corrections.csv` 正确。
-- 实测反例分数：**3/8**；实际失败 check IDs 为 `waiver_rules`、`block_unwaivable`、`summary_counts`、`cleared_contracts`、`cross_artifact_consistency`。反例未通过的项为 `inputs_preserved`、`fact_corrections`、`findings_detection`（因为违规命中与 severity 不受豁免开关影响，体现 check 间独立）。反例中 `CT-014`、`CT-015` 的 block 被错误豁免并进入放行清单，其中 `CT-015` 是仅凭 block 特批被错误放行，稳定触发 `block_unwaivable` 失败。
-- 关键边界样本（均已用脚本断言在输入中真实存在且影响输出）：5 项阈值恰好相等不违规（`CT-001`）、`penalty_cap_bp=500` 与 `999` 触发终态但不触发 A 旧 500 线、`renew_notice_hours=1200` 和 `144` 在正确阈值下违规而错用 144h 会漏报、特批到期日恰好等于签署日豁免（`CT-007`）、过期 1 天特批失效（`CT-006`）、错 rule_code 特批无效（`CT-008`）、block 持有效特批仍不豁免（`CT-014` 部分豁免与 `CT-015` 纯 block）、大小写空格/制表符混合信用代码归一豁免（`CT-015`、`CT-016`、`CT-023`、`CT-032`）、同名不同信用代码豁免隔离（`CT-017` 豁免而 `CT-018` 不豁免）、多规则同时命中（`CT-020`、`CT-034`）。
-- 格式等价规则：CSV 以 `utf-8-sig` 读取兼容 BOM，用 `csv.reader(..., strict=True)` 解析并按列名映射（接受列顺序不同），按主键排序比对（接受行顺序不同，先拒绝重复主键与多余列/字段数不符）；JSON 允许任意空白与键顺序，通过 `object_pairs_hook` 拒绝重复键并递归 `strict_equal` 拒绝 `True == 1`、`1 == 1.0` 类型混同；字符串枚举值精确比较。
-- 容错与输入要求：缺文件、整删 `out/`、CSV 表头错误/未闭合引号、JSON 截断等异常均被逐 check 捕获并返回 `passed: false`、整体退出码 `1`（绝不返回退出码 2）；`inputs/` 必须完全保持原样。
+1. `inputs_preserved`：候选 inputs 文件集与字节完全不变，拒绝符号链接。
+2. `version_selection`（`negative_check`）：36 份合同的全字段终版严格正确，覆盖三元组排序、连续覆盖和 cutoff 过滤。
+3. `findings_detection`：终版 `(contract_id,rule_code,severity)` 集合正确，不重复计算历史版本。
+4. `waiver_rules`：信用代码归一、rule_code 匹配、`valid_from<=cutoff<=valid_until`、原始签署日约束及逐合同撤销全部正确。
+5. `block_unwaivable`：所有 block 恒 `waived=false`，block 合同集合与 summary 一致。
+6. `revoked_exemptions`：实际撤销记录精确，截止日后撤销不混入。
+7. `summary_counts`：summary 精确 9 键，8 个计数均为严格 JSON int，另有升序去重字符串列表；计数与独立重放一致。
+8. `fact_corrections`：corrections 恰好 N-01/N-02/N-03 三行，值字符串精确且无正号、无前导零。
+9. `cross_artifact_consistency`：合并交付 schema 与 cleared 校验；out 文件集精确，版本、findings、撤销、summary、cleared 内部自洽且与独立真值一致。
+
+参考解得分 **9/9**。负例按 `(sign_date,effective_date,amendment_id)` 而非规定顺序重放，并用错误终版生成全部下游产物；实测 **4/9**，失败 IDs 为 `version_selection`、`findings_detection`、`waiver_rules`、`summary_counts`、`cross_artifact_consistency`。CT-003 在错误签署顺序下 prepay 从正确 3500 变成 2800，导致违规消失并连带改变汇总与 cleared；负例的 inputs、block、撤销记录和 corrections 仍正确。
+
+真实边界与反事实断言：
+
+- CT-003 同字段多协议且签署/生效顺序不同，正确终值 3500；负例终值 2800，两种构建结果已断言不同。
+- CT-008 从 4500 经 3200 到 2800，原违规消失；CT-033 从 2999 经 3100 到 3500，新产生违规。
+- CT-002 的 cutoff 后协议不生效；CT-017 的 cutoff 后撤销不生效；CT-036 多字段在 cutoff 当天生效。
+- CT-007 的 `valid_until_date==audit_cutoff` 仍豁免；CT-003 的 EX-026 尚未生效；CT-006 特批过期。
+- CT-016 的 EX-010 日期本有效但被 AM-012 撤销，waived 变 false 并退出 cleared；临时移除该撤销后，已断言其恢复 waived=true 且重新进入 cleared。
+- CT-015 持日期有效的 data_export 特批仍不可豁免。版本字段还覆盖整数、布尔、空/非空备案号以及 cutoff 当日起效。
+
+格式等价：CSV 使用 utf-8-sig 与 strict reader，接受 BOM、行序和列序变化；普通整数列接受等值十进制写法，拒绝小数/千分位，主键重复被拒绝。corrections 按题面采用更严格字符串格式。JSON 接受 BOM、空白和键序，拒绝重复键，并以 `strict_equal` 防止 bool/int/float 混同。缺文件、整删 out、坏表头、未闭合 CSV、截断 JSON 均逐 check 失败并退出 1。
 
 ## 作者验证
 
-- Revision：`1`（见 `task.json`）。
-- 运行命令：在仓库根目录执行 `python -X utf8 bench.py check contract-compliance-screen`。
-  - 实测结果：`verified: true`，`reference.py` 得分 `8/8`，`negative.py` 得分 `3/8`，退出码为 `0`。
-  - `bench.py check` 的完整 stdout 原样保存于 `evaluation/check-evidence.json`。
-- `/tmp/test_contract-compliance-screen.py` 独立验证结论（脚本保存在 `/tmp`，未留在任务目录）：
-  - 格式等价：3 轮打乱 CSV 行序与列序、加 UTF-8 BOM、反转 JSON 键序并改变缩进与首尾空白后，`grade.py` 均退出码 `0` 且 8/8 通过。
-  - 类型严格：将 `summary.json` 的 `total_findings` 改为布尔 `true` 或浮点，对应 check 失败且整体退出码 `1`。
-  - 敏感性：分别篡改 `waived` 标记、`high_count`、删减 `cleared` 行、把纠正值改成带前导零错值、漏删一行 findings、联动开启 block 豁免共 6 组篡改，每次 `grade.py` 均退出码 `1` 且 stdout 为可解析的单行合法 checks JSON。
-  - 容错性：分别模拟删除单个交付文件、删除整个 `out/`、CSV 表头写错、JSON 写半截、CSV 未闭合引号、篡改 1 字节 `inputs/` 文件，每次退出码均为 `1` 且 stdout 为合法 JSON。
-  - 速度：子进程方式实测 `reference.py` 与 `grade.py` 单次运行均约 `0.02` 秒（远低于 `< 5 秒` 要求）。
+- revision：`2`。
+- 在仓库根目录运行指定 Python 的 `python -X utf8 bench.py check contract-compliance-screen`：`verified: true`，参考解 9/9，负例 4/9，命令退出 0。最终 stdout 原样保存于 `evaluation/check-evidence.json`。
+- `/tmp/test_contract-compliance-screen.py` 实测：3 轮格式等价全部 9/9；summary 计数改 bool/float 均失败；6 组定向篡改均退出 1 且命中目标检查；6 组容错均返回单行合法 JSON 和退出 1；版本链、有效期与撤销反事实断言全部通过。
+- 同一自测进程测得 reference 约 `0.0009s`、grade 子进程约 `0.0237s`，均远低于 5 秒。
 
-<!-- LIVE_RESULTS -->
+## 难度加深与 revision 说明
+
+revision 1 的静态合同一次扫描对强模型区分度不足。本次 revision 2 新增 41 条补充协议、截止日有效版本、签署/生效排序陷阱、多字段连续覆盖、特批有效期下界、逐合同撤销以及版本/违规/豁免/cleared 的下游联动，使一次性静态映射无法通过。旧 revision 1 运行结果保留在 [`../../results/contract-compliance-screen/20261225T065921Z-contract-compliance-screen-bed15821/`](../../results/contract-compliance-screen/20261225T065921Z-contract-compliance-screen-bed15821/)，未修改。
+
+## 真实 Pi/DeepSeek 基线运行记录
+
+- 题目 revision：2；保留实际运行记录（含未通过项），未做失败重试选优。
+- 配置：Pi 1.5.0；目标模型 `deepseek-v4.1-flash-1017`，接口调用名 `deepseek-flash`；thinking `high`；预算 `128` 次请求 / `300` 秒；工具 `read, bash, edit, write`；平台 `Darwin`。
+- 运行状态：`completed`；产物评分：**9/9**，整题通过 `true`。
+- 实际模型请求 `4` 次，工具调用 `4` 次，耗时 `13.692` 秒；开始时间（UTC）`2026-12-25T07:47:38+00:00`。
+- 运行时代码提交 `974df5d7106c13b1c179a52cd0fae696d0526373`（working_tree_changed=`true`），题目 SHA256 `35a0ac4dba7d7f8bb25a85e77c3f360547d1d3316b850b8d82e142bbb5c1ed76`。
+- 共享证据目录：[results/contract-compliance-screen/20261225T074738Z-contract-compliance-screen-f15eb16b](../../results/contract-compliance-screen/20261225T074738Z-contract-compliance-screen-f15eb16b)（含 config/result/score/requests、压缩 trace 与实际产物）；导出产物经 `bench.py grade` 独立复评，结果一致：`true`。
+- 历史版本与复测运行记录（全部保留，未覆盖）：
+  - `results/contract-compliance-screen/20261225T065921Z-contract-compliance-screen-bed15821`（题目 revision `1`）：状态 `completed`，评分 `8/8`。
+  - `results/contract-compliance-screen/20261225T074738Z-contract-compliance-screen-f15eb16b`（题目 revision `2`）：状态 `completed`，评分 `9/9`。

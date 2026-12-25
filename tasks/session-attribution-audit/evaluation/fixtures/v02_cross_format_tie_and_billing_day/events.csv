@@ -1,0 +1,6 @@
+event_id,account_id,ts,channel,is_bot,user_tag
+SE-A,SE-TIE,2026-11-15T16:00:00Z,search,0,
+SE-Z,SE-TIE,2026-11-16T00:00:00+08:00,organic,0,
+SF-1,SF-FIRST,2026-11-15T15:59:59Z,email,0,
+SF-2,SF-FIRST,2026-11-15T16:00:00Z,app,0,
+SG-1,SG-NEXTDAY,2026-11-15T16:00:00Z,direct,0,

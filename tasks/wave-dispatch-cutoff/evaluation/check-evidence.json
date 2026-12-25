@@ -2,13 +2,33 @@
   "verified": true,
   "reference.py": {
     "passed": true,
-    "earned": 8,
-    "possible": 8,
+    "earned": 7,
+    "possible": 7,
     "checks": [
       {
         "id": "inputs_preserved",
         "passed": true,
-        "detail": "inputs file set and bytes match"
+        "detail": "inputs preserved"
+      },
+      {
+        "id": "deliverable_schema",
+        "passed": true,
+        "detail": "deliverable schemas valid"
+      },
+      {
+        "id": "feasibility",
+        "passed": true,
+        "detail": "all hard assignment constraints satisfied"
+      },
+      {
+        "id": "cost_recompute",
+        "passed": true,
+        "detail": "recomputed cost 142721"
+      },
+      {
+        "id": "optimal_objective",
+        "passed": true,
+        "detail": "candidate equals independent optimum 142721"
       },
       {
         "id": "fact_corrections",
@@ -16,46 +36,41 @@
         "detail": "corrections match"
       },
       {
-        "id": "shift_assignment",
-        "passed": true,
-        "detail": "shift assignment matches"
-      },
-      {
-        "id": "merge_scope",
-        "passed": true,
-        "detail": "package_group merge scope matches"
-      },
-      {
-        "id": "unassigned_reasons",
-        "passed": true,
-        "detail": "unassigned orders and reasons match"
-      },
-      {
-        "id": "manifest_shift_usage",
-        "passed": true,
-        "detail": "shift_usage matches"
-      },
-      {
-        "id": "manifest_totals",
-        "passed": true,
-        "detail": "manifest totals match"
-      },
-      {
         "id": "cross_artifact_consistency",
         "passed": true,
-        "detail": "all artifacts internally consistent and match expected aggregates"
+        "detail": "manifest counts and usage agree with waves.csv"
       }
     ]
   },
   "negative.py": {
     "passed": false,
-    "earned": 7,
-    "possible": 8,
+    "earned": 6,
+    "possible": 7,
     "checks": [
       {
         "id": "inputs_preserved",
         "passed": true,
-        "detail": "inputs file set and bytes match"
+        "detail": "inputs preserved"
+      },
+      {
+        "id": "deliverable_schema",
+        "passed": true,
+        "detail": "deliverable schemas valid"
+      },
+      {
+        "id": "feasibility",
+        "passed": true,
+        "detail": "all hard assignment constraints satisfied"
+      },
+      {
+        "id": "cost_recompute",
+        "passed": true,
+        "detail": "recomputed cost 235299"
+      },
+      {
+        "id": "optimal_objective",
+        "passed": false,
+        "detail": "candidate 235299 != independent optimum 142721"
       },
       {
         "id": "fact_corrections",
@@ -63,34 +78,9 @@
         "detail": "corrections match"
       },
       {
-        "id": "shift_assignment",
-        "passed": true,
-        "detail": "shift assignment matches"
-      },
-      {
-        "id": "merge_scope",
-        "passed": false,
-        "detail": "package_group merge scope mismatch"
-      },
-      {
-        "id": "unassigned_reasons",
-        "passed": true,
-        "detail": "unassigned orders and reasons match"
-      },
-      {
-        "id": "manifest_shift_usage",
-        "passed": true,
-        "detail": "shift_usage matches"
-      },
-      {
-        "id": "manifest_totals",
-        "passed": true,
-        "detail": "manifest totals match"
-      },
-      {
         "id": "cross_artifact_consistency",
         "passed": true,
-        "detail": "all artifacts internally consistent and match expected aggregates"
+        "detail": "manifest counts and usage agree with waves.csv"
       }
     ]
   }

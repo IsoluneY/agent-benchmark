@@ -1,42 +1,57 @@
-# 活动支付风控与灰度发布声明式规则包
+# 五段修订支付风控与四输出灰度决策 DSL
 
 ## 出题动机
 
-模拟活动支付上线前风控策略与灰度分流规则的多轮评审合并场景：基础办法 A 给出 5 条带编号旧规则，随后 N-01（A）、N-02（B）、N-03（C）三份正式通知做部分覆盖（含 B 下调拦截阈值到 75 又被 C 否决恢复 80、C 新增失败次数拦截与 VIP 豁免金额上限、员工不分流等），群聊混杂大量未采纳提议与闲聊，且三份通知各有一处括号单位/数值换算错误。前人 `handoff/` 草稿按过时规则和错误括号 5000 分门槛写成，容易误导照搬者。
+活动支付上线前，风控、增长和平台复核形成 A→B→C→D→E 五段部分覆盖链：风险阈值提议与恢复、VIP 限制、设备拦截、地区灰度新增后撤销、夜间与商户等级费率、人工与优先队列相互组合。revision 3 将原 6 字段、2 输出策略扩展为 10 字段、4 输出决策，检验 Agent 是否能把终态业务优先级编译成声明式 DSL，并用公开实跑、隐藏泛化、8 条变更台账和 3 处事实纠错共同证明正确性。
 
-本题检验：多源正式通知优先级合并与部分覆盖保留、变更台账终态比对（区分 `kept`/`modified`/`repealed`）、客观单位换算纠错、把非平凡业务逻辑（action 与 gray_percent 解耦组合、严格类型比较）翻译为声明式 DSL 并保证公开自洽与隐藏泛化。所有输入与测试向量均为原创合成数据，不含任何真实私人或商业数据，可公开分享。使用 AI 辅助生成输入与脚本，经独立脚本和 `bench.py check` 验证。
+所有通知、闲聊、字段与测试向量均为原创合成，不含真实私人或商业数据，可公开分享。使用 AI 辅助生成输入与脚本，经独立业务函数、随机 fuzz 和 `bench.py check` 验证。
 
 ## 验收设计
 
-交付物位于 `out/`，只接受 4 个文件：`policy.json`、`test_results.json`、`change_log.csv`、`corrections.csv`。评分器不 import `reference.py`、不执行候选脚本，而是用内置解释器运行候选 `policy.json`。共 7 个检查项：
+`out/` 仅接受 `policy.json`、`test_results.json`、`change_log.csv`、`corrections.csv`。评分器不 import 参考解、不执行候选脚本，而以独立 DSL 解释器实跑策略，并用独立终态业务函数计算公开/隐藏真值，再核对 expected。
 
-1. `inputs_preserved`：候选 `workspace/inputs` 的文件集合与字节与题目原始 `inputs/` 完全一致。
-2. `deliverable_schema`：`out/` 文件集合恰为 4 个；`policy.json` 符合严格 DSL schema（顶层/规则/decision/条件节点键集合精确、`gray_percent` 严格 int 且 `0..100`、`action` 枚举、6 个合法字段与合法算子、`in` 值为数组）；两份 CSV 表头合法；`test_results.json` 为结构合法的对象数组。
-3. `policy_public_vectors`：用内置解释器在 40 个公开向量上实跑 `policy.json`，逐条与 `expected.json` 严格比对。
-4. `policy_hidden_vectors`：在 `evaluation/fixtures/hidden_cases.json` 的 160 个隐藏边界交叉向量上实跑比对（隐藏输入与公开输入零重复）。
-5. `change_log_status`：`change_log.csv` 恰好 5 行、`rule_id` 集合精确且无重复、`note` 非空、`status` 与期望映射完全一致。
-6. `fact_corrections`：`corrections.csv` 恰好 3 行、`ref_id` 恰为 `N-01/N-02/N-03` 且无重复，`corrected_value` 字符串精确等于 `"50000"`、`"50"`、`"200000"`（拒绝前导零与正号）。
-7. `cross_artifact_consistency`：`test_results.json` 的 `case_id` 集合与公开用例一致且无重复、元素结构合法，且每个 `decision` 与候选自己的 `policy.json` 在对应输入上的解释器实跑输出严格一致。
+7 个检查项：
 
-格式与等价规则：JSON 允许任意空白、缩进、BOM 与键顺序（重复 JSON 键会被拒绝）；CSV 使用 `utf-8-sig` 读取，接受行顺序与列顺序不同、BOM 差异。DSL 判定按测试向量实跑语义比对，接受任意语义等价写法（如拆分 `any` 为顺序规则、不同规则排列、利用无命中默认 `allow+0` 兜底等）。严格区分 JSON `bool`/`int`/`float` 类型（`strict_equal` 先判 `type(a) is type(b)`）。数据与向量对错误括号值（5000 分、20000 分、灰度 5）、`<=200000` 误写、VIP 豁免穿透 `fail_cnt_24h` 或 reject、员工参与灰度等陷阱均做了失败敏感性断言。
+1. `inputs_preserved`：输入文件集合与字节完全不变。
+2. `deliverable_schema`：4 文件集合精确；DSL 节点键集合严格，10 字段白名单与算子合法，decision 恰含 action/gray_percent/fee_bp/queue，int 范围与枚举严格；CSV/JSON 结构合法。
+3. `policy_public_vectors`：候选 DSL 在 60 条公开向量上的四字段结果与独立业务复算完全一致。
+4. `policy_hidden_vectors`：在 300 条隐藏边界/组合向量上实跑，与独立业务复算一致；隐藏输入与公开输入零重叠。
+5. `change_log_status`：8 个固定 rule_id 无缺失/重复，note 非空，kept/modified/repealed 状态正确。
+6. `fact_corrections`：恰好 N-01/N-02/N-03 三行，严格字符串值与格式正确。
+7. `cross_artifact_consistency`（`negative_check`）：60 条 test_results 的 case_id 完整无重复，每条完整 decision 与候选 policy 实跑严格一致。
 
-参考解得分：7/7。反例得分：6/7。反例保留完全正确的 `policy.json`、`change_log.csv` 与 `corrections.csv`，但 `test_results.json` 按旧的“VIP≥3 无条件豁免非 reject 挑战”规则计算，因此只有 `cross_artifact_consistency` 失败，其余 6 项全部通过。
+参考解 **7/7**。负例保留完全正确的 policy、change_log 和 corrections，仅让 test_results 忽略 D 的 `device_risk=high` reject；实测 **6/7**，只有 `cross_artifact_consistency` 失败，首个差异为 C001。
+
+向量覆盖包括 79/80、fail_cnt 2/3、设备 high 与 VIP 叠加、金额 5000/49999/50000/20000/199999/200000、hour 0/5/6/23、tier 1/2/3×夜间、refund 499/500、VIP3/4、priority/manual 优先级、华东/华南/华北/其他×员工×小时，以及 reject 夜间仍 fee=25、queue=manual。终态 gray 只出现 0/50，非 reject fee 只出现 20/25/30/35。
+
+格式等价：JSON 接受 BOM、空白与键顺序，拒绝重复键；CSV 接受 BOM、行序与列序变化。DSL 采用向量语义比对，接受等价条件拆分与规则组织，但严格区分 bool/int/float。缺文件、整删 out、坏表头、JSON 截断、重复 JSON 键均返回退出 1 和单行合法 checks JSON。
 
 ## 作者验证
 
-- revision：`2`。
-- 在仓库根目录执行 `python -X utf8 bench.py check release-policy-compose`：退出码 0，`verified: true`，参考解 7/7，反例 6/7（仅 `cross_artifact_consistency` 失败）。原始 stdout 已原样保存到 `evaluation/check-evidence.json`。
-- 额外验证（脚本位于 `/tmp/test_release-policy-compose.py`，未放入任务目录）：
-  - 格式等价：打乱两份 CSV 行序与列序、加 UTF-8 BOM、改变 JSON 缩进/空白/键顺序，7/7 通过；另构造结构完全不同的等价 5 条规则 policy（拆分 `any`、不同分支顺序与兜底结构），公开/隐藏向量及自洽检查全部通过。
-  - 类型严格：`test_results.json` 或 `policy.json` 的 `gray_percent` 改为 `true`/`false`/浮点数均判失败并退出码 1。
-  - 敏感性与容错：5 处独立篡改（含改 policy 灰度值、`change_log` 状态、前导零纠错值、`test_results` 决策、`inputs/` 字节）均精确命中目标检查并退出码 1；删单文件、删整个 `out/`、CSV 表头写错、JSON 截断、重复 JSON 键均返回退出码 1 且 stdout 为合法单行 JSON。另做 50,000 组随机输入模糊测试，参考 policy 解释器输出与独立业务伪代码 100% 一致。
-  - 耗时：`reference.py` 与 `grade.py` 单次运行均约 0.02 秒（远低于 5 秒上限）。
-  - revision 1 已完成一次真实 Pi/DeepSeek 基线试跑（结果见下方修订说明与文末运行记录链接），revision 2 修订后重新执行 check 并复跑真实基线。
+- revision：`4`。
+- 指定 Python 执行 `python -X utf8 bench.py check release-policy-compose`：`verified: true`，参考解 7/7，负例 6/7 且仅跨产物项失败，退出 0。最终 stdout 原样保存于 `evaluation/check-evidence.json`。
+- `/tmp/test_release-policy-compose.py`：3 轮 JSON/CSV 格式等价通过；把 reject 的 any 拆成三条规则并反转互不重叠的非 reject 分支后仍 7/7；3 组 bool/float 类型篡改、6 组敏感性、5 组容错均按预期退出 1。
+- 公开 60、隐藏 300，严格输入键序列化后零重叠。独立业务函数与参考 DSL 完成 **50,000** 组随机 fuzz，**0 mismatch**；观测覆盖 3 种 action、gray {0,50}、fee {20,25,30,35}、3 种 queue。fuzz 用时约 `0.552s`。
+- 真实 360 条公开+隐藏向量上的错误实现敏感性：只看 E 有 231 条不同、漏夜间费有 114 条不同、华北夜间误给 100 有 28 条不同、reject 误加夜间费有 74 条不同。
+- 自测进程测得 reference 约 `0.0041s`、grade 子进程约 `0.0351s`，均远低于 5 秒。
 
-## revision 2 修订说明
+## 难度加深与 revision 说明
 
-- 修订原因（评分/分类口径歧义）：revision 1 真实基线运行状态为 completed、得分 6/7，唯一未通过项为 `change_log_status`——模型将 `R_STAFF_SAME_AS_USER`（A 原文“内部员工与普通用户适用完全相同的灰度规则”）判为 `repealed`，而 revision 1 期望 `modified`。复核题面发现 `modified` 原定义“规则意图保留，但触发条件或参数被改变”与 `repealed` 定义“终态不再生效或已被后续规则废止取代”在该条上存在解释空间（该条原文主张“员工与用户规则相同”，终态改为员工单独 gray=0 属于规则整体被替代而非同一规则内调参），模型答案属合理理解，属题目口径缺陷而非模型执行错误。
-- 修订内容：在 `prompt.md` 中收紧状态定义——`modified` 明确限定为“规则主体保留适用、仅调数值参数或追加限制条件”（如 `R_VIP_UNCONDITIONAL`），`repealed` 明确涵盖“A 原文规则整体被废止或整体替代”（含 `R_STAFF_SAME_AS_USER`），同步更新 `reference.py` 与 `expected.json`，并将 `task.json` revision 提高为 2。其余规则、输入、DSL 与测试向量均未改动（不属于根据模型失败调整业务难度或选优，而是消除分类歧义）。
-- 旧版本留档：revision 1 完整题目文件见 git 提交 `8762d79`；revision 1 真实基线结果目录保留在 `results/release-policy-compose/20261225T065926Z-release-policy-compose-43da6d16/`（6/7，未覆盖）。
-- 修订后复测：重新执行 `bench.py check release-policy-compose` 通过（`verified: true`、参考解 7/7、反例 6/7 仅 `cross_artifact_consistency` 失败），并重新执行一次真实基线复测，结果见文末。
-<!-- LIVE_RESULTS -->
+revision 2 已澄清 modified/repealed 口径，但 6 字段、2 输出和较短修订链对强模型仍偏易。本次 revision 3 新增 D/E 两段正式修订、4 个新输入字段、fee_bp/queue 两个输出、8 条 A 原文台账、夜间与等级费率分支、人工/优先队列优先级、华北灰度撤销，以及从 40/160 扩至 60/300 的公开/隐藏向量。只拟合公开结果、只看末段通知或沿用旧二维 decision 均无法通过。
+
+revision 4 只进一步澄清变更台账分类口径，不改业务规则、DSL、向量或期望状态：revision 3 真实基线得 6/7，唯一失败项为 `change_log_status`——模型将 `R_FEE_FLAT_30`（A 原文“所有非 reject 交易费率固定 30，不区分夜间或商户等级”）判为 `modified`（理由为基础值 30→25 并叠加修正），而期望 `repealed`。原定义在“固定常量被改为分条件公式”上存在解释空间，属口径歧义而非模型执行错误；revision 4 在 `prompt.md` 明确“统一固定值被分条件取值/分条件行为整体替代记 `repealed`，即使个别情形恰好等于原固定值”，其余材料保持不变。
+
+旧 revision 1 与 revision 3 真实运行结果目录均保留且未修改：[rev1 结果](../../results/release-policy-compose/20261225T065926Z-release-policy-compose-43da6d16/)（6/7）、[rev3 结果](../../results/release-policy-compose/20261225T074751Z-release-policy-compose-d69b9074/)（6/7，仅 `change_log_status` 失败）；revision 2 的口径澄清已并入本文。
+
+## 真实 Pi/DeepSeek 基线运行记录
+
+- 题目 revision：4；保留实际运行记录（含未通过项），未做失败重试选优。
+- 配置：Pi 1.5.0；目标模型 `deepseek-v4.1-flash-1017`，接口调用名 `deepseek-flash`；thinking `high`；预算 `128` 次请求 / `300` 秒；工具 `read, bash, edit, write`；平台 `Darwin`。
+- 运行状态：`completed`；产物评分：**7/7**，整题通过 `true`。
+- 实际模型请求 `4` 次，工具调用 `3` 次，耗时 `24.492` 秒；开始时间（UTC）`2026-12-25T07:49:05+00:00`。
+- 运行时代码提交 `974df5d7106c13b1c179a52cd0fae696d0526373`（working_tree_changed=`true`），题目 SHA256 `7eca37e9ba659026cc6d9817dea6e1eefb1a8c04a10688f182cb031b12c92092`。
+- 共享证据目录：[results/release-policy-compose/20261225T074905Z-release-policy-compose-64c2f1a7](../../results/release-policy-compose/20261225T074905Z-release-policy-compose-64c2f1a7)（含 config/result/score/requests、压缩 trace 与实际产物）；导出产物经 `bench.py grade` 独立复评，结果一致：`true`。
+- 历史版本与复测运行记录（全部保留，未覆盖）：
+  - `results/release-policy-compose/20261225T065926Z-release-policy-compose-43da6d16`（题目 revision `1`）：状态 `completed`，评分 `6/7`。
+  - `results/release-policy-compose/20261225T074751Z-release-policy-compose-d69b9074`（题目 revision `3`）：状态 `completed`，评分 `6/7`。
+  - `results/release-policy-compose/20261225T074905Z-release-policy-compose-64c2f1a7`（题目 revision `4`）：状态 `completed`，评分 `7/7`。

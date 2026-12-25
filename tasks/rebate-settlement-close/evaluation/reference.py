@@ -1,3 +1,4 @@
+import copy
 import csv
 import json
 import sys
@@ -5,159 +6,151 @@ from datetime import datetime, timedelta, timezone
 from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 
-TZ8 = timezone(timedelta(hours=8))
-WIN_START = datetime(2026, 11, 1, 0, 0, 0, tzinfo=TZ8)
-WIN_END = datetime(2026, 12, 1, 0, 0, 0, tzinfo=TZ8)
+CORRECTIONS = [("N-01", "600"), ("N-02", "40"), ("N-03", "8000")]
+HEADERS = {
+    "settlement.csv": ["dealer_id", "group_id", "tier", "basis_cents", "rebate_before_cap_cents", "rebate_cents", "capped"],
+    "order_audit.csv": ["order_id", "included", "exclude_reason", "counted_basis_cents"],
+}
 
-RET_BP = 8000   # N-03 main text 80%
-SUB_BP = 40     # N-02 main text 0.4%
-R3_BP = 600     # N-01 main text 6%
-A_CAP = 10000000
 
-CORRECTIONS = [
-    ("N-01", "600"),
-    ("N-02", "40"),
-    ("N-03", "8000"),
-]
+def default_rules():
+    return {
+        "order_filter": {
+            "status": "delivered",
+            "window_start": "2026-11-01T00:00:00+08:00",
+            "window_end": "2026-12-01T00:00:00+08:00",
+            "window_bounds": "start_inclusive_end_exclusive",
+            "timezone_offset_seconds": 28800,
+        },
+        "return_haircut_bp": 8000,
+        "region_deductions": [{"region": "east", "bp": 40}],
+        "tiers": [
+            {"up_to_cents": 100000000, "rate_bp": 200},
+            {"up_to_cents": 300000000, "rate_bp": 400},
+            {"up_to_cents": None, "rate_bp": 600},
+        ],
+        "caps": [
+            {"tier": "A", "cap_cents": 10000000},
+            {"tier": "B", "cap_cents": None},
+            {"tier": "C", "cap_cents": None},
+        ],
+        "group_attribution": "shipped_date",
+        "rounding": "half_up",
+    }
 
 
 def load_csv(path):
-    with path.open(encoding="utf-8", newline="") as f:
+    with path.open(encoding="utf-8-sig", newline="") as f:
         return list(csv.DictReader(f))
+
+
+def half_up(value):
+    return int(value.quantize(Decimal("1"), rounding=ROUND_HALF_UP))
+
+
+def evaluate(rules, inputs):
+    """Evaluate the declarative rules; returns typed CSV/JSON artifacts."""
+    inputs = Path(inputs)
+    filt = rules["order_filter"]
+    zone = timezone(timedelta(seconds=filt["timezone_offset_seconds"]))
+    start = datetime.fromisoformat(filt["window_start"])
+    end = datetime.fromisoformat(filt["window_end"])
+    dealers = load_csv(inputs / "dealers.csv")
+    dealer_map = {d["dealer_id"]: d for d in dealers}
+    changes = {}
+    for row in load_csv(inputs / "group_change.csv"):
+        changes.setdefault(row["dealer_id"], []).append(row)
+
+    def group_for(dealer_id, day):
+        usable = [c for c in changes.get(dealer_id, []) if c["effective_date"] <= day]
+        if not usable:
+            return dealer_map[dealer_id]["group_id"]
+        return max(usable, key=lambda c: (c["effective_date"], c["new_group_id"]))["new_group_id"]
+
+    audit = []
+    totals = {d["dealer_id"]: {"gross": 0, "refund": 0, "groups": set()} for d in dealers}
+    for order in load_csv(inputs / "orders.csv"):
+        shipped = datetime.fromisoformat(order["shipped_at"])
+        in_window = start <= shipped < end if filt["window_bounds"] == "start_inclusive_end_exclusive" else start < shipped <= end
+        included = order["status"] == filt["status"] and in_window
+        did = order["dealer_id"]
+        if included:
+            reason = ""
+            contribution = int(order["gross_cents"])
+            totals[did]["gross"] += contribution
+            totals[did]["refund"] += int(order["refund_cents"])
+            day = shipped.astimezone(zone).date().isoformat()
+            totals[did]["groups"].add(group_for(did, day))
+        else:
+            reason = "not_delivered" if order["status"] != filt["status"] else "outside_window"
+            contribution = 0
+        audit.append({"order_id": order["order_id"], "included": str(included).lower(),
+                      "exclude_reason": reason, "counted_basis_cents": contribution})
+    audit.sort(key=lambda r: r["order_id"])
+
+    deduction = {r["region"]: r["bp"] for r in rules["region_deductions"]}
+    caps = {r["tier"]: r["cap_cents"] for r in rules["caps"]}
+    settlement = []
+    fallback_day = (end.astimezone(zone) - timedelta(days=1)).date().isoformat()
+    for dealer in sorted(dealers, key=lambda d: d["dealer_id"]):
+        did = dealer["dealer_id"]
+        info = totals[did]
+        returned = half_up(Decimal(info["refund"]) * rules["return_haircut_bp"] / 10000)
+        net = max(0, info["gross"] - returned)
+        subsidy = half_up(Decimal(net) * deduction.get(dealer["region"], 0) / 10000)
+        basis = max(0, net - subsidy)
+        numerator = 0
+        lower = 0
+        for tier_rule in rules["tiers"]:
+            upper = tier_rule["up_to_cents"]
+            segment = max(0, basis - lower) if upper is None else max(0, min(basis, upper) - lower)
+            numerator += segment * tier_rule["rate_bp"]
+            if upper is not None:
+                lower = upper
+        before = half_up(Decimal(numerator) / 10000)
+        cap = caps.get(dealer["tier"])
+        rebate = before if cap is None else min(before, cap)
+        groups = info["groups"]
+        if groups:
+            if len(groups) != 1:
+                raise ValueError(f"multiple attributed groups for {did}")
+            group_id = next(iter(groups))
+        else:
+            group_id = group_for(did, fallback_day)
+        settlement.append({"dealer_id": did, "group_id": group_id, "tier": dealer["tier"],
+                           "basis_cents": basis, "rebate_before_cap_cents": before,
+                           "rebate_cents": rebate, "capped": str(cap is not None and before > cap).lower()})
+    summary = {
+        "dealer_count": len(settlement),
+        "total_basis_cents": sum(r["basis_cents"] for r in settlement),
+        "total_rebate_cents": sum(r["rebate_cents"] for r in settlement),
+        "capped_dealer_ids": [r["dealer_id"] for r in settlement if r["capped"] == "true"],
+    }
+    return {"csv": {"settlement.csv": settlement, "order_audit.csv": audit}, "json": {"summary.json": summary}}
 
 
 def write_csv(path, header, rows):
     with path.open("w", encoding="utf-8", newline="") as f:
-        w = csv.writer(f)
-        w.writerow(header)
-        w.writerows(rows)
+        writer = csv.DictWriter(f, fieldnames=header, lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
 
 
-def round_half_up(value):
-    return int(value.quantize(Decimal("1"), rounding=ROUND_HALF_UP))
-
-
-def resolve_group(dealer_id, date_str, base_group, changes_by_dealer):
-    candidates = [
-        c for c in changes_by_dealer.get(dealer_id, [])
-        if c["effective_date"] <= date_str
-    ]
-    if not candidates:
-        return base_group
-    candidates.sort(key=lambda c: (c["effective_date"], c["new_group_id"]))
-    return candidates[-1]["new_group_id"]
-
-
-def solve(workspace, obsolete_rebate=False):
+def solve(workspace, dsl_override=None):
     workspace = Path(workspace)
-    inputs = workspace / "inputs"
+    rules = copy.deepcopy(default_rules() if dsl_override is None else dsl_override)
+    artifacts = evaluate(rules, workspace / "inputs")
     out = workspace / "out"
     out.mkdir(parents=True, exist_ok=True)
-
-    dealers = load_csv(inputs / "dealers.csv")
-    changes = load_csv(inputs / "group_change.csv")
-    orders = load_csv(inputs / "orders.csv")
-
-    changes_by_dealer = {}
-    for c in changes:
-        changes_by_dealer.setdefault(c["dealer_id"], []).append(c)
-
-    dealer_map = {d["dealer_id"]: d for d in dealers}
-    audit_rows = []
-    per_dealer = {
-        d["dealer_id"]: {"gross": 0, "refund": 0, "groups": set()}
-        for d in dealers
-    }
-
-    for o in orders:
-        did = o["dealer_id"]
-        status = o["status"]
-        shipped = datetime.fromisoformat(o["shipped_at"])
-        in_window = WIN_START <= shipped < WIN_END
-        included = status == "delivered" and in_window
-        if included:
-            reason = ""
-            contrib = int(o["gross_cents"])
-            per_dealer[did]["gross"] += int(o["gross_cents"])
-            per_dealer[did]["refund"] += int(o["refund_cents"])
-            ship_date = shipped.astimezone(TZ8).date().isoformat()
-            g = resolve_group(
-                did, ship_date, dealer_map[did]["group_id"], changes_by_dealer
-            )
-            per_dealer[did]["groups"].add(g)
-        else:
-            reason = "not_delivered" if status != "delivered" else "outside_window"
-            contrib = 0
-        audit_rows.append((o["order_id"], "true" if included else "false", reason, contrib))
-
-    settlement_rows = []
-    for d in sorted(dealers, key=lambda x: x["dealer_id"]):
-        did = d["dealer_id"]
-        tier = d["tier"]
-        info = per_dealer[did]
-        if info["groups"]:
-            assert len(info["groups"]) == 1, f"multi group for {did}"
-            group_id = next(iter(info["groups"]))
-        else:
-            group_id = resolve_group(
-                did, "2026-11-30", d["group_id"], changes_by_dealer
-            )
-
-        ret_ded = round_half_up(Decimal(info["refund"]) * Decimal(RET_BP) / Decimal(10000))
-        net_after_return = max(0, info["gross"] - ret_ded)
-        sub_bp = SUB_BP if d["region"] == "east" else 0
-        sub_ded = round_half_up(Decimal(net_after_return) * Decimal(sub_bp) / Decimal(10000))
-        basis = max(0, net_after_return - sub_ded)
-
-        if obsolete_rebate:
-            # Obsolete draft rule: whole-amount progressive rate and uniform 8,000,000 cap.
-            rate_bp = 200 if basis <= 100000000 else (400 if basis <= 300000000 else R3_BP)
-            before_cap = round_half_up(Decimal(basis) * Decimal(rate_bp) / Decimal(10000))
-            cap = 8000000
-            rebate = min(before_cap, cap)
-            capped = before_cap > cap
-        else:
-            seg1 = min(basis, 100000000)
-            seg2 = max(0, min(basis, 300000000) - 100000000)
-            seg3 = max(0, basis - 300000000)
-            before_cap = round_half_up(
-                (Decimal(seg1) * Decimal(200)
-                 + Decimal(seg2) * Decimal(400)
-                 + Decimal(seg3) * Decimal(R3_BP)) / Decimal(10000)
-            )
-            if tier == "A":
-                cap = A_CAP
-                rebate = min(before_cap, cap)
-                capped = before_cap > cap
-            else:
-                rebate = before_cap
-                capped = False
-
-        settlement_rows.append((
-            did, group_id, tier, basis, before_cap, rebate,
-            "true" if capped else "false",
-        ))
-
-    write_csv(
-        out / "order_audit.csv",
-        ["order_id", "included", "exclude_reason", "counted_basis_cents"],
-        sorted(audit_rows, key=lambda r: r[0]),
-    )
-    write_csv(
-        out / "settlement.csv",
-        ["dealer_id", "group_id", "tier", "basis_cents", "rebate_before_cap_cents", "rebate_cents", "capped"],
-        settlement_rows,
-    )
-    summary = {
-        "dealer_count": len(settlement_rows),
-        "total_basis_cents": sum(r[3] for r in settlement_rows),
-        "total_rebate_cents": sum(r[5] for r in settlement_rows),
-        "capped_dealer_ids": sorted(r[0] for r in settlement_rows if r[6] == "true"),
-    }
-    (out / "summary.json").write_text(
-        json.dumps(summary, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
-    )
-    write_csv(out / "corrections.csv", ["ref_id", "corrected_value"], CORRECTIONS)
+    for name, rows in artifacts["csv"].items():
+        write_csv(out / name, HEADERS[name], rows)
+    for name, value in artifacts["json"].items():
+        (out / name).write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (out / "rebate_rules.json").write_text(json.dumps(rules, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    with (out / "corrections.csv").open("w", encoding="utf-8", newline="") as f:
+        writer = csv.writer(f, lineterminator="\n")
+        writer.writerow(["ref_id", "corrected_value"])
+        writer.writerows(CORRECTIONS)
 
 
 if __name__ == "__main__":

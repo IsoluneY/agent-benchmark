@@ -1,8 +1,8 @@
 {
   "id": "rebate-settlement-close",
-  "revision": 1,
-  "title": "季度渠道返利清算与规则修订合并",
-  "deliverable": "CSV结算明细与审计、JSON汇总、客观事实纠正表",
-  "tags": ["规则合并", "财务计算", "多源核对", "边界判定"],
+  "revision": 2,
+  "title": "季度渠道返利清算、声明式规则与隐藏变体泛化",
+  "deliverable": "声明式返利规则JSON、CSV结算明细与审计、JSON汇总、客观事实纠正表",
+  "tags": ["规则合并", "声明式DSL", "财务计算", "隐藏变体泛化"],
   "negative_check": "settlement_rebate"
 }

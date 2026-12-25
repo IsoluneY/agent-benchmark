@@ -2,1761 +2,4501 @@
   {
     "case_id": "H001",
     "input": {
-      "risk_score": 79,
-      "amount_cents": 50000,
-      "vip_level": 3,
-      "fail_cnt_24h": 2,
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
       "region": "华东",
-      "is_staff": false
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H002",
     "input": {
-      "risk_score": 80,
-      "amount_cents": 50000,
-      "vip_level": 3,
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
       "fail_cnt_24h": 0,
-      "region": "华南",
-      "is_staff": false
+      "region": "华东",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H003",
     "input": {
-      "risk_score": 81,
-      "amount_cents": 199999,
-      "vip_level": 3,
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
       "fail_cnt_24h": 0,
-      "region": "华东",
-      "is_staff": true
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H004",
     "input": {
-      "risk_score": 49,
-      "amount_cents": 50000,
-      "vip_level": 0,
-      "fail_cnt_24h": 2,
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
       "region": "华南",
-      "is_staff": false
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H005",
     "input": {
-      "risk_score": 50,
-      "amount_cents": 50000,
-      "vip_level": 3,
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
       "fail_cnt_24h": 0,
-      "region": "华东",
-      "is_staff": false
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H006",
     "input": {
-      "risk_score": 50,
-      "amount_cents": 199999,
-      "vip_level": 3,
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
       "fail_cnt_24h": 0,
-      "region": "华南",
-      "is_staff": true
+      "region": "华北",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H007",
     "input": {
-      "risk_score": 50,
-      "amount_cents": 200000,
-      "vip_level": 3,
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
       "fail_cnt_24h": 0,
-      "region": "华东",
-      "is_staff": false
+      "region": "其他",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H008",
     "input": {
-      "risk_score": 50,
-      "amount_cents": 200001,
+      "risk_score": 10,
+      "amount_cents": 1000,
       "vip_level": 4,
       "fail_cnt_24h": 0,
-      "region": "华南",
-      "is_staff": false
+      "region": "其他",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H009",
     "input": {
-      "risk_score": 75,
-      "amount_cents": 30000,
-      "vip_level": 0,
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
       "fail_cnt_24h": 0,
       "region": "华东",
-      "is_staff": false
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H010",
     "input": {
-      "risk_score": 20,
-      "amount_cents": 60000,
-      "vip_level": 5,
-      "fail_cnt_24h": 3,
-      "region": "华北",
-      "is_staff": false
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H011",
     "input": {
       "risk_score": 10,
-      "amount_cents": 5000,
-      "vip_level": 0,
-      "fail_cnt_24h": 4,
-      "region": "华东",
-      "is_staff": false
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H012",
     "input": {
-      "risk_score": 60,
-      "amount_cents": 20000,
-      "vip_level": 3,
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
       "fail_cnt_24h": 0,
-      "region": "华东",
-      "is_staff": false
+      "region": "华南",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H013",
     "input": {
-      "risk_score": 60,
-      "amount_cents": 5000,
-      "vip_level": 3,
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
       "fail_cnt_24h": 0,
-      "region": "华南",
-      "is_staff": false
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H014",
     "input": {
-      "risk_score": 60,
-      "amount_cents": 199999,
-      "vip_level": 5,
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
       "fail_cnt_24h": 0,
-      "region": "华东",
-      "is_staff": true
+      "region": "华北",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H015",
     "input": {
-      "risk_score": 75,
-      "amount_cents": 50001,
+      "risk_score": 10,
+      "amount_cents": 1000,
       "vip_level": 4,
-      "fail_cnt_24h": 3,
-      "region": "华北",
-      "is_staff": false
+      "fail_cnt_24h": 0,
+      "region": "其他",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H016",
     "input": {
-      "risk_score": 49,
-      "amount_cents": 20001,
-      "vip_level": 0,
-      "fail_cnt_24h": 3,
-      "region": "华南",
-      "is_staff": false
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "其他",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H017",
     "input": {
-      "risk_score": 51,
-      "amount_cents": 5001,
-      "vip_level": 3,
-      "fail_cnt_24h": 2,
-      "region": "华北",
-      "is_staff": false
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H018",
     "input": {
-      "risk_score": 80,
-      "amount_cents": 199999,
+      "risk_score": 10,
+      "amount_cents": 1000,
       "vip_level": 4,
-      "fail_cnt_24h": 2,
+      "fail_cnt_24h": 0,
       "region": "华东",
-      "is_staff": true
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H019",
     "input": {
-      "risk_score": 0,
-      "amount_cents": 4999,
-      "vip_level": 5,
-      "fail_cnt_24h": 2,
-      "region": "境外",
-      "is_staff": true
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H020",
     "input": {
-      "risk_score": 60,
-      "amount_cents": 20000,
-      "vip_level": 3,
-      "fail_cnt_24h": 2,
-      "region": "华北",
-      "is_staff": false
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H021",
     "input": {
-      "risk_score": 79,
-      "amount_cents": 50001,
-      "vip_level": 1,
-      "fail_cnt_24h": 2,
-      "region": "华南",
-      "is_staff": true
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H022",
     "input": {
-      "risk_score": 75,
-      "amount_cents": 0,
-      "vip_level": 5,
-      "fail_cnt_24h": 3,
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
       "region": "华北",
-      "is_staff": false
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H023",
     "input": {
-      "risk_score": 80,
-      "amount_cents": 50000,
+      "risk_score": 10,
+      "amount_cents": 1000,
       "vip_level": 4,
-      "fail_cnt_24h": 2,
-      "region": "西南",
-      "is_staff": true
+      "fail_cnt_24h": 0,
+      "region": "其他",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H024",
     "input": {
-      "risk_score": 75,
-      "amount_cents": 20001,
-      "vip_level": 2,
-      "fail_cnt_24h": 3,
-      "region": "华中",
-      "is_staff": true
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "其他",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H025",
     "input": {
-      "risk_score": 0,
-      "amount_cents": 200000,
+      "risk_score": 10,
+      "amount_cents": 1000,
       "vip_level": 4,
-      "fail_cnt_24h": 3,
+      "fail_cnt_24h": 0,
       "region": "华东",
-      "is_staff": true
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 5
     }
   },
   {
     "case_id": "H026",
     "input": {
-      "risk_score": 81,
-      "amount_cents": 4999,
-      "vip_level": 1,
-      "fail_cnt_24h": 4,
-      "region": "华南",
-      "is_staff": false
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 5
     }
   },
   {
     "case_id": "H027",
     "input": {
-      "risk_score": 49,
-      "amount_cents": 200001,
-      "vip_level": 2,
-      "fail_cnt_24h": 2,
-      "region": "华中",
-      "is_staff": true
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 5
     }
   },
   {
     "case_id": "H028",
     "input": {
-      "risk_score": 74,
-      "amount_cents": 5000,
-      "vip_level": 0,
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
       "fail_cnt_24h": 0,
-      "region": "西南",
-      "is_staff": true
+      "region": "华南",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 5
     }
   },
   {
     "case_id": "H029",
     "input": {
-      "risk_score": 0,
-      "amount_cents": 19999,
-      "vip_level": 5,
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
       "fail_cnt_24h": 0,
-      "region": "华南",
-      "is_staff": false
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 5
     }
   },
   {
     "case_id": "H030",
     "input": {
-      "risk_score": 1,
-      "amount_cents": 0,
-      "vip_level": 2,
-      "fail_cnt_24h": 3,
-      "region": "华南",
-      "is_staff": true
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 5
     }
   },
   {
     "case_id": "H031",
     "input": {
-      "risk_score": 0,
-      "amount_cents": 20000,
+      "risk_score": 10,
+      "amount_cents": 1000,
       "vip_level": 4,
       "fail_cnt_24h": 0,
-      "region": "华南",
-      "is_staff": false
+      "region": "其他",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 5
     }
   },
   {
     "case_id": "H032",
     "input": {
-      "risk_score": 0,
-      "amount_cents": 20000,
-      "vip_level": 0,
-      "fail_cnt_24h": 1,
-      "region": "华南",
-      "is_staff": false
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "其他",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 5
     }
   },
   {
     "case_id": "H033",
     "input": {
-      "risk_score": 75,
-      "amount_cents": 50000,
-      "vip_level": 3,
-      "fail_cnt_24h": 2,
-      "region": "境外",
-      "is_staff": true
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 5
     }
   },
   {
     "case_id": "H034",
     "input": {
-      "risk_score": 79,
-      "amount_cents": 200000,
-      "vip_level": 2,
-      "fail_cnt_24h": 2,
-      "region": "境外",
-      "is_staff": true
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 5
     }
   },
   {
     "case_id": "H035",
     "input": {
-      "risk_score": 0,
-      "amount_cents": 4999,
+      "risk_score": 10,
+      "amount_cents": 1000,
       "vip_level": 4,
       "fail_cnt_24h": 0,
-      "region": "华东",
-      "is_staff": true
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 5
     }
   },
   {
     "case_id": "H036",
     "input": {
-      "risk_score": 74,
-      "amount_cents": 49999,
-      "vip_level": 1,
-      "fail_cnt_24h": 2,
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
       "region": "华南",
-      "is_staff": false
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 5
     }
   },
   {
     "case_id": "H037",
     "input": {
-      "risk_score": 80,
-      "amount_cents": 200001,
-      "vip_level": 5,
-      "fail_cnt_24h": 2,
-      "region": "西南",
-      "is_staff": true
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 5
     }
   },
   {
     "case_id": "H038",
     "input": {
-      "risk_score": 51,
-      "amount_cents": 200001,
-      "vip_level": 5,
-      "fail_cnt_24h": 4,
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
       "region": "华北",
-      "is_staff": true
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 5
     }
   },
   {
     "case_id": "H039",
     "input": {
-      "risk_score": 75,
-      "amount_cents": 0,
+      "risk_score": 10,
+      "amount_cents": 1000,
       "vip_level": 4,
-      "fail_cnt_24h": 3,
-      "region": "西南",
-      "is_staff": true
+      "fail_cnt_24h": 0,
+      "region": "其他",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 5
     }
   },
   {
     "case_id": "H040",
     "input": {
-      "risk_score": 81,
-      "amount_cents": 20001,
-      "vip_level": 1,
-      "fail_cnt_24h": 1,
-      "region": "华北",
-      "is_staff": false
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "其他",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 5
     }
   },
   {
     "case_id": "H041",
     "input": {
-      "risk_score": 79,
-      "amount_cents": 20000,
-      "vip_level": 5,
-      "fail_cnt_24h": 1,
-      "region": "华中",
-      "is_staff": false
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 5
     }
   },
   {
     "case_id": "H042",
     "input": {
-      "risk_score": 0,
-      "amount_cents": 50000,
-      "vip_level": 3,
-      "fail_cnt_24h": 1,
-      "region": "华南",
-      "is_staff": true
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 5
     }
   },
   {
     "case_id": "H043",
     "input": {
-      "risk_score": 49,
-      "amount_cents": 50001,
-      "vip_level": 3,
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
       "fail_cnt_24h": 0,
-      "region": "华中",
-      "is_staff": true
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 5
     }
   },
   {
     "case_id": "H044",
     "input": {
-      "risk_score": 49,
-      "amount_cents": 199999,
-      "vip_level": 1,
-      "fail_cnt_24h": 3,
-      "region": "华中",
-      "is_staff": true
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 5
     }
   },
   {
     "case_id": "H045",
     "input": {
-      "risk_score": 1,
-      "amount_cents": 4999,
+      "risk_score": 10,
+      "amount_cents": 1000,
       "vip_level": 4,
-      "fail_cnt_24h": 2,
-      "region": "华中",
-      "is_staff": true
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 5
     }
   },
   {
     "case_id": "H046",
     "input": {
-      "risk_score": 1,
-      "amount_cents": 19999,
-      "vip_level": 5,
-      "fail_cnt_24h": 4,
-      "region": "华东",
-      "is_staff": false
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 5
     }
   },
   {
     "case_id": "H047",
     "input": {
-      "risk_score": 0,
-      "amount_cents": 5000,
-      "vip_level": 2,
-      "fail_cnt_24h": 2,
-      "region": "华中",
-      "is_staff": true
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "其他",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 5
     }
   },
   {
     "case_id": "H048",
     "input": {
-      "risk_score": 49,
-      "amount_cents": 20001,
-      "vip_level": 1,
-      "fail_cnt_24h": 4,
-      "region": "境外",
-      "is_staff": true
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "其他",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 5
     }
   },
   {
     "case_id": "H049",
     "input": {
-      "risk_score": 81,
-      "amount_cents": 199999,
-      "vip_level": 3,
-      "fail_cnt_24h": 2,
-      "region": "境外",
-      "is_staff": false
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H050",
     "input": {
-      "risk_score": 79,
-      "amount_cents": 5000,
-      "vip_level": 1,
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
       "fail_cnt_24h": 0,
-      "region": "华南",
-      "is_staff": false
+      "region": "华东",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H051",
     "input": {
-      "risk_score": 80,
-      "amount_cents": 4999,
-      "vip_level": 3,
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
       "fail_cnt_24h": 0,
-      "region": "西南",
-      "is_staff": false
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H052",
     "input": {
-      "risk_score": 81,
-      "amount_cents": 5000,
-      "vip_level": 5,
-      "fail_cnt_24h": 4,
-      "region": "西南",
-      "is_staff": true
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H053",
     "input": {
-      "risk_score": 74,
-      "amount_cents": 49999,
-      "vip_level": 5,
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
       "fail_cnt_24h": 0,
-      "region": "西南",
-      "is_staff": true
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H054",
     "input": {
-      "risk_score": 1,
-      "amount_cents": 19999,
-      "vip_level": 0,
-      "fail_cnt_24h": 4,
-      "region": "华南",
-      "is_staff": false
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H055",
     "input": {
-      "risk_score": 74,
-      "amount_cents": 50000,
+      "risk_score": 10,
+      "amount_cents": 1000,
       "vip_level": 4,
-      "fail_cnt_24h": 4,
-      "region": "华中",
-      "is_staff": true
+      "fail_cnt_24h": 0,
+      "region": "其他",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H056",
     "input": {
-      "risk_score": 60,
-      "amount_cents": 50001,
+      "risk_score": 10,
+      "amount_cents": 1000,
       "vip_level": 4,
-      "fail_cnt_24h": 2,
-      "region": "华中",
-      "is_staff": false
+      "fail_cnt_24h": 0,
+      "region": "其他",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H057",
     "input": {
-      "risk_score": 74,
-      "amount_cents": 49999,
-      "vip_level": 3,
-      "fail_cnt_24h": 2,
-      "region": "华南",
-      "is_staff": false
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H058",
     "input": {
-      "risk_score": 1,
-      "amount_cents": 20000,
-      "vip_level": 1,
-      "fail_cnt_24h": 4,
-      "region": "华中",
-      "is_staff": false
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H059",
     "input": {
-      "risk_score": 1,
-      "amount_cents": 200000,
-      "vip_level": 5,
-      "fail_cnt_24h": 3,
-      "region": "华北",
-      "is_staff": true
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H060",
     "input": {
-      "risk_score": 74,
-      "amount_cents": 0,
-      "vip_level": 0,
-      "fail_cnt_24h": 2,
-      "region": "境外",
-      "is_staff": false
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H061",
     "input": {
-      "risk_score": 80,
-      "amount_cents": 19999,
-      "vip_level": 1,
-      "fail_cnt_24h": 1,
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
       "region": "华北",
-      "is_staff": false
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H062",
     "input": {
-      "risk_score": 80,
-      "amount_cents": 5000,
-      "vip_level": 0,
-      "fail_cnt_24h": 4,
-      "region": "境外",
-      "is_staff": true
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H063",
     "input": {
-      "risk_score": 75,
-      "amount_cents": 49999,
-      "vip_level": 1,
-      "fail_cnt_24h": 4,
-      "region": "华中",
-      "is_staff": true
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "其他",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H064",
     "input": {
-      "risk_score": 1,
-      "amount_cents": 200000,
-      "vip_level": 5,
-      "fail_cnt_24h": 2,
-      "region": "华中",
-      "is_staff": false
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "其他",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H065",
     "input": {
-      "risk_score": 51,
-      "amount_cents": 4999,
-      "vip_level": 3,
-      "fail_cnt_24h": 3,
-      "region": "西南",
-      "is_staff": false
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H066",
     "input": {
-      "risk_score": 60,
-      "amount_cents": 199999,
-      "vip_level": 2,
-      "fail_cnt_24h": 3,
-      "region": "西南",
-      "is_staff": true
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H067",
     "input": {
-      "risk_score": 60,
-      "amount_cents": 200000,
+      "risk_score": 10,
+      "amount_cents": 1000,
       "vip_level": 4,
       "fail_cnt_24h": 0,
-      "region": "华中",
-      "is_staff": true
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H068",
     "input": {
-      "risk_score": 60,
-      "amount_cents": 50000,
-      "vip_level": 5,
-      "fail_cnt_24h": 3,
-      "region": "境外",
-      "is_staff": true
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H069",
     "input": {
-      "risk_score": 51,
-      "amount_cents": 20001,
-      "vip_level": 2,
-      "fail_cnt_24h": 2,
-      "region": "西南",
-      "is_staff": false
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H070",
     "input": {
-      "risk_score": 60,
-      "amount_cents": 4999,
-      "vip_level": 1,
-      "fail_cnt_24h": 2,
-      "region": "华东",
-      "is_staff": false
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H071",
     "input": {
-      "risk_score": 80,
-      "amount_cents": 20001,
-      "vip_level": 2,
-      "fail_cnt_24h": 3,
-      "region": "华北",
-      "is_staff": true
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "其他",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H072",
     "input": {
-      "risk_score": 81,
-      "amount_cents": 200000,
-      "vip_level": 3,
-      "fail_cnt_24h": 3,
-      "region": "华东",
-      "is_staff": true
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "其他",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H073",
     "input": {
-      "risk_score": 74,
-      "amount_cents": 200000,
-      "vip_level": 1,
-      "fail_cnt_24h": 4,
-      "region": "华北",
-      "is_staff": true
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 23
     }
   },
   {
     "case_id": "H074",
     "input": {
-      "risk_score": 51,
-      "amount_cents": 199999,
-      "vip_level": 2,
-      "fail_cnt_24h": 1,
-      "region": "华北",
-      "is_staff": false
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 23
     }
   },
   {
     "case_id": "H075",
     "input": {
-      "risk_score": 79,
-      "amount_cents": 20001,
-      "vip_level": 5,
-      "fail_cnt_24h": 2,
-      "region": "华北",
-      "is_staff": false
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 23
     }
   },
   {
     "case_id": "H076",
     "input": {
-      "risk_score": 0,
-      "amount_cents": 5001,
-      "vip_level": 5,
-      "fail_cnt_24h": 1,
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
       "region": "华南",
-      "is_staff": false
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 23
     }
   },
   {
     "case_id": "H077",
     "input": {
-      "risk_score": 80,
-      "amount_cents": 4999,
-      "vip_level": 3,
-      "fail_cnt_24h": 3,
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
       "region": "华北",
-      "is_staff": true
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 23
     }
   },
   {
     "case_id": "H078",
     "input": {
-      "risk_score": 49,
-      "amount_cents": 20000,
-      "vip_level": 3,
-      "fail_cnt_24h": 3,
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
       "region": "华北",
-      "is_staff": true
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 23
     }
   },
   {
     "case_id": "H079",
     "input": {
-      "risk_score": 74,
-      "amount_cents": 5000,
-      "vip_level": 0,
-      "fail_cnt_24h": 4,
-      "region": "华南",
-      "is_staff": true
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "其他",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 23
     }
   },
   {
     "case_id": "H080",
     "input": {
-      "risk_score": 49,
-      "amount_cents": 200001,
-      "vip_level": 1,
-      "fail_cnt_24h": 4,
-      "region": "华南",
-      "is_staff": true
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "其他",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 23
     }
   },
   {
     "case_id": "H081",
     "input": {
-      "risk_score": 1,
-      "amount_cents": 0,
+      "risk_score": 10,
+      "amount_cents": 1000,
       "vip_level": 4,
       "fail_cnt_24h": 0,
-      "region": "华南",
-      "is_staff": true
+      "region": "华东",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 23
     }
   },
   {
     "case_id": "H082",
     "input": {
-      "risk_score": 50,
-      "amount_cents": 20000,
-      "vip_level": 2,
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
       "fail_cnt_24h": 0,
       "region": "华东",
-      "is_staff": false
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 23
     }
   },
   {
     "case_id": "H083",
     "input": {
-      "risk_score": 49,
-      "amount_cents": 199999,
+      "risk_score": 10,
+      "amount_cents": 1000,
       "vip_level": 4,
       "fail_cnt_24h": 0,
-      "region": "华中",
-      "is_staff": true
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 23
     }
   },
   {
     "case_id": "H084",
     "input": {
-      "risk_score": 81,
-      "amount_cents": 4999,
+      "risk_score": 10,
+      "amount_cents": 1000,
       "vip_level": 4,
-      "fail_cnt_24h": 3,
+      "fail_cnt_24h": 0,
       "region": "华南",
-      "is_staff": true
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 23
     }
   },
   {
     "case_id": "H085",
     "input": {
-      "risk_score": 50,
-      "amount_cents": 200000,
-      "vip_level": 1,
-      "fail_cnt_24h": 4,
-      "region": "华中",
-      "is_staff": true
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 23
     }
   },
   {
     "case_id": "H086",
     "input": {
-      "risk_score": 50,
-      "amount_cents": 0,
-      "vip_level": 5,
-      "fail_cnt_24h": 1,
-      "region": "华东",
-      "is_staff": false
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 23
     }
   },
   {
     "case_id": "H087",
     "input": {
-      "risk_score": 79,
-      "amount_cents": 5001,
-      "vip_level": 1,
-      "fail_cnt_24h": 4,
-      "region": "华中",
-      "is_staff": false
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "其他",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 23
     }
   },
   {
     "case_id": "H088",
     "input": {
-      "risk_score": 60,
-      "amount_cents": 20001,
-      "vip_level": 0,
-      "fail_cnt_24h": 4,
-      "region": "华中",
-      "is_staff": false
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "其他",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 23
     }
   },
   {
     "case_id": "H089",
     "input": {
-      "risk_score": 50,
-      "amount_cents": 199999,
-      "vip_level": 5,
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
       "fail_cnt_24h": 0,
       "region": "华东",
-      "is_staff": false
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 23
     }
   },
   {
     "case_id": "H090",
     "input": {
-      "risk_score": 1,
-      "amount_cents": 49999,
+      "risk_score": 10,
+      "amount_cents": 1000,
       "vip_level": 4,
-      "fail_cnt_24h": 1,
+      "fail_cnt_24h": 0,
       "region": "华东",
-      "is_staff": true
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 23
     }
   },
   {
     "case_id": "H091",
     "input": {
-      "risk_score": 51,
-      "amount_cents": 0,
-      "vip_level": 1,
-      "fail_cnt_24h": 4,
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
       "region": "华南",
-      "is_staff": false
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 23
     }
   },
   {
     "case_id": "H092",
     "input": {
-      "risk_score": 60,
-      "amount_cents": 50000,
-      "vip_level": 3,
-      "fail_cnt_24h": 3,
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
       "region": "华南",
-      "is_staff": false
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 23
     }
   },
   {
     "case_id": "H093",
     "input": {
-      "risk_score": 49,
-      "amount_cents": 19999,
+      "risk_score": 10,
+      "amount_cents": 1000,
       "vip_level": 4,
-      "fail_cnt_24h": 4,
-      "region": "西南",
-      "is_staff": false
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 23
     }
   },
   {
     "case_id": "H094",
     "input": {
-      "risk_score": 60,
-      "amount_cents": 0,
-      "vip_level": 5,
-      "fail_cnt_24h": 4,
-      "region": "华南",
-      "is_staff": true
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 23
     }
   },
   {
     "case_id": "H095",
     "input": {
-      "risk_score": 75,
-      "amount_cents": 5000,
-      "vip_level": 2,
-      "fail_cnt_24h": 3,
-      "region": "华南",
-      "is_staff": false
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "其他",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 23
     }
   },
   {
     "case_id": "H096",
     "input": {
-      "risk_score": 50,
-      "amount_cents": 19999,
-      "vip_level": 3,
+      "risk_score": 10,
+      "amount_cents": 1000,
+      "vip_level": 4,
       "fail_cnt_24h": 0,
-      "region": "华中",
-      "is_staff": false
+      "region": "其他",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 23
     }
   },
   {
     "case_id": "H097",
     "input": {
-      "risk_score": 81,
-      "amount_cents": 5001,
-      "vip_level": 2,
-      "fail_cnt_24h": 1,
+      "risk_score": 60,
+      "amount_cents": 199999,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
       "region": "华北",
-      "is_staff": true
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H098",
     "input": {
-      "risk_score": 81,
-      "amount_cents": 20000,
-      "vip_level": 4,
-      "fail_cnt_24h": 1,
-      "region": "西南",
-      "is_staff": true
+      "risk_score": 60,
+      "amount_cents": 200000,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H099",
     "input": {
-      "risk_score": 80,
-      "amount_cents": 200001,
-      "vip_level": 0,
-      "fail_cnt_24h": 1,
-      "region": "华东",
-      "is_staff": true
+      "risk_score": 60,
+      "amount_cents": 199999,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H100",
     "input": {
-      "risk_score": 49,
-      "amount_cents": 20001,
-      "vip_level": 1,
-      "fail_cnt_24h": 4,
-      "region": "华中",
-      "is_staff": false
+      "risk_score": 60,
+      "amount_cents": 200000,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H101",
     "input": {
-      "risk_score": 49,
-      "amount_cents": 4999,
-      "vip_level": 0,
-      "fail_cnt_24h": 2,
-      "region": "华南",
-      "is_staff": false
+      "risk_score": 60,
+      "amount_cents": 199999,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H102",
     "input": {
-      "risk_score": 1,
+      "risk_score": 60,
       "amount_cents": 200000,
       "vip_level": 4,
-      "fail_cnt_24h": 4,
-      "region": "西南",
-      "is_staff": true
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H103",
     "input": {
-      "risk_score": 49,
-      "amount_cents": 20000,
-      "vip_level": 5,
-      "fail_cnt_24h": 3,
-      "region": "华东",
-      "is_staff": false
+      "risk_score": 60,
+      "amount_cents": 199999,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H104",
     "input": {
       "risk_score": 60,
-      "amount_cents": 49999,
-      "vip_level": 2,
-      "fail_cnt_24h": 1,
-      "region": "华东",
-      "is_staff": true
+      "amount_cents": 200000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H105",
     "input": {
-      "risk_score": 1,
-      "amount_cents": 20001,
-      "vip_level": 5,
-      "fail_cnt_24h": 4,
-      "region": "境外",
-      "is_staff": false
+      "risk_score": 60,
+      "amount_cents": 199999,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H106",
     "input": {
       "risk_score": 60,
-      "amount_cents": 49999,
-      "vip_level": 2,
-      "fail_cnt_24h": 1,
-      "region": "华北",
-      "is_staff": true
+      "amount_cents": 200000,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H107",
     "input": {
-      "risk_score": 75,
-      "amount_cents": 19999,
-      "vip_level": 0,
-      "fail_cnt_24h": 3,
+      "risk_score": 60,
+      "amount_cents": 199999,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
       "region": "华北",
-      "is_staff": false
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 2,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H108",
     "input": {
-      "risk_score": 51,
-      "amount_cents": 20000,
-      "vip_level": 2,
-      "fail_cnt_24h": 1,
-      "region": "西南",
-      "is_staff": false
+      "risk_score": 60,
+      "amount_cents": 200000,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 2,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H109",
     "input": {
-      "risk_score": 75,
+      "risk_score": 60,
       "amount_cents": 199999,
-      "vip_level": 0,
-      "fail_cnt_24h": 1,
-      "region": "华东",
-      "is_staff": true
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H110",
     "input": {
-      "risk_score": 50,
+      "risk_score": 60,
       "amount_cents": 200000,
-      "vip_level": 2,
-      "fail_cnt_24h": 3,
-      "region": "华中",
-      "is_staff": true
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H111",
     "input": {
-      "risk_score": 49,
+      "risk_score": 60,
       "amount_cents": 199999,
-      "vip_level": 1,
+      "vip_level": 4,
       "fail_cnt_24h": 0,
       "region": "华北",
-      "is_staff": true
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 2,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H112",
     "input": {
-      "risk_score": 74,
-      "amount_cents": 20000,
-      "vip_level": 1,
+      "risk_score": 60,
+      "amount_cents": 200000,
+      "vip_level": 4,
       "fail_cnt_24h": 0,
-      "region": "华东",
-      "is_staff": true
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 2,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H113",
     "input": {
-      "risk_score": 0,
-      "amount_cents": 5001,
-      "vip_level": 2,
+      "risk_score": 60,
+      "amount_cents": 199999,
+      "vip_level": 3,
       "fail_cnt_24h": 0,
-      "region": "西南",
-      "is_staff": true
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H114",
     "input": {
-      "risk_score": 79,
+      "risk_score": 60,
       "amount_cents": 200000,
-      "vip_level": 4,
-      "fail_cnt_24h": 4,
-      "region": "华中",
-      "is_staff": true
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H115",
     "input": {
-      "risk_score": 75,
-      "amount_cents": 5000,
-      "vip_level": 4,
-      "fail_cnt_24h": 1,
+      "risk_score": 60,
+      "amount_cents": 199999,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
       "region": "华北",
-      "is_staff": false
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 3,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H116",
     "input": {
-      "risk_score": 49,
-      "amount_cents": 20000,
-      "vip_level": 5,
+      "risk_score": 60,
+      "amount_cents": 200000,
+      "vip_level": 3,
       "fail_cnt_24h": 0,
-      "region": "境外",
-      "is_staff": false
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 3,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H117",
     "input": {
       "risk_score": 60,
-      "amount_cents": 5001,
-      "vip_level": 3,
-      "fail_cnt_24h": 3,
-      "region": "华中",
-      "is_staff": true
+      "amount_cents": 199999,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H118",
     "input": {
-      "risk_score": 1,
-      "amount_cents": 19999,
-      "vip_level": 3,
-      "fail_cnt_24h": 2,
+      "risk_score": 60,
+      "amount_cents": 200000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
       "region": "华南",
-      "is_staff": true
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H119",
     "input": {
-      "risk_score": 51,
-      "amount_cents": 0,
-      "vip_level": 2,
-      "fail_cnt_24h": 4,
-      "region": "华中",
-      "is_staff": false
+      "risk_score": 60,
+      "amount_cents": 199999,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 3,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H120",
     "input": {
       "risk_score": 60,
-      "amount_cents": 20001,
-      "vip_level": 3,
-      "fail_cnt_24h": 4,
-      "region": "华东",
-      "is_staff": false
+      "amount_cents": 200000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 3,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H121",
     "input": {
-      "risk_score": 75,
-      "amount_cents": 4999,
-      "vip_level": 1,
-      "fail_cnt_24h": 2,
-      "region": "华中",
-      "is_staff": false
+      "risk_score": 60,
+      "amount_cents": 199999,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H122",
     "input": {
-      "risk_score": 50,
-      "amount_cents": 20000,
-      "vip_level": 5,
+      "risk_score": 60,
+      "amount_cents": 200000,
+      "vip_level": 3,
       "fail_cnt_24h": 0,
-      "region": "华中",
-      "is_staff": false
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H123",
     "input": {
-      "risk_score": 50,
-      "amount_cents": 20000,
-      "vip_level": 0,
-      "fail_cnt_24h": 4,
-      "region": "西南",
-      "is_staff": false
+      "risk_score": 60,
+      "amount_cents": 199999,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H124",
     "input": {
       "risk_score": 60,
-      "amount_cents": 0,
-      "vip_level": 0,
-      "fail_cnt_24h": 4,
-      "region": "华中",
-      "is_staff": true
+      "amount_cents": 200000,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H125",
     "input": {
-      "risk_score": 0,
-      "amount_cents": 5001,
-      "vip_level": 2,
-      "fail_cnt_24h": 4,
-      "region": "西南",
-      "is_staff": true
+      "risk_score": 60,
+      "amount_cents": 199999,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H126",
     "input": {
-      "risk_score": 49,
-      "amount_cents": 4999,
-      "vip_level": 5,
-      "fail_cnt_24h": 3,
-      "region": "华中",
-      "is_staff": false
+      "risk_score": 60,
+      "amount_cents": 200000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H127",
     "input": {
       "risk_score": 60,
-      "amount_cents": 50000,
-      "vip_level": 3,
-      "fail_cnt_24h": 2,
-      "region": "华南",
-      "is_staff": false
+      "amount_cents": 199999,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H128",
     "input": {
-      "risk_score": 80,
+      "risk_score": 60,
       "amount_cents": 200000,
-      "vip_level": 2,
-      "fail_cnt_24h": 3,
-      "region": "境外",
-      "is_staff": true
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H129",
     "input": {
-      "risk_score": 80,
-      "amount_cents": 20001,
-      "vip_level": 2,
-      "fail_cnt_24h": 4,
-      "region": "华东",
-      "is_staff": false
+      "risk_score": 60,
+      "amount_cents": 199999,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H130",
     "input": {
-      "risk_score": 80,
+      "risk_score": 60,
       "amount_cents": 200000,
-      "vip_level": 4,
-      "fail_cnt_24h": 1,
-      "region": "西南",
-      "is_staff": false
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H131",
     "input": {
       "risk_score": 60,
-      "amount_cents": 20001,
-      "vip_level": 5,
-      "fail_cnt_24h": 2,
-      "region": "境外",
-      "is_staff": true
+      "amount_cents": 199999,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 2,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H132",
     "input": {
-      "risk_score": 79,
-      "amount_cents": 49999,
-      "vip_level": 2,
-      "fail_cnt_24h": 4,
-      "region": "华北",
-      "is_staff": false
+      "risk_score": 60,
+      "amount_cents": 200000,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 2,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H133",
     "input": {
-      "risk_score": 80,
-      "amount_cents": 50000,
-      "vip_level": 5,
-      "fail_cnt_24h": 2,
-      "region": "华中",
-      "is_staff": false
+      "risk_score": 60,
+      "amount_cents": 199999,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H134",
     "input": {
       "risk_score": 60,
-      "amount_cents": 50001,
-      "vip_level": 5,
-      "fail_cnt_24h": 3,
-      "region": "境外",
-      "is_staff": true
+      "amount_cents": 200000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H135",
     "input": {
-      "risk_score": 0,
-      "amount_cents": 50000,
-      "vip_level": 3,
-      "fail_cnt_24h": 3,
-      "region": "西南",
-      "is_staff": true
+      "risk_score": 60,
+      "amount_cents": 199999,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 2,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H136",
     "input": {
-      "risk_score": 1,
-      "amount_cents": 49999,
+      "risk_score": 60,
+      "amount_cents": 200000,
       "vip_level": 4,
-      "fail_cnt_24h": 3,
-      "region": "西南",
-      "is_staff": false
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 2,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H137",
     "input": {
-      "risk_score": 74,
-      "amount_cents": 5001,
-      "vip_level": 2,
-      "fail_cnt_24h": 4,
-      "region": "境外",
-      "is_staff": false
+      "risk_score": 60,
+      "amount_cents": 199999,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H138",
     "input": {
-      "risk_score": 51,
-      "amount_cents": 19999,
-      "vip_level": 4,
-      "fail_cnt_24h": 2,
+      "risk_score": 60,
+      "amount_cents": 200000,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
       "region": "华南",
-      "is_staff": false
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H139",
     "input": {
-      "risk_score": 49,
-      "amount_cents": 50000,
-      "vip_level": 1,
-      "fail_cnt_24h": 1,
-      "region": "华南",
-      "is_staff": true
+      "risk_score": 60,
+      "amount_cents": 199999,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 3,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H140",
     "input": {
-      "risk_score": 80,
-      "amount_cents": 199999,
-      "vip_level": 0,
-      "fail_cnt_24h": 4,
-      "region": "境外",
-      "is_staff": true
+      "risk_score": 60,
+      "amount_cents": 200000,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 3,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H141",
     "input": {
-      "risk_score": 75,
-      "amount_cents": 20000,
+      "risk_score": 60,
+      "amount_cents": 199999,
       "vip_level": 4,
-      "fail_cnt_24h": 3,
-      "region": "华东",
-      "is_staff": false
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H142",
     "input": {
-      "risk_score": 79,
-      "amount_cents": 0,
-      "vip_level": 0,
-      "fail_cnt_24h": 4,
-      "region": "境外",
-      "is_staff": true
+      "risk_score": 60,
+      "amount_cents": 200000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H143",
     "input": {
-      "risk_score": 75,
-      "amount_cents": 4999,
-      "vip_level": 5,
-      "fail_cnt_24h": 1,
-      "region": "华东",
-      "is_staff": true
+      "risk_score": 60,
+      "amount_cents": 199999,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 3,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H144",
     "input": {
-      "risk_score": 51,
-      "amount_cents": 19999,
-      "vip_level": 3,
-      "fail_cnt_24h": 4,
-      "region": "华中",
-      "is_staff": true
+      "risk_score": 60,
+      "amount_cents": 200000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 3,
+      "hour_utc": 6
     }
   },
   {
     "case_id": "H145",
     "input": {
       "risk_score": 74,
-      "amount_cents": 199999,
-      "vip_level": 4,
-      "fail_cnt_24h": 0,
-      "region": "华南",
-      "is_staff": false
+      "amount_cents": 200000,
+      "vip_level": 5,
+      "fail_cnt_24h": 2,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H146",
     "input": {
-      "risk_score": 75,
+      "risk_score": 74,
       "amount_cents": 200000,
-      "vip_level": 1,
-      "fail_cnt_24h": 1,
+      "vip_level": 5,
+      "fail_cnt_24h": 2,
       "region": "华北",
-      "is_staff": false
+      "is_staff": false,
+      "device_risk": "medium",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H147",
     "input": {
-      "risk_score": 79,
+      "risk_score": 74,
       "amount_cents": 200000,
       "vip_level": 5,
-      "fail_cnt_24h": 3,
-      "region": "西南",
-      "is_staff": true
+      "fail_cnt_24h": 2,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "high",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H148",
     "input": {
-      "risk_score": 79,
-      "amount_cents": 200001,
-      "vip_level": 1,
-      "fail_cnt_24h": 1,
-      "region": "境外",
-      "is_staff": false
+      "risk_score": 74,
+      "amount_cents": 200000,
+      "vip_level": 5,
+      "fail_cnt_24h": 3,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H149",
     "input": {
-      "risk_score": 60,
-      "amount_cents": 50000,
-      "vip_level": 2,
-      "fail_cnt_24h": 0,
+      "risk_score": 74,
+      "amount_cents": 200000,
+      "vip_level": 5,
+      "fail_cnt_24h": 3,
       "region": "华北",
-      "is_staff": true
+      "is_staff": false,
+      "device_risk": "medium",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H150",
     "input": {
-      "risk_score": 80,
-      "amount_cents": 19999,
-      "vip_level": 4,
+      "risk_score": 74,
+      "amount_cents": 200000,
+      "vip_level": 5,
       "fail_cnt_24h": 3,
-      "region": "华中",
-      "is_staff": false
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "high",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H151",
     "input": {
-      "risk_score": 1,
+      "risk_score": 75,
       "amount_cents": 200000,
       "vip_level": 5,
-      "fail_cnt_24h": 0,
-      "region": "境外",
-      "is_staff": true
+      "fail_cnt_24h": 2,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H152",
     "input": {
-      "risk_score": 0,
-      "amount_cents": 20001,
-      "vip_level": 4,
-      "fail_cnt_24h": 0,
-      "region": "华中",
-      "is_staff": true
+      "risk_score": 75,
+      "amount_cents": 200000,
+      "vip_level": 5,
+      "fail_cnt_24h": 2,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "medium",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H153",
     "input": {
-      "risk_score": 1,
-      "amount_cents": 0,
-      "vip_level": 3,
-      "fail_cnt_24h": 0,
-      "region": "华东",
-      "is_staff": true
+      "risk_score": 75,
+      "amount_cents": 200000,
+      "vip_level": 5,
+      "fail_cnt_24h": 2,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "high",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H154",
     "input": {
-      "risk_score": 49,
-      "amount_cents": 200001,
+      "risk_score": 75,
+      "amount_cents": 200000,
       "vip_level": 5,
-      "fail_cnt_24h": 4,
-      "region": "华东",
-      "is_staff": false
+      "fail_cnt_24h": 3,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H155",
     "input": {
-      "risk_score": 51,
-      "amount_cents": 19999,
-      "vip_level": 0,
-      "fail_cnt_24h": 2,
-      "region": "华中",
-      "is_staff": true
+      "risk_score": 75,
+      "amount_cents": 200000,
+      "vip_level": 5,
+      "fail_cnt_24h": 3,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "medium",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H156",
     "input": {
-      "risk_score": 1,
-      "amount_cents": 0,
-      "vip_level": 3,
-      "fail_cnt_24h": 0,
-      "region": "华南",
-      "is_staff": false
+      "risk_score": 75,
+      "amount_cents": 200000,
+      "vip_level": 5,
+      "fail_cnt_24h": 3,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "high",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H157",
     "input": {
-      "risk_score": 49,
-      "amount_cents": 50000,
-      "vip_level": 3,
+      "risk_score": 79,
+      "amount_cents": 200000,
+      "vip_level": 5,
       "fail_cnt_24h": 2,
-      "region": "华中",
-      "is_staff": true
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H158",
     "input": {
-      "risk_score": 74,
-      "amount_cents": 0,
-      "vip_level": 0,
-      "fail_cnt_24h": 3,
+      "risk_score": 79,
+      "amount_cents": 200000,
+      "vip_level": 5,
+      "fail_cnt_24h": 2,
       "region": "华北",
-      "is_staff": false
+      "is_staff": false,
+      "device_risk": "medium",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H159",
     "input": {
-      "risk_score": 51,
-      "amount_cents": 19999,
-      "vip_level": 4,
-      "fail_cnt_24h": 0,
-      "region": "境外",
-      "is_staff": false
+      "risk_score": 79,
+      "amount_cents": 200000,
+      "vip_level": 5,
+      "fail_cnt_24h": 2,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "high",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 0
     }
   },
   {
     "case_id": "H160",
     "input": {
-      "risk_score": 50,
-      "amount_cents": 4999,
+      "risk_score": 79,
+      "amount_cents": 200000,
+      "vip_level": 5,
+      "fail_cnt_24h": 3,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H161",
+    "input": {
+      "risk_score": 79,
+      "amount_cents": 200000,
+      "vip_level": 5,
+      "fail_cnt_24h": 3,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "medium",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H162",
+    "input": {
+      "risk_score": 79,
+      "amount_cents": 200000,
+      "vip_level": 5,
+      "fail_cnt_24h": 3,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "high",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H163",
+    "input": {
+      "risk_score": 80,
+      "amount_cents": 200000,
+      "vip_level": 5,
+      "fail_cnt_24h": 2,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H164",
+    "input": {
+      "risk_score": 80,
+      "amount_cents": 200000,
+      "vip_level": 5,
+      "fail_cnt_24h": 2,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "medium",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H165",
+    "input": {
+      "risk_score": 80,
+      "amount_cents": 200000,
+      "vip_level": 5,
+      "fail_cnt_24h": 2,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "high",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H166",
+    "input": {
+      "risk_score": 80,
+      "amount_cents": 200000,
+      "vip_level": 5,
+      "fail_cnt_24h": 3,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H167",
+    "input": {
+      "risk_score": 80,
+      "amount_cents": 200000,
+      "vip_level": 5,
+      "fail_cnt_24h": 3,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "medium",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H168",
+    "input": {
+      "risk_score": 80,
+      "amount_cents": 200000,
+      "vip_level": 5,
+      "fail_cnt_24h": 3,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "high",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H169",
+    "input": {
+      "risk_score": 81,
+      "amount_cents": 200000,
+      "vip_level": 5,
+      "fail_cnt_24h": 2,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H170",
+    "input": {
+      "risk_score": 81,
+      "amount_cents": 200000,
+      "vip_level": 5,
+      "fail_cnt_24h": 2,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "medium",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H171",
+    "input": {
+      "risk_score": 81,
+      "amount_cents": 200000,
+      "vip_level": 5,
+      "fail_cnt_24h": 2,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "high",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H172",
+    "input": {
+      "risk_score": 81,
+      "amount_cents": 200000,
+      "vip_level": 5,
+      "fail_cnt_24h": 3,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H173",
+    "input": {
+      "risk_score": 81,
+      "amount_cents": 200000,
+      "vip_level": 5,
+      "fail_cnt_24h": 3,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "medium",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H174",
+    "input": {
+      "risk_score": 81,
+      "amount_cents": 200000,
+      "vip_level": 5,
+      "fail_cnt_24h": 3,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "high",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H175",
+    "input": {
+      "risk_score": 74,
+      "amount_cents": 200001,
       "vip_level": 0,
       "fail_cnt_24h": 2,
+      "region": "其他",
+      "is_staff": false,
+      "device_risk": "medium",
+      "refund_rate_bp": 100,
+      "merchant_tier": 3,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H176",
+    "input": {
+      "risk_score": 60,
+      "amount_cents": 199999,
+      "vip_level": 2,
+      "fail_cnt_24h": 0,
+      "region": "西南",
+      "is_staff": true,
+      "device_risk": "medium",
+      "refund_rate_bp": 0,
+      "merchant_tier": 1,
+      "hour_utc": 12
+    }
+  },
+  {
+    "case_id": "H177",
+    "input": {
+      "risk_score": 100,
+      "amount_cents": 19999,
+      "vip_level": 4,
+      "fail_cnt_24h": 1,
+      "region": "华北",
+      "is_staff": true,
+      "device_risk": "high",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 1
+    }
+  },
+  {
+    "case_id": "H178",
+    "input": {
+      "risk_score": 75,
+      "amount_cents": 0,
+      "vip_level": 4,
+      "fail_cnt_24h": 1,
+      "region": "其他",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 501,
+      "merchant_tier": 2,
+      "hour_utc": 23
+    }
+  },
+  {
+    "case_id": "H179",
+    "input": {
+      "risk_score": 75,
+      "amount_cents": 50001,
+      "vip_level": 4,
+      "fail_cnt_24h": 2,
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "medium",
+      "refund_rate_bp": 0,
+      "merchant_tier": 1,
+      "hour_utc": 23
+    }
+  },
+  {
+    "case_id": "H180",
+    "input": {
+      "risk_score": 60,
+      "amount_cents": 199999,
+      "vip_level": 2,
+      "fail_cnt_24h": 1,
+      "region": "华中",
+      "is_staff": false,
+      "device_risk": "medium",
+      "refund_rate_bp": 1000,
+      "merchant_tier": 3,
+      "hour_utc": 5
+    }
+  },
+  {
+    "case_id": "H181",
+    "input": {
+      "risk_score": 49,
+      "amount_cents": 20001,
+      "vip_level": 3,
+      "fail_cnt_24h": 2,
+      "region": "其他",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 100,
+      "merchant_tier": 1,
+      "hour_utc": 23
+    }
+  },
+  {
+    "case_id": "H182",
+    "input": {
+      "risk_score": 80,
+      "amount_cents": 20000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": true,
+      "device_risk": "high",
+      "refund_rate_bp": 501,
+      "merchant_tier": 3,
+      "hour_utc": 23
+    }
+  },
+  {
+    "case_id": "H183",
+    "input": {
+      "risk_score": 79,
+      "amount_cents": 200000,
+      "vip_level": 2,
+      "fail_cnt_24h": 1,
+      "region": "西南",
+      "is_staff": true,
+      "device_risk": "high",
+      "refund_rate_bp": 100,
+      "merchant_tier": 3,
+      "hour_utc": 1
+    }
+  },
+  {
+    "case_id": "H184",
+    "input": {
+      "risk_score": 100,
+      "amount_cents": 199999,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "西南",
+      "is_staff": true,
+      "device_risk": "high",
+      "refund_rate_bp": 0,
+      "merchant_tier": 3,
+      "hour_utc": 1
+    }
+  },
+  {
+    "case_id": "H185",
+    "input": {
+      "risk_score": 79,
+      "amount_cents": 200001,
+      "vip_level": 3,
+      "fail_cnt_24h": 2,
+      "region": "华北",
+      "is_staff": true,
+      "device_risk": "high",
+      "refund_rate_bp": 0,
+      "merchant_tier": 2,
+      "hour_utc": 1
+    }
+  },
+  {
+    "case_id": "H186",
+    "input": {
+      "risk_score": 49,
+      "amount_cents": 4999,
+      "vip_level": 5,
+      "fail_cnt_24h": 0,
+      "region": "境外",
+      "is_staff": false,
+      "device_risk": "medium",
+      "refund_rate_bp": 501,
+      "merchant_tier": 1,
+      "hour_utc": 12
+    }
+  },
+  {
+    "case_id": "H187",
+    "input": {
+      "risk_score": 50,
+      "amount_cents": 200001,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
+      "region": "华中",
+      "is_staff": false,
+      "device_risk": "high",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 5
+    }
+  },
+  {
+    "case_id": "H188",
+    "input": {
+      "risk_score": 60,
+      "amount_cents": 49999,
+      "vip_level": 4,
+      "fail_cnt_24h": 1,
+      "region": "其他",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 501,
+      "merchant_tier": 2,
+      "hour_utc": 6
+    }
+  },
+  {
+    "case_id": "H189",
+    "input": {
+      "risk_score": 60,
+      "amount_cents": 50001,
+      "vip_level": 2,
+      "fail_cnt_24h": 3,
+      "region": "其他",
+      "is_staff": false,
+      "device_risk": "medium",
+      "refund_rate_bp": 1000,
+      "merchant_tier": 2,
+      "hour_utc": 1
+    }
+  },
+  {
+    "case_id": "H190",
+    "input": {
+      "risk_score": 80,
+      "amount_cents": 199999,
+      "vip_level": 5,
+      "fail_cnt_24h": 3,
+      "region": "其他",
+      "is_staff": true,
+      "device_risk": "high",
+      "refund_rate_bp": 0,
+      "merchant_tier": 1,
+      "hour_utc": 6
+    }
+  },
+  {
+    "case_id": "H191",
+    "input": {
+      "risk_score": 49,
+      "amount_cents": 20001,
+      "vip_level": 2,
+      "fail_cnt_24h": 1,
       "region": "华东",
-      "is_staff": true
+      "is_staff": false,
+      "device_risk": "high",
+      "refund_rate_bp": 1000,
+      "merchant_tier": 3,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H192",
+    "input": {
+      "risk_score": 74,
+      "amount_cents": 20001,
+      "vip_level": 5,
+      "fail_cnt_24h": 3,
+      "region": "华东",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 100,
+      "merchant_tier": 1,
+      "hour_utc": 1
+    }
+  },
+  {
+    "case_id": "H193",
+    "input": {
+      "risk_score": 79,
+      "amount_cents": 4999,
+      "vip_level": 5,
+      "fail_cnt_24h": 0,
+      "region": "华中",
+      "is_staff": true,
+      "device_risk": "medium",
+      "refund_rate_bp": 100,
+      "merchant_tier": 3,
+      "hour_utc": 12
+    }
+  },
+  {
+    "case_id": "H194",
+    "input": {
+      "risk_score": 60,
+      "amount_cents": 50000,
+      "vip_level": 2,
+      "fail_cnt_24h": 2,
+      "region": "其他",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 0,
+      "merchant_tier": 2,
+      "hour_utc": 23
+    }
+  },
+  {
+    "case_id": "H195",
+    "input": {
+      "risk_score": 81,
+      "amount_cents": 200000,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
+      "region": "其他",
+      "is_staff": true,
+      "device_risk": "high",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 12
+    }
+  },
+  {
+    "case_id": "H196",
+    "input": {
+      "risk_score": 81,
+      "amount_cents": 200000,
+      "vip_level": 0,
+      "fail_cnt_24h": 0,
+      "region": "其他",
+      "is_staff": true,
+      "device_risk": "medium",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 23
+    }
+  },
+  {
+    "case_id": "H197",
+    "input": {
+      "risk_score": 1,
+      "amount_cents": 200001,
+      "vip_level": 1,
+      "fail_cnt_24h": 1,
+      "region": "华东",
+      "is_staff": true,
+      "device_risk": "high",
+      "refund_rate_bp": 500,
+      "merchant_tier": 3,
+      "hour_utc": 23
+    }
+  },
+  {
+    "case_id": "H198",
+    "input": {
+      "risk_score": 80,
+      "amount_cents": 200001,
+      "vip_level": 3,
+      "fail_cnt_24h": 3,
+      "region": "其他",
+      "is_staff": false,
+      "device_risk": "high",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 12
+    }
+  },
+  {
+    "case_id": "H199",
+    "input": {
+      "risk_score": 0,
+      "amount_cents": 49999,
+      "vip_level": 5,
+      "fail_cnt_24h": 1,
+      "region": "西南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 1000,
+      "merchant_tier": 3,
+      "hour_utc": 23
+    }
+  },
+  {
+    "case_id": "H200",
+    "input": {
+      "risk_score": 49,
+      "amount_cents": 199999,
+      "vip_level": 0,
+      "fail_cnt_24h": 4,
+      "region": "西南",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 6
+    }
+  },
+  {
+    "case_id": "H201",
+    "input": {
+      "risk_score": 100,
+      "amount_cents": 199999,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
+      "region": "境外",
+      "is_staff": true,
+      "device_risk": "high",
+      "refund_rate_bp": 1000,
+      "merchant_tier": 3,
+      "hour_utc": 6
+    }
+  },
+  {
+    "case_id": "H202",
+    "input": {
+      "risk_score": 60,
+      "amount_cents": 200000,
+      "vip_level": 1,
+      "fail_cnt_24h": 1,
+      "region": "华中",
+      "is_staff": true,
+      "device_risk": "medium",
+      "refund_rate_bp": 0,
+      "merchant_tier": 1,
+      "hour_utc": 5
+    }
+  },
+  {
+    "case_id": "H203",
+    "input": {
+      "risk_score": 74,
+      "amount_cents": 200000,
+      "vip_level": 1,
+      "fail_cnt_24h": 4,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "high",
+      "refund_rate_bp": 500,
+      "merchant_tier": 3,
+      "hour_utc": 23
+    }
+  },
+  {
+    "case_id": "H204",
+    "input": {
+      "risk_score": 1,
+      "amount_cents": 49999,
+      "vip_level": 5,
+      "fail_cnt_24h": 4,
+      "region": "境外",
+      "is_staff": true,
+      "device_risk": "medium",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 12
+    }
+  },
+  {
+    "case_id": "H205",
+    "input": {
+      "risk_score": 100,
+      "amount_cents": 20000,
+      "vip_level": 4,
+      "fail_cnt_24h": 3,
+      "region": "华东",
+      "is_staff": true,
+      "device_risk": "medium",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 6
+    }
+  },
+  {
+    "case_id": "H206",
+    "input": {
+      "risk_score": 50,
+      "amount_cents": 199999,
+      "vip_level": 0,
+      "fail_cnt_24h": 1,
+      "region": "境外",
+      "is_staff": true,
+      "device_risk": "medium",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 5
+    }
+  },
+  {
+    "case_id": "H207",
+    "input": {
+      "risk_score": 51,
+      "amount_cents": 49999,
+      "vip_level": 3,
+      "fail_cnt_24h": 2,
+      "region": "华中",
+      "is_staff": false,
+      "device_risk": "high",
+      "refund_rate_bp": 0,
+      "merchant_tier": 3,
+      "hour_utc": 5
+    }
+  },
+  {
+    "case_id": "H208",
+    "input": {
+      "risk_score": 49,
+      "amount_cents": 50000,
+      "vip_level": 0,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": true,
+      "device_risk": "medium",
+      "refund_rate_bp": 100,
+      "merchant_tier": 3,
+      "hour_utc": 6
+    }
+  },
+  {
+    "case_id": "H209",
+    "input": {
+      "risk_score": 74,
+      "amount_cents": 20001,
+      "vip_level": 1,
+      "fail_cnt_24h": 4,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 1000,
+      "merchant_tier": 2,
+      "hour_utc": 12
+    }
+  },
+  {
+    "case_id": "H210",
+    "input": {
+      "risk_score": 51,
+      "amount_cents": 5000,
+      "vip_level": 4,
+      "fail_cnt_24h": 1,
+      "region": "其他",
+      "is_staff": true,
+      "device_risk": "high",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 23
+    }
+  },
+  {
+    "case_id": "H211",
+    "input": {
+      "risk_score": 81,
+      "amount_cents": 200000,
+      "vip_level": 1,
+      "fail_cnt_24h": 3,
+      "region": "华南",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 0,
+      "merchant_tier": 2,
+      "hour_utc": 5
+    }
+  },
+  {
+    "case_id": "H212",
+    "input": {
+      "risk_score": 80,
+      "amount_cents": 20001,
+      "vip_level": 0,
+      "fail_cnt_24h": 3,
+      "region": "其他",
+      "is_staff": false,
+      "device_risk": "high",
+      "refund_rate_bp": 500,
+      "merchant_tier": 2,
+      "hour_utc": 23
+    }
+  },
+  {
+    "case_id": "H213",
+    "input": {
+      "risk_score": 1,
+      "amount_cents": 19999,
+      "vip_level": 4,
+      "fail_cnt_24h": 4,
+      "region": "华北",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 1000,
+      "merchant_tier": 1,
+      "hour_utc": 12
+    }
+  },
+  {
+    "case_id": "H214",
+    "input": {
+      "risk_score": 1,
+      "amount_cents": 5000,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": false,
+      "device_risk": "high",
+      "refund_rate_bp": 501,
+      "merchant_tier": 1,
+      "hour_utc": 5
+    }
+  },
+  {
+    "case_id": "H215",
+    "input": {
+      "risk_score": 74,
+      "amount_cents": 0,
+      "vip_level": 1,
+      "fail_cnt_24h": 1,
+      "region": "境外",
+      "is_staff": true,
+      "device_risk": "medium",
+      "refund_rate_bp": 501,
+      "merchant_tier": 2,
+      "hour_utc": 12
+    }
+  },
+  {
+    "case_id": "H216",
+    "input": {
+      "risk_score": 79,
+      "amount_cents": 199999,
+      "vip_level": 4,
+      "fail_cnt_24h": 1,
+      "region": "华东",
+      "is_staff": true,
+      "device_risk": "medium",
+      "refund_rate_bp": 100,
+      "merchant_tier": 3,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H217",
+    "input": {
+      "risk_score": 75,
+      "amount_cents": 49999,
+      "vip_level": 0,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 100,
+      "merchant_tier": 2,
+      "hour_utc": 23
+    }
+  },
+  {
+    "case_id": "H218",
+    "input": {
+      "risk_score": 1,
+      "amount_cents": 4999,
+      "vip_level": 1,
+      "fail_cnt_24h": 3,
+      "region": "华东",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 0,
+      "merchant_tier": 1,
+      "hour_utc": 5
+    }
+  },
+  {
+    "case_id": "H219",
+    "input": {
+      "risk_score": 75,
+      "amount_cents": 0,
+      "vip_level": 5,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": true,
+      "device_risk": "high",
+      "refund_rate_bp": 501,
+      "merchant_tier": 1,
+      "hour_utc": 1
+    }
+  },
+  {
+    "case_id": "H220",
+    "input": {
+      "risk_score": 50,
+      "amount_cents": 50000,
+      "vip_level": 3,
+      "fail_cnt_24h": 3,
+      "region": "华北",
+      "is_staff": true,
+      "device_risk": "medium",
+      "refund_rate_bp": 501,
+      "merchant_tier": 1,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H221",
+    "input": {
+      "risk_score": 51,
+      "amount_cents": 19999,
+      "vip_level": 2,
+      "fail_cnt_24h": 4,
+      "region": "华中",
+      "is_staff": false,
+      "device_risk": "medium",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 6
+    }
+  },
+  {
+    "case_id": "H222",
+    "input": {
+      "risk_score": 60,
+      "amount_cents": 0,
+      "vip_level": 0,
+      "fail_cnt_24h": 0,
+      "region": "其他",
+      "is_staff": true,
+      "device_risk": "medium",
+      "refund_rate_bp": 501,
+      "merchant_tier": 1,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H223",
+    "input": {
+      "risk_score": 79,
+      "amount_cents": 4999,
+      "vip_level": 4,
+      "fail_cnt_24h": 1,
+      "region": "西南",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 1000,
+      "merchant_tier": 2,
+      "hour_utc": 6
+    }
+  },
+  {
+    "case_id": "H224",
+    "input": {
+      "risk_score": 74,
+      "amount_cents": 200001,
+      "vip_level": 3,
+      "fail_cnt_24h": 1,
+      "region": "境外",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 0,
+      "merchant_tier": 1,
+      "hour_utc": 5
+    }
+  },
+  {
+    "case_id": "H225",
+    "input": {
+      "risk_score": 100,
+      "amount_cents": 199999,
+      "vip_level": 5,
+      "fail_cnt_24h": 4,
+      "region": "境外",
+      "is_staff": true,
+      "device_risk": "medium",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 12
+    }
+  },
+  {
+    "case_id": "H226",
+    "input": {
+      "risk_score": 49,
+      "amount_cents": 20001,
+      "vip_level": 3,
+      "fail_cnt_24h": 1,
+      "region": "华南",
+      "is_staff": true,
+      "device_risk": "medium",
+      "refund_rate_bp": 100,
+      "merchant_tier": 3,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H227",
+    "input": {
+      "risk_score": 81,
+      "amount_cents": 19999,
+      "vip_level": 5,
+      "fail_cnt_24h": 2,
+      "region": "境外",
+      "is_staff": false,
+      "device_risk": "medium",
+      "refund_rate_bp": 100,
+      "merchant_tier": 2,
+      "hour_utc": 23
+    }
+  },
+  {
+    "case_id": "H228",
+    "input": {
+      "risk_score": 50,
+      "amount_cents": 19999,
+      "vip_level": 5,
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "medium",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H229",
+    "input": {
+      "risk_score": 51,
+      "amount_cents": 50001,
+      "vip_level": 2,
+      "fail_cnt_24h": 1,
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "high",
+      "refund_rate_bp": 500,
+      "merchant_tier": 3,
+      "hour_utc": 1
+    }
+  },
+  {
+    "case_id": "H230",
+    "input": {
+      "risk_score": 74,
+      "amount_cents": 200000,
+      "vip_level": 3,
+      "fail_cnt_24h": 3,
+      "region": "华中",
+      "is_staff": true,
+      "device_risk": "high",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 5
+    }
+  },
+  {
+    "case_id": "H231",
+    "input": {
+      "risk_score": 51,
+      "amount_cents": 20001,
+      "vip_level": 1,
+      "fail_cnt_24h": 3,
+      "region": "华北",
+      "is_staff": true,
+      "device_risk": "medium",
+      "refund_rate_bp": 1000,
+      "merchant_tier": 1,
+      "hour_utc": 6
+    }
+  },
+  {
+    "case_id": "H232",
+    "input": {
+      "risk_score": 79,
+      "amount_cents": 20000,
+      "vip_level": 2,
+      "fail_cnt_24h": 3,
+      "region": "华中",
+      "is_staff": false,
+      "device_risk": "medium",
+      "refund_rate_bp": 0,
+      "merchant_tier": 3,
+      "hour_utc": 5
+    }
+  },
+  {
+    "case_id": "H233",
+    "input": {
+      "risk_score": 80,
+      "amount_cents": 5000,
+      "vip_level": 1,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": true,
+      "device_risk": "medium",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H234",
+    "input": {
+      "risk_score": 75,
+      "amount_cents": 199999,
+      "vip_level": 2,
+      "fail_cnt_24h": 1,
+      "region": "华中",
+      "is_staff": false,
+      "device_risk": "high",
+      "refund_rate_bp": 501,
+      "merchant_tier": 2,
+      "hour_utc": 23
+    }
+  },
+  {
+    "case_id": "H235",
+    "input": {
+      "risk_score": 60,
+      "amount_cents": 20001,
+      "vip_level": 0,
+      "fail_cnt_24h": 0,
+      "region": "其他",
+      "is_staff": true,
+      "device_risk": "high",
+      "refund_rate_bp": 501,
+      "merchant_tier": 1,
+      "hour_utc": 5
+    }
+  },
+  {
+    "case_id": "H236",
+    "input": {
+      "risk_score": 49,
+      "amount_cents": 49999,
+      "vip_level": 5,
+      "fail_cnt_24h": 3,
+      "region": "华中",
+      "is_staff": true,
+      "device_risk": "medium",
+      "refund_rate_bp": 100,
+      "merchant_tier": 3,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H237",
+    "input": {
+      "risk_score": 79,
+      "amount_cents": 19999,
+      "vip_level": 4,
+      "fail_cnt_24h": 4,
+      "region": "华中",
+      "is_staff": false,
+      "device_risk": "high",
+      "refund_rate_bp": 1000,
+      "merchant_tier": 3,
+      "hour_utc": 5
+    }
+  },
+  {
+    "case_id": "H238",
+    "input": {
+      "risk_score": 49,
+      "amount_cents": 49999,
+      "vip_level": 5,
+      "fail_cnt_24h": 0,
+      "region": "西南",
+      "is_staff": true,
+      "device_risk": "medium",
+      "refund_rate_bp": 1000,
+      "merchant_tier": 2,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H239",
+    "input": {
+      "risk_score": 49,
+      "amount_cents": 200001,
+      "vip_level": 0,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "high",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H240",
+    "input": {
+      "risk_score": 80,
+      "amount_cents": 50001,
+      "vip_level": 1,
+      "fail_cnt_24h": 4,
+      "region": "西南",
+      "is_staff": true,
+      "device_risk": "medium",
+      "refund_rate_bp": 1000,
+      "merchant_tier": 1,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H241",
+    "input": {
+      "risk_score": 75,
+      "amount_cents": 0,
+      "vip_level": 2,
+      "fail_cnt_24h": 2,
+      "region": "华中",
+      "is_staff": false,
+      "device_risk": "high",
+      "refund_rate_bp": 501,
+      "merchant_tier": 1,
+      "hour_utc": 12
+    }
+  },
+  {
+    "case_id": "H242",
+    "input": {
+      "risk_score": 0,
+      "amount_cents": 0,
+      "vip_level": 5,
+      "fail_cnt_24h": 2,
+      "region": "西南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 501,
+      "merchant_tier": 2,
+      "hour_utc": 5
+    }
+  },
+  {
+    "case_id": "H243",
+    "input": {
+      "risk_score": 79,
+      "amount_cents": 50001,
+      "vip_level": 1,
+      "fail_cnt_24h": 1,
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "medium",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H244",
+    "input": {
+      "risk_score": 79,
+      "amount_cents": 199999,
+      "vip_level": 3,
+      "fail_cnt_24h": 3,
+      "region": "华中",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 2,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H245",
+    "input": {
+      "risk_score": 0,
+      "amount_cents": 5000,
+      "vip_level": 3,
+      "fail_cnt_24h": 3,
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "high",
+      "refund_rate_bp": 500,
+      "merchant_tier": 3,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H246",
+    "input": {
+      "risk_score": 60,
+      "amount_cents": 4999,
+      "vip_level": 3,
+      "fail_cnt_24h": 1,
+      "region": "境外",
+      "is_staff": false,
+      "device_risk": "medium",
+      "refund_rate_bp": 1000,
+      "merchant_tier": 2,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H247",
+    "input": {
+      "risk_score": 80,
+      "amount_cents": 200000,
+      "vip_level": 3,
+      "fail_cnt_24h": 1,
+      "region": "华南",
+      "is_staff": true,
+      "device_risk": "medium",
+      "refund_rate_bp": 0,
+      "merchant_tier": 2,
+      "hour_utc": 23
+    }
+  },
+  {
+    "case_id": "H248",
+    "input": {
+      "risk_score": 1,
+      "amount_cents": 20001,
+      "vip_level": 4,
+      "fail_cnt_24h": 1,
+      "region": "西南",
+      "is_staff": true,
+      "device_risk": "high",
+      "refund_rate_bp": 1000,
+      "merchant_tier": 1,
+      "hour_utc": 12
+    }
+  },
+  {
+    "case_id": "H249",
+    "input": {
+      "risk_score": 1,
+      "amount_cents": 50001,
+      "vip_level": 4,
+      "fail_cnt_24h": 4,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "medium",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 12
+    }
+  },
+  {
+    "case_id": "H250",
+    "input": {
+      "risk_score": 49,
+      "amount_cents": 0,
+      "vip_level": 1,
+      "fail_cnt_24h": 3,
+      "region": "华中",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 100,
+      "merchant_tier": 1,
+      "hour_utc": 1
+    }
+  },
+  {
+    "case_id": "H251",
+    "input": {
+      "risk_score": 0,
+      "amount_cents": 200001,
+      "vip_level": 1,
+      "fail_cnt_24h": 4,
+      "region": "境外",
+      "is_staff": true,
+      "device_risk": "high",
+      "refund_rate_bp": 0,
+      "merchant_tier": 2,
+      "hour_utc": 1
+    }
+  },
+  {
+    "case_id": "H252",
+    "input": {
+      "risk_score": 1,
+      "amount_cents": 20000,
+      "vip_level": 2,
+      "fail_cnt_24h": 1,
+      "region": "其他",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 3,
+      "hour_utc": 1
+    }
+  },
+  {
+    "case_id": "H253",
+    "input": {
+      "risk_score": 50,
+      "amount_cents": 20000,
+      "vip_level": 3,
+      "fail_cnt_24h": 3,
+      "region": "境外",
+      "is_staff": false,
+      "device_risk": "high",
+      "refund_rate_bp": 1000,
+      "merchant_tier": 1,
+      "hour_utc": 1
+    }
+  },
+  {
+    "case_id": "H254",
+    "input": {
+      "risk_score": 100,
+      "amount_cents": 5000,
+      "vip_level": 2,
+      "fail_cnt_24h": 2,
+      "region": "华中",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 6
+    }
+  },
+  {
+    "case_id": "H255",
+    "input": {
+      "risk_score": 51,
+      "amount_cents": 0,
+      "vip_level": 2,
+      "fail_cnt_24h": 3,
+      "region": "境外",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 23
+    }
+  },
+  {
+    "case_id": "H256",
+    "input": {
+      "risk_score": 79,
+      "amount_cents": 50001,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
+      "region": "其他",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 23
+    }
+  },
+  {
+    "case_id": "H257",
+    "input": {
+      "risk_score": 75,
+      "amount_cents": 199999,
+      "vip_level": 1,
+      "fail_cnt_24h": 3,
+      "region": "华南",
+      "is_staff": true,
+      "device_risk": "high",
+      "refund_rate_bp": 0,
+      "merchant_tier": 1,
+      "hour_utc": 23
+    }
+  },
+  {
+    "case_id": "H258",
+    "input": {
+      "risk_score": 49,
+      "amount_cents": 20001,
+      "vip_level": 2,
+      "fail_cnt_24h": 4,
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 1000,
+      "merchant_tier": 2,
+      "hour_utc": 12
+    }
+  },
+  {
+    "case_id": "H259",
+    "input": {
+      "risk_score": 74,
+      "amount_cents": 19999,
+      "vip_level": 0,
+      "fail_cnt_24h": 4,
+      "region": "华南",
+      "is_staff": true,
+      "device_risk": "medium",
+      "refund_rate_bp": 1000,
+      "merchant_tier": 2,
+      "hour_utc": 23
+    }
+  },
+  {
+    "case_id": "H260",
+    "input": {
+      "risk_score": 50,
+      "amount_cents": 200001,
+      "vip_level": 5,
+      "fail_cnt_24h": 1,
+      "region": "华中",
+      "is_staff": false,
+      "device_risk": "medium",
+      "refund_rate_bp": 1000,
+      "merchant_tier": 1,
+      "hour_utc": 5
+    }
+  },
+  {
+    "case_id": "H261",
+    "input": {
+      "risk_score": 0,
+      "amount_cents": 0,
+      "vip_level": 2,
+      "fail_cnt_24h": 3,
+      "region": "华南",
+      "is_staff": true,
+      "device_risk": "medium",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 12
+    }
+  },
+  {
+    "case_id": "H262",
+    "input": {
+      "risk_score": 60,
+      "amount_cents": 199999,
+      "vip_level": 0,
+      "fail_cnt_24h": 1,
+      "region": "西南",
+      "is_staff": false,
+      "device_risk": "high",
+      "refund_rate_bp": 501,
+      "merchant_tier": 2,
+      "hour_utc": 23
+    }
+  },
+  {
+    "case_id": "H263",
+    "input": {
+      "risk_score": 50,
+      "amount_cents": 199999,
+      "vip_level": 2,
+      "fail_cnt_24h": 4,
+      "region": "华中",
+      "is_staff": true,
+      "device_risk": "medium",
+      "refund_rate_bp": 501,
+      "merchant_tier": 1,
+      "hour_utc": 5
+    }
+  },
+  {
+    "case_id": "H264",
+    "input": {
+      "risk_score": 60,
+      "amount_cents": 4999,
+      "vip_level": 5,
+      "fail_cnt_24h": 1,
+      "region": "华中",
+      "is_staff": false,
+      "device_risk": "high",
+      "refund_rate_bp": 500,
+      "merchant_tier": 3,
+      "hour_utc": 1
+    }
+  },
+  {
+    "case_id": "H265",
+    "input": {
+      "risk_score": 0,
+      "amount_cents": 199999,
+      "vip_level": 4,
+      "fail_cnt_24h": 1,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 6
+    }
+  },
+  {
+    "case_id": "H266",
+    "input": {
+      "risk_score": 81,
+      "amount_cents": 50001,
+      "vip_level": 4,
+      "fail_cnt_24h": 4,
+      "region": "西南",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 3,
+      "hour_utc": 5
+    }
+  },
+  {
+    "case_id": "H267",
+    "input": {
+      "risk_score": 80,
+      "amount_cents": 5000,
+      "vip_level": 4,
+      "fail_cnt_24h": 4,
+      "region": "境外",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 0,
+      "merchant_tier": 1,
+      "hour_utc": 1
+    }
+  },
+  {
+    "case_id": "H268",
+    "input": {
+      "risk_score": 81,
+      "amount_cents": 50000,
+      "vip_level": 3,
+      "fail_cnt_24h": 2,
+      "region": "其他",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 3,
+      "hour_utc": 5
+    }
+  },
+  {
+    "case_id": "H269",
+    "input": {
+      "risk_score": 80,
+      "amount_cents": 5000,
+      "vip_level": 5,
+      "fail_cnt_24h": 1,
+      "region": "华南",
+      "is_staff": true,
+      "device_risk": "high",
+      "refund_rate_bp": 1000,
+      "merchant_tier": 3,
+      "hour_utc": 23
+    }
+  },
+  {
+    "case_id": "H270",
+    "input": {
+      "risk_score": 100,
+      "amount_cents": 20001,
+      "vip_level": 0,
+      "fail_cnt_24h": 2,
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 1000,
+      "merchant_tier": 2,
+      "hour_utc": 5
+    }
+  },
+  {
+    "case_id": "H271",
+    "input": {
+      "risk_score": 81,
+      "amount_cents": 20000,
+      "vip_level": 2,
+      "fail_cnt_24h": 0,
+      "region": "其他",
+      "is_staff": false,
+      "device_risk": "high",
+      "refund_rate_bp": 501,
+      "merchant_tier": 2,
+      "hour_utc": 1
+    }
+  },
+  {
+    "case_id": "H272",
+    "input": {
+      "risk_score": 1,
+      "amount_cents": 20000,
+      "vip_level": 4,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "medium",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 12
+    }
+  },
+  {
+    "case_id": "H273",
+    "input": {
+      "risk_score": 51,
+      "amount_cents": 199999,
+      "vip_level": 2,
+      "fail_cnt_24h": 4,
+      "region": "华南",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 1
+    }
+  },
+  {
+    "case_id": "H274",
+    "input": {
+      "risk_score": 79,
+      "amount_cents": 5000,
+      "vip_level": 4,
+      "fail_cnt_24h": 1,
+      "region": "其他",
+      "is_staff": true,
+      "device_risk": "high",
+      "refund_rate_bp": 499,
+      "merchant_tier": 2,
+      "hour_utc": 1
+    }
+  },
+  {
+    "case_id": "H275",
+    "input": {
+      "risk_score": 81,
+      "amount_cents": 5000,
+      "vip_level": 4,
+      "fail_cnt_24h": 1,
+      "region": "境外",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 1000,
+      "merchant_tier": 3,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H276",
+    "input": {
+      "risk_score": 75,
+      "amount_cents": 0,
+      "vip_level": 1,
+      "fail_cnt_24h": 3,
+      "region": "西南",
+      "is_staff": true,
+      "device_risk": "medium",
+      "refund_rate_bp": 1000,
+      "merchant_tier": 1,
+      "hour_utc": 1
+    }
+  },
+  {
+    "case_id": "H277",
+    "input": {
+      "risk_score": 0,
+      "amount_cents": 20000,
+      "vip_level": 2,
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "high",
+      "refund_rate_bp": 0,
+      "merchant_tier": 3,
+      "hour_utc": 1
+    }
+  },
+  {
+    "case_id": "H278",
+    "input": {
+      "risk_score": 74,
+      "amount_cents": 50001,
+      "vip_level": 1,
+      "fail_cnt_24h": 1,
+      "region": "华中",
+      "is_staff": false,
+      "device_risk": "medium",
+      "refund_rate_bp": 1000,
+      "merchant_tier": 1,
+      "hour_utc": 6
+    }
+  },
+  {
+    "case_id": "H279",
+    "input": {
+      "risk_score": 81,
+      "amount_cents": 20000,
+      "vip_level": 3,
+      "fail_cnt_24h": 3,
+      "region": "境外",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 500,
+      "merchant_tier": 2,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H280",
+    "input": {
+      "risk_score": 74,
+      "amount_cents": 199999,
+      "vip_level": 1,
+      "fail_cnt_24h": 1,
+      "region": "华东",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 100,
+      "merchant_tier": 3,
+      "hour_utc": 23
+    }
+  },
+  {
+    "case_id": "H281",
+    "input": {
+      "risk_score": 80,
+      "amount_cents": 5000,
+      "vip_level": 3,
+      "fail_cnt_24h": 1,
+      "region": "境外",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 501,
+      "merchant_tier": 3,
+      "hour_utc": 5
+    }
+  },
+  {
+    "case_id": "H282",
+    "input": {
+      "risk_score": 51,
+      "amount_cents": 5000,
+      "vip_level": 5,
+      "fail_cnt_24h": 0,
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 0,
+      "merchant_tier": 1,
+      "hour_utc": 6
+    }
+  },
+  {
+    "case_id": "H283",
+    "input": {
+      "risk_score": 79,
+      "amount_cents": 20000,
+      "vip_level": 3,
+      "fail_cnt_24h": 2,
+      "region": "华中",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 0,
+      "merchant_tier": 1,
+      "hour_utc": 5
+    }
+  },
+  {
+    "case_id": "H284",
+    "input": {
+      "risk_score": 75,
+      "amount_cents": 50000,
+      "vip_level": 2,
+      "fail_cnt_24h": 3,
+      "region": "华东",
+      "is_staff": true,
+      "device_risk": "high",
+      "refund_rate_bp": 0,
+      "merchant_tier": 1,
+      "hour_utc": 12
+    }
+  },
+  {
+    "case_id": "H285",
+    "input": {
+      "risk_score": 81,
+      "amount_cents": 50001,
+      "vip_level": 1,
+      "fail_cnt_24h": 0,
+      "region": "境外",
+      "is_staff": true,
+      "device_risk": "high",
+      "refund_rate_bp": 100,
+      "merchant_tier": 1,
+      "hour_utc": 1
+    }
+  },
+  {
+    "case_id": "H286",
+    "input": {
+      "risk_score": 74,
+      "amount_cents": 200001,
+      "vip_level": 1,
+      "fail_cnt_24h": 4,
+      "region": "境外",
+      "is_staff": true,
+      "device_risk": "medium",
+      "refund_rate_bp": 1000,
+      "merchant_tier": 2,
+      "hour_utc": 5
+    }
+  },
+  {
+    "case_id": "H287",
+    "input": {
+      "risk_score": 49,
+      "amount_cents": 200001,
+      "vip_level": 0,
+      "fail_cnt_24h": 2,
+      "region": "西南",
+      "is_staff": false,
+      "device_risk": "high",
+      "refund_rate_bp": 500,
+      "merchant_tier": 1,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H288",
+    "input": {
+      "risk_score": 1,
+      "amount_cents": 19999,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
+      "region": "华北",
+      "is_staff": true,
+      "device_risk": "medium",
+      "refund_rate_bp": 100,
+      "merchant_tier": 1,
+      "hour_utc": 6
+    }
+  },
+  {
+    "case_id": "H289",
+    "input": {
+      "risk_score": 75,
+      "amount_cents": 200000,
+      "vip_level": 5,
+      "fail_cnt_24h": 2,
+      "region": "华中",
+      "is_staff": true,
+      "device_risk": "medium",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 5
+    }
+  },
+  {
+    "case_id": "H290",
+    "input": {
+      "risk_score": 1,
+      "amount_cents": 199999,
+      "vip_level": 2,
+      "fail_cnt_24h": 0,
+      "region": "西南",
+      "is_staff": false,
+      "device_risk": "low",
+      "refund_rate_bp": 100,
+      "merchant_tier": 1,
+      "hour_utc": 5
+    }
+  },
+  {
+    "case_id": "H291",
+    "input": {
+      "risk_score": 75,
+      "amount_cents": 50001,
+      "vip_level": 1,
+      "fail_cnt_24h": 1,
+      "region": "华东",
+      "is_staff": true,
+      "device_risk": "medium",
+      "refund_rate_bp": 501,
+      "merchant_tier": 3,
+      "hour_utc": 23
+    }
+  },
+  {
+    "case_id": "H292",
+    "input": {
+      "risk_score": 1,
+      "amount_cents": 20000,
+      "vip_level": 4,
+      "fail_cnt_24h": 3,
+      "region": "西南",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 499,
+      "merchant_tier": 3,
+      "hour_utc": 6
+    }
+  },
+  {
+    "case_id": "H293",
+    "input": {
+      "risk_score": 0,
+      "amount_cents": 20000,
+      "vip_level": 5,
+      "fail_cnt_24h": 0,
+      "region": "境外",
+      "is_staff": true,
+      "device_risk": "medium",
+      "refund_rate_bp": 100,
+      "merchant_tier": 1,
+      "hour_utc": 23
+    }
+  },
+  {
+    "case_id": "H294",
+    "input": {
+      "risk_score": 75,
+      "amount_cents": 19999,
+      "vip_level": 5,
+      "fail_cnt_24h": 4,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "medium",
+      "refund_rate_bp": 499,
+      "merchant_tier": 1,
+      "hour_utc": 12
+    }
+  },
+  {
+    "case_id": "H295",
+    "input": {
+      "risk_score": 0,
+      "amount_cents": 20000,
+      "vip_level": 3,
+      "fail_cnt_24h": 0,
+      "region": "华东",
+      "is_staff": false,
+      "device_risk": "medium",
+      "refund_rate_bp": 500,
+      "merchant_tier": 3,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H296",
+    "input": {
+      "risk_score": 0,
+      "amount_cents": 5000,
+      "vip_level": 4,
+      "fail_cnt_24h": 2,
+      "region": "华南",
+      "is_staff": false,
+      "device_risk": "high",
+      "refund_rate_bp": 1000,
+      "merchant_tier": 2,
+      "hour_utc": 6
+    }
+  },
+  {
+    "case_id": "H297",
+    "input": {
+      "risk_score": 79,
+      "amount_cents": 4999,
+      "vip_level": 0,
+      "fail_cnt_24h": 3,
+      "region": "华南",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 0,
+      "merchant_tier": 2,
+      "hour_utc": 0
+    }
+  },
+  {
+    "case_id": "H298",
+    "input": {
+      "risk_score": 80,
+      "amount_cents": 20001,
+      "vip_level": 5,
+      "fail_cnt_24h": 1,
+      "region": "华东",
+      "is_staff": true,
+      "device_risk": "high",
+      "refund_rate_bp": 0,
+      "merchant_tier": 2,
+      "hour_utc": 6
+    }
+  },
+  {
+    "case_id": "H299",
+    "input": {
+      "risk_score": 100,
+      "amount_cents": 200001,
+      "vip_level": 4,
+      "fail_cnt_24h": 2,
+      "region": "华北",
+      "is_staff": false,
+      "device_risk": "high",
+      "refund_rate_bp": 500,
+      "merchant_tier": 2,
+      "hour_utc": 5
+    }
+  },
+  {
+    "case_id": "H300",
+    "input": {
+      "risk_score": 1,
+      "amount_cents": 0,
+      "vip_level": 5,
+      "fail_cnt_24h": 3,
+      "region": "西南",
+      "is_staff": true,
+      "device_risk": "low",
+      "refund_rate_bp": 501,
+      "merchant_tier": 1,
+      "hour_utc": 12
     }
   }
 ]

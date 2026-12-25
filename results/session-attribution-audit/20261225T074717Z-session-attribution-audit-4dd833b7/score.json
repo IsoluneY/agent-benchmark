@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "earned": 9,
+  "possible": 9,
+  "checks": [
+    {
+      "id": "inputs_preserved",
+      "passed": true,
+      "detail": "原始输入（含 DSL 规范）逐字节保持不变"
+    },
+    {
+      "id": "fact_corrections",
+      "passed": true,
+      "detail": "3 处时间换算事实纠错正确"
+    },
+    {
+      "id": "session_partition",
+      "passed": true,
+      "detail": "公开过滤、1800 秒边界、同秒排序与 UTC 边界正确"
+    },
+    {
+      "id": "last_touch_attribution",
+      "passed": true,
+      "detail": "公开 last-touch 同秒打破及首事件计费日均正确"
+    },
+    {
+      "id": "account_summary",
+      "passed": true,
+      "detail": "公开非 EMP-T 账号全集及 0 会话账号正确"
+    },
+    {
+      "id": "cross_artifact_consistency",
+      "passed": true,
+      "detail": "5 个交付文件、严格 JSON 类型与三级汇总自洽"
+    },
+    {
+      "id": "rules_schema",
+      "passed": true,
+      "detail": "DSL 固定键、枚举、整数、布尔及时间格式合法"
+    },
+    {
+      "id": "rules_public_consistency",
+      "passed": true,
+      "detail": "DSL 公开重算与全部公开产物完全一致"
+    },
+    {
+      "id": "rules_hidden_variants",
+      "passed": true,
+      "detail": "3 组新账号/时区/过滤隐藏变体全部通过"
+    }
+  ]
+}

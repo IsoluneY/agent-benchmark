@@ -1,13 +1,8 @@
 {
   "id": "wave-dispatch-cutoff",
-  "revision": 1,
-  "title": "仓库波次拣货与冷链截单排程",
-  "deliverable": "波次分配CSV、未分配CSV与JSON舱单",
-  "tags": [
-    "贪心排程",
-    "规则部分覆盖",
-    "时区边界",
-    "事实纠错"
-  ],
-  "negative_check": "merge_scope"
+  "revision": 2,
+  "title": "仓库波次开通与冷链全局成本优化",
+  "deliverable": "波次分配CSV、最优成本JSON舱单与事实纠错CSV",
+  "tags": ["全局约束优化", "最小费用流", "规则部分覆盖", "事实纠错"],
+  "negative_check": "optimal_objective"
 }

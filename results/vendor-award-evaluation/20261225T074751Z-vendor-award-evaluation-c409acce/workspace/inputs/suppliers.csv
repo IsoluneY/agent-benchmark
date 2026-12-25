@@ -1,0 +1,10 @@
+supplier_id,related_group_id,blacklisted,cert_expiry_date,perf_cp,tech_cp
+S01,G-CORE,false,2027-12-31,9400,9400
+S02,G-CORE,false,2027-12-31,9200,9200
+S03,G-S03,false,2027-12-31,9000,9000
+S04,G-S04,false,2026-11-20,7800,7800
+S05,G-S05,false,2027-01-15,7000,7000
+S06,G-S06,false,2027-01-15,6000,9000
+S07,G-S07,true,2026-01-01,9800,9900
+S08,G-S08,false,2026-11-19,9000,9000
+S09,G-S09,false,2027-01-15,5999,9000

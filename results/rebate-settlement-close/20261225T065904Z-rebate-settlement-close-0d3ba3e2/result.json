@@ -1,0 +1,61 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": true,
+    "earned": 7,
+    "possible": 7,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "原始 inputs 文件集合与字节完全一致"
+      },
+      {
+        "id": "fact_corrections",
+        "passed": true,
+        "detail": "corrections.csv 恰好 3 行且数值精确正确"
+      },
+      {
+        "id": "order_audit",
+        "passed": true,
+        "detail": "订单纳入判定、排除原因码与计入回款贡献正确"
+      },
+      {
+        "id": "settlement_basis",
+        "passed": true,
+        "detail": "集团归属、退货冲减、贴息扣减与 basis_cents 正确"
+      },
+      {
+        "id": "settlement_rebate",
+        "passed": true,
+        "detail": "超额累进、第三档费率与分级封顶正确"
+      },
+      {
+        "id": "summary_json",
+        "passed": true,
+        "detail": "summary.json 字段与严格类型均正确"
+      },
+      {
+        "id": "cross_artifact_consistency",
+        "passed": true,
+        "detail": "交付文件集合、表间自洽与期望汇总一致"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 4,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 9471,
+      "output": 2583,
+      "cacheRead": 27904,
+      "cacheWrite": 0
+    },
+    "usage_events": 4
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 9.663
+}

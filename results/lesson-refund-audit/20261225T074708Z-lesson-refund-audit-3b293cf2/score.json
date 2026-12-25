@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "earned": 9,
+  "possible": 9,
+  "checks": [
+    {
+      "id": "inputs_preserved",
+      "passed": true,
+      "detail": "原始输入（含 DSL 规范）逐字节保持不变"
+    },
+    {
+      "id": "fact_corrections",
+      "passed": true,
+      "detail": "3 处事实换算纠错正确"
+    },
+    {
+      "id": "consumption_usage",
+      "passed": true,
+      "detail": "公开去重、请假、池顺序及全部消课字段正确"
+    },
+    {
+      "id": "refunds_approved",
+      "passed": true,
+      "detail": "公开 approved 退费与严格 80% 阈值正确"
+    },
+    {
+      "id": "refunds_pending",
+      "passed": true,
+      "detail": "公开 pending 分流及预估金额正确"
+    },
+    {
+      "id": "cross_artifact_consistency",
+      "passed": true,
+      "detail": "6 个交付文件、严格 JSON 类型与跨表金额自洽"
+    },
+    {
+      "id": "rules_schema",
+      "passed": true,
+      "detail": "DSL 固定键、枚举、整数和布尔类型合法"
+    },
+    {
+      "id": "rules_public_consistency",
+      "passed": true,
+      "detail": "DSL 公开输入重算与全部公开产物完全一致"
+    },
+    {
+      "id": "rules_hidden_variants",
+      "passed": true,
+      "detail": "3 组新学员/边界隐藏变体全部通过"
+    }
+  ]
+}

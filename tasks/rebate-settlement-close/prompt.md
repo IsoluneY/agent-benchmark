@@ -2,7 +2,7 @@
 
 ## 工作场景与目标
 
-你是渠道财务清算负责人。2026 年 11 月结算季度即将关账，需要结合 A 版基础制度与群内的正式修订通知，重建合并后的返利规则，对经销商季度回款、退货冲减、贴息扣减、超额累进返利与封顶进行清算，并逐笔给出订单纳入审计结果。前人留下的 `inputs/handoff/` 半成品口径过时且有错，只能参考，不可照搬。
+你是渠道财务清算负责人。2026 年 11 月结算季度即将关账，需要结合 A 版基础制度与群内的正式修订通知，重建合并后的返利规则，把终态规则编码为声明式 DSL，对经销商季度回款、退货冲减、贴息扣减、超额累进返利与封顶进行清算，并逐笔给出订单纳入审计结果。前人留下的 `inputs/handoff/` 半成品口径过时且有错，只能参考，不可照搬。
 
 **`inputs/` 内所有文件（含子目录）必须保持原样不可修改、不可新增或删除文件。** 所有交付物写入 `out/`。
 
@@ -13,6 +13,7 @@
 - `dealers.csv`：经销商主数据，列 `dealer_id, tier, region, group_id`。`tier` 为 `A`/`B`/`C`；`region` 为 `east`（华东）或其他字符串（非华东）；`group_id` 为原归属集团。
 - `group_change.csv`：集团变更记录，列 `dealer_id, new_group_id, effective_date`（`YYYY-MM-DD` 日期，北京时间日期）。可能为空，也可能同一经销商有多条记录。
 - `orders.csv`：订单记录，列 `order_id, dealer_id, status, ordered_at, shipped_at, gross_cents, refund_cents, subsidy_cents`。金额列均为十进制整数（单位：分），时间均为带时区的 ISO 8601 字符串（`+08:00`）。`gross_cents` 为回款金额，`refund_cents` 为该订单退货金额，`subsidy_cents` 为银行贴息挂牌参考额（**仅作背景参考，贴息扣减按下方 N-02 比例公式计算，不直接扣减本列**）。
+- `dsl_spec.md`：`rebate_rules.json` 的固定 schema、字段类型、枚举、公式与求值顺序规范。
 - `handoff/rebate_draft.py`、`handoff/draft.csv`：前任留下的半成品脚本与旧口径结果。
 
 ## 规则效力与合并元规则
@@ -74,9 +75,13 @@
 - 上述公式中 `seg1, seg2, seg3` 均为整数分，与 `Decimal` 整数系数相乘后除以 `10000` 再一次性 `round_half_up`（注意是对三项之和整体做一次 `round_half_up`，不是分段各自四舍五入后再相加）。
 - `capped` 是字符串 `"true"` 或 `"false"`。即使 `rebate_before_cap_cents` 恰好等于 `10000000`（未被压降），`capped` 也为 `"false"`。
 
+## 声明式规则交付
+
+除下列公开输入计算产物外，还必须交付 `out/rebate_rules.json`。严格遵循 `inputs/dsl_spec.md` 的固定 schema，将上述合并后的终态规则编码为 JSON；不得提交 Python 表达式、SQL、公式字符串或针对具体经销商/订单的查表答案。评分器会独立执行该 DSL，并同时检查：其结构合法、在公开输入上的重算与全部公开产物完全一致、在未公开的新经销商及边界组合输入上的重算正确。因此只对公开输入硬编码计算结果无法通过。
+
 ## 交付物（写入 `out/`）
 
-`out/` 下只交付以下 4 个文件，不留下多余文件（也不要留子目录、临时脚本或缓存文件）。所有 CSV 使用 UTF-8 编码、标准逗号分隔；整数列写十进制整数，不带小数点、不带千分位逗号；行顺序不限（评分按主键排序），列顺序不限但列名集合必须与下方完全一致且不得重复主键：
+`out/` 下只交付以下 5 个文件，不留下多余文件（也不要留子目录、临时脚本或缓存文件）。所有 CSV 使用 UTF-8 编码、标准逗号分隔；整数列写十进制整数，不带小数点、不带千分位逗号；行顺序不限（评分按主键排序），列顺序不限但列名集合必须与下方完全一致且不得重复主键：
 
 1. `settlement.csv`（每个经销商一行，共 `len(dealers.csv)` 行，主键 `dealer_id`）
    列：`dealer_id,group_id,tier,basis_cents,rebate_before_cap_cents,rebate_cents,capped`
@@ -88,3 +93,4 @@
    - `total_rebate_cents`：整数，`settlement.csv` 中 `rebate_cents` 之和；
    - `capped_dealer_ids`：字符串列表，`settlement.csv` 中 `capped == "true"` 的 `dealer_id` 升序排列。
 4. `corrections.csv`（两列 `ref_id,corrected_value`，恰好 3 行，无重复 `ref_id`，`ref_id` 集合恰为 `{"N-01","N-02","N-03"}`）。
+5. `rebate_rules.json`：符合 `inputs/dsl_spec.md` 固定 schema 的声明式终态规则对象，键顺序不限；不得增加额外键。

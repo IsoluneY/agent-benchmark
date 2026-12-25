@@ -5,9 +5,5 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from reference import solve
 
 
-def create_near_miss(workspace):
-    solve(workspace, legacy_night=True)
-
-
 if __name__ == "__main__":
-    create_near_miss(Path(sys.argv[1]))
+    solve(Path(sys.argv[1]), backfill_mode="negative")

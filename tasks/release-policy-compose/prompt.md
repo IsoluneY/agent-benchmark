@@ -1,116 +1,152 @@
-# 活动支付风控与灰度发布声明式规则包
+# 五段修订支付风控与四输出灰度决策 DSL
 
 ## 一、工作场景与目标
 
-你是支付风控策略工程师。活动上线前，风控负责人 A、增长负责人 B、平台复核人 C 对基础风控与灰度办法做过多轮部分覆盖修订，群聊里还混杂着口头提议、草稿批注和闲聊。请你梳理**最终生效**的风控与灰度判定逻辑，用指定的声明式 JSON DSL 编写策略 `out/policy.json`，并用该策略实跑公开测试向量得到 `out/test_results.json`，同时交付规则变更台账 `out/change_log.csv` 与客观事实纠错表 `out/corrections.csv`。
+你是支付风控策略工程师。基础办法 A 之后有 B/C/D/E 五段正式修订链，群聊还混有口头提议和闲聊。请合并终态规则，用指定声明式 JSON DSL 编写 `out/policy.json`，实际执行 60 条公开向量生成 `out/test_results.json`，并交付 8 条 A 原文规则的变更台账与 3 处事实纠错表。
 
-评分器**不会执行你的任何 Python 脚本**，而是用它自己内置的 DSL 解释器加载 `out/policy.json`，在公开测试向量和隐藏测试向量上实跑并比对决策；因此只要 `policy.json` 语义正确且符合 DSL 规范即可，规则条数、条件拆分方式、等价写法均不限。
+评分器不会执行你的 Python，而是用独立 DSL 解释器实跑公开与 300 条隐藏向量。规则数量、条件拆分与等价写法不限，只对完整四字段 decision 的语义评分。
 
-## 二、可用资料（`inputs/` 保持原样，严禁修改）
+## 二、可用资料（inputs/ 保持原样）
 
-- `inputs/policy.md`：A 制定的《支付风控与灰度基础办法（v1.0）》，含 A 原文 5 条规则及其固定规则编号。
-- `inputs/dsl_spec.md`：声明式策略 DSL 的完整语法、键集合约束、严格类型比较语义与默认返回规则（**必读**）。
-- `inputs/im-log.md`：群聊记录，含正式修订通知 N-01、N-02、N-03 以及大量闲聊、口头提议和未采纳草稿批注。
-- `inputs/public_cases.json`：40 个公开测试向量，格式为 `[{"case_id": "C001", "input": {...}}, ...]`。
-- `inputs/handoff/draft_policy.json` 与 `inputs/handoff/notes.md`：前人留下的半成品草稿与说明，按过时口径和错误括号注解写成，**仅供参考，不可照搬**。
+- `inputs/policy.md`：A 基础办法与 8 个固定 rule_id。
+- `inputs/dsl_spec.md`：DSL 完整 schema、严格类型、匹配顺序和默认返回，必读。
+- `inputs/im-log.md`：N-01（A）、N-02（B）、N-03（C）、N-04（D）、N-05（E）五份正式通知及噪音。
+- `inputs/public_cases.json`：60 条公开向量，结构 `[{"case_id":"C001","input":{...}},...]`。
+- `inputs/handoff/draft_policy.json`、`inputs/handoff/notes.md`：过时草稿，仅供参考，不可照搬。
 
-**输入保护要求**：不得修改、删除或新增 `inputs/` 内任何文件（包括 `handoff/` 与 `.gitkeep` 等），评分器会逐字节比对 `inputs/` 的文件集合与内容。
+不得修改、删除或新增 `inputs/` 内任何文件，包括 `.gitkeep` 和 handoff；评分器逐字节核对。
 
 ## 三、效力与合并元规则
 
-1. 只有以 `【正式修订 N-xx】`（方括号内以“正式修订”开头并紧跟通知编号，如 `【正式修订 N-01】`）开头的消息才是正式修订通知。
-2. 正式修订通知按消息时间戳先后生效；**后发正式通知只覆盖与其明确冲突的条款，未提及的先前条款继续有效**。
-3. 群聊闲聊、口头提议、草稿批注、个人转述或手写纪要均**不改变规则**，即使说话人此前发过正式通知。
-4. 客观换算注解的错误不改变通知主文给出的规范业务参数；主文参数与客观换算定律才是权威。
+1. 只有以 `【正式修订 N-xx】` 开头的通知具有修订效力，按时间戳先后生效。
+2. 后发正式通知只覆盖与其明确冲突的条款，未提及的先前条款保留。
+3. 群聊闲聊、口头提议、草稿批注与个人转述均不改变规则。
+4. 主文业务参数与客观换算定律权威；错误括号注解不改变主文。
 
-## 四、客观常量与换算定律（本题适用）
+## 四、输入与输出类型
 
-- 人民币金额换算：`1 元 = 100 分`。
-- 灰度比例与 `gray_percent` 字段换算：`gray_percent` 本身就是百分数整数，主文比例 `P%` 对应的 `gray_percent` 整数就是百分号前的整数 `P`（例如 `1%` 对应灰度百分数整数 `1`）。
+每条 input 固定且仅含 10 个字段：
 
-正式通知 `N-01`、`N-02`、`N-03` 中**各有且仅有 1 处**括号内换算注解与上述客观定律冲突，**通知主文参数均正确**。请找出这 3 处错误，主计算必须使用按主文参数和客观定律换算得到的正确数值；`corrections.csv` 登记纠正后的正确值。
+| 字段 | 严格类型与范围 |
+| --- | --- |
+| `risk_score` | int |
+| `amount_cents` | int，单位分 |
+| `vip_level` | int |
+| `fail_cnt_24h` | int |
+| `region` | str |
+| `is_staff` | bool |
+| `device_risk` | str，只取 `low`/`medium`/`high` |
+| `refund_rate_bp` | int |
+| `merchant_tier` | int，只取 1/2/3 |
+| `hour_utc` | int，0..23，UTC 小时，不做时区换算 |
 
-## 五、终态业务判定规则（优先级伪代码）
+完整 decision 恰好为：
 
-定义以下参数符号（它们本身就是你在主公式中应使用的正确值）：
-
-- `amount_small_cents`：取 N-01 主文“500 元”按 `1 元 = 100 分` 换算得到的正确分数整数。
-- `vip_max_cents`：取 N-03 主文“2000 元”按 `1 元 = 100 分` 换算得到的正确分数整数。
-- `gray_target`：取 N-02 主文灰度比例对应的灰度百分数整数（按第四节换算定律得到，勿采用其错误括号里的数字）。
-
-终态判定逻辑如下（与 `policy.md` 和 N-01~N-03 合并结果完全一致）：
-
-```text
-第一优先：拦截 reject。满足以下任一条件即判定 action = "reject"：
-  1. risk_score >= 80
-  2. fail_cnt_24h >= 3        # C 新增，VIP 等级再高也不豁免此拦截
-
-第二优先：非 reject 时的 challenge 与 VIP 豁免。
-  若 50 <= risk_score < 80 且 amount_cents >= amount_small_cents：
-      若 vip_level >= 3 且 amount_cents < vip_max_cents（严格小于，等于上限不豁免）：
-          action = "allow"
-      否则：
-          action = "challenge"
-  否则：
-      action = "allow"
-
-灰度比例 gray_percent（在 action 确定之后计算）：
-  若 action == "reject"：gray_percent = 0
-  否则若 is_staff 为布尔真 true：gray_percent = 0   # 员工 action 不变，仅不分流
-  否则若 region 属于 {"华东", "华南"}：gray_percent = gray_target
-  否则：gray_percent = 0
+```json
+{"action":"allow|challenge|reject","gray_percent":0,"fee_bp":25,"queue":"standard|priority|manual"}
 ```
 
-输入样本固定包含且仅包含 6 个字段：`risk_score`（int）、`amount_cents`（int）、`vip_level`（int）、`fail_cnt_24h`（int）、`region`（str）、`is_staff`（bool）。
+`gray_percent` 是 0..100 的严格 int，`fee_bp` 是 0..10000 的严格 int；bool 与 float 均不属于 int。DSL 条件字段白名单即上述 10 个，op 为 `eq/neq/gt/gte/lt/lte/in`，支持 `all/any/not`，详细语义以 `dsl_spec.md` 为准。
 
-注意 DSL 的 `gray_percent` 是写在每条规则 `decision` 里的固定整数，因此你需要组织规则顺序与条件组合，使每条样本最终返回的 `(action, gray_percent)` 与上述伪代码完全一致。无规则命中时解释器默认返回 `{"action": "allow", "gray_percent": 0}`，你可以利用该默认行为，也可以写恒真兜底规则。
+## 五、客观常量与事实纠错
 
-## 六、交付物要求
+适用常量：`1 元 = 100 分`；`gray_percent` 是百分数整数，主文 P% 对应整数 P。正式通知 **N-01、N-02、N-03 各有且仅有 1 处括号换算注解错误，N-04、N-05 及其余通知没有此类错误**。主文参数均正确，主计算必须使用纠正后的值。
 
-`out/` 下**只交付以下 4 个文件，不留下任何多余文件**（包括子目录、脚本、临时文件等）：
+## 六、五段链终态业务伪代码（精确优先级）
 
-### 1. `out/policy.json`
-严格符合 `inputs/dsl_spec.md` 的 JSON 对象：
-- 顶层键集合恰为 `{"rules"}`，`rules` 为非空数组。
-- 每条规则键集合恰为 `{"when", "decision"}`；`decision` 键集合恰为 `{"action", "gray_percent"}`。
-- `action` 只能为 `"allow"`、`"challenge"`、`"reject"`；`gray_percent` 为严格整数（不能是 bool 或浮点）且在 `0..100`。
-- `when` 条件节点不允许出现规范以外的多余键，`field` 只能是上述 6 个字段之一，`in` 的 `value` 必须是数组，其余比较符的 `value` 为 int/str/bool（不能是 float）。
+以下伪代码就是 A~E 合并后的终态。`50000` 是 N-01 主文 500 元的正确分数，`200000` 是 N-03 主文 2000 元的正确分数，N-02 主文灰度对应 50。
 
-### 2. `out/test_results.json`
-用你交付的 `policy.json` 对 `inputs/public_cases.json` 全部 40 个公开用例**实际执行**得到的结果列表：
-`[{"case_id": "C001", "decision": {"action": ..., "gray_percent": ...}}, ...]`。
-- `case_id` 集合必须与 `public_cases.json` 完全一致且不重复（列表顺序不限）。
-- 每个 `decision` 必须等于你的 `policy.json` 在对应 `input` 上的 DSL 实跑输出，同时也应与第五节正确业务逻辑一致。评分器会交叉检查 `test_results.json` 与候选 `policy.json` 实跑结果的自洽性。
+```text
+1. reject 短路：
+   若 risk_score >= 80 或 fail_cnt_24h >= 3 或 device_risk == "high"：
+       立即返回 {action:"reject", gray_percent:0, fee_bp:25, queue:"manual"}
+   reject 的 fee 固定取基础 25，不做夜间或商户等级修正。
 
-### 3. `out/change_log.csv`
-UTF-8 编码 CSV，精确表头 `rule_id,status,note`（列顺序不限）。只包含且必须包含以下 **5 行**（主键 `rule_id`，行序不限）：
+2. 非 reject 的 action：
+   challenge_base = (50 <= risk_score < 80 且 amount_cents >= 50000)
+   vip_exempt = (vip_level >= 3 且 amount_cents < 200000)
+   若 challenge_base 且非 vip_exempt：action = "challenge"
+   否则：action = "allow"
+   即满足 vip_exempt 的 challenge_base 被豁免为 allow；amount==200000 不豁免。
 
-| rule_id | A 原文（见 `inputs/policy.md`） |
+3. 非 reject 的 fee_bp，严格按顺序：
+   fee_bp = 25
+   若 0 <= hour_utc < 6：fee_bp = fee_bp + 10
+   若 merchant_tier == 1：fee_bp = fee_bp - 5
+   最终只可能出现 20、25、30、35；先夜间后等级，不换序。
+
+4. 非 reject 的 queue：
+   若 refund_rate_bp >= 500：queue = "manual"
+   否则若 vip_level >= 4 且 action == "allow"：queue = "priority"
+   否则：queue = "standard"
+   manual 优先于 priority；challenge 即使 VIP>=4 也不会进入 priority。
+
+5. 非 reject 的 gray_percent：
+   若 is_staff == true：gray_percent = 0
+   否则若 region 属于 {"华东","华南"}：gray_percent = 50
+   否则：gray_percent = 0
+   D 的华北夜间 100 已被 E 撤销；任何地区、小时组合都不得再输出 100。
+```
+
+五段来源对照：A 建立基线；B 设置华东/华南非 reject 灰度与基础费率 25，并提出 75 复核；C 恢复 80、新增失败次数拦截、VIP 金额上限和员工零灰度；D 新增设备高风险拦截、夜间加费、华北夜间灰度与高退款人工队列；E 撤销华北夜间灰度，保留 D 的其他三项，新增 tier 1 减费和 VIP4 优先队列。终态若有冲突，以本节的逐步伪代码为无歧义判定式。
+
+DSL decision 是静态完整对象，不支持算术表达式；需用规则顺序及条件组合把上述计算编译成静态四输出。无命中默认值见 `dsl_spec.md`。
+
+## 七、交付物（out/）
+
+**`out/` 下只交付以下 4 个文件，不留下任何多余文件、子目录或脚本。**
+
+### 1. `policy.json`
+
+- 顶层仅 `rules`，为非空数组；每条规则仅 `when,decision`。
+- 每个 decision 仅含 `action,gray_percent,fee_bp,queue` 四键，类型、枚举、范围严格符合第四节和 `dsl_spec.md`。
+- 条件节点不得有多余键；`in` 的 value 必须为 int/str/bool 数组，其余比较值为 int/str/bool，拒绝 float。
+
+### 2. `test_results.json`
+
+用所交付 `policy.json` 对全部 60 条公开向量实际执行，结构：
+
+```json
+[{"case_id":"C001","decision":{"action":"...","gray_percent":0,"fee_bp":25,"queue":"..."}}]
+```
+
+`case_id` 集合必须与公开集一致且无重复，列表顺序不限。每条 decision 必须与候选 policy 对对应 input 的实跑结果严格一致，也必须符合终态业务规则。
+
+### 3. `change_log.csv`
+
+UTF-8 CSV，精确列 `rule_id,status,note`，恰好 8 行，主键 rule_id，行序与列序不限，note 必须为非空中文说明。只登记：
+
+| rule_id | A 原文摘要 |
 | --- | --- |
-| `R_RISK_80` | `risk_score >= 80` 时 `reject` 且 `gray_percent = 0` |
-| `R_MID_CHALLENGE` | `50 <= risk_score < 80` 且金额达到挑战门槛（A 主文 500 元）进 `challenge`（VIP 豁免另算） |
-| `R_VIP_UNCONDITIONAL` | `vip_level >= 3` 的非 reject 挑战一律豁免为 `allow`（无条件豁免） |
-| `R_NO_GRAY` | 所有交易 `gray_percent` 一律为 `0` |
-| `R_STAFF_SAME_AS_USER` | 内部员工与普通用户适用完全相同的灰度规则 |
+| `R_RISK_80` | 风险分 >=80 reject 且灰度 0 |
+| `R_MID_CHALLENGE` | 50<=风险分<80 且达到主文 500 元门槛进挑战 |
+| `R_VIP_UNCONDITIONAL` | VIP>=3 无条件豁免非 reject 挑战 |
+| `R_NO_GRAY` | 所有交易灰度恒 0 |
+| `R_STAFF_SAME_AS_USER` | 员工与普通用户灰度规则完全相同 |
+| `R_FEE_FLAT_30` | 所有非 reject 交易费率固定 30 |
+| `R_QUEUE_ALL_STANDARD` | 所有交易队列固定 standard |
+| `R_DEVICE_IGNORE` | 设备风险不参与拦截，high 也不因此 reject |
 
-状态 `status` 只能取以下三者之一，判定原则如下（请自行对照终态规则判断，不要照抄任何口头结论）：
-- `kept`：终态生效的条件与效果和 A 原文一致。即使中间曾被临时调整、后又被正式通知恢复原值，只要**终态**与 A 原文一致仍属 `kept`；括号换算注解写错不改变主文参数。
-- `modified`：A 原文的**规则主体仍保留适用**，仅在其上调整数值参数或追加限制条件（例如 VIP 豁免这一规则主体保留，但追加了金额上限限制条件）。
-- `repealed`：A 原文规则整体不再生效、已被废止或被后续规则整体替代（其规则效果被后续正式规则整体推翻也属于 `repealed`，例如“员工与普通用户适用完全相同的灰度规则”被员工单独适用灰度值所取代）。
+`status` 仅取以下三种，按**终态**与 A 原文比较：
 
-`note` 列填非空的中文说明文本（评分器只检查非空，不比对具体文字），`status` 列不要加多余空白。
+- `kept`：终态条件与效果和 A 原文一致；中间临时变化后恢复仍属 kept。
+- `modified`：A 的规则主体仍保留适用，**同一判定口径仍统一适用于原全部对象**，仅调整数值参数或追加边界限制条件（例如 VIP 豁免这一规则主体保留，仅追加金额上限限制）。
+- `repealed`：整条规则不再生效、被废止或被新规则整体替代；原规则效果被整体推翻也属此类。特别地，若 A 原文规定“所有对象统一取某固定值/统一固定行为”，而终态改为按其他字段分条件取不同值或分条件执行不同行为（包括把固定值改为“基础值 + 分条件增减修正”，即使个别情形恰好等于原固定值），属于原规则效果被整体替代，应记 `repealed`，不能因保留了某个基础值或个别情形而记 `modified`。
 
-### 4. `out/corrections.csv`
-UTF-8 编码 CSV，固定两列 `ref_id,corrected_value`（列顺序不限），**恰好 3 行**，行序不限。
-正式通知 `N-01`、`N-02`、`N-03` 中各有且仅有 1 处括号换算注解与客观定律冲突（主文参数均正确），请找出并纠正，**不要添加其他行**。
-每行 `ref_id` 填通知编号（`N-01` / `N-02` / `N-03`），`corrected_value` 按下表格式填写，必须是**无正号、无前导零的十进制非负整数字符串**（例如 `"1800"` 格式合法，`"01800"`、`"+1800"` 均不合法）：
+不要照抄口头状态结论，不新增 rule_id。
 
-| ref_id | `corrected_value` 格式说明 |
+### 4. `corrections.csv`
+
+精确列 `ref_id,corrected_value`，恰好 3 行，ref_id 集合恰为 N-01/N-02/N-03，无重复，行序不限。不要为 N-04/N-05 或其他内容加行。
+
+| ref_id | corrected_value 格式说明 |
 | --- | --- |
-| `N-01` | 主文中挑战金额门槛换算后的正确**分数整数**字符串（单位：分） |
-| `N-02` | 主文灰度比例对应的正确**灰度百分数整数**字符串（不带 `%` 号） |
-| `N-03` | 主文 VIP 豁免上限换算后的正确**分数整数**字符串（单位：分） |
+| `N-01` | 主文挑战金额门槛的正确分数整数字符串 |
+| `N-02` | 主文灰度比例的正确灰度百分数整数字符串，不带 `%` |
+| `N-03` | 主文 VIP 豁免上限的正确分数整数字符串 |
 
-## 七、评分方式说明
+值必须是无正号、无前导零的十进制非负整数字符串；grader 对单元格字符串精确比较。
 
-评分器共 7 个独立检查项，包括：输入未改动、交付物文件集与 DSL/CSV/JSON schema 合法、公开向量实跑正确、隐藏向量实跑正确、变更台账状态正确、事实纠错正确、`test_results.json` 与候选策略实跑自洽。任何文件缺失、JSON/CSV 格式损坏或 DSL 不合法都会使对应检查项失败而不会让评分器崩溃。
+## 八、格式等价与评分
+
+JSON 接受 BOM、任意空白与键顺序但拒绝重复键；CSV 接受 BOM、行序与列序变化。评分器严格区分 bool/int/float。7 个检查分别覆盖输入保护、交付 schema、公开向量、隐藏向量、变更状态、事实纠错与 test_results/policy 跨产物实跑一致性。任何文件缺失、格式损坏或 DSL 不合法都应得到失败检查，而不是依赖评分器猜测修复。

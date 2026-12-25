@@ -1,0 +1,67 @@
+{
+  "csv": {
+    "settlement.csv": [
+      {
+        "dealer_id": "RD-EAST",
+        "group_id": "RG-D1",
+        "tier": "A",
+        "basis_cents": 99600000,
+        "rebate_before_cap_cents": 1992000,
+        "rebate_cents": 1992000,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "RE-WEST",
+        "group_id": "RG-E",
+        "tier": "B",
+        "basis_cents": 100000000,
+        "rebate_before_cap_cents": 2000000,
+        "rebate_cents": 2000000,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "RF-ABOVE",
+        "group_id": "RG-F",
+        "tier": "C",
+        "basis_cents": 100000001,
+        "rebate_before_cap_cents": 2000000,
+        "rebate_cents": 2000000,
+        "capped": "false"
+      }
+    ],
+    "order_audit.csv": [
+      {
+        "order_id": "RD-EXACT",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 100000000
+      },
+      {
+        "order_id": "RD-NOT",
+        "included": "false",
+        "exclude_reason": "not_delivered",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "RE-SAME",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 100000000
+      },
+      {
+        "order_id": "RF-PLUS1",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 100000001
+      }
+    ]
+  },
+  "json": {
+    "summary.json": {
+      "dealer_count": 3,
+      "total_basis_cents": 299600001,
+      "total_rebate_cents": 5992000,
+      "capped_dealer_ids": []
+    }
+  }
+}

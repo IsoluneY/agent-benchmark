@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "earned": 9,
+  "possible": 9,
+  "checks": [
+    {
+      "id": "inputs_preserved",
+      "passed": true,
+      "detail": "inputs preserved"
+    },
+    {
+      "id": "fact_corrections",
+      "passed": true,
+      "detail": "corrections match"
+    },
+    {
+      "id": "payroll_minutes",
+      "passed": true,
+      "detail": "payroll minutes and missing-punch exceptions match"
+    },
+    {
+      "id": "payroll_pay",
+      "passed": true,
+      "detail": "pay_cents match"
+    },
+    {
+      "id": "night_allowance",
+      "passed": true,
+      "detail": "night allowances match"
+    },
+    {
+      "id": "backfill_feasibility",
+      "passed": true,
+      "detail": "all backfill hard constraints and row costs valid"
+    },
+    {
+      "id": "backfill_optimal_cost",
+      "passed": true,
+      "detail": "candidate and summary equal independent minimum 115560"
+    },
+    {
+      "id": "summary_totals",
+      "passed": true,
+      "detail": "payroll summary totals match"
+    },
+    {
+      "id": "cross_artifact_consistency",
+      "passed": true,
+      "detail": "all artifacts internally consistent; payroll and backfill costs remain separate"
+    }
+  ]
+}

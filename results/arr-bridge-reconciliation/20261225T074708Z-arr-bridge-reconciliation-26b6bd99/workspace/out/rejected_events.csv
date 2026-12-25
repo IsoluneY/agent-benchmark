@@ -1,0 +1,8 @@
+event_id,reason
+EV-BAD-COMP-REV,invalid_target_type
+EV-BAD-REV-REV,invalid_target_type
+EV-EARLY-REV,out_of_period_target
+EV-FUTURE-REV,out_of_period_target
+EV-HISTORY-REV,out_of_period_target
+EV-PART-REV3,amount_exceeds_remaining
+EV-UNKNOWN-REV,unknown_target

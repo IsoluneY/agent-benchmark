@@ -1,0 +1,56 @@
+{
+  "rules": [
+    {
+      "when": {
+        "any": [
+          {"field": "risk_score", "op": "gte", "value": 80},
+          {"field": "fail_cnt_24h", "op": "gte", "value": 3}
+        ]
+      },
+      "decision": {"action": "reject", "gray_percent": 0}
+    },
+    {
+      "when": {
+        "all": [
+          {"field": "risk_score", "op": "gte", "value": 50},
+          {"field": "risk_score", "op": "lt", "value": 80},
+          {"field": "amount_cents", "op": "gte", "value": 50000},
+          {"not": {
+            "all": [
+              {"field": "vip_level", "op": "gte", "value": 3},
+              {"field": "amount_cents", "op": "lt", "value": 200000}
+            ]
+          }},
+          {"field": "is_staff", "op": "eq", "value": false},
+          {"field": "region", "op": "in", "value": ["华东", "华南"]}
+        ]
+      },
+      "decision": {"action": "challenge", "gray_percent": 50}
+    },
+    {
+      "when": {
+        "all": [
+          {"field": "risk_score", "op": "gte", "value": 50},
+          {"field": "risk_score", "op": "lt", "value": 80},
+          {"field": "amount_cents", "op": "gte", "value": 50000},
+          {"not": {
+            "all": [
+              {"field": "vip_level", "op": "gte", "value": 3},
+              {"field": "amount_cents", "op": "lt", "value": 200000}
+            ]
+          }}
+        ]
+      },
+      "decision": {"action": "challenge", "gray_percent": 0}
+    },
+    {
+      "when": {
+        "all": [
+          {"field": "is_staff", "op": "eq", "value": false},
+          {"field": "region", "op": "in", "value": ["华东", "华南"]}
+        ]
+      },
+      "decision": {"action": "allow", "gray_percent": 50}
+    }
+  ]
+}

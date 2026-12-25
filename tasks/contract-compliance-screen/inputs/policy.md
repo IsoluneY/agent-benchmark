@@ -1,36 +1,32 @@
 # 采购合同合规审查制度（基础制度与审查口径说明）
 
 ## 1. 审查对象与主数据
-- 法务每季度对采购合同进行条款红线扫描，并核对供应商特批单（豁免函）有效性。
-- `contracts.csv` 为待审合同清单，每行一份合同；`suppliers.csv` 为供应商主数据（供应商名称与统一社会信用代码 `credit_code`）。
-- 不同供应商可能使用相同的 `supplier_name`（如集团同名或重名主体），**严禁按供应商名称关联特批或判断豁免**，只能按信用代码关联。
-- 信用代码归一化规则：对 `contracts.supplier_credit_code`、`exemptions.credit_code` 以及 `suppliers.credit_code` 一律先做 `.strip().upper()`（去首尾空白并转大写）再比较。部分合同和特批单中的信用代码带有首尾空格、制表符或小写字母。
+
+法务每季度对采购合同进行条款红线扫描，并核对供应商特批单。`contracts.csv` 是合同 v0 主表，`amendments.csv` 是按签署日与生效日记录的补充协议链；本次固定审计截止日为 `2026-12-15`。有效审查对象是按题面排序规则重放后的截止日终版，而不是主表静态快照。
+
+`suppliers.csv` 为供应商主数据。不同供应商可能共用 `supplier_name`，严禁按名称关联特批。`contracts.supplier_credit_code`、`exemptions.credit_code`、`suppliers.credit_code` 在关联前一律执行 `.strip().upper()`。
 
 ## 2. 规则编码与严重度枚举
-固定 `rule_code` 只有 6 个：
-- `payment_days`：账期天数（对应 `payment_days` 字段）。
-- `prepay_ratio`：预付款比例（对应基点字段 `prepay_bp`）。
-- `penalty_cap`：违约金上限比例（对应基点字段 `penalty_cap_bp`）。
-- `auto_renew`：自动续约提前通知小时数（对应 `auto_renew` 与 `renew_notice_hours`；非自动续约合同 `renew_notice_hours` 填 `"0"`，且不触发自动续约规则）。
-- `warranty`：质保期月数（对应 `warranty_months`）。
-- `data_export`：数据跨境传输安全评估备案（对应 `data_cross_border` 与 `scc_filing_no`）。
 
-全局 `severity` 枚举只有三种字符串：`"high"`、`"medium"`、`"block"`。**不存在 `"warning"` 这一最终严重度取值。**
+固定 `rule_code` 只有 6 个：`payment_days`、`prepay_ratio`、`penalty_cap`、`auto_renew`、`warranty`、`data_export`。全局 `severity` 只有 `"high"`、`"medium"`、`"block"`，不存在 `"warning"`。所有违规只在截止日终版上评估一次，同一合同同一规则不重复登记历史版本命中。
 
-## 3. 修订合并与效力规则
-- 本制度为 A 版初始口径；后续正式修订通知（见 `im-log.md`）可对条款做部分覆盖。
-- 只有带 `【正式修订 N-0x】` 标记的通知块具有修订效力；按发送时间先后，后发正式通知仅覆盖与其明确冲突的条款，未提及的先前条款继续有效。
-- 群聊闲聊、口头提议、投票接龙、未标正式的草稿批注或 `【修订建议】` 等均不改变规则。
+## 3. 修订合并与版本重放
 
-## 4. 客观换算定律（通用算术与单位换算常量）
-- 百分比与基点：`1% = 100 bp`，即 `0.01% = 1 bp`。
-- 时间单位：`1 天 = 24 小时`，`1 小时 = 60 分钟`，`1 分钟 = 60 秒`。
-- 通知主文中的规范比例/天数/小时数为权威业务约定；括号内的换算注解若与上述客观定律冲突，属于笔误，必须按主文参数与客观定律纠正。
+- 只有带 `【正式修订 N-0x】` 标记的通知块具有制度修订效力；后发正式通知仅覆盖明确冲突条款，未提及条款继续有效。群聊闲聊、口头提议与草稿批注均不改变规则。
+- 合同补充协议是另一类版本事实：只应用 `effective_date <= 2026-12-15` 的记录，按 `(effective_date, sign_date, amendment_id)` 升序逐字段覆盖。晚于截止日的记录完全不参与。
+- `field=exemption_revoke` 时，`new_value` 为特批编号；该特批从协议生效日起仅对此合同撤销。普通字段协议与撤销协议均须按同一排序规则重放。
 
-## 5. 特批豁免基本原则（初始版，后续可能被正式通知收紧）
-- 特批单 `exemptions.csv` 字段：`exemption_id, credit_code, rule_code, valid_until_date`。
-- 初始规则：若某合同存在归一化后 `credit_code` 相等、`rule_code` 相同的特批单，且 `valid_until_date >= sign_date`（合同签署日不晚于特批有效期截止日，日期字符串均为 `YYYY-MM-DD`，正好到期日当天仍有效），则该条违规可被豁免（`waived="true"`），否则不可豁免（`waived="false"`）。
-- 注意 `severity == "block"` 是否可豁免须以最新有效正式通知为准。
+## 4. 客观换算定律
+
+- `1% = 100 bp`，即 `0.01% = 1 bp`。
+- `1 天 = 24 小时`，`1 小时 = 60 分钟`，`1 分钟 = 60 秒`。
+
+通知主文中的规范比例与天数是权威业务约定；括号换算注解与客观定律冲突时必须按主文纠正。业务参数本身不是客观事实，不得改动。
+
+## 5. 特批豁免基本原则
+
+特批单字段为 `exemption_id, credit_code, rule_code, valid_from_date, valid_until_date`。非 block 违规只有在信用代码归一相等、规则编码相同、未被该合同截止日前协议撤销，且同时满足 `valid_from_date <= 2026-12-15 <= valid_until_date` 与合同原始 `sign_date <= valid_until_date` 时才可豁免。两端日期均含等号。block 是否可豁免以 N-03 铁律为准。
 
 ## 6. 交接材料说明
-`inputs/handoff/` 内为前人按过时或错误口径生成的半成品，仅供了解历史背景，不可作为计算依据。所有输入文件均须保持原样，不得修改。
+
+`inputs/handoff/` 为静态字段与旧豁免口径的半成品，仅供历史背景，不可作为计算依据。所有输入文件均须保持原样。

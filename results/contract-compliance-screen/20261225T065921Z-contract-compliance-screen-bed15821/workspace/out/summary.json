@@ -1,0 +1,15 @@
+{
+  "total_findings": 39,
+  "active_violation_count": 25,
+  "high_count": 11,
+  "medium_count": 9,
+  "block_count": 5,
+  "unwaivable_contract_ids": [
+    "CT-014",
+    "CT-015",
+    "CT-021",
+    "CT-028",
+    "CT-034"
+  ],
+  "cleared_contract_count": 15
+}

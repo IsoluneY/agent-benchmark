@@ -1,0 +1,9 @@
+rule_id,status,note
+R_RISK_80,kept,风险分达到80即拒绝且灰度归零的规则终态仍保持，未被其他修订改变。
+R_MID_CHALLENGE,kept,主文500元门槛即50000分，终态50至79分且金额达到门槛仍进入挑战。
+R_VIP_UNCONDITIONAL,modified,VIP3以上仍需豁免非拒绝挑战，但终态追加了金额低于2000元的上限。
+R_NO_GRAY,repealed,终态对华东、华南非员工开启50灰度，原全量灰度恒零的效果已被整体取代。
+R_STAFF_SAME_AS_USER,repealed,终态员工灰度恒为零，与普通用户按地区享受灰度的规则不再相同。
+R_FEE_FLAT_30,modified,非拒绝交易费率主体保留，但基础值由30调整为25并叠加夜间和等级修正。
+R_QUEUE_ALL_STANDARD,repealed,终态新增高退款人工队列与VIP4优先队列，原全量standard效果被整体取代。
+R_DEVICE_IGNORE,repealed,终态设备风险为high时直接拒绝，原设备风险不参与拦截的效果已被推翻。

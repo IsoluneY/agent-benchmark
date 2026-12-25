@@ -1,0 +1,224 @@
+[
+  {
+    "alert_id": "AL-ZZZ-TIE",
+    "fingerprint": "fp_t0_tie_crit",
+    "severity": "critical",
+    "ts_utc": "2026-11-20T03:12:05Z"
+  },
+  {
+    "alert_id": "AL-022",
+    "fingerprint": "fp_bg_3",
+    "severity": "critical",
+    "ts_utc": "2026-11-20T06:03:00Z"
+  },
+  {
+    "alert_id": "AL-024",
+    "fingerprint": "fp_bg_5",
+    "severity": "warning",
+    "ts_utc": "2026-11-20T06:17:00Z"
+  },
+  {
+    "alert_id": "AL-027",
+    "fingerprint": "fp_bg_2",
+    "severity": "warning",
+    "ts_utc": "2026-11-20T06:38:00Z"
+  },
+  {
+    "alert_id": "AL-017",
+    "fingerprint": "fp_bg_4",
+    "severity": "warning",
+    "ts_utc": "2026-11-20T05:28:00Z"
+  },
+  {
+    "alert_id": "AL-008",
+    "fingerprint": "fp_db_timeout",
+    "severity": "warning",
+    "ts_utc": "2026-11-20T03:50:00Z"
+  },
+  {
+    "alert_id": "AL-030",
+    "fingerprint": "fp_bg_5",
+    "severity": "warning",
+    "ts_utc": "2026-11-20T06:59:00Z"
+  },
+  {
+    "alert_id": "AL-032",
+    "fingerprint": "fp_bg_1",
+    "severity": "warning",
+    "ts_utc": "2026-11-20T07:13:00Z"
+  },
+  {
+    "alert_id": "AL-013",
+    "fingerprint": "fp_bg_0",
+    "severity": "critical",
+    "ts_utc": "2026-11-20T05:00:00Z"
+  },
+  {
+    "alert_id": "AL-035",
+    "fingerprint": "fp_late_maint_crit",
+    "severity": "critical",
+    "ts_utc": "2026-11-20T12:20:00Z"
+  },
+  {
+    "alert_id": "AL-016",
+    "fingerprint": "fp_bg_3",
+    "severity": "critical",
+    "ts_utc": "2026-11-20T05:21:00Z"
+  },
+  {
+    "alert_id": "AL-021",
+    "fingerprint": "fp_bg_2",
+    "severity": "warning",
+    "ts_utc": "2026-11-20T05:56:00Z"
+  },
+  {
+    "alert_id": "AL-023",
+    "fingerprint": "fp_bg_4",
+    "severity": "warning",
+    "ts_utc": "2026-11-20T06:10:00Z"
+  },
+  {
+    "alert_id": "AL-002",
+    "fingerprint": "fp_start_mw_warn",
+    "severity": "warning",
+    "ts_utc": "2026-11-20T03:00:00Z"
+  },
+  {
+    "alert_id": "AL-001",
+    "fingerprint": "fp_early_mw_warn",
+    "severity": "warning",
+    "ts_utc": "2026-11-20T03:05:00Z"
+  },
+  {
+    "alert_id": "AL-020",
+    "fingerprint": "fp_bg_1",
+    "severity": "warning",
+    "ts_utc": "2026-11-20T05:49:00Z"
+  },
+  {
+    "alert_id": "AL-T0-CRIT",
+    "fingerprint": "fp_gateway_5xx",
+    "severity": "critical",
+    "ts_utc": "2026-11-20T03:12:05Z"
+  },
+  {
+    "alert_id": "AL-026",
+    "fingerprint": "fp_bg_1",
+    "severity": "warning",
+    "ts_utc": "2026-11-20T06:31:00Z"
+  },
+  {
+    "alert_id": "AL-018",
+    "fingerprint": "fp_bg_5",
+    "severity": "warning",
+    "ts_utc": "2026-11-20T05:35:00Z"
+  },
+  {
+    "alert_id": "AL-036",
+    "fingerprint": "fp_m2_end_crit",
+    "severity": "critical",
+    "ts_utc": "2026-11-20T13:00:00Z"
+  },
+  {
+    "alert_id": "AL-006",
+    "fingerprint": "fp_end_mw_warn",
+    "severity": "warning",
+    "ts_utc": "2026-11-20T03:30:00Z"
+  },
+  {
+    "alert_id": "AL-011",
+    "fingerprint": "fp_db_timeout",
+    "severity": "warning",
+    "ts_utc": "2026-11-20T04:20:00Z"
+  },
+  {
+    "alert_id": "AL-012",
+    "fingerprint": "fp_db_timeout",
+    "severity": "warning",
+    "ts_utc": "2026-11-20T03:15:00Z"
+  },
+  {
+    "alert_id": "AL-015",
+    "fingerprint": "fp_bg_2",
+    "severity": "warning",
+    "ts_utc": "2026-11-20T05:14:00Z"
+  },
+  {
+    "alert_id": "AL-007",
+    "fingerprint": "fp_gateway_5xx",
+    "severity": "critical",
+    "ts_utc": "2026-11-20T03:45:00Z"
+  },
+  {
+    "alert_id": "AL-010",
+    "fingerprint": "fp_gateway_5xx",
+    "severity": "warning",
+    "ts_utc": "2026-11-20T04:12:00Z"
+  },
+  {
+    "alert_id": "AL-028",
+    "fingerprint": "fp_bg_3",
+    "severity": "critical",
+    "ts_utc": "2026-11-20T06:45:00Z"
+  },
+  {
+    "alert_id": "AL-005",
+    "fingerprint": "fp_end_mw_crit",
+    "severity": "critical",
+    "ts_utc": "2026-11-20T03:30:00Z"
+  },
+  {
+    "alert_id": "AL-031",
+    "fingerprint": "fp_bg_0",
+    "severity": "critical",
+    "ts_utc": "2026-11-20T07:06:00Z"
+  },
+  {
+    "alert_id": "AL-000-TIE",
+    "fingerprint": "fp_t0_tie",
+    "severity": "warning",
+    "ts_utc": "2026-11-20T03:12:05Z"
+  },
+  {
+    "alert_id": "AL-033",
+    "fingerprint": "fp_m2_start_warn",
+    "severity": "warning",
+    "ts_utc": "2026-11-20T12:00:00Z"
+  },
+  {
+    "alert_id": "AL-009",
+    "fingerprint": "fp_db_timeout",
+    "severity": "critical",
+    "ts_utc": "2026-11-20T04:05:00Z"
+  },
+  {
+    "alert_id": "AL-014",
+    "fingerprint": "fp_bg_1",
+    "severity": "warning",
+    "ts_utc": "2026-11-20T05:07:00Z"
+  },
+  {
+    "alert_id": "AL-019",
+    "fingerprint": "fp_bg_0",
+    "severity": "critical",
+    "ts_utc": "2026-11-20T05:42:00Z"
+  },
+  {
+    "alert_id": "AL-025",
+    "fingerprint": "fp_bg_0",
+    "severity": "critical",
+    "ts_utc": "2026-11-20T06:24:00Z"
+  },
+  {
+    "alert_id": "AL-034",
+    "fingerprint": "fp_late_maint_warn_only",
+    "severity": "warning",
+    "ts_utc": "2026-11-20T12:10:00Z"
+  },
+  {
+    "alert_id": "AL-029",
+    "fingerprint": "fp_bg_4",
+    "severity": "warning",
+    "ts_utc": "2026-11-20T06:52:00Z"
+  }
+]

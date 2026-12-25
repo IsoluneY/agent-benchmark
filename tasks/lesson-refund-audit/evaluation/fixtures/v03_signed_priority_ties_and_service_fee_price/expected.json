@@ -1,0 +1,47 @@
+{
+  "csv": {
+    "consumption.csv": [
+      {
+        "student_id": "LG-DEDUP",
+        "purchased_total_half": 8,
+        "used_purchased_half": 2,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 6,
+        "remaining_gift_half": 4
+      },
+      {
+        "student_id": "LI-PRICE",
+        "purchased_total_half": 4,
+        "used_purchased_half": 2,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 2,
+        "remaining_gift_half": 2
+      }
+    ],
+    "refunds_approved.csv": [
+      {
+        "student_id": "LG-DEDUP",
+        "refund_before_penalty_cents": 37728,
+        "penalty_cents": 0,
+        "refund_cents": 37728
+      },
+      {
+        "student_id": "LI-PRICE",
+        "refund_before_penalty_cents": 52,
+        "penalty_cents": 0,
+        "refund_cents": 52
+      }
+    ],
+    "refunds_pending.csv": []
+  },
+  "json": {
+    "summary.json": {
+      "approved_count": 2,
+      "pending_count": 0,
+      "total_refund_cents": 37780,
+      "total_penalty_cents": 0
+    }
+  }
+}

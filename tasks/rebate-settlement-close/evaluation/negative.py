@@ -1,8 +1,12 @@
 import sys
 from pathlib import Path
 
-from reference import solve
+from reference import default_rules, solve
 
-# Keep corrections.csv and basis_cents correct, but apply the obsolete draft rebate rule:
-# whole-amount progressive rate and a uniform 8,000,000-cent cap for every tier.
-solve(Path(sys.argv[1]), obsolete_rebate=True)
+# A self-consistent near miss: the wrong uniform 1,000,000-cent cap for B is
+# encoded in the DSL and is also used to generate every public artifact.
+rules = default_rules()
+for item in rules["caps"]:
+    if item["tier"] == "B":
+        item["cap_cents"] = 1000000
+solve(Path(sys.argv[1]), dsl_override=rules)

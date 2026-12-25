@@ -1,0 +1,10 @@
+event_id,account_id,ts,channel,is_bot,user_tag
+SA-1,SA-GAP,2026-11-10T00:00:00Z,direct,0,
+SA-2,SA-GAP,2026-11-10T00:30:00Z,paid,0,
+SA-3,SA-GAP,2026-11-10T01:00:01Z,organic,0,
+SB-1,SB-BOT,2026-11-10T00:00:00Z,ads,1,
+SB-2,SB-BOT,2026-11-10T00:01:00Z,ads,1,
+SC-1,SC-STAFF,2026-11-10T00:00:00Z,email,0,
+SD-1,SD-TAG,2026-11-10T00:00:00Z,contest-ok,0,contest
+SD-2,SD-TAG,2026-11-10T00:00:01Z,test-bad,0,qa_test
+SD-3,SD-TAG,2026-11-10T00:00:02Z,bot-bad,1,

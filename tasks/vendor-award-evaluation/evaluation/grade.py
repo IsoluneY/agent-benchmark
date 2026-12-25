@@ -2,34 +2,33 @@ import csv
 import json
 import re
 import sys
+from decimal import Decimal, ROUND_HALF_UP, getcontext
 from pathlib import Path
 
 EVAL_DIR = Path(__file__).resolve().parent
-ORIG_INPUTS = (Path(__file__).resolve().parents[1] / "inputs").resolve()
-
+TASK_ROOT = EVAL_DIR.parent
+ORIG_INPUTS = TASK_ROOT / "inputs"
+CHECK_IDS = [
+    "inputs_preserved", "deliverable_schema", "excl_tax_and_qualification", "score_formula",
+    "award_feasibility", "global_optimum", "fact_corrections", "summary_consistency",
+]
 EXPECTED_FILES = {"scores.csv", "award.csv", "summary.json", "corrections.csv"}
 SCORES_HEADER = {"track", "supplier_id", "price_excl_tax_cents", "qualified", "disqualify_reason", "total_score_cp"}
 AWARD_HEADER = {"track", "supplier_id", "share_pct", "rank"}
-CORR_HEADER = {"ref_id", "corrected_value"}
-SUMMARY_KEYS = {
-    "track_count", "awarded_track_count", "failed_tracks",
-    "total_awardee_rows", "sum_first_rank_score_cp",
-}
-SUMMARY_INT_KEYS = {"track_count", "awarded_track_count", "total_awardee_rows", "sum_first_rank_score_cp"}
+SUMMARY_KEYS = {"track_count", "awarded_track_count", "failed_tracks", "total_awardee_rows", "objective_value_cp", "per_track_value_cp"}
+INT_KEYS = {"track_count", "awarded_track_count", "total_awardee_rows", "objective_value_cp"}
 INT_RE = re.compile(r"^\d+$")
+BID_DATE = "2026-11-20"
+getcontext().prec = 50
 
 
 def strict_equal(a, b):
     if type(a) is not type(b):
         return False
     if isinstance(a, dict):
-        if set(a.keys()) != set(b.keys()):
-            return False
-        return all(strict_equal(a[k], b[k]) for k in a)
+        return a.keys() == b.keys() and all(strict_equal(a[k], b[k]) for k in a)
     if isinstance(a, list):
-        if len(a) != len(b):
-            return False
-        return all(strict_equal(x, y) for x, y in zip(a, b))
+        return len(a) == len(b) and all(strict_equal(x, y) for x, y in zip(a, b))
     return a == b
 
 
@@ -37,7 +36,7 @@ def unique_object(pairs):
     result = {}
     for k, v in pairs:
         if k in result:
-            raise ValueError(f"duplicate JSON key: {k}")
+            raise ValueError("duplicate JSON key")
         result[k] = v
     return result
 
@@ -46,197 +45,280 @@ def load_json(path):
     return json.loads(path.read_text(encoding="utf-8-sig"), object_pairs_hook=unique_object)
 
 
-def read_csv_rows(path, expected_header):
+def read_csv_rows(path, columns):
     with path.open("r", encoding="utf-8-sig", newline="") as f:
         raw = list(csv.reader(f, strict=True))
     if not raw:
-        raise ValueError("CSV is empty")
+        raise ValueError("empty CSV")
     header = raw[0]
-    if len(header) != len(set(header)) or set(header) != expected_header:
-        raise ValueError(f"CSV header mismatch: {header}")
+    if len(header) != len(set(header)) or set(header) != set(columns):
+        raise ValueError(f"header mismatch: {header}")
     rows = []
-    for r in raw[1:]:
-        if len(r) != len(header):
-            raise ValueError("CSV row column count mismatch")
-        rows.append({h: r[i] for i, h in enumerate(header)})
+    for values in raw[1:]:
+        if len(values) != len(header):
+            raise ValueError("row width mismatch")
+        rows.append(dict(zip(header, values)))
     return rows
 
 
-def keyed(rows, key_fields):
+def keyed(rows, fields):
     result = {}
     for r in rows:
-        k = tuple(r[f] for f in key_fields)
-        if k in result:
-            raise ValueError(f"duplicate primary key: {k}")
-        result[k] = r
+        key = tuple(r[f] for f in fields)
+        if key in result:
+            raise ValueError(f"duplicate key {key}")
+        result[key] = r
     return result
 
 
-def parse_non_neg_int(s):
-    if type(s) is not str or not INT_RE.fullmatch(s):
-        raise ValueError(f"invalid non-negative integer string: {s!r}")
-    return int(s)
+def to_int(value):
+    if type(value) is not str or not INT_RE.fullmatch(value):
+        raise ValueError(f"invalid non-negative integer string: {value!r}")
+    return int(value)
 
 
-def input_files(directory):
+def file_map(directory):
     if not directory.is_dir():
         return None
+    return {p.relative_to(directory).as_posix(): p.read_bytes() for p in directory.rglob("*") if p.is_file()}
+
+
+def round_int(x):
+    return int(x.quantize(Decimal("1"), rounding=ROUND_HALF_UP))
+
+
+def recompute_scores():
+    with (ORIG_INPUTS / "suppliers.csv").open(encoding="utf-8-sig", newline="") as f:
+        suppliers = {r["supplier_id"]: r for r in csv.DictReader(f)}
+    with (ORIG_INPUTS / "limits.csv").open(encoding="utf-8-sig", newline="") as f:
+        limits = {r["track"]: int(r["max_price_excl_tax_cents"]) for r in csv.DictReader(f)}
+    with (ORIG_INPUTS / "bids.csv").open(encoding="utf-8-sig", newline="") as f:
+        bids = list(csv.DictReader(f))
+    rows = []
+    for b in bids:
+        sup = suppliers[b["supplier_id"]]
+        excl = round_int(Decimal(int(b["price_incl_tax_cents"])) * 10000 / Decimal(10000 + int(b["tax_pct"]) * 100))
+        reason = ""
+        if sup["blacklisted"] == "true":
+            reason = "blacklisted"
+        elif sup["cert_expiry_date"] < BID_DATE:
+            reason = "cert_expired"
+        elif excl > limits[b["track"]]:
+            reason = "over_limit"
+        elif int(sup["perf_cp"]) < 6000:
+            reason = "low_perf"
+        rows.append({
+            "track": b["track"], "supplier_id": b["supplier_id"], "price_excl_tax_cents": excl,
+            "qualified": "true" if not reason else "false", "disqualify_reason": reason,
+            "total_score_cp": 0, "related_group_id": sup["related_group_id"],
+        })
+    for track in sorted(limits):
+        qualified = [r for r in rows if r["track"] == track and r["qualified"] == "true"]
+        if not qualified:
+            continue
+        minimum = min(r["price_excl_tax_cents"] for r in qualified)
+        for r in qualified:
+            sup = suppliers[r["supplier_id"]]
+            value = Decimal(minimum) * 5000 / Decimal(r["price_excl_tax_cents"])
+            value += (Decimal(int(sup["perf_cp"])) * 35 + Decimal(int(sup["tech_cp"])) * 15) / 100
+            r["total_score_cp"] = round_int(value)
+    return rows, suppliers, sorted(limits)
+
+
+def ranked_by_track(score_rows, tracks):
     return {
-        p.relative_to(directory).as_posix(): p.read_bytes()
-        for p in directory.rglob("*")
-        if p.is_file() and not p.is_symlink()
+        t: sorted((r for r in score_rows if r["track"] == t and r["qualified"] == "true"),
+                  key=lambda r: (-r["total_score_cp"], r["supplier_id"]))
+        for t in tracks
     }
+
+
+def make_options(ranked):
+    options = []
+    for r in ranked:
+        options.append((r["total_score_cp"] * 100, ((r["supplier_id"], 100, 1),)))
+    for i, first in enumerate(ranked):
+        for second in ranked[i + 1:]:
+            if first["related_group_id"] == second["related_group_id"]:
+                continue
+            if first["total_score_cp"] - second["total_score_cp"] < 800:
+                options.append((first["total_score_cp"] * 70 + second["total_score_cp"] * 30,
+                                ((first["supplier_id"], 70, 1), (second["supplier_id"], 30, 2))))
+    return options
+
+
+def independent_optimum(score_rows, suppliers, tracks):
+    supplier_ids = sorted(suppliers)
+    idx = {sid: i for i, sid in enumerate(supplier_ids)}
+    ranked = ranked_by_track(score_rows, tracks)
+    states = {(0,) * len(supplier_ids): 0}
+    for track in tracks:
+        options = make_options(ranked[track])
+        next_states = {}
+        for usage, base in states.items():
+            feasible = []
+            for value, rows in options:
+                if all(usage[idx[sid]] < 2 for sid, _, _ in rows):
+                    feasible.append((value, rows))
+            if not feasible:
+                next_states[usage] = max(next_states.get(usage, -1), base)
+                continue
+            for value, rows in feasible:
+                new_usage = list(usage)
+                for sid, _, _ in rows:
+                    new_usage[idx[sid]] += 1
+                new_usage = tuple(new_usage)
+                next_states[new_usage] = max(next_states.get(new_usage, -1), base + value)
+        states = next_states
+    return max(states.values())
+
+
+def load_awards(workspace):
+    rows = read_csv_rows(workspace / "out" / "award.csv", AWARD_HEADER)
+    keyed(rows, ("track", "supplier_id"))
+    typed = []
+    for r in rows:
+        typed.append({"track": r["track"], "supplier_id": r["supplier_id"],
+                      "share_pct": to_int(r["share_pct"]), "rank": to_int(r["rank"])})
+    return typed
+
+
+def award_values(awards, score_map, tracks):
+    per_track = {t: 0 for t in tracks}
+    for r in awards:
+        key = (r["track"], r["supplier_id"])
+        if key not in score_map:
+            raise ValueError(f"unknown award row {key}")
+        per_track[r["track"]] += score_map[key]["total_score_cp"] * r["share_pct"]
+    return per_track
 
 
 def grade(workspace):
     workspace = Path(workspace)
     expected = load_json(EVAL_DIR / "expected.json")
-    exp_scores = expected["scores"]
-    exp_award = expected["award"]
-    all_tracks = sorted(exp_scores.keys())
-
-    exp_score_map = {(t, s): rec for t, m in exp_scores.items() for s, rec in m.items()}
-    exp_score_keys = set(exp_score_map.keys())
-    exp_award_map = {(t, s): v for t, m in exp_award.items() for s, v in m.items()}
-
     checks = []
 
-    def run_check(check_id, fn):
+    def run(cid, fn):
         try:
             ok, detail = fn()
-            ok = bool(ok)
-            detail = str(detail)
         except Exception as exc:
-            ok = False
-            detail = f"{type(exc).__name__}: {exc}"
-        checks.append({"id": check_id, "passed": ok, "detail": detail})
+            ok, detail = False, f"{type(exc).__name__}: {exc}"
+        checks.append({"id": cid, "passed": bool(ok), "detail": str(detail)})
 
-    def check_inputs_preserved():
-        actual = input_files(workspace / "inputs")
-        orig = input_files(ORIG_INPUTS)
-        if actual is None or actual != orig:
-            return False, "workspace/inputs 的文件集合或字节与原题 inputs/ 不一致"
-        return True, "inputs/ 文件集合与字节保持原样"
+    def c_inputs():
+        same = file_map(workspace / "inputs") == file_map(ORIG_INPUTS)
+        return same, "inputs preserved" if same else "inputs missing or modified"
 
-    def check_deliverable_schema():
+    def c_schema():
         out = workspace / "out"
-        if not out.is_dir():
-            return False, "缺少 out/ 目录"
-        files = {p.relative_to(out).as_posix() for p in out.rglob("*") if p.is_file()}
+        files = {p.relative_to(out).as_posix() for p in out.rglob("*") if p.is_file()} if out.is_dir() else set()
         if files != EXPECTED_FILES:
-            return False, f"out/ 文件集合不符: {sorted(files)}"
+            return False, f"out file set mismatch: {sorted(files)}"
         read_csv_rows(out / "scores.csv", SCORES_HEADER)
         read_csv_rows(out / "award.csv", AWARD_HEADER)
-        read_csv_rows(out / "corrections.csv", CORR_HEADER)
+        read_csv_rows(out / "corrections.csv", ["ref_id", "corrected_value"])
         summary = load_json(out / "summary.json")
-        if type(summary) is not dict or set(summary.keys()) != SUMMARY_KEYS:
-            return False, "summary.json 键集合不符"
-        for k in SUMMARY_INT_KEYS:
-            if type(summary[k]) is not int:
-                return False, f"summary.{k} 必须是严格整数"
+        if type(summary) is not dict or set(summary) != SUMMARY_KEYS:
+            return False, "summary key set mismatch"
+        if any(type(summary[k]) is not int or summary[k] < 0 for k in INT_KEYS):
+            return False, "summary integer type/range mismatch"
         if type(summary["failed_tracks"]) is not list or not all(type(x) is str for x in summary["failed_tracks"]):
-            return False, "summary.failed_tracks 必须是字符串数组"
-        return True, "交付文件集合、CSV 表头及 summary.json 键集合与类型合法"
+            return False, "failed_tracks must be a string list"
+        per = summary["per_track_value_cp"]
+        if type(per) is not dict or not all(type(k) is str and type(v) is int and v >= 0 for k, v in per.items()):
+            return False, "per_track_value_cp must map strings to non-negative integers"
+        return True, "deliverable schemas valid"
 
-    def check_excl_and_qual():
-        rows = read_csv_rows(workspace / "out" / "scores.csv", SCORES_HEADER)
-        actual = keyed(rows, ("track", "supplier_id"))
-        if set(actual.keys()) != exp_score_keys:
-            return False, "scores.csv 主键 (track, supplier_id) 集合与期望不符或存在重复"
-        for (t, s), exp in exp_score_map.items():
-            row = actual[(t, s)]
-            if parse_non_neg_int(row["price_excl_tax_cents"]) != exp["price_excl_tax_cents"]:
-                return False, f"{t}/{s} price_excl_tax_cents 错误: {row['price_excl_tax_cents']}"
-            if row["qualified"] != exp["qualified"]:
-                return False, f"{t}/{s} qualified 错误: {row['qualified']}"
-            if row["disqualify_reason"] != exp["disqualify_reason"]:
-                return False, f"{t}/{s} disqualify_reason 错误: {row['disqualify_reason']}"
-        return True, f"全部 {len(exp_score_keys)} 行不含税报价与资格否决结论正确"
+    def c_excl():
+        expected_rows, _, _ = recompute_scores()
+        exp = {(r["track"], r["supplier_id"]): r for r in expected_rows}
+        got = keyed(read_csv_rows(workspace / "out" / "scores.csv", SCORES_HEADER), ("track", "supplier_id"))
+        if set(got) != set(exp):
+            return False, "scores primary key set mismatch"
+        for key, e in exp.items():
+            r = got[key]
+            if to_int(r["price_excl_tax_cents"]) != e["price_excl_tax_cents"] or r["qualified"] != e["qualified"] or r["disqualify_reason"] != e["disqualify_reason"]:
+                return False, f"price/qualification mismatch at {key}"
+        return True, f"all {len(exp)} prices and qualification decisions correct"
 
-    def check_score_formula():
-        rows = read_csv_rows(workspace / "out" / "scores.csv", SCORES_HEADER)
-        actual = keyed(rows, ("track", "supplier_id"))
-        if set(actual.keys()) != exp_score_keys:
-            return False, "scores.csv 主键集合与期望不符或存在重复"
-        for (t, s), exp in exp_score_map.items():
-            got = parse_non_neg_int(actual[(t, s)]["total_score_cp"])
-            if got != exp["total_score_cp"]:
-                return False, f"{t}/{s} total_score_cp 错误: got {got} expected {exp['total_score_cp']}"
-        return True, "全部 total_score_cp 综合分（含被否决行 0）精确正确"
+    def c_scores():
+        expected_rows, _, _ = recompute_scores()
+        exp = {(r["track"], r["supplier_id"]): r["total_score_cp"] for r in expected_rows}
+        got = keyed(read_csv_rows(workspace / "out" / "scores.csv", SCORES_HEADER), ("track", "supplier_id"))
+        if set(got) != set(exp):
+            return False, "scores primary key set mismatch"
+        for key, value in exp.items():
+            if to_int(got[key]["total_score_cp"]) != value:
+                return False, f"total_score_cp mismatch at {key}"
+        return True, "all integer centi-point scores correct"
 
-    def check_award_and_related():
-        rows = read_csv_rows(workspace / "out" / "award.csv", AWARD_HEADER)
-        actual = keyed(rows, ("track", "supplier_id"))
-        if set(actual.keys()) != set(exp_award_map.keys()):
-            return False, "award.csv 中标人 (track, supplier_id) 集合与期望不符（关联回避或中标人数有误）"
-        for k, exp in exp_award_map.items():
-            got_rank = parse_non_neg_int(actual[k]["rank"])
-            if got_rank != exp["rank"]:
-                return False, f"{k} rank 错误: got {got_rank} expected {exp['rank']}"
-        return True, "中标人集合、关联回避及 rank 排序全部正确"
+    def c_award_feasible():
+        score_rows, suppliers, tracks = recompute_scores()
+        score_map = {(r["track"], r["supplier_id"]): r for r in score_rows}
+        ranked = ranked_by_track(score_rows, tracks)
+        awards = load_awards(workspace)
+        if any(r["track"] not in tracks or r["share_pct"] <= 0 for r in awards):
+            return False, "unknown track or non-positive award share"
+        by_track = {t: [] for t in tracks}
+        for r in awards:
+            by_track[r["track"]].append(r)
+        counts = {sid: 0 for sid in suppliers}
+        for r in awards:
+            counts[r["supplier_id"]] += 1
+        if any(v > 2 for v in counts.values()):
+            return False, "supplier positive-share track capacity exceeded"
+        for track in tracks:
+            actual = tuple(sorted(((r["supplier_id"], r["share_pct"], r["rank"]) for r in by_track[track]), key=lambda x: x[2]))
+            valid_options = {rows for _, rows in make_options(ranked[track])}
+            if actual:
+                if actual not in valid_options:
+                    return False, f"track {track} is not a rank/related-group/share-valid option"
+            elif ranked[track] and any(counts[r["supplier_id"]] < 2 for r in ranked[track]):
+                return False, f"track {track} was voluntarily failed despite remaining capacity"
+        return True, "award options, related groups, shares and global capacities valid"
 
-    def check_share_split():
-        rows = read_csv_rows(workspace / "out" / "award.csv", AWARD_HEADER)
-        actual = keyed(rows, ("track", "supplier_id"))
-        if set(actual.keys()) != set(exp_award_map.keys()):
-            return False, "award.csv 中标行集合与期望不符"
-        by_track_share = {}
-        for r in rows:
-            share = parse_non_neg_int(r["share_pct"])
-            by_track_share[r["track"]] = by_track_share.get(r["track"], 0) + share
-        for k, exp in exp_award_map.items():
-            got_share = parse_non_neg_int(actual[k]["share_pct"])
-            if got_share != exp["share_pct"]:
-                return False, f"{k} share_pct 错误: got {got_share} expected {exp['share_pct']}"
-        for t in all_tracks:
-            if t in by_track_share and by_track_share[t] != 100:
-                return False, f"方向 {t} 份额总和不为 100: {by_track_share[t]}"
-            if exp_award.get(t) and t not in by_track_share:
-                return False, f"方向 {t} 缺少中标份额行"
-        return True, "各方向 share_pct 比例与份额合计正确"
-
-    def check_corrections():
-        rows = read_csv_rows(workspace / "out" / "corrections.csv", CORR_HEADER)
-        exp = expected["corrections"]
-        if len(rows) != 3:
-            return False, f"corrections.csv 必须恰好 3 行，实际 {len(rows)}"
-        ids = [r["ref_id"] for r in rows]
-        if len(set(ids)) != 3 or set(ids) != set(exp.keys()):
-            return False, "corrections.csv ref_id 集合或唯一性不符"
-        for r in rows:
-            if not strict_equal(r["corrected_value"], exp[r["ref_id"]]):
-                return False, f"{r['ref_id']} corrected_value 错误: {r['corrected_value']}"
-        return True, "N-01/N-02/N-03 三处纠正值精确正确"
-
-    def check_summary_consistency():
+    def c_global():
+        score_rows, suppliers, tracks = recompute_scores()
+        score_map = {(r["track"], r["supplier_id"]): r for r in score_rows}
+        awards = load_awards(workspace)
+        per = award_values(awards, score_map, tracks)
+        value = sum(per.values())
+        optimum = independent_optimum(score_rows, suppliers, tracks)
         summary = load_json(workspace / "out" / "summary.json")
-        if not strict_equal(summary, expected["summary"]):
-            return False, f"summary.json 与期望不一致: {summary}"
-        scores = keyed(read_csv_rows(workspace / "out" / "scores.csv", SCORES_HEADER), ("track", "supplier_id"))
-        awards = read_csv_rows(workspace / "out" / "award.csv", AWARD_HEADER)
-        derived_tracks = sorted({r["track"] for r in awards})
-        derived = {
-            "track_count": len(all_tracks),
-            "awarded_track_count": len(derived_tracks),
-            "failed_tracks": sorted(set(all_tracks) - set(derived_tracks)),
-            "total_awardee_rows": len(awards),
-            "sum_first_rank_score_cp": sum(
-                parse_non_neg_int(scores[(r["track"], r["supplier_id"])]["total_score_cp"])
-                for r in awards if parse_non_neg_int(r["rank"]) == 1
-            ),
-        }
-        if not strict_equal(summary, derived):
-            return False, f"summary.json 与候选 scores/award 不自洽: {summary} vs {derived}"
-        return True, "summary.json 与期望及候选明细均一致"
+        ok = value == optimum and type(summary.get("objective_value_cp")) is int and summary["objective_value_cp"] == value
+        return ok, f"candidate and summary equal independent optimum {optimum}" if ok else f"candidate/summary value {value}/{summary.get('objective_value_cp')} != optimum {optimum}"
 
-    run_check("inputs_preserved", check_inputs_preserved)
-    run_check("deliverable_schema", check_deliverable_schema)
-    run_check("excl_tax_and_qualification", check_excl_and_qual)
-    run_check("score_formula", check_score_formula)
-    run_check("award_and_related", check_award_and_related)
-    run_check("share_split", check_share_split)
-    run_check("fact_corrections", check_corrections)
-    run_check("summary_consistency", check_summary_consistency)
+    def c_corr():
+        rows = read_csv_rows(workspace / "out" / "corrections.csv", ["ref_id", "corrected_value"])
+        if len(rows) != 3 or len({r["ref_id"] for r in rows}) != 3:
+            return False, "corrections must contain three unique ref_ids"
+        got = {r["ref_id"]: r["corrected_value"] for r in rows}
+        ok = strict_equal(got, expected["corrections"])
+        return ok, "corrections match" if ok else f"corrections mismatch: {got}"
+
+    def c_summary():
+        _, _, tracks = recompute_scores()
+        score_rows, _, _ = recompute_scores()
+        score_map = {(r["track"], r["supplier_id"]): r for r in score_rows}
+        awards = load_awards(workspace)
+        per = award_values(awards, score_map, tracks)
+        awarded = {r["track"] for r in awards}
+        derived = {
+            "track_count": len(tracks), "awarded_track_count": len(awarded),
+            "failed_tracks": sorted(set(tracks) - awarded), "total_awardee_rows": len(awards),
+            "objective_value_cp": sum(per.values()), "per_track_value_cp": per,
+        }
+        summary = load_json(workspace / "out" / "summary.json")
+        ok = strict_equal(summary, derived)
+        return ok, "summary agrees with candidate award details" if ok else f"summary mismatch: {summary} vs {derived}"
+
+    for cid, fn in [
+        ("inputs_preserved", c_inputs), ("deliverable_schema", c_schema),
+        ("excl_tax_and_qualification", c_excl), ("score_formula", c_scores),
+        ("award_feasibility", c_award_feasible), ("global_optimum", c_global),
+        ("fact_corrections", c_corr), ("summary_consistency", c_summary),
+    ]:
+        run(cid, fn)
     return checks
 
 
@@ -244,7 +326,7 @@ if __name__ == "__main__":
     try:
         checks = grade(Path(sys.argv[1]))
     except Exception as exc:
-        checks = [{"id": "grader_internal", "passed": False, "detail": f"{type(exc).__name__}: {exc}"}]
-    passed = all(c["passed"] for c in checks) and bool(checks)
+        checks = [{"id": cid, "passed": False, "detail": f"grader error: {exc}"} for cid in CHECK_IDS]
+    passed = bool(checks) and all(c["passed"] for c in checks)
     print(json.dumps({"passed": passed, "checks": checks}, ensure_ascii=True))
     sys.exit(0 if passed else 1)

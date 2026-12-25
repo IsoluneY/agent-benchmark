@@ -1,0 +1,66 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": true,
+    "earned": 8,
+    "possible": 8,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "inputs preserved"
+      },
+      {
+        "id": "deliverable_schema",
+        "passed": true,
+        "detail": "deliverable schemas valid"
+      },
+      {
+        "id": "excl_tax_and_qualification",
+        "passed": true,
+        "detail": "all 36 prices and qualification decisions correct"
+      },
+      {
+        "id": "score_formula",
+        "passed": true,
+        "detail": "all integer centi-point scores correct"
+      },
+      {
+        "id": "award_feasibility",
+        "passed": true,
+        "detail": "award options, related groups, shares and global capacities valid"
+      },
+      {
+        "id": "global_optimum",
+        "passed": true,
+        "detail": "candidate and summary equal independent optimum 2900000"
+      },
+      {
+        "id": "fact_corrections",
+        "passed": true,
+        "detail": "corrections match"
+      },
+      {
+        "id": "summary_consistency",
+        "passed": true,
+        "detail": "summary agrees with candidate award details"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 2,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 7906,
+      "output": 4247,
+      "cacheRead": 15232,
+      "cacheWrite": 0
+    },
+    "usage_events": 3
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 29.091
+}

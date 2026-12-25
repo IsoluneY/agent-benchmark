@@ -1,0 +1,12 @@
+checkin_id,student_id,lesson_id,checkin_time,lesson_type,teacher_signed,leave_advance_min,leave_type,proof_no
+LA-1,LA-LEAVE,L1,2026-11-01T08:00:00+08:00,leave,true,100,sick,   
+LA-2,LA-LEAVE,L2,2026-11-01T09:00:00+08:00,leave,true,100,sick, PROOF-1 
+LA-3,LA-LEAVE,L3,2026-11-01T10:00:00+08:00,leave,true,240,normal,
+LA-4,LA-LEAVE,L4,2026-11-01T11:00:00+08:00,leave,true,239,normal,
+LA-5,LA-LEAVE,L5,2026-11-01T12:00:00+08:00,trial,true,0,,
+LA-6,LA-LEAVE,L6,2026-11-01T13:00:00+08:00,normal,true,0,,
+LB-U-Z,LB-UNSIGNED,U1,2026-11-01T09:00:00+08:00,normal,false,0,,
+LB-U-A,LB-UNSIGNED,U1,2026-11-01T09:00:00+08:00,normal,false,0,,
+LB-M-EARLY,LB-UNSIGNED,U2,2026-11-01T08:00:00+08:00,normal,false,0,,
+LB-M-SIGNED,LB-UNSIGNED,U2,2026-11-01T10:00:00+08:00,normal,true,0,,
+LC-T,LC-TRIAL,T1,2026-11-01T08:00:00+08:00,trial,true,0,,

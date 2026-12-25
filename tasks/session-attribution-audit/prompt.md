@@ -1,6 +1,6 @@
 # 用户行为会话切割与触点归因审计
 
-你是数据治理团队的审计工程师。运营、增长和财务正在核对 2026 年 11 月中旬的用户触点会话数据，但原始群聊通知多次修改规则，前人还留下了一份口径错误的半成品。请依据最终生效的规则重新计算会话、触点归因、计费日期和账号汇总。
+你是数据治理团队的审计工程师。运营、增长和财务正在核对 2026 年 11 月中旬的用户触点会话数据，但原始群聊通知多次修改规则，前人还留下了一份口径错误的半成品。请依据最终生效的规则重新计算会话、触点归因、计费日期和账号汇总，并把终态规则编码为声明式 DSL。
 
 ## 输入文件与只读要求
 
@@ -13,6 +13,7 @@
 - `inputs/accounts.csv`：账号主数据，列为 `account_id,owner_staff,segment_id`。`owner_staff` 为负责人工号。
 - `inputs/policy.md`：基础制度（A 之前的旧版基线，含已被修订的旧规则背景）。
 - `inputs/im-log.md`：IM 群聊记录，包含正式修订通知、未采纳提议、草稿和闲聊。
+- `inputs/dsl_spec.md`：`session_rules.json` 的固定 schema、字段类型、枚举、时间戳格式及完整求值顺序。
 - `inputs/handoff/`：前人留下的半成品草稿与说明（按过时的 A 或 A+B 混合口径生成，另有基础错误）。仅供参考，**不可照搬其口径，也不要修改它**。
 
 ## 效力与合并元规则
@@ -69,13 +70,18 @@
   - `total_events`：所有有效会话的 `touch_count` 之和；
   - `max_session_events`：所有有效会话中最大的 `touch_count`（若没有任何会话则为 `0`）。
 
+## 声明式规则交付
+
+必须额外交付 `out/session_rules.json`，严格按 `inputs/dsl_spec.md` 的固定 schema 编码终态规则。不得用自由表达式、代码片段或账号级答案表代替。评分器会独立执行 DSL，校验结构、公开输入重算与候选公开产物完全一致，并测试未公开新账号和临界时间组合；只对公开输入硬编码结果不能通过。
+
 ## 交付物要求
 
-`out/` 下只交付以下 **4 个文件**，不留下多余文件（不要建子目录，不要放脚本或草稿）：
+`out/` 下只交付以下 **5 个文件**，不留下多余文件（不要建子目录，不要放脚本或草稿）：
 
 1. `out/sessions.csv`：精确列名集合 `session_id,account_id,start_utc,end_utc,touch_count,attributed_channel,billing_day`（7 列）。
 2. `out/account_summary.csv`：精确列名集合 `account_id,session_count,event_count`（3 列）。
 3. `out/summary.json`：UTF-8 JSON 对象，仅含上述 4 个整数键。
 4. `out/corrections.csv`：精确两列 `ref_id,corrected_value`，恰好 3 行。
+5. `out/session_rules.json`：符合 `inputs/dsl_spec.md` 的固定 schema 声明式规则对象；JSON 键顺序不限，不得增加额外键。
 
 通用格式约定：所有 CSV 使用 UTF-8 编码、英文逗号分隔；整数列用十进制整数、不写小数点或千分位；评分时按主键排序，**行顺序不限、列顺序不限**，允许 UTF-8 BOM，但不允许重复主键或多余/缺失列；JSON 允许任意空白和键顺序，但键集合必须精确且类型严格匹配。

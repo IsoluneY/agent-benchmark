@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "earned": 7,
+  "possible": 7,
+  "checks": [
+    {
+      "id": "inputs_preserved",
+      "passed": true,
+      "detail": "inputs/ 文件集合与字节保持原样"
+    },
+    {
+      "id": "deliverable_schema",
+      "passed": true,
+      "detail": "四文件集合、四输出 DSL 与 CSV/JSON schema 全部合法"
+    },
+    {
+      "id": "policy_public_vectors",
+      "passed": true,
+      "detail": "公开向量 全部 60 个四字段决策与独立业务复算一致"
+    },
+    {
+      "id": "policy_hidden_vectors",
+      "passed": true,
+      "detail": "隐藏向量 全部 300 个四字段决策与独立业务复算一致"
+    },
+    {
+      "id": "change_log_status",
+      "passed": true,
+      "detail": "8 条 A 原文规则状态全部正确且 note 非空"
+    },
+    {
+      "id": "fact_corrections",
+      "passed": true,
+      "detail": "3 处客观事实纠正值精确正确"
+    },
+    {
+      "id": "cross_artifact_consistency",
+      "passed": true,
+      "detail": "60 条 test_results 与候选 policy 实跑结果完全一致"
+    }
+  ]
+}
