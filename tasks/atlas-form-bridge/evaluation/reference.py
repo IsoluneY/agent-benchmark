@@ -1,203 +1,161 @@
-"""Infer a named deterministic transition table by enforcing consistency on a shared trie."""
+"""Upgrade the on-device export. Rebuild search from a copy of the pending state."""
 import csv
 import json
+import shutil
 import sys
+import xml.etree.ElementTree as ET
+from copy import deepcopy
 from pathlib import Path
 
-EVENTS = "EVUS"
+
+def read(path):
+    return json.loads(path.read_text(encoding="utf-8"))
 
 
-def bits(mask):
-    while mask:
-        low = mask & -mask
-        yield low.bit_length()-1
-        mask ^= low
+def save(path, data):
+    path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
-def infer(labels, evidence):
-    n = len(labels)
-    full = (1 << n)-1
-    outputs = {label: sum(1 << i for i, actual in enumerate(labels) if label == actual)
-               for label in set(labels)}
-    initial = [1 << state for state in range(n)]
-    child = {}
-    for start, word, label in evidence:
-        node = start
-        for symbol in word:
-            edge = (node, EVENTS.index(symbol))
-            if edge not in child:
-                child[edge] = len(initial)
-                initial.append(full)
-            node = child[edge]
-        initial[node] &= outputs[label]
-    edges = [(src, action, dst) for (src, action), dst in child.items()]
-
-    def search(pools, domain):
-        while True:
-            changed = False
-            for src, a, dst in edges:
-                before = pools[src]
-                after = pools[dst]
-                allowed = reach = 0
-                for s in bits(before):
-                    following = domain[4*s+a] & after
-                    if following:
-                        allowed |= 1 << s
-                        reach |= following
-                if not allowed:
-                    return
-                if allowed != before or reach != after:
-                    pools[src], pools[dst] = allowed, reach
-                    changed = True
-                if allowed.bit_count() == 1:
-                    j = 4*(allowed.bit_length()-1) + a
-                    if domain[j] != reach:
-                        domain[j] = reach
-                        changed = True
-            if not changed:
-                break
-        choices = [(mask.bit_count(), j) for j, mask in enumerate(domain) if mask.bit_count() > 1]
-        if not choices:
-            yield tuple(mask.bit_length()-1 for mask in domain)
-            return
-        _, slot = min(choices)
-        for v in bits(domain[slot]):
-            copy = domain.copy()
-            copy[slot] = 1 << v
-            yield from search(pools.copy(), copy)
-
-    yield from search(initial, [full]*(4*n))
+def rename(data):
+    if "status" in data:
+        data.setdefault("outcome", data.pop("status"))
 
 
-def plan(signatures, probes, loads):
-    from functools import cache
-    from itertools import combinations, product
+def adapter(data):
+    rename(data)
+    rule = data["outcome"]
+    rule["from"].insert(0, "outcome")
+    rule["mode"] = "present"
 
-    @cache
-    def seconds(mask):
-        chosen = [probes[i] for i in bits(mask)]
-        return sum(p[3] for p in chosen) + sum(loads[i] for i in {p[1] for p in chosen})
 
-    delta = {(i, j): sum(1 << k for k, (x, y) in enumerate(zip(signatures[i], signatures[j])) if x != y)
-             for i, j in combinations(range(len(signatures)), 2)}
+def path(name):
+    return "outcome" if name == "status" else name
 
-    def reduce_sets(cuts):
-        minimal = []
-        for scope, demand in sorted(cuts, key=lambda x: (x[0].bit_count(), -x[1])):
-            if not any((scope & p) == p and q >= demand for p, q in minimal):
-                minimal.append((scope, demand))
-        return minimal
 
-    # Any two full rows must differ at least three times inside the installed library.
-    base = reduce_sets({(m, 3) for m in delta.values()})
-    seen = set()
-    capacity = 19
+def map_values(mapping):
+    return {k: path(v) for k, v in mapping.items()}
 
-    def libraries(mask):
-        if mask in seen:
-            return
-        seen.add(mask)
-        for scope, required in base:
-            count = required - (mask & scope).bit_count()
-            if count > 0:
-                if mask.bit_count() + count > capacity:
-                    return
-                for batch in combinations(bits(scope & ~mask), count):
-                    yield from libraries(mask | sum(1 << i for i in batch))
-                return
-        # On these inputs every feasible pack fills all slots.
-        assert mask.bit_count() == capacity
-        yield mask
 
-    @cache
-    def outcomes(a, b):
-        groups = []
-        for key in product(range(3), repeat=2):
-            wrong = [(row[a] != key[0]) + (row[b] != key[1]) for row in signatures]
-            cohort = [i for i, e in enumerate(wrong) if e <= 1]
-            if not cohort:
-                continue
-            cuts = {(delta[i, j] & ~((1 << a) | (1 << b)), 3 - wrong[i] - wrong[j])
-                    for i, j in combinations(cohort, 2)}
-            groups.append((key, wrong.count(0), reduce_sets(cuts)))
-        return groups
+def upgrade_app(kit):
+    app = read(kit / "app.json")
+    app["revision"] = 8
+    form = app["forms"]["inspection"]
+    rename(form["fields"])
+    rename(form["initial"])
+    form["sort"] = list(map(path, form["sort"]))
+    for rule in form["constraints"]:
+        for k in ("if", "require"):
+            rule[k] = path(rule[k])
+    codec = app["codec"]["inspection"]
+    adapter(codec["read"])
+    rename(codec["send"]["v2"])
+    for version, mapping in codec["send"].items():
+        codec["send"][version] = map_values(mapping)
+    app["index"]["inspection/by-status"]["projection"]["status"] = "outcome"
+    save(kit / "app.json", app)
 
-    def complete(first, pack, cuts):
-        mandatory = first
-        for scope, need in cuts:
-            choices = scope & pack
-            if choices.bit_count() == need:
-                mandatory |= choices
-        best = (seconds(pack), pack)
+    depot = [
+        ("/forms/inspection/fields/outcome/label", "yard_status"),
+        ("/forms/inspection/initial/outcome", "hold"),
+        ("/forms/inspection/sort", ["asset", "outcome"]),
+        ("/codec/inspection/read/outcome/from", ["outcome", "status", "result"]),
+        ("/codec/inspection/send/v1", {**codec["send"]["v1"], "legacy_result": "outcome"}),
+        ("/index/handover~1by-status/projection/status", "inspection.status")
+    ]
+    save(kit / "profiles/depot.json", [{"op": "replace", "path": p, "value": v} for p, v in depot])
+    offline = read(kit / "profiles/local.json")
+    adapter(offline[0]["value"])
+    offline[1]["value"]["if"] = "outcome"
+    rename(offline[2]["value"])
+    offline[2]["value"] = map_values(offline[2]["value"])
+    save(kit / "profiles/local.json", offline)
 
-        def visit(mask):
-            nonlocal best
-            if seconds(mask) >= best[0]:
-                return
-            for scope, need in cuts:
-                gap = need - (mask & scope).bit_count()
-                if gap > 0:
-                    for extra in combinations(bits(scope & pack & ~mask), gap):
-                        visit(mask | sum(1 << i for i in extra))
-                    return
-            best = (seconds(mask), mask)
 
-        visit(mandatory)
-        return best
+def upgrade_views(kit):
+    widgets = read(kit / "widgets.json")
 
-    fast = sum(1 << i for i, record in enumerate(probes) if record[3] <= 11)
-    champion = (float("inf"), float("inf"))
-    answer = None
-    for pack in sorted(libraries(0), key=seconds):
-        for a, b in combinations(bits(pack & fast), 2):
-            first = (1 << a) | (1 << b)
-            worst = normal = 0
-            branches = []
-            for key, weight, cuts in outcomes(a, b):
-                cost, mask = complete(first, pack, cuts)
-                worst = max(worst, cost)
-                normal += weight * cost
-                if (worst, normal) >= champion:
-                    break
-                branches.append(dict(seen=list(key), tests=[probes[i][0] for i in bits(mask & ~first)],
-                                     seconds=cost))
+    def walk(node, depth):
+        if node.tag == "use" and "bind" not in node.attrib:
+            field = widgets[node.get("widget")]["defaultField"]
+            if field == "status" and not depth:
+                node.set("bind", "outcome")
+        for key in ("bind", "when"):
+            if key in node.attrib:
+                value = node.get(key)
+                if value in ("/status", "../" * depth + "status"):
+                    node.set(key, value[:-6] + "outcome")
+        for child in node:
+            walk(child, depth + int(node.tag == "repeat"))
+
+    for source in (kit / "views").glob("*.xml"):
+        page = ET.parse(source)
+        for screen in page.findall("screen"):
+            if screen.get("form") == "inspection":
+                walk(screen, 0)
+        page.write(source, encoding="utf-8")
+
+    source = kit / "reports.csv"
+    with source.open(encoding="utf-8", newline="") as stream:
+        rows = list(csv.reader(stream))
+    for row in rows:
+        if row[0] == "inspection":
+            row[1] = path(row[1])
+    with source.open("w", encoding="utf-8", newline="") as stream:
+        csv.writer(stream, lineterminator="\n").writerows(rows)
+
+
+def upgrade_store(kit):
+    data = kit / "data"
+    drafts, queue = read(data / "drafts.json"), read(data / "queue.json")
+    for row in drafts:
+        if row["form"] == "inspection":
+            rename(row["body"])
+    save(data / "drafts.json", drafts)
+    stage = {row["id"]: deepcopy(row) for row in drafts}
+    for event in queue:
+        if event["kind"] != "edit":
+            continue
+        record = stage[event["record"]]
+        write, remove = event["set"], event["remove"]
+        if record["form"] == "inspection":
+            if "outcome" in write or "outcome" in remove:
+                write.pop("status", None)
+                event["remove"] = [key for key in remove if key != "status"]
             else:
-                champion = worst, normal
-                answer = dict(first=[probes[a][0], probes[b][0]], branches=branches,
-                              worst=worst, normal_sum=normal)
-    return answer
+                rename(write)
+                event["remove"] = list(map(path, remove))
+        record["body"].update(write)
+        for key in event["remove"]:
+            record["body"].pop(key, None)
+    save(data / "queue.json", queue)
+
+    search = {}
+    for query, rule in read(kit / "app.json")["index"].items():
+        search[query] = {}
+        for key, row in stage.items():
+            if row["form"] != rule["source"]:
+                continue
+            values = {}
+            for heading, ref in rule["projection"].items():
+                obj = row["body"]
+                for part in ref.split("."):
+                    if part not in obj:
+                        break
+                    obj = obj[part]
+                else:
+                    values[heading] = obj
+            search[query][key] = values
+    save(data / "search.json", search)
 
 
-def solve(root):
-    def records(name):
-        with (root / "inputs" / name).open(encoding="utf-8") as file:
-            return list(csv.reader(file))[1:]
-
-    states = records("states.csv")
-    labels = [int(a) for _, a, _ in states]
-    loads = [int(t) for _, _, t in states]
-    evidence = [(int(s), w, int(a)) for s, w, a in records("archive.csv")]
-    probes = [(key, int(s), w, int(t)) for key, s, w, t in records("probes.csv")]
-    models = list(infer(labels, evidence))
-
-    def lamp(table, pos, word):
-        for symbol in word:
-            pos = table[4*pos + EVENTS.index(symbol)]
-        return labels[pos]
-
-    signatures = [[lamp(m, s, w) for _, s, w, _ in probes] for m in models]
-    result = plan(signatures, probes, loads)
-    result["tables"] = [{"next": [model[i:i+4] for i in range(0, len(model), 4)],
-                         "lamps": signature} for model, signature in zip(models, signatures)]
-    result["count"] = len(models)
-    return result
-
-
-def write(root, result):
-    (root / "out").mkdir(exist_ok=True)
-    (root / "out/bridge.json").write_text(json.dumps(result)+"\n", encoding="utf-8")
+def build(workspace):
+    kit = workspace / "out/kit"
+    shutil.copytree(workspace / "inputs/export", kit)
+    upgrade_app(kit)
+    upgrade_views(kit)
+    upgrade_store(kit)
+    return kit
 
 
 if __name__ == "__main__":
-    root = Path(sys.argv[1])
-    write(root, solve(root))
+    build(Path(sys.argv[1]))

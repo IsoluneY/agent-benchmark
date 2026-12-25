@@ -1,0 +1,56 @@
+{
+  "revision": 8,
+  "profiles": {
+    "standard": [],
+    "depot": ["profiles/depot.json"],
+    "depot-offline": ["profiles/depot.json", "profiles/local.json"]
+  },
+  "forms": {
+    "inspection": {
+      "fields": {
+        "asset": {"type": "code", "label": "asset"},
+        "outcome": {"type": "enum", "label": "status", "options": ["open", "status", "ok", "hold", ""]},
+        "items": {"type": "list", "properties": {"status": "enum", "label": "text", "notes": "list"}},
+        "origin": {"type": "snapshot", "properties": {"status": "enum", "device": "code"}}
+      },
+      "initial": {"outcome": "open", "items": []},
+      "sort": ["outcome", "asset"],
+      "constraints": [
+        {"if": "outcome", "equals": "status", "require": "asset", "message": "status"},
+        {"if": "origin.status", "equals": "hold", "require": "outcome", "message": "retry"}
+      ]
+    },
+    "handover": {
+      "fields": {
+        "status": {"type": "enum", "label": "status"},
+        "inspection": {"type": "snapshot", "properties": {"status": "enum"}}
+      },
+      "initial": {"status": "ok"},
+      "sort": ["status"],
+      "constraints": [{"if": "status", "equals": "ok", "require": "inspection.status", "message": "status"}]
+    }
+  },
+  "codec": {
+    "inspection": {
+      "read": {
+        "asset": {"from": ["asset"], "mode": "present"},
+        "outcome": {"from": ["outcome", "status"], "mode": "present"},
+        "items": {"from": ["items"], "mode": "present"},
+        "origin": {"from": ["origin"], "mode": "present"}
+      },
+      "send": {
+        "v1": {"asset": "asset", "status": "outcome", "lines": "items"},
+        "v2": {"asset": "asset", "outcome": "outcome", "items": "items", "source": "origin"}
+      }
+    },
+    "handover": {
+      "read": {"status": {"from": ["status"], "mode": "present"}, "inspection": {"from": ["inspection"], "mode": "present"}},
+      "send": {"v1": {"status": "status"}, "v2": {"status": "status", "inspection": "inspection"}}
+    }
+  },
+  "index": {
+    "inspection/by-status": {"source": "inspection", "projection": {"status": "outcome", "sourceFlag": "origin.status", "code": "asset"}},
+    "handover/by-status": {"source": "handover", "projection": {"status": "status", "sourceFlag": "inspection.status"}}
+  },
+  "views": ["views/wide.xml", "views/pocket.xml"]
+}

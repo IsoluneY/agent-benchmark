@@ -1,0 +1,8 @@
+{
+  "id": "atlas-ribbon-layout",
+  "revision": 1,
+  "title": "展陈排版工具的条幅测量接口调整",
+  "deliverable": "保持现有功能的 ES 模块源码",
+  "tags": ["代码维护", "隐式依赖", "接口兼容", "回归验证"],
+  "negative_check": "tape"
+}

@@ -1,0 +1,94 @@
+{
+  "mode": "live",
+  "task": {
+    "id": "atlas-form-bridge",
+    "revision": 4,
+    "title": "巡检表单的离线升级与双版本兼容",
+    "deliverable": "可直接装载的配置包、迁移后的草稿与待发事务、重建的检索索引",
+    "tags": [
+      "跨文件兼容",
+      "需求理解与约束遵循",
+      "状态与异常处理",
+      "验证与完整交付"
+    ],
+    "negative_check": "offline"
+  },
+  "started_at_utc": "2026-12-25T04:45:48+00:00",
+  "provider": "deepseek",
+  "api_model": "deepseek-flash",
+  "api_endpoint": "https://api.deepseek.com/chat/completions",
+  "model_resolution": "provider_alias",
+  "task_sha256": "b4baa69009b020eb04bd1ecd9c52efb00f1bc87cd6976bba6485154073b73e12",
+  "pi_observed_version": "1.5.0",
+  "node": "v24.24.0",
+  "python": "3.12.10",
+  "platform": "Windows",
+  "machine_architecture": "AMD64",
+  "baseline": {
+    "pi_version": "1.5.0",
+    "model": "deepseek-v4.1-flash-1017",
+    "api_model": "deepseek-flash",
+    "context_window": 1000000,
+    "thinking": "high",
+    "max_output_tokens": 65536,
+    "max_requests": 128,
+    "timeout_seconds": 300,
+    "tools": [
+      "read",
+      "bash",
+      "edit",
+      "write"
+    ],
+    "windows_shell_tool": "powershell"
+  },
+  "cli_flags": [
+    "--print",
+    "--mode",
+    "json",
+    "--no-session",
+    "--no-extensions",
+    "--no-mcp",
+    "--no-skills",
+    "--no-prompt-templates",
+    "--no-context-files",
+    "--no-approve",
+    "--offline",
+    "--model",
+    "hw3/deepseek-v4.1-flash-1017",
+    "--thinking",
+    "high",
+    "--tools",
+    "read,powershell,edit,write"
+  ],
+  "revision": {
+    "commit": "ede48ace1b5ea469126752077cc11b3d5d63e525",
+    "working_tree_changed": true
+  },
+  "pi_model": {
+    "id": "deepseek-v4.1-flash-1017",
+    "name": "deepseek-v4.1-flash-1017",
+    "reasoning": true,
+    "input": [
+      "text"
+    ],
+    "contextWindow": 1000000,
+    "maxTokens": 65536,
+    "compat": {
+      "thinkingFormat": "deepseek",
+      "supportsDeveloperRole": false,
+      "requiresReasoningContentOnAssistantMessages": true,
+      "maxTokensField": "max_tokens",
+      "supportsStore": false,
+      "supportsStrictMode": false
+    }
+  },
+  "settings": {
+    "quietStartup": true,
+    "retry": {
+      "enabled": false
+    },
+    "compaction": {
+      "enabled": false
+    }
+  }
+}

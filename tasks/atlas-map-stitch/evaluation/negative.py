@@ -1,19 +1,16 @@
-"""Recalculate Q with every other scan locked to the chosen orientation."""
-import json
+"""One indistinguishable world takes an equally costly, different U-turn."""
 import sys
 from pathlib import Path
 
-from reference import ORIENTATIONS, agrees, solve, write
+from reference import solve, write
 
 
 if __name__ == "__main__":
     root = Path(sys.argv[1])
     report = solve(root)
-    scans = json.loads((root / "inputs/scans.json").read_text("utf-8"))
-    matches = json.loads((root / "inputs/matches.json").read_text("utf-8"))
-    pins = {s["id"]: s["pin"] for s in scans}
-    pose = report["poses"]
-    local = max(sum(m["weight"] for m in matches if agrees(pins, {**pose, "Q": code}, m))
-                for code in ORIENTATIONS if code != pose["Q"])
-    report["margins"]["Q"] = report["weight"] - local
+    paths = report["frontier"][0]["actions"]
+    # At the first upper reader two worlds received the same bit. Their
+    # U-turns must agree even though LL and RR lead to identical geometry.
+    i = next(k for k, path in enumerate(paths) if path.startswith("LFFFFFFXRR"))
+    paths[i] = paths[i].replace("RR", "LL", 1)
     write(root, report)

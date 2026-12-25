@@ -1,0 +1,61 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": false,
+    "earned": 5,
+    "possible": 7,
+    "checks": [
+      {
+        "id": "object",
+        "passed": true,
+        "detail": "条幅测量的实现和两处公开转出返回具名字段"
+      },
+      {
+        "id": "errors",
+        "passed": true,
+        "detail": "参数约束及测量异常仍可用"
+      },
+      {
+        "id": "studio",
+        "passed": true,
+        "detail": "编辑预览、光标定位、参考线与条幅轮廓"
+      },
+      {
+        "id": "formats",
+        "passed": true,
+        "detail": "其他物料的返回约定、裁切和格式目录"
+      },
+      {
+        "id": "sheets",
+        "passed": false,
+        "detail": "混合配料、重复加工与实际余纸"
+      },
+      {
+        "id": "tape",
+        "passed": false,
+        "detail": "便携终端能按原协议重放已录制的测量带"
+      },
+      {
+        "id": "shape",
+        "passed": true,
+        "detail": "便携终端的轮廓带保持兼容"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 9,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 4610,
+      "output": 1239,
+      "cacheRead": 20480,
+      "cacheWrite": 0
+    },
+    "usage_events": 6
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 22.25
+}

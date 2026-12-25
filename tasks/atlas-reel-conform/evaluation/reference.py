@@ -8,6 +8,8 @@ from functools import cache
 from itertools import groupby
 from pathlib import Path
 
+from staging import allocate
+
 
 def read(root, name):
     with (root / "inputs" / name).open(encoding="utf-8") as file:
@@ -62,7 +64,8 @@ def solve(root):
                             for i, left in enumerate(pages[:j+1]) if right-left < limit))
         total += best[-1][0]
         orders.extend(best[-1][1])
-    return {"mix": mix, "review": review, "pull": {"orders": orders, "cost": total}}
+    cache_plan = allocate(frames, reels, read(root, "queue.csv"))
+    return {"cache": cache_plan, "mix": mix, "review": review, "pull": {"orders": orders, "cost": total}}
 
 
 def write(root, data):

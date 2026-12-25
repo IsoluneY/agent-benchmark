@@ -1,0 +1,9 @@
+[
+  {"op":"replace","path":"/forms/inspection/fields/status/label","value":"yard_status"},
+  {"op":"replace","path":"/forms/inspection/initial/status","value":"hold"},
+  {"op":"replace","path":"/forms/inspection/sort","value":["asset","status"]},
+  {"op":"replace","path":"/codec/inspection/read/status/from","value":["status","result"]},
+  {"op":"replace","path":"/codec/inspection/send/v1","value":{"asset":"asset","status":"status","legacy_result":"status","lines":"items"}},
+  {"op":"replace","path":"/index/inspection~1by-status/projection/status","value":"status"},
+  {"op":"replace","path":"/index/handover~1by-status/projection/status","value":"inspection.status"}
+]

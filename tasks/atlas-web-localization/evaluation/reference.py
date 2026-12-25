@@ -1,140 +1,71 @@
-"""Instantiate the components and replay the session on the compiled relay."""
-import copy
+"""Repair the signed sheet in place, putting service overrides on their buttons."""
 import csv
-import json
 import sys
 import xml.etree.ElementTree as ET
 from pathlib import Path
-
-from synthesize import build
 
 
 X = "{http://www.w3.org/1999/xhtml}"
 ET.register_namespace("", X[1:-1])
 
 
-def read_table(path, sep):
-    with path.open(encoding="utf-8", newline="") as f:
-        return list(csv.DictReader(f, delimiter=sep))
-
-
-def replay(slots, relay, events):
-    node = relay["states"][relay["start"]]
-    focus, balance = "S2-qty", 4
-    fields = {"copy": True}
-    for row in slots:
-        code = row["code"]
-        fields[code + "-qty"] = str(row["qty"])
-        fields[code + "-tour"] = row["tour"]
-        fields[code + "-memo"] = row["memo"]
-    history = []
-    for op, arg in events:
-        mapping = node["bind"]
-        if op == "focus" and (arg == "copy" or arg in mapping):
-            focus = arg
-        elif op == "key":
-            focus = next((k for k, c in mapping.items() if c == arg), focus)
-        elif op == "move":
-            node = relay["states"][node["to"][arg]]
-            after = node["bind"]
-            changed = sum(mapping[k] != after[k] for k in mapping.keys() & after.keys())
-            balance = min(4, balance - changed + 1)
-            if focus != "copy" and focus not in after:
-                focus = focus.split("-")[0] + "-qty"
-        elif op == "edit" and focus != "N2-memo":
-            if type(arg) is type(fields[focus]) and (not focus.endswith("-qty") or arg in ("0", "1", "2")):
-                fields[focus] = arg
-        elif op == "post":
-            payload = [["locale", "fr-CA"]]
-            for row in slots:
-                code = row["code"]
-                payload.append(["offer", code])
-                for name in ("qty", "tour", "memo"):
-                    field = code + "-" + name
-                    if field not in mapping or fields[field] is False:
-                        continue
-                    value = "guide" if name == "tour" else fields[field]
-                    payload.append([f"visits[{code}][{name}]", value])
-            payload.append(["action", arg])
-            if fields["copy"]:
-                payload.append(["copy", "yes"])
-            history.append({"focus": focus, "credits": balance, "post": payload})
-    return history
-
-
 def solve(workspace):
-    inputs = workspace / "inputs"
-    slots = sorted(json.loads((inputs / "slots.json").read_text(encoding="utf-8")), key=lambda s: s["order"])
-    by_id = {s["code"]: s for s in slots}
-    by_id["S8"]["time"] = "15:15"
-    by_id["N2"]["memo"] = "FR-CA & QC"
-    stations = json.loads((inputs / "stations.json").read_text(encoding="utf-8"))
-    events = json.loads((inputs / "session.json").read_text(encoding="utf-8"))
-    relay = build(read_table(inputs / "keypad.csv", ","), slots, stations)
-    keys = relay["states"][relay["start"]]["bind"]
-    catalog = {(r["scope"], r["locale"], r["key"]): r for r in read_table(inputs / "catalog.tsv", "\t")
-               if r["status"] != "draft"}
+    src = workspace / "inputs"
+    sheet = ET.parse(src / "shell.xhtml")
+    lookup = {node.get("id"): node for node in sheet.iter() if node.get("id")}
+    channels = {"r": "reserve", "w": "wait", "n": "news"}
+    paths = {"reserve": "/fr/book", "wait": "/fr/wait", "news": "/fr/news"}
+    for channel, path in paths.items():
+        form = lookup[channel]
+        form.set("method", "post")
+        form.set("action", path)
+        form.attrib.pop("novalidate", None)
 
-    def translate(node, slot):
-        scopes = [slot["code"], slot["mode"], "row", "all"] if slot else ["all"]
-        for attr in ("data-msg", "data-ph"):
-            key = node.attrib.pop(attr, None)
-            if key is None:
-                continue
-            r = next(catalog[s, lang, key] for s in scopes for lang in ("fr-CA", "fr")
-                     if (s, lang, key) in catalog)
-            if r["status"] == "clear":
-                del node.attrib["placeholder"]
-            elif attr == "data-ph":
-                node.set("placeholder", r["text"].format(**slot))
-            else:
-                node.text = r["text"].format(**slot)
+    for node in sheet.iter():
+        if node.tag not in (X + "input", X + "select"):
+            continue
+        if node.get("name") == "ticket":
+            owner = channels[node.get("value")[0].lower()]
+        elif node.get("id") == "places":
+            owner = "reserve"
+        elif node.get("id") == "code":
+            owner = "wait"
+        elif node.get("id"):
+            owner = channels[node.get("id")[0]]
+        else:
+            continue
+        node.set("form", owner)
+    for group in sheet.iter():
+        for label, control in zip(group, list(group)[1:]):
+            if label.tag == X + "label":
+                label.set("for", control.get("id"))
+    for prefix, link in zip(channels, sheet.iter(X + "a"), strict=True):
+        link.set("href", "#" + prefix + "-mail")
+        lookup[prefix + "-mail"].set("aria-describedby", prefix + "-help privacy")
 
-    root = ET.parse(inputs / "shell.xhtml").getroot()
-    root.set("lang", "fr-CA")
-    root.set("{http://www.w3.org/XML/1998/namespace}lang", "fr-CA")
-    root.find(".//*[@name='locale']").set("value", "fr-CA")
-    for e in root.iter():
-        translate(e, {})
-    container = root.find(".//*[@id='slots']")
-    template = ET.parse(inputs / "row.xhtml").getroot()
-    template.find("*[@for='memo']").set("id", "memo-title")
-    for slot in slots:
-        code = slot["code"]
-        row = copy.deepcopy(template)
-        if slot["mode"] == "closed":
-            row.set("disabled", "disabled")
-        if slot["mode"] == "self":
-            row.find("*[@id='tour']").set("disabled", "disabled")
-        if slot["tour"]:
-            row.find("*[@id='tour']").set("checked", "checked")
-        if code == "N2":
-            row.find("*[@id='memo']").set("readonly", "readonly")
-        row.find("*[@id='memo']").set("value", slot["memo"])
-        row.find(".//*[@name='offer']").set("value", code)
-        for option in row.iter(X + "option"):
-            option.attrib.pop("selected", None)
-            if option.get("value") == str(slot["qty"]):
-                option.set("selected", "selected")
-        ids = {e.get("id"): code + "-" + e.get("id") for e in row.iter() if "id" in e.attrib}
-        for e in row.iter():
-            translate(e, slot)
-            name = e.get("name")
-            if name in {"tour", "qty", "memo"}:
-                e.set("name", f"visits[{code}][{name}]")
-                if code + "-" + name in keys:
-                    e.set("accesskey", keys[code + "-" + name])
-            for attr in ("id", "for", "aria-labelledby", "aria-describedby"):
-                if attr in e.attrib:
-                    e.set(attr, " ".join(ids.get(v, v) for v in e.get(attr).split()))
-            if "href" in e.attrib:
-                e.set("href", "#" + ids[e.get("href")[1:]])
-        container.append(row)
+    with (src / "notices.csv").open(encoding="utf-8", newline="") as file:
+        routes = {row["button"]: row for row in csv.DictReader(file)}
+    for button in sheet.iter(X + "button"):
+        if button.text not in routes:
+            # A retired submitter would intercept Return even though its panel is disabled.
+            button.set("type", "button")
+            continue
+        row = routes[button.text]
+        channel = row["business"]
+        button.set("form", channel)
+        button.set("type", row["event"])
+        for attr in ("formmethod", "formaction", "formnovalidate"):
+            button.attrib.pop(attr, None)
+        if row["event"] == "submit":
+            if paths[channel] != row["path"]:
+                button.set("formaction", row["path"])
+            if row["method"] != "POST":
+                button.set("formmethod", row["method"].lower())
+            if row["check_required"] == "no":
+                button.set("formnovalidate", "formnovalidate")
     out = workspace / "out"
     out.mkdir(exist_ok=True)
-    for file, data in [("relay", relay), ("history", replay(slots, relay, events))]:
-        (out / f"{file}.json").write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
-    ET.ElementTree(root).write(out / "booking.xhtml", encoding="utf-8", xml_declaration=True)
+    sheet.write(out / "booking.xhtml", encoding="utf-8", xml_declaration=True)
 
 
 if __name__ == "__main__":

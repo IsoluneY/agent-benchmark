@@ -8,6 +8,8 @@ from fractions import Fraction
 from functools import cache
 from pathlib import Path
 
+from residency import audit
+
 INPUT = Path(__file__).resolve().parents[1] / "inputs"
 
 
@@ -156,7 +158,7 @@ def grade(out):
         ("handles", required <= used, "all needed pages including handles"),
         ("minimum_cost", legal and required <= used and type(pull.get("cost")) is int
          and pull["cost"] == cost == optimum(required), "accurate quote at minimum feasible cost"),
-    ]
+    ] + audit(read(out / "cache.json"), frames, REELS, rows("queue.csv"))
 
 
 if __name__ == "__main__":

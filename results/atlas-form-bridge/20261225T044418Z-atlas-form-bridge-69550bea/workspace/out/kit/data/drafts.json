@@ -1,0 +1,9 @@
+[
+  {"id":"V1","form":"inspection","body":{"asset":"eq7","outcome":"ok","origin":{"device":"D","status":"hold"},"items":[{"label":"status","status":"ok","notes":[{"text":"status"}]}]}},
+  {"id":"V2","form":"inspection","body":{"asset":"eq3","outcome":null,"items":[{"status":null}]}},
+  {"id":"V3","form":"inspection","body":{"asset":"eq9","outcome":"","origin":{"status":null}}},
+  {"id":"V4","form":"inspection","body":{"asset":"eq5","items":[]}},
+  {"id":"V5","form":"handover","body":{"status":"open","inspection":{"status":"hold"}}},
+  {"id":"V6","form":"inspection","body":{"asset":"eq8","outcome":null,"origin":{"status":""}}},
+  {"id":"V7","form":"inspection","body":{"asset":"eq2","outcome":"status","memo":"try status"}}
+]

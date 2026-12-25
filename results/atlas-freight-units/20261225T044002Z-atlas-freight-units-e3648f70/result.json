@@ -1,0 +1,61 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": false,
+    "earned": 5,
+    "possible": 7,
+    "checks": [
+      {
+        "id": "unit",
+        "passed": true,
+        "detail": "原模块和包入口取得克数及小写单位"
+      },
+      {
+        "id": "errors",
+        "passed": true,
+        "detail": "原输入范围和异常接口"
+      },
+      {
+        "id": "desk",
+        "passed": true,
+        "detail": "开单、改单、标签和原始自检流程"
+      },
+      {
+        "id": "loads",
+        "passed": true,
+        "detail": "分车与按线路汇总"
+      },
+      {
+        "id": "layouts",
+        "passed": false,
+        "detail": "历史列布局按原类型交付，保留逐行拒收"
+      },
+      {
+        "id": "slips",
+        "passed": false,
+        "detail": "旧模板的数字栏内容及对齐"
+      },
+      {
+        "id": "other",
+        "passed": true,
+        "detail": "其他编解码器和自由列不回归"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 9,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 3915,
+      "output": 1173,
+      "cacheRead": 14720,
+      "cacheWrite": 0
+    },
+    "usage_events": 5
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 18.062
+}

@@ -1,0 +1,4 @@
+{
+  "inspection/by-status":{"V1":{"code":"eq7","status":"ok","sourceFlag":"hold"},"V2":{"code":"eq3","status":"hold"}},
+  "handover/by-status":{"V5":{"sourceFlag":"hold","status":"open"}}
+}

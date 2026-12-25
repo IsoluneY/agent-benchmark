@@ -1,0 +1,28 @@
+[
+  {
+    "file": "coast",
+    "title": "一、潮线与盐度",
+    "linear": "yes",
+    "articles": [
+      "tide",
+      "salt"
+    ]
+  },
+  {
+    "file": "marsh",
+    "title": "二、滩涂生境",
+    "linear": "yes",
+    "articles": [
+      "bird",
+      "reed"
+    ]
+  },
+  {
+    "file": "key",
+    "title": "图例",
+    "linear": "no",
+    "articles": [
+      "map"
+    ]
+  }
+]

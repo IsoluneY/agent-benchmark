@@ -1,6 +1,6 @@
-"""An unexercised alternative route only exhausts credit after repeated handovers."""
-import json
+"""Direct clicks all work, but the retired button blocks the reservation default."""
 import sys
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 from reference import solve
@@ -8,12 +8,10 @@ from reference import solve
 
 def near_miss(workspace):
     solve(workspace)
-    path = workspace / "out/relay.json"
-    relay = json.loads(path.read_text(encoding="utf-8"))
-    route = relay["states"]["16"]["to"]
-    assert route["scan"] == "21"
-    route["scan"] = "5"
-    path.write_text(json.dumps(relay), encoding="utf-8")
+    path = workspace / "out/booking.xhtml"
+    page = ET.parse(path)
+    page.find(".//*[@id='old']").set("type", "submit")
+    page.write(path, encoding="utf-8", xml_declaration=True)
 
 
 if __name__ == "__main__":

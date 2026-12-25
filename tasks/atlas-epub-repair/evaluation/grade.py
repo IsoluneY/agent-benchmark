@@ -1,5 +1,6 @@
 """Structural checks against a separately transcribed publication proof."""
 import json
+from overlay_check import expected
 import posixpath
 import sys
 import xml.etree.ElementTree as ET
@@ -45,6 +46,10 @@ LABELS = {
     "backlinks": "逐条脚注能按顺序返回所有调用点",
     "toc": "新版双层目录和按正文出现顺序的页码表",
     "ncx": "旧版两级目录与先序播放编号",
+    "matches": "各设备与各篇终校正文的最大配对数",
+    "variants": "全部设备合并后按可见结果去重的精确数量",
+    "coverage": "所有码点上各颜色在不同合并结果中的支持数",
+    "samples": "三个代表样本的逐色 UTF-16 极大区间",
 }
 
 
@@ -210,8 +215,42 @@ def ncx(doc):
     return tree(doc) == tree(old)
 
 
+def unique(pairs):
+    if len(dict(pairs)) != len(pairs):
+        raise ValueError
+    return dict(pairs)
+
+
+def exact(actual, correct):
+    if type(actual) != type(correct):
+        return False
+    if isinstance(correct, dict):
+        return actual.keys() == correct.keys() and all(exact(actual[k], v) for k, v in correct.items())
+    if isinstance(correct, list):
+        return len(actual) == len(correct) and all(exact(a, b) for a, b in zip(actual, correct))
+    return actual == correct
+
+
+def highlights(path, verdict):
+    fields = {'matches', 'variants', 'coverage', 'samples'}
+    try:
+        if path.stat().st_size > 8_000_000:
+            return
+        got = json.loads(path.read_text(encoding='utf-8-sig'), object_pairs_hook=unique)
+        if not isinstance(got, dict) or set(got) != TITLES.keys():
+            return
+        if any(not isinstance(v, dict) or not v.keys() <= fields for v in got.values()):
+            return
+    except (OSError, ValueError, RecursionError):
+        return
+    proof = expected(INPUTS)
+    for field in fields:
+        verdict[field] = all(exact(got[k].get(field), v[field]) for k, v in proof.items())
+
+
 def grade(workspace):
     verdict = dict.fromkeys(LABELS, False)
+    highlights(workspace / "out/highlights.json", verdict)
     path = workspace / "out/coast.epub"
     files = {"mimetype", "META-INF/container.xml", "Book/Images/key.svg", "Book/nav.xhtml",
              "Book/toc.ncx", "Book/package.opf", *[f"Book/Text/{file}.xhtml" for file in BOOK]}

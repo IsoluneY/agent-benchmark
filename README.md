@@ -29,7 +29,7 @@
 
 ### 安装与环境检查
 
-需要 Git、Python 3.12+、Node.js 22.19+ 和 npm。Python 脚本使用标准库。系统若使用 `python3`，替换下文的 `python`。先克隆仓库并进入根目录。
+需要 Git、Python 3.12+、Node.js 22.19+ 和 npm。Python 脚本使用标准库。JavaScript 代码题的评分还会用到下方 pnpm 安装的 QuickJS WebAssembly 运行时。系统若使用 `python3`，替换下文的 `python`。先克隆仓库并进入根目录。
 
 ```sh
 git clone https://github.com/IsoluneY/agent-benchmark.git
@@ -84,9 +84,11 @@ python -X utf8 bench.py grade demo-dispatch-reconciliation --workspace "runs/RUN
 
 CLI 退出码 `0` 表示检查或评分通过，`1` 表示有效的未通过结果，`2` 表示配置、运行预算、接口或评分工程问题。`check` 的退出码对应参考解通过且关键反例被拒绝这一整组验证。
 
+用 `python -X utf8 bench.py summary` 汇总已导出的运行记录。实际耗时 **超过 300 秒** 的记录无论得分如何，单列为探索记录，不进入正式通过率。筛选条件见[统计说明](results/README.md#统计口径)。
+
 ## 3. 编写与提交新题
 
-1. 每位成员从 `main` 建立一个个人出题分支，例如 `members/alex`，在该分支中完成自己负责的约 10 道题。每道题选用小写字母、数字和连字符组成唯一 ID，将 `tasks/_template/` 整个复制到 `tasks/<题目ID>/`。
+1. 每位成员从 `main` 建立一个个人出题分支，例如 `members/alex`，在该分支中完成自己负责的 10 道正式题。每道题选用小写字母、数字和连字符组成唯一 ID，将 `tasks/_template/` 整个复制到 `tasks/<题目ID>/`。
 2. 填写 `README.md` 的动机与材料来源、`task.json` 的元数据、`prompt.md` 的任务说明，以及 `inputs/` 的必要资源。题面明确环境、交付路径、约束和验收条件。
 3. 在 `evaluation/` 编写参考解、独立评分器和关键反例。评分器应接受不同的正确实现。反例违反的验收项 ID 填入 `task.json` 的 `negative_check`。
 4. 执行下面的命令，将结果登记进题目说明和 PR。发现题目或评分器缺陷后提高 revision，保留旧记录并复测。
@@ -111,6 +113,8 @@ agent-benchmark/
 │   ├── tasks.py                题目装载、工作区准备和独立评分
 │   ├── runner.py               Pi 启动、产物收集与运行记录
 │   ├── gateway.py              DeepSeek 接入和请求预算
+│   ├── esm.py、esm.mjs         JavaScript 题隔离验收
+│   ├── summary.py              按题目版本、配置和耗时汇总结果
 │   ├── results.py              整理可提交的运行结果
 │   ├── credentials.py          本机凭据保存与读取
 │   └── smoke.py                模拟模型响应

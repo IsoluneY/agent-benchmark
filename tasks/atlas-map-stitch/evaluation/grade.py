@@ -1,9 +1,9 @@
-"""Independent column DP for match evidence and reverse graph search for routing."""
+"""Column DP for registration, forward search between successive observations."""
 import itertools
 import json
 import sys
-from collections import defaultdict
-from heapq import heappop, heappush
+from collections import defaultdict, deque
+from functools import cache
 from pathlib import Path
 
 # Global offsets for local +x and +y respectively, expressed as complex numbers.
@@ -18,7 +18,7 @@ def position(scan, code, point):
     return complex(*scan["pin"]) + u * point[0] + v * point[1]
 
 
-def registration(scans, logs):
+def registration(scans, logs, gap):
     # The input graph links only pins in the same or adjacent surveyed columns.
     groups = defaultdict(list)
     for key in scans:
@@ -57,29 +57,28 @@ def registration(scans, logs):
                         for t in right:
                             cells[t] += w
 
-    # Prefix and suffix both include the queried column. Subtract it once to
-    # obtain the optimum conditional on a particular assignment of that column.
+    # Work backwards from every qualifying last column. The best prefix
+    # conditional on the next column is a sharp bound for this suffix.
     prefix = [inner[0]]
     for i, edge in enumerate(scores):
-        prefix.append([bonus + max(x+y for x, y in zip(prefix[-1], col))
+        prefix.append([bonus + max(x+y for x,y in zip(prefix[-1], col))
                        for bonus, col in zip(inner[i+1], zip(*edge))])
-    best = max(prefix[-1])
-    poses, margins = {}, {}
-    suffix = inner[-1]
-    for i in reversed(range(len(columns))):
-        values = [x+y-z for x, y, z in zip(prefix[i], suffix, inner[i])]
-        assert values.count(best) == 1
-        winner = assignments[i][values.index(best)]
-        for j, key in enumerate(columns[i]):
-            poses[key] = winner[j]
-            alt = max(val for row, val in zip(assignments[i], values) if row[j] != winner[j])
-            margins[key] = best - alt
-        if i:
-            suffix = [bonus + max(x+y for x, y in zip(suffix, row))
-                      for bonus, row in zip(inner[i-1], scores[i-1])]
-    rejected = {m["id"] for m in logs
-                if (poses[m["a"]], poses[m["b"]]) not in accepted[m["id"]]}
-    return poses, best, rejected, margins
+    floor = max(prefix[-1]) - gap
+    results = []
+
+    def walk(i, nxt, score, suffix):
+        if i < 0:
+            code = "".join(suffix[key] for key in sorted(scans))
+            results.append((score, code, suffix))
+            return
+        for j, maximum in enumerate(prefix[i]):
+            base = score + (scores[i][j][nxt] if nxt is not None else 0)
+            if maximum + base >= floor:
+                row = dict(zip(columns[i], assignments[i][j]))
+                walk(i-1, j, base + inner[i][j], row | suffix)
+
+    walk(len(columns)-1, None, 0, {})
+    return sorted(results, key=lambda r: (-r[0], r[1]))
 
 
 def merge(scans, poses, spec):
@@ -97,61 +96,98 @@ def merge(scans, poses, spec):
     for (_, cell), (pos, neg) in votes.items():
         if cell in board:
             board[cell] += pos if pos > neg else -neg if neg > pos else 0
-    rows = [[board[complex(x,y)] for x in range(spec["width"])]
-            for y in reversed(range(spec["height"]))]
-    return board, rows
+    return {z for z in board if board[z] >= spec["threshold"]}
 
 
-def route(spec, board, path):
-    def dock(key):
-        x, y, name = spec[key]
-        return complex(x,y), {"N": 1j, "E": 1, "S": -1j, "W": -1}[name]
+def pose(value):
+    x, y, d = value
+    return complex(x,y), {"E": 1, "N": 1j, "W": -1, "S": -1j}[d]
 
-    valid = {z for z, value in board.items() if value >= 3}
-    toll = {}
-    for pos in valid:
-        for direction in [1, -1, 1j, -1j]:
-            cells = {pos-direction, pos, pos+direction}
-            if cells <= valid:
-                toll[pos, direction] = 4 * sum(board[c] <= 4 for c in cells)
-    graph = defaultdict(dict)
-    reverse = defaultdict(list)
-    for z, d in toll:
-        choices = [("F", z+d, d, 10), ("B", z-d, d, 14)]
-        if all(z+x+y*1j in valid for x in (-1, 0, 1) for y in (-1, 0, 1)):
-            choices += [("L", z, d*1j, 17), ("R", z, -d*1j, 17)]
-        for action, pos, heading, base in choices:
-            dest = (pos, heading)
-            if dest in toll:
-                cost = base + toll[dest]
-                graph[z, d][action] = dest, cost
-                reverse[dest].append(((z, d), cost))
 
-    start, end = dock("start"), dock("goal")
-    queue = [(0, 0, end)]
-    seen = set()
-    ids = itertools.count(1)
-    while queue:
-        best, _, current = heappop(queue)
-        if current == start:
-            break
-        if current in seen:
+def actions(spec, high):
+    clear = {complex(x,y) for y,line in enumerate(reversed(spec["rows"]))
+             for x,ch in enumerate(line) if ch == "."}
+    for gate in spec["gates"]:
+        if int(complex(*gate["probe"]) in high) != gate["open_bit"]:
+            clear.discard(complex(*gate["cell"]))
+    valid = {}
+    for center in clear:
+        for h in (1, -1, 1j, -1j):
+            footprint = {center-h, center, center+h}
+            if footprint <= clear:
+                valid[center,h] = 5*len(footprint-high)
+    start, goal = pose(spec["start"]), pose(spec["goal"])
+    assert start in valid and goal in valid
+    graph = {s: {} for s in valid}
+    for z,d in valid:
+        if (z,d) == goal:
             continue
-        seen.add(current)
-        for source, cost in reverse[current]:
-            heappush(queue, (best+cost, next(ids), source))
-    else:
-        raise ValueError("Disconnected mission")
+        choices = [("F",z+d,d,10), ("B",z-d,d,14)]
+        if all(z+x+1j*y in clear for x in (-1,0,1) for y in (-1,0,1)):
+            choices += [("L",z,d*1j,17), ("R",z,-d*1j,17)]
+        for token, pt, heading, cost in choices:
+            dest = pt, heading
+            if dest in valid:
+                graph[z,d][token] = (dest, cost+valid[dest], None)
+    for reader in spec["readers"]:
+        s = pose(reader["state"])
+        if s in graph and s != goal:
+            bit = int(complex(*reader["probe"]) in high)
+            graph[s]["X"] = (s, reader["fee"], bit)
+    return graph
 
-    state, used = start, 0
-    if not isinstance(path, str):
-        return False, None, best, "actions must be a string"
-    for i, action in enumerate(path, 1):
-        if action not in graph[state]:
-            return False, None, best, f"invalid transition at step {i}"
-        state, cost = graph[state][action]
-        used += cost
-    return state == end, used, best, "route must reach the goal with the required heading"
+
+def add(front, new):
+    """Retain every undominated cost vector on the current possible worlds."""
+    if any(all(a<=b for a,b in zip(old,new)) for old in front):
+        return False
+    front[:] = [old for old in front if any(a<b for a,b in zip(old,new))]
+    front.append(new)
+    return True
+
+
+def tradeoffs(graphs, start, goal, weights):
+    @cache
+    def visit(src, group):
+        # A trip starts with a common motion sequence up to the next informative
+        # read or the goal. Compare vectors only at equal endpoints.
+        queue = deque([(src,(0,)*len(group))])
+        reach = defaultdict(list)
+        reach[src].append(queue[0][1])
+        while queue:
+            state, vector = queue.popleft()
+            if vector not in reach[state]:
+                continue
+            for token, (dest, _, _) in graphs[group[0]][state].items():
+                if token == "X" or any(token not in graphs[i][state] for i in group):
+                    continue
+                v = tuple(c+graphs[i][state][token][1] for i,c in zip(group,vector))
+                if add(reach[dest], v):
+                    queue.append((dest,v))
+
+        ans = list(reach.get(goal, ()))
+        for reader, costs in reach.items():
+            if "X" not in graphs[group[0]][reader]:
+                continue
+            zeros, ones = [], []
+            for i in group:
+                _, fee, bit = graphs[i][reader]["X"]
+                (ones if bit else zeros).append(i)
+            if not zeros or not ones:
+                continue
+            # Every feedback split reduces the number of possible layouts.
+            left = visit(reader,tuple(zeros))
+            right = visit(reader,tuple(ones))
+            for a,b in itertools.product(left,right):
+                after = dict(zip(zeros+ones,a+b))
+                for prefix in costs:
+                    add(ans,tuple(cost+fee+after[i] for i,cost in zip(group,prefix)))
+        return tuple(ans)
+
+    vectors = visit(start,tuple(range(len(graphs))))
+    pairs = {(max(v),sum(c*w for c,w in zip(v,weights))) for v in vectors}
+    assert pairs
+    return {p for p in pairs if not any(q != p and q[0]<=p[0] and q[1]<=p[1] for q in pairs)}
 
 
 def distinct(items):
@@ -159,6 +195,40 @@ def distinct(items):
     if len(obj) != len(items):
         raise ValueError("duplicate key")
     return obj
+
+
+def replay(row, graphs, start, goal, weights):
+    n = len(graphs)
+    traces, billed = row.get("actions"), row.get("energy")
+    if type(traces) is not list or len(traces) != n or not all(type(t) is str for t in traces):
+        return False, False, False, False, "one action string required per layout"
+    # Since a policy is deterministic, an observation prefix fixes its motion
+    # segment until the next read. Store that segment, including the final X.
+    prefixes, children = {}, {}
+    totals = []
+    consistent, note = True, "each common observation history has one continuation"
+    for i, commands in enumerate(traces):
+        state, cost, node, j = start, 0, 0, 0
+        for k, token in enumerate(commands):
+            if token not in graphs[i][state]:
+                return False, False, False, False, f"invalid action in layout {i+1}, step {k+1}"
+            state, fee, bit = graphs[i][state][token]
+            cost += fee
+            if bit is not None or k+1 == len(commands):
+                segment = commands[j:k+1]
+                if prefixes.setdefault(node, segment) != segment:
+                    consistent, note = False, f"incompatible decision for layout {i+1} after shared observations"
+                if bit is not None:
+                    node = children.setdefault((node, bit), len(children)+1)
+                    j = k+1
+        if state != goal:
+            return False, False, False, False, f"layout {i+1} does not finish at the dock"
+        totals.append(cost)
+    metered = billed == totals and all(type(c) is int for c in billed)
+    weighted = sum(x*y for x,y in zip(totals,weights))
+    claims = (type(row.get("peak")) is int and row["peak"] == max(totals)
+              and type(row.get("weighted")) is int and row["weighted"] == weighted)
+    return True, consistent, metered, claims, note
 
 
 def grade(workspace):
@@ -169,8 +239,11 @@ def grade(workspace):
 
     spec = read("mission.json")
     scans = {s["id"]: s for s in read("scans.json")}
-    poses, weight, rejected, margins = registration(scans, read("matches.json"))
-    board, grid = merge(scans, poses, spec)
+    models = registration(scans,read("matches.json"),spec["gap"])
+    graphs = [actions(spec,merge(scans,p,spec)) for _,_,p in models]
+    weights = [score-models[0][0]+spec["gap"]+1 for score,_,_ in models]
+    start, goal = pose(spec["start"]), pose(spec["goal"])
+    target = tradeoffs(graphs,start,goal,weights)
     try:
         data = json.loads((workspace / "out/map.json").read_text("utf-8-sig"), object_pairs_hook=distinct)
     except (ValueError, OSError, RecursionError):
@@ -182,24 +255,30 @@ def grade(workspace):
     def check(key, ok, why):
         checks.append(dict(id=key, passed=ok, detail=why))
 
-    check("poses", data.get("poses") == poses, "globally optimal orientation of every scan")
-    check("weight", type(data.get("weight")) is int and data["weight"] == weight,
-          f"total accepted report weight {weight}")
-    ids = data.get("rejected")
-    check("rejected", type(ids) is list and len(ids) == len(rejected)
-          and all(type(i) is str for i in ids) and set(ids) == rejected,
-          "complete rejected ID set, without duplicates")
-    diffs = data.get("margins")
-    check("margins", diffs == margins and all(type(x) is int for x in diffs.values()),
-          "best alternative for each pin after re-optimizing the other orientations")
-    rows = data.get("grid")
-    check("grid", rows == grid and all(type(x) is int for row in rows for x in row),
-          "signed consensus after combining scans per pass, north first")
-    legal, cost, minimum, note = route(spec, board, data.get("actions"))
-    check("route", legal, note)
-    check("energy", legal and type(data.get("energy")) is int and data["energy"] == cost,
-          "reported energy agrees with the completed legal trip")
-    check("optimal", legal and cost == minimum, f"minimum feasible energy {minimum}")
+    layouts = data.get("layouts")
+    valid = (type(layouts) is list and len(layouts)==len(models)
+             and all(type(a) is dict for a in layouts))
+    codes = valid and all(a.get("code")==code for a,(_,code,_) in zip(layouts,models))
+    scores = valid and all(type(a.get("score")) is int and a["score"]==s
+                           for a,(s,_,_) in zip(layouts,models))
+    check("layouts", codes, f"all {len(models)} admissible orientations in canonical order")
+    check("scores", scores, "exact landmark consensus weight for each retained layout")
+    rows = data.get("frontier")
+    if type(rows) is not list or any(type(r) is not dict for r in rows):
+        rows = []
+    results = [replay(row,graphs,start,goal,weights) for row in rows]
+    motion = bool(results) and all(r[0] for r in results)
+    causal = motion and all(r[1] for r in results)
+    note = next((r[-1] for r in results if not r[1]),None)
+    check("motion", motion, "complete legal routes in every layout" if motion else note or "no policy")
+    check("causality", causal, note or "no use of hidden layout or unobserved energy")
+    check("energy", motion and all(r[2] for r in results), "recomputed individual costs in layout order")
+    check("objectives", motion and all(r[3] for r in results), "peak and weighted sum agree with actual traces")
+    pairs = [(r["peak"], r["weighted"]) for r in rows
+             if type(r.get("peak")) is int and type(r.get("weighted")) is int]
+    check("efficient", bool(rows) and len(rows)==len(pairs)==len(set(pairs)) and set(pairs)<=target,
+          "only distinct nondominated objective pairs")
+    check("complete", target<=set(pairs), f"all {len(target)} required objective pairs")
     return checks
 
 

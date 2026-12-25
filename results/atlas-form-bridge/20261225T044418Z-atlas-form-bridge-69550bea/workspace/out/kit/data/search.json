@@ -1,0 +1,13 @@
+{
+  "inspection/by-status": {
+    "V1": {"sourceFlag": "hold", "code": "eq7r"},
+    "V2": {"status": null, "code": "eq3"},
+    "V3": {"sourceFlag": "open", "code": "eq9"},
+    "V4": {"status": null, "code": "eq5"},
+    "V6": {"status": null, "sourceFlag": "", "code": "eq8"},
+    "V7": {"status": "", "code": "eq2"}
+  },
+  "handover/by-status": {
+    "V5": {"status": "", "sourceFlag": "ok"}
+  }
+}

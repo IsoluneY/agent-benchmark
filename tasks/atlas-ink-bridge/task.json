@@ -1,0 +1,8 @@
+{
+  "id": "atlas-ink-bridge",
+  "revision": 1,
+  "title": "手帐图章工坊收回烫箔配色读取器",
+  "deliverable": "整理公开接口后的 ES 模块源码",
+  "tags": ["代码维护", "模块迁移", "动态分派", "下游兼容"],
+  "negative_check": "restore"
+}

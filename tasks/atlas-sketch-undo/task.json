@@ -1,0 +1,8 @@
+{
+  "id": "atlas-sketch-undo",
+  "revision": 1,
+  "title": "矢量描图器的无副作用吸附预览",
+  "deliverable": "修订后的矢量描图器模块",
+  "tags": ["代码开发", "对象共享", "可撤销编辑", "兼容性回归"],
+  "negative_check": "plot"
+}

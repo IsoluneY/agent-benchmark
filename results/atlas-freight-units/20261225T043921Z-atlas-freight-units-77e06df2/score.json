@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "earned": 7,
+  "possible": 7,
+  "checks": [
+    {
+      "id": "unit",
+      "passed": true,
+      "detail": "原模块和包入口取得克数及小写单位"
+    },
+    {
+      "id": "errors",
+      "passed": true,
+      "detail": "原输入范围和异常接口"
+    },
+    {
+      "id": "desk",
+      "passed": true,
+      "detail": "开单、改单、标签和原始自检流程"
+    },
+    {
+      "id": "loads",
+      "passed": true,
+      "detail": "分车与按线路汇总"
+    },
+    {
+      "id": "layouts",
+      "passed": true,
+      "detail": "历史列布局按原类型交付，保留逐行拒收"
+    },
+    {
+      "id": "slips",
+      "passed": true,
+      "detail": "旧模板的数字栏内容及对齐"
+    },
+    {
+      "id": "other",
+      "passed": true,
+      "detail": "其他编解码器和自由列不回归"
+    }
+  ]
+}

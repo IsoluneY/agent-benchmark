@@ -4,10 +4,19 @@ import json
 import sys
 from collections import Counter, defaultdict
 from datetime import datetime, timedelta, timezone
+from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 
 
-LOCAL = timezone(timedelta(hours=8))
+# Independent UTC anchors from the posted station calendar. The clock
+# changes at 06:00Z on Nov 1, AFTER that day's first 01:30 opening.
+OPENINGS = {
+    "2026-10-29": datetime.fromisoformat("2026-10-29T05:30:00Z"),
+    "2026-10-30": datetime.fromisoformat("2026-10-30T05:30:00Z"),
+    "2026-10-31": datetime.fromisoformat("2026-10-31T05:30:00Z"),
+    "2026-11-01": datetime.fromisoformat("2026-11-01T05:30:00Z"),
+    "2026-11-02": datetime.fromisoformat("2026-11-02T06:30:00Z"),
+}
 FIELDS = ("day", "parcel", "lane", "proof", "cents")
 
 # Original evidence rechecked manually. Each row denotes one physical frame
@@ -48,6 +57,16 @@ FRAMES = """
 1102 000002 F35 U C -
 1102 005957 F34 P10 A -
 1102 040000 F13 P10 C *
+1031 011400 F41 Q8 C *
+1101 012959 F42 AA1 B *
+1101 013001 F43 AA1 A *
+1101 015957 F38 Q8 B *
+1101 015958 F45 R8 A *
+1101 015959 F39 Q8 A *
+1101 010001 F40 Q8 C -
+1101 011500 F46 Z7 A *
+1101 012959 F44 AA1 C *
+1102 010002 F47 Q8 C *
 """
 
 
@@ -56,7 +75,12 @@ def truth():
     rows = []
     for line in FRAMES.strip().splitlines():
         date, clock, key, code, lane, flag, *decision = line.split()
-        at = datetime.strptime("2026"+date+clock, "%Y%m%d%H%M%S").replace(tzinfo=LOCAL)
+        # The earlier 01:00 hour uses UTC-04. F40, F44 and F46 are in
+        # the second hour, even where their displayed times look earlier.
+        early = date < "1101" or (date == "1101" and clock < "020000"
+                                  and key not in {"F40","F44","F46"})
+        zone = timezone(timedelta(hours=-4 if early else -5))
+        at = datetime.strptime("2026"+date+clock, "%Y%m%d%H%M%S").replace(tzinfo=zone)
         rows.append((at, key, code, lane, flag, decision[0] if decision else ""))
     clusters = []
     while rows:
@@ -73,16 +97,16 @@ def truth():
     for group in clusters:
         begin, key, code, entry, _, _ = group[0]
         end, exit_lane = group[-1][0], group[-1][3]
-        shifts = begin.date() - timedelta(days=int(begin.hour<4))
+        shifts = max(day for day,opening in OPENINGS.items() if begin>=opening)
         decisions = {f[-1][:-1]: f[1] for f in group if f[-1]}
         flags = {f[-1][-1] for f in group if f[-1]}
         clean = [f[1] for f in group if f[4]=="*"]
         state = {"+":"PASS", "-":"REJECT", "+-":"CONFLICT",
                  "":"AUTO" if clean else "CHECK"}["".join(sorted(flags))]
         passes[key] = dict(parcel=code, start=begin, end=end, entry=entry, exit=exit_lane,
-                           day=shifts.isoformat(), frames=sorted(f[1] for f in group),
+                           day=shifts, frames=sorted(f[1] for f in group),
                            decisions=sorted(decisions), state=state)
-        daily[shifts.isoformat(),entry].append((code,state))
+        daily[shifts,entry].append((code,state))
         if state in {"AUTO","PASS"}:
             proof = decisions[max(decisions)] if decisions else clean[-1]
             candidates[code,end.date().isoformat()].append((end,exit_lane,proof))
@@ -103,6 +127,20 @@ def truth():
             fee = {"A":45,"B":70,"C":95}[lane]
             charged[code].append(end)
         ledger[day,code] = lane,proof,fee
+
+    # Reconstruct the invoice discount independently with exact decimals.
+    for day in {day for day,_ in ledger if day>="2026-11-01"}:
+        keys = [k for k,v in ledger.items() if k[0] == day and v[-1]]
+        shares = {k: Decimal(ledger[k][-1])/10 for k in keys}
+        rounded = sum(shares.values()).to_integral_value(rounding=ROUND_HALF_UP)
+        extra = int(rounded)-sum(int(v) for v in shares.values())
+        for key in keys:
+            day,code = key
+            lane,proof,price = ledger[key]
+            def order(k):
+                return (int(shares[k])-shares[k], max(candidates[k[1],k[0]])[0], k[1])
+            rank = sum(order(other)<order(key) for other in keys)
+            ledger[key] = lane,proof,price-int(shares[key])-int(rank<extra)
 
     # Find the latest successful receipt per key instead of replaying the queue.
     root = Path(__file__).resolve().parents[1]/"inputs"

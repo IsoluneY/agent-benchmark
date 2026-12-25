@@ -1,0 +1,11 @@
+[
+  {"op":"replace","path":"/codec/inspection/read","value":{
+    "asset":{"from":["device","asset"],"mode":"present"},
+    "status":{"from":["status","result","flag"],"mode":"nonempty"},
+    "origin":{"from":["origin"],"mode":"present"},
+    "items":{"from":["lines","items"],"mode":"present"}
+  }},
+  {"op":"replace","path":"/forms/inspection/constraints/1","value":{"if":"status","equals":"hold","require":"origin.status","message":"status"}},
+  {"op":"replace","path":"/codec/inspection/send/v2","value":{"asset":"asset","status":"status","items":"items","source":"origin","originFlag":"origin.status"}},
+  {"op":"replace","path":"/forms/handover/initial/status","value":"hold"}
+]

@@ -1,0 +1,42 @@
+{
+  "passed": false,
+  "earned": 6,
+  "possible": 7,
+  "checks": [
+    {
+      "id": "internal",
+      "passed": true,
+      "detail": "内部具名导入、三种箔色及压力上限"
+    },
+    {
+      "id": "errors",
+      "passed": true,
+      "detail": "原来的无效输入与报错顺序"
+    },
+    {
+      "id": "public",
+      "passed": true,
+      "detail": "原模块与插件目录不再暴露读取器，仍可写出烫箔色样"
+    },
+    {
+      "id": "desk",
+      "passed": true,
+      "detail": "试印、对比和排版"
+    },
+    {
+      "id": "restore",
+      "passed": false,
+      "detail": "从以往色卡恢复烫箔记录，保留材料和压力"
+    },
+    {
+      "id": "book",
+      "passed": true,
+      "detail": "色卡写回、其他材料、汇总和未支持类型"
+    },
+    {
+      "id": "press",
+      "passed": true,
+      "detail": "工单排版、容量和跨页分配"
+    }
+  ]
+}

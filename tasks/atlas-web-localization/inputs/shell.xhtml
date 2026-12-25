@@ -1,18 +1,73 @@
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="fr-CA" xml:lang="fr-CA">
 <head>
-  <title data-msg="page">Museum booking</title>
-  <style>body{max-width:58rem;margin:auto} fieldset{margin-block:1em} :focus{outline:3px solid currentColor}</style>
+  <title>Visites du musée</title>
+  <style>body{max-width:62rem;margin:auto} nav,.bar{display:flex;gap:1rem} form{margin-top:1em} :focus{outline:3px solid currentColor} #confirm{order:-1}</style>
 </head>
 <body>
-  <h1 id="title" data-msg="page">Museum booking</h1>
-  <p id="hint" data-msg="help">Choose a session.</p>
-  <form id="booking" method="post" action="/museum/book" aria-labelledby="title">
-    <input type="hidden" name="locale" value="en"/>
-    <div id="slots"/>
-    <button type="submit" id="save" name="action" value="save" accesskey="s" data-msg="save">Save</button>
-    <button type="submit" id="send" name="action" value="send" accesskey="v" data-msg="send">Confirm</button>
+  <h1>Visites du musée</h1>
+  <nav>
+    <a href="#r-mail">Réservation</a>
+    <a href="#r-mail">Liste d’attente</a>
+    <a href="#w-mail">Infolettre</a>
+  </nav>
+  <p id="privacy">Adresse réservée à cet envoi.</p>
+  <fieldset disabled="disabled" form="reserve">
+    <legend>Édition 6
+      <input type="hidden" name="ticket" value="R-6" form="reserve"/>
+      <input type="hidden" name="ticket" value="W-6" form="reserve"/>
+      <input type="hidden" name="ticket" value="N-6"/>
+    </legend>
+    <input type="hidden" name="legacy" value="1" form="reserve"/>
+    <button id="old" form="reserve" type="submit" name="action" value="old">Ancien envoi</button>
+  </fieldset>
+  <div class="bar">
+    <button id="save" type="submit" form="reserve" name="action" value="keep" formaction="/fr/drafts">Conserver</button>
+    <button id="join" type="submit" form="reserve" name="action" value="join">Rejoindre</button>
+    <button id="confirm" type="submit" form="reserve" name="action" value="confirm">Confirmer</button>
+  </div>
+  <form id="reserve" method="post" action="/fr/book" aria-labelledby="r-title">
+    <h2 id="r-title">Réservation</h2>
+    <p id="r-help">Choisissez les places.</p>
+    <label for="r-mail">Courriel · Réservation</label>
+    <input id="r-mail" name="email" type="email" value="accueil@example.org" required="required" aria-describedby="r-help privacy"/>
+    <label for="w-mail">Courriel · Liste d’attente</label>
+    <input id="w-mail" name="email" type="email" value="accueil@example.org" required="required" aria-describedby="r-help privacy"/>
+    <label for="w-mail">Courriel · Infolettre</label>
+    <input id="n-mail" name="email" type="email" value="accueil@example.org" required="required" aria-describedby="privacy n-help"/>
+    <label for="places">Places</label>
+    <select id="places" name="places"><option value="1">1</option><option selected="selected" value="2">2</option></select>
+    <button type="reset" id="clear-r">Effacer la réservation</button>
   </form>
-  <input type="checkbox" form="booking" id="copy" name="copy" value="yes" checked="checked"/>
-  <label for="copy" data-msg="copy">Email a copy</label>
+  <form id="wait" method="post" action="/fr/wait" aria-labelledby="w-title" novalidate="novalidate">
+    <h2 id="w-title">Liste d’attente</h2>
+    <p id="w-help">Notre équipe vous rappellera.</p>
+    <label for="code">Code de visite</label>
+    <input id="code" name="code" type="text" value="W-2" readonly="readonly"/>
+    <fieldset>
+      <legend>Langue du reçu</legend>
+      <label for="r-fr">Réservation · Français</label><input id="r-fr" type="radio" name="lang" value="fr" checked="checked" form="reserve"/>
+      <label for="r-en">Réservation · Anglais</label><input id="r-en" type="radio" name="lang" value="en"/>
+      <label for="w-fr">Liste d’attente · Français</label><input id="w-fr" type="radio" name="lang" value="fr" checked="checked"/>
+      <label for="w-en">Liste d’attente · Anglais</label><input id="w-en" type="radio" name="lang" value="en" form="reserve"/>
+      <label for="w-fr">Infolettre · Français</label><input id="n-fr" type="radio" name="lang" value="fr" checked="checked" form="news"/>
+      <label for="n-en">Infolettre · Anglais</label><input id="n-en" type="radio" name="lang" value="en" form="news"/>
+    </fieldset>
+    <button type="submit" id="preview" name="action" value="preview" formaction="/fr/wait/preview">Aperçu</button>
+    <button type="reset" id="clear-w" form="news">Effacer la liste</button>
+  </form>
+  <form id="news" method="get" action="/fr/wait" aria-labelledby="n-title">
+    <h2 id="n-title">Infolettre</h2>
+    <p id="n-help">Un message par mois.</p>
+    <button id="enrol" type="submit" name="action" value="subscribe">Abonner</button>
+    <fieldset form="reserve">
+      <legend>Préférences</legend>
+      <label for="r-copy">Copie · Réservation</label><input type="checkbox" id="r-copy" name="option" value="copy" checked="checked"/>
+      <label for="w-copy">Copie · Liste d’attente</label><input type="checkbox" id="w-copy" name="option" value="copy" checked="checked" form="wait"/>
+      <label for="n-copy">Copie · Infolettre</label><input type="checkbox" id="n-copy" name="option" value="copy" checked="checked" form="reserve"/>
+    </fieldset>
+  </form>
+  <label for="w-remind">Rappel · Réservation</label><input type="checkbox" id="r-remind" name="option" value="remind" form="reserve"/>
+  <label for="w-remind">Rappel · Liste d’attente</label><input type="checkbox" id="w-remind" name="option" value="remind" form="reserve"/>
+  <button id="clear-n" type="submit" form="news">Effacer l’infolettre</button>
 </body>
 </html>

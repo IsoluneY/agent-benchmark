@@ -1,0 +1,56 @@
+{
+  "revision": 7,
+  "profiles": {
+    "standard": [],
+    "depot": ["profiles/depot.json"],
+    "depot-offline": ["profiles/depot.json", "profiles/local.json"]
+  },
+  "forms": {
+    "inspection": {
+      "fields": {
+        "asset": {"type": "code", "label": "asset"},
+        "status": {"type": "enum", "label": "status", "options": ["open", "status", "ok", "hold", ""]},
+        "items": {"type": "list", "properties": {"status": "enum", "label": "text", "notes": "list"}},
+        "origin": {"type": "snapshot", "properties": {"status": "enum", "device": "code"}}
+      },
+      "initial": {"status": "open", "items": []},
+      "sort": ["status", "asset"],
+      "constraints": [
+        {"if": "status", "equals": "status", "require": "asset", "message": "status"},
+        {"if": "origin.status", "equals": "hold", "require": "status", "message": "retry"}
+      ]
+    },
+    "handover": {
+      "fields": {
+        "status": {"type": "enum", "label": "status"},
+        "inspection": {"type": "snapshot", "properties": {"status": "enum"}}
+      },
+      "initial": {"status": "ok"},
+      "sort": ["status"],
+      "constraints": [{"if": "status", "equals": "ok", "require": "inspection.status", "message": "status"}]
+    }
+  },
+  "codec": {
+    "inspection": {
+      "read": {
+        "asset": {"from": ["asset"], "mode": "present"},
+        "status": {"from": ["status"], "mode": "nonempty"},
+        "items": {"from": ["items"], "mode": "present"},
+        "origin": {"from": ["origin"], "mode": "present"}
+      },
+      "send": {
+        "v1": {"asset": "asset", "status": "status", "lines": "items"},
+        "v2": {"asset": "asset", "status": "status", "items": "items", "source": "origin"}
+      }
+    },
+    "handover": {
+      "read": {"status": {"from": ["status"], "mode": "present"}, "inspection": {"from": ["inspection"], "mode": "present"}},
+      "send": {"v1": {"status": "status"}, "v2": {"status": "status", "inspection": "inspection"}}
+    }
+  },
+  "index": {
+    "inspection/by-status": {"source": "inspection", "projection": {"status": "status", "sourceFlag": "origin.status", "code": "asset"}},
+    "handover/by-status": {"source": "handover", "projection": {"status": "status", "sourceFlag": "inspection.status"}}
+  },
+  "views": ["views/wide.xml", "views/pocket.xml"]
+}

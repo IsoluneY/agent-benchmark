@@ -1,4 +1,6 @@
 """Migrate article and note identities before rewriting any link."""
+from overlay import migrate
+
 import copy
 import json
 import posixpath
@@ -119,6 +121,7 @@ def solve(workspace):
             add(sub, point, title, v["path"] + "#" + key)
     out = workspace / "out"
     out.mkdir(exist_ok=True)
+    migrate(base, out, articles)
     with ZipFile(out / "coast.epub", "w", ZIP_DEFLATED) as z:
         z.writestr("mimetype", b"application/epub+zip", compress_type=ZIP_STORED)
         z.write(base / "META-INF/container.xml", "META-INF/container.xml")

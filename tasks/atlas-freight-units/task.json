@@ -1,0 +1,8 @@
+{
+  "id": "atlas-freight-units",
+  "revision": 1,
+  "title": "让货运开单器保留客户填写的质量单位",
+  "deliverable": "修订后的 Parcel Kit 源码",
+  "tags": ["代码维护", "接口演进", "隐式依赖", "回归验证"],
+  "negative_check": "layouts"
+}

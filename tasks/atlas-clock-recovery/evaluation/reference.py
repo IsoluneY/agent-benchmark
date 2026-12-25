@@ -7,12 +7,28 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 
-ZONE = timezone(timedelta(hours=8))
 COLUMNS = ["day", "parcel", "lane", "proof", "cents"]
 
 
 def time(text):
-    return datetime.fromisoformat(text).astimezone(ZONE)
+    return datetime.fromisoformat(text).astimezone(timezone.utc)
+
+
+def station(utc, settings):
+    offset = max((v for v in settings["station_offsets"] if time(v["from"])<=utc),
+                 key=lambda v:time(v["from"]))["minutes"]
+    return utc.astimezone(timezone(timedelta(minutes=offset)))
+
+
+def service_day(at, settings):
+    # A repeated clock label has two preimages. Only the first opens the shift.
+    wall = at.replace(hour=1, minute=30, second=0, microsecond=0, tzinfo=None)
+    possible = []
+    for offset in settings["station_offsets"]:
+        value = wall.replace(tzinfo=timezone(timedelta(minutes=offset["minutes"])))
+        if station(value,settings).replace(tzinfo=None)==wall:
+            possible.append(value)
+    return (at.date()-timedelta(days=int(at<min(possible)))).isoformat()
 
 
 def table(path):
@@ -63,7 +79,7 @@ def recover(folder, settings):
         camera = image["camera"]
         raw_time = time(image["device_time"])
         offset = select(settings["clock_rules"],"camera",camera,raw_time)["seconds"]
-        image["at"] = at = raw_time + timedelta(seconds=offset)
+        image["at"] = at = station(raw_time + timedelta(seconds=offset),settings)
         image["lane"] = select(lanes,"camera",camera,at)["lane"]
         code = image["label"]
         while change := select(codes,"source",code,at):
@@ -83,7 +99,7 @@ def group(frames):
         yield current
 
 
-def rebuild(by_parcel):
+def rebuild(by_parcel,settings):
     passes, daily, eligible = [], {}, {}
     parcel_sets = defaultdict(set)
     for code,frames in by_parcel.items():
@@ -98,7 +114,7 @@ def rebuild(by_parcel):
                 state = verdicts.pop()
             else:
                 state = "AUTO" if clear else "CHECK"
-            day = (first["at"]-timedelta(hours=4)).date().isoformat()
+            day = service_day(first["at"],settings)
             item = dict(id=first["receipt"], parcel=code, day=day, entry=first["lane"],
                         exit=last["lane"], start=first["at"].isoformat(), end=last["at"].isoformat(),
                         frames=[f["receipt"] for f in run], decisions=[e["id"] for e,_ in decisions],
@@ -132,6 +148,15 @@ def settle(eligible,folder,settings):
         else:
             paid[code] = last["at"]
         desired[day,code] = (day,code,lane,proof,str(fee))
+    # Allocate the rounded discount only after selecting the final daily rows.
+    for day in {d for d,_ in desired if d >= "2026-11-01"}:
+        prices = {k:int(v[-1]) for k,v in desired.items() if k[0]==day and int(v[-1])}
+        rebate = (sum(prices.values())+5)//10
+        spare = rebate-sum(price//10 for price in prices.values())
+        rank = sorted(prices, key=lambda k:(-(prices[k]%10),eligible[k][0]["at"],k[1]))
+        for n,k in enumerate(rank):
+            net = prices[k]-prices[k]//10-int(n<spare)
+            desired[k] = desired[k][:-1]+(str(net),)
     for row in sorted(table(folder/"previous/receipts.csv"),key=lambda r:int(r["seq"])):
         if row["result"] != "OK" or time(row["received"]) > time(settings["cutoff"]):
             continue
@@ -154,7 +179,7 @@ def settle(eligible,folder,settings):
 def solve(work):
     folder = work/"inputs"
     settings = json.loads((folder/"calibration.json").read_text("utf8"))
-    desk,eligible = rebuild(recover(folder,settings))
+    desk,eligible = rebuild(recover(folder,settings),settings)
     partner,delta = settle(eligible,folder,settings)
     return desk,partner,delta
 

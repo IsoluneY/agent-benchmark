@@ -1,8 +1,8 @@
 {
   "id": "atlas-map-stitch",
-  "revision": 1,
-  "title": "展馆巡检车地图拼接与转弯验收",
-  "deliverable": "JSON 配准、栅格与路线",
-  "tags": ["空间推理", "证据冲突", "灵敏度分析", "运动规划"],
-  "negative_check": "margins"
+  "revision": 2,
+  "title": "展馆巡检车多地图恢复与盲区决策",
+  "deliverable": "JSON 候选地图和按读卡反馈执行的策略集",
+  "tags": ["空间配准", "冲突证据", "不完全信息决策", "多目标规划", "策略验证"],
+  "negative_check": "causality"
 }

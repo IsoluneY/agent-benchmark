@@ -1,0 +1,24 @@
+<layout>
+  <screen form="inspection" name="status">
+    <use widget="assetCell" />
+    <use widget="pill" />
+    <use widget="reason" />
+    <line id="asset" bind="asset" />
+    <line id="status" bind="status" label="status" />
+    <line id="history" bind="origin.status" when="status" equals="hold" />
+    <repeat bind="items">
+      <use widget="pill" />
+      <line id="status" bind="status" when="../status" equals="status" />
+      <line id="description" bind="label" when="status" equals="hold" />
+      <repeat bind="notes">
+        <line bind="text" when="../../status" equals="ok" />
+        <line bind="../status" when="/status" equals="hold" />
+      </repeat>
+    </repeat>
+  </screen>
+  <screen form="handover" name="handover">
+    <use widget="pill" />
+    <line id="status" bind="status" when="inspection.status" equals="status" />
+    <line id="copy" bind="inspection.status" when="/status" equals="hold" />
+  </screen>
+</layout>

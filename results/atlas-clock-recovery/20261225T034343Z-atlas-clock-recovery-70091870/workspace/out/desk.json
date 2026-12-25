@@ -1,0 +1,537 @@
+{
+  "passes": [
+    {
+      "id": "F06",
+      "parcel": "P10",
+      "start": "2026-10-30T03:59:59-04:00",
+      "end": "2026-10-30T04:00:03-04:00",
+      "entry": "A",
+      "exit": "C",
+      "day": "2026-10-30",
+      "frames": [
+        "F06",
+        "F07",
+        "F08"
+      ],
+      "decisions": [
+        "V03"
+      ],
+      "state": "PASS"
+    },
+    {
+      "id": "F09",
+      "parcel": "P10",
+      "start": "2026-10-30T12:00:00+00:00",
+      "end": "2026-10-30T12:00:00+00:00",
+      "entry": "C",
+      "exit": "C",
+      "day": "2026-10-30",
+      "frames": [
+        "F09"
+      ],
+      "decisions": [],
+      "state": "AUTO"
+    },
+    {
+      "id": "F01",
+      "parcel": "P6006",
+      "start": "2026-10-30T23:59:58-04:00",
+      "end": "2026-10-31T00:00:02-04:00",
+      "entry": "A",
+      "exit": "C",
+      "day": "2026-10-30",
+      "frames": [
+        "F01",
+        "F02",
+        "F03"
+      ],
+      "decisions": [
+        "V01",
+        "V02"
+      ],
+      "state": "CONFLICT"
+    },
+    {
+      "id": "F20",
+      "parcel": "P901",
+      "start": "2026-10-30T23:59:58-04:00",
+      "end": "2026-10-30T23:59:58-04:00",
+      "entry": "A",
+      "exit": "A",
+      "day": "2026-10-30",
+      "frames": [
+        "F20"
+      ],
+      "decisions": [],
+      "state": "AUTO"
+    },
+    {
+      "id": "F22",
+      "parcel": "P900",
+      "start": "2026-10-31T00:00:00-04:00",
+      "end": "2026-10-31T00:00:01-04:00",
+      "entry": "C",
+      "exit": "B",
+      "day": "2026-10-30",
+      "frames": [
+        "F22",
+        "F21",
+        "F23"
+      ],
+      "decisions": [
+        "V18"
+      ],
+      "state": "PASS"
+    },
+    {
+      "id": "F04",
+      "parcel": "P6006",
+      "start": "2026-10-31T00:10:00-04:00",
+      "end": "2026-10-31T00:10:00-04:00",
+      "entry": "B",
+      "exit": "B",
+      "day": "2026-10-30",
+      "frames": [
+        "F04"
+      ],
+      "decisions": [],
+      "state": "AUTO"
+    },
+    {
+      "id": "F41",
+      "parcel": "Q8",
+      "start": "2026-10-31T01:14:00-04:00",
+      "end": "2026-10-31T01:14:00-04:00",
+      "entry": "C",
+      "exit": "C",
+      "day": "2026-10-30",
+      "frames": [
+        "F41"
+      ],
+      "decisions": [],
+      "state": "AUTO"
+    },
+    {
+      "id": "F18",
+      "parcel": "X2",
+      "start": "2026-10-31T03:59:57-04:00",
+      "end": "2026-10-31T03:59:59-04:00",
+      "entry": "A",
+      "exit": "B",
+      "day": "2026-10-31",
+      "frames": [
+        "F18",
+        "F14"
+      ],
+      "decisions": [],
+      "state": "CHECK"
+    },
+    {
+      "id": "F24",
+      "parcel": "D7",
+      "start": "2026-10-31T08:00:00+00:00",
+      "end": "2026-10-31T08:00:00+00:00",
+      "entry": "A",
+      "exit": "A",
+      "day": "2026-10-31",
+      "frames": [
+        "F24"
+      ],
+      "decisions": [
+        "V25"
+      ],
+      "state": "PASS"
+    },
+    {
+      "id": "F16",
+      "parcel": "X2",
+      "start": "2026-10-31T04:00:03-04:00",
+      "end": "2026-10-31T04:00:03-04:00",
+      "entry": "B",
+      "exit": "B",
+      "day": "2026-10-31",
+      "frames": [
+        "F16"
+      ],
+      "decisions": [
+        "V08"
+      ],
+      "state": "PASS"
+    },
+    {
+      "id": "F10",
+      "parcel": "P10",
+      "start": "2026-10-31T08:00:00-04:00",
+      "end": "2026-10-31T08:00:00-04:00",
+      "entry": "B",
+      "exit": "B",
+      "day": "2026-10-31",
+      "frames": [
+        "F10"
+      ],
+      "decisions": [],
+      "state": "AUTO"
+    },
+    {
+      "id": "F19",
+      "parcel": "X2",
+      "start": "2026-10-31T08:00:00-04:00",
+      "end": "2026-10-31T08:00:00-04:00",
+      "entry": "C",
+      "exit": "C",
+      "day": "2026-10-31",
+      "frames": [
+        "F19"
+      ],
+      "decisions": [
+        "V09"
+      ],
+      "state": "REJECT"
+    },
+    {
+      "id": "F05",
+      "parcel": "P6060",
+      "start": "2026-11-01T04:00:00+00:00",
+      "end": "2026-11-01T04:00:00+00:00",
+      "entry": "A",
+      "exit": "A",
+      "day": "2026-10-31",
+      "frames": [
+        "F05"
+      ],
+      "decisions": [],
+      "state": "AUTO"
+    },
+    {
+      "id": "F42",
+      "parcel": "AA1",
+      "start": "2026-11-01T01:29:59-04:00",
+      "end": "2026-11-01T01:30:01-04:00",
+      "entry": "B",
+      "exit": "A",
+      "day": "2026-10-31",
+      "frames": [
+        "F42",
+        "F43"
+      ],
+      "decisions": [],
+      "state": "AUTO"
+    },
+    {
+      "id": "F38",
+      "parcel": "Q8",
+      "start": "2026-11-01T01:59:57-04:00",
+      "end": "2026-11-01T06:00:01+00:00",
+      "entry": "B",
+      "exit": "C",
+      "day": "2026-11-01",
+      "frames": [
+        "F38",
+        "F39",
+        "F40"
+      ],
+      "decisions": [],
+      "state": "AUTO"
+    },
+    {
+      "id": "F45",
+      "parcel": "R8",
+      "start": "2026-11-01T00:59:58-05:00",
+      "end": "2026-11-01T00:59:58-05:00",
+      "entry": "A",
+      "exit": "A",
+      "day": "2026-11-01",
+      "frames": [
+        "F45"
+      ],
+      "decisions": [],
+      "state": "AUTO"
+    },
+    {
+      "id": "F46",
+      "parcel": "Z7",
+      "start": "2026-11-01T06:15:00+00:00",
+      "end": "2026-11-01T06:15:00+00:00",
+      "entry": "A",
+      "exit": "A",
+      "day": "2026-11-01",
+      "frames": [
+        "F46"
+      ],
+      "decisions": [],
+      "state": "AUTO"
+    },
+    {
+      "id": "F44",
+      "parcel": "AA1",
+      "start": "2026-11-01T01:29:59-05:00",
+      "end": "2026-11-01T01:29:59-05:00",
+      "entry": "C",
+      "exit": "C",
+      "day": "2026-11-01",
+      "frames": [
+        "F44"
+      ],
+      "decisions": [],
+      "state": "AUTO"
+    },
+    {
+      "id": "F28",
+      "parcel": "D7",
+      "start": "2026-11-01T08:59:58+00:00",
+      "end": "2026-11-01T04:00:00-05:00",
+      "entry": "C",
+      "exit": "B",
+      "day": "2026-11-01",
+      "frames": [
+        "F28",
+        "F29"
+      ],
+      "decisions": [
+        "V22"
+      ],
+      "state": "REJECT"
+    },
+    {
+      "id": "F11",
+      "parcel": "P10",
+      "start": "2026-11-01T03:59:59-05:00",
+      "end": "2026-11-01T03:59:59-05:00",
+      "entry": "A",
+      "exit": "A",
+      "day": "2026-11-01",
+      "frames": [
+        "F11"
+      ],
+      "decisions": [],
+      "state": "AUTO"
+    },
+    {
+      "id": "F30",
+      "parcel": "D7",
+      "start": "2026-11-01T04:00:05-05:00",
+      "end": "2026-11-01T04:00:05-05:00",
+      "entry": "A",
+      "exit": "A",
+      "day": "2026-11-01",
+      "frames": [
+        "F30"
+      ],
+      "decisions": [],
+      "state": "AUTO"
+    },
+    {
+      "id": "F36",
+      "parcel": "G",
+      "start": "2026-11-01T09:29:58+00:00",
+      "end": "2026-11-01T09:29:58+00:00",
+      "entry": "B",
+      "exit": "B",
+      "day": "2026-11-01",
+      "frames": [
+        "F36"
+      ],
+      "decisions": [],
+      "state": "AUTO"
+    },
+    {
+      "id": "F37",
+      "parcel": "G",
+      "start": "2026-11-01T04:32:02-05:00",
+      "end": "2026-11-01T04:32:02-05:00",
+      "entry": "B",
+      "exit": "B",
+      "day": "2026-11-01",
+      "frames": [
+        "F37"
+      ],
+      "decisions": [],
+      "state": "AUTO"
+    },
+    {
+      "id": "F25",
+      "parcel": "G",
+      "start": "2026-11-01T11:29:59-05:00",
+      "end": "2026-11-01T11:30:00-05:00",
+      "entry": "A",
+      "exit": "C",
+      "day": "2026-11-01",
+      "frames": [
+        "F25",
+        "F27",
+        "F26"
+      ],
+      "decisions": [
+        "V19",
+        "V20"
+      ],
+      "state": "PASS"
+    },
+    {
+      "id": "F12",
+      "parcel": "P10",
+      "start": "2026-11-01T13:00:00-05:00",
+      "end": "2026-11-01T13:00:00-05:00",
+      "entry": "B",
+      "exit": "B",
+      "day": "2026-11-01",
+      "frames": [
+        "F12"
+      ],
+      "decisions": [
+        "V04"
+      ],
+      "state": "REJECT"
+    },
+    {
+      "id": "F31",
+      "parcel": "U",
+      "start": "2026-11-01T23:59:59-05:00",
+      "end": "2026-11-02T00:00:02-05:00",
+      "entry": "B",
+      "exit": "C",
+      "day": "2026-11-01",
+      "frames": [
+        "F31",
+        "F32",
+        "F35"
+      ],
+      "decisions": [],
+      "state": "AUTO"
+    },
+    {
+      "id": "F34",
+      "parcel": "P10",
+      "start": "2026-11-02T00:59:57-05:00",
+      "end": "2026-11-02T00:59:57-05:00",
+      "entry": "A",
+      "exit": "A",
+      "day": "2026-11-01",
+      "frames": [
+        "F34"
+      ],
+      "decisions": [],
+      "state": "CHECK"
+    },
+    {
+      "id": "F47",
+      "parcel": "Q8",
+      "start": "2026-11-02T01:00:02-05:00",
+      "end": "2026-11-02T01:00:02-05:00",
+      "entry": "C",
+      "exit": "C",
+      "day": "2026-11-01",
+      "frames": [
+        "F47"
+      ],
+      "decisions": [],
+      "state": "AUTO"
+    },
+    {
+      "id": "F13",
+      "parcel": "P10",
+      "start": "2026-11-02T09:00:00+00:00",
+      "end": "2026-11-02T09:00:00+00:00",
+      "entry": "C",
+      "exit": "C",
+      "day": "2026-11-02",
+      "frames": [
+        "F13"
+      ],
+      "decisions": [],
+      "state": "AUTO"
+    }
+  ],
+  "daily": [
+    {
+      "day": "2026-10-30",
+      "lane": "A",
+      "seen": 3,
+      "passed": 2,
+      "pending": 1,
+      "rejected": 0,
+      "parcels": 2
+    },
+    {
+      "day": "2026-10-30",
+      "lane": "B",
+      "seen": 1,
+      "passed": 1,
+      "pending": 0,
+      "rejected": 0,
+      "parcels": 1
+    },
+    {
+      "day": "2026-10-30",
+      "lane": "C",
+      "seen": 3,
+      "passed": 3,
+      "pending": 0,
+      "rejected": 0,
+      "parcels": 3
+    },
+    {
+      "day": "2026-10-31",
+      "lane": "A",
+      "seen": 3,
+      "passed": 2,
+      "pending": 1,
+      "rejected": 0,
+      "parcels": 2
+    },
+    {
+      "day": "2026-10-31",
+      "lane": "B",
+      "seen": 3,
+      "passed": 3,
+      "pending": 0,
+      "rejected": 0,
+      "parcels": 3
+    },
+    {
+      "day": "2026-10-31",
+      "lane": "C",
+      "seen": 1,
+      "passed": 0,
+      "pending": 0,
+      "rejected": 1,
+      "parcels": 0
+    },
+    {
+      "day": "2026-11-01",
+      "lane": "A",
+      "seen": 6,
+      "passed": 5,
+      "pending": 1,
+      "rejected": 0,
+      "parcels": 5
+    },
+    {
+      "day": "2026-11-01",
+      "lane": "B",
+      "seen": 5,
+      "passed": 4,
+      "pending": 0,
+      "rejected": 1,
+      "parcels": 3
+    },
+    {
+      "day": "2026-11-01",
+      "lane": "C",
+      "seen": 3,
+      "passed": 2,
+      "pending": 0,
+      "rejected": 1,
+      "parcels": 2
+    },
+    {
+      "day": "2026-11-02",
+      "lane": "C",
+      "seen": 1,
+      "passed": 1,
+      "pending": 0,
+      "rejected": 0,
+      "parcels": 1
+    }
+  ]
+}

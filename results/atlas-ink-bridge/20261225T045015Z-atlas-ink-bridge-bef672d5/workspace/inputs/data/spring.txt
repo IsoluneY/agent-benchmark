@@ -1,0 +1,7 @@
+# Sample wall
+A1	paper	square
+A2	matte	ABCDEF
+B3	foil	B34710@85:c
+B4	frame	line:2
+C1	mark	cloud/1
+C2	pearl	F9F8EF/warm
