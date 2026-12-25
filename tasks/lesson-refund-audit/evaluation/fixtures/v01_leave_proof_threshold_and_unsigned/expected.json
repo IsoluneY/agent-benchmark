@@ -1,0 +1,57 @@
+{
+  "csv": {
+    "consumption.csv": [
+      {
+        "student_id": "LA-LEAVE",
+        "purchased_total_half": 10,
+        "used_purchased_half": 4,
+        "used_gift_half": 0,
+        "leave_deduct_half": 2,
+        "remaining_purchased_half": 6,
+        "remaining_gift_half": 4
+      },
+      {
+        "student_id": "LB-UNSIGNED",
+        "purchased_total_half": 6,
+        "used_purchased_half": 2,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 4,
+        "remaining_gift_half": 2
+      },
+      {
+        "student_id": "LC-TRIAL",
+        "purchased_total_half": 8,
+        "used_purchased_half": 0,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 8,
+        "remaining_gift_half": 0
+      }
+    ],
+    "refunds_approved.csv": [
+      {
+        "student_id": "LA-LEAVE",
+        "refund_before_penalty_cents": 6180,
+        "penalty_cents": 0,
+        "refund_cents": 6180
+      }
+    ],
+    "refunds_pending.csv": [
+      {
+        "student_id": "LB-UNSIGNED",
+        "refund_before_penalty_cents": 3800,
+        "penalty_cents": 0,
+        "refund_cents": 3800
+      }
+    ]
+  },
+  "json": {
+    "summary.json": {
+      "approved_count": 1,
+      "pending_count": 1,
+      "total_refund_cents": 6180,
+      "total_penalty_cents": 0
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "earned": 8,
+  "possible": 8,
+  "checks": [
+    {
+      "id": "inputs_preserved",
+      "passed": true,
+      "detail": "原始 inputs 文件集合与字节完全一致"
+    },
+    {
+      "id": "replay_dedup_order",
+      "passed": true,
+      "detail": "幂等去重、处理顺序、分类与带符号 adjustment 正确"
+    },
+    {
+      "id": "reversal_effects",
+      "passed": true,
+      "detail": "八类桥接金额包含 full/partial 撤回冲减且勾稽正确"
+    },
+    {
+      "id": "rejected_events",
+      "passed": true,
+      "detail": "无效撤回按处理顺序和原因优先级精确登记"
+    },
+    {
+      "id": "group_offsets_closing",
+      "passed": true,
+      "detail": "集团期初、撤回后对冲与 closing 正确"
+    },
+    {
+      "id": "summary_json",
+      "passed": true,
+      "detail": "summary 五键、严格整数类型与数值正确"
+    },
+    {
+      "id": "fact_corrections",
+      "passed": true,
+      "detail": "三处客观事实纠正值精确正确"
+    },
+    {
+      "id": "cross_artifact_consistency",
+      "passed": true,
+      "detail": "恰好 5 个文件，schema、桥接勾稽、rejected 与 summary 跨产物一致"
+    }
+  ]
+}

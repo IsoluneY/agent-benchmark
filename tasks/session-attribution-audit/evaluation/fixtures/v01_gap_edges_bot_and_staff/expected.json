@@ -1,0 +1,58 @@
+{
+  "csv": {
+    "sessions.csv": [
+      {
+        "session_id": "SA-GAP-S001",
+        "account_id": "SA-GAP",
+        "start_utc": "2026-11-10T00:00:00Z",
+        "end_utc": "2026-11-10T00:30:00Z",
+        "touch_count": 2,
+        "attributed_channel": "paid",
+        "billing_day": "2026-11-10"
+      },
+      {
+        "session_id": "SA-GAP-S002",
+        "account_id": "SA-GAP",
+        "start_utc": "2026-11-10T01:00:01Z",
+        "end_utc": "2026-11-10T01:00:01Z",
+        "touch_count": 1,
+        "attributed_channel": "organic",
+        "billing_day": "2026-11-10"
+      },
+      {
+        "session_id": "SD-TAG-S001",
+        "account_id": "SD-TAG",
+        "start_utc": "2026-11-10T00:00:00Z",
+        "end_utc": "2026-11-10T00:00:00Z",
+        "touch_count": 1,
+        "attributed_channel": "contest-ok",
+        "billing_day": "2026-11-10"
+      }
+    ],
+    "account_summary.csv": [
+      {
+        "account_id": "SA-GAP",
+        "session_count": 2,
+        "event_count": 3
+      },
+      {
+        "account_id": "SB-BOT",
+        "session_count": 0,
+        "event_count": 0
+      },
+      {
+        "account_id": "SD-TAG",
+        "session_count": 1,
+        "event_count": 1
+      }
+    ]
+  },
+  "json": {
+    "summary.json": {
+      "session_count": 3,
+      "account_count": 3,
+      "total_events": 4,
+      "max_session_events": 2
+    }
+  }
+}

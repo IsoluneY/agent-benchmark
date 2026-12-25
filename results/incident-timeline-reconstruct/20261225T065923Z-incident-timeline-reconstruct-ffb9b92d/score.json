@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "earned": 8,
+  "possible": 8,
+  "checks": [
+    {
+      "id": "inputs_preserved",
+      "passed": true,
+      "detail": "inputs 文件集合与字节完全保持原样"
+    },
+    {
+      "id": "fact_corrections",
+      "passed": true,
+      "detail": "corrections.csv 三处客观事实纠正值精确正确"
+    },
+    {
+      "id": "maintenance_filter",
+      "passed": true,
+      "detail": "维护窗口闭区间只剔 warning、保留 critical 生效，T0 与 alerts_clean 聚合正确"
+    },
+    {
+      "id": "timeline_points",
+      "passed": true,
+      "detail": "T0、根因部署、回滚、恢复确认四个 UTC 时间点精确正确"
+    },
+    {
+      "id": "mttr_and_root_cause",
+      "passed": true,
+      "detail": "根因部署 ID 正确，MTTR=4715 秒且与 T3-T0 自洽"
+    },
+    {
+      "id": "error_rate_and_level",
+      "passed": true,
+      "detail": "业务请求错误率 bp=100 与精确比值定级 P3 正确"
+    },
+    {
+      "id": "report_sync",
+      "passed": true,
+      "detail": "postmortem.md 固定标题、表头、4 行节点与 3 条键值行齐全且与 incident.json 一致"
+    },
+    {
+      "id": "cross_artifact_consistency",
+      "passed": true,
+      "detail": "out/ 文件集合精确，incident、alerts_clean、postmortem 跨产物自洽且与期望一致"
+    }
+  ]
+}

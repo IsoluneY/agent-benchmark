@@ -1,0 +1,13 @@
+{
+  "employee_count": 8,
+  "exception_count": 2,
+  "total_regular_min": 5638,
+  "total_ot15_min": 410,
+  "total_ot20_min": 9,
+  "total_ot30_min": 120,
+  "total_comp_used_min": 200,
+  "total_pay_cents": 1149951,
+  "total_night_allowance_cents": 20000,
+  "backfill_total_cost_cents": 115560,
+  "backfill_gap_count": 6
+}

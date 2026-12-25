@@ -1,0 +1,87 @@
+{
+  "verified": true,
+  "reference.py": {
+    "passed": true,
+    "earned": 7,
+    "possible": 7,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "inputs/ \u6587\u4ef6\u96c6\u5408\u4e0e\u5b57\u8282\u4fdd\u6301\u539f\u6837"
+      },
+      {
+        "id": "deliverable_schema",
+        "passed": true,
+        "detail": "\u56db\u6587\u4ef6\u96c6\u5408\u3001\u56db\u8f93\u51fa DSL \u4e0e CSV/JSON schema \u5168\u90e8\u5408\u6cd5"
+      },
+      {
+        "id": "policy_public_vectors",
+        "passed": true,
+        "detail": "\u516c\u5f00\u5411\u91cf \u5168\u90e8 60 \u4e2a\u56db\u5b57\u6bb5\u51b3\u7b56\u4e0e\u72ec\u7acb\u4e1a\u52a1\u590d\u7b97\u4e00\u81f4"
+      },
+      {
+        "id": "policy_hidden_vectors",
+        "passed": true,
+        "detail": "\u9690\u85cf\u5411\u91cf \u5168\u90e8 300 \u4e2a\u56db\u5b57\u6bb5\u51b3\u7b56\u4e0e\u72ec\u7acb\u4e1a\u52a1\u590d\u7b97\u4e00\u81f4"
+      },
+      {
+        "id": "change_log_status",
+        "passed": true,
+        "detail": "8 \u6761 A \u539f\u6587\u89c4\u5219\u72b6\u6001\u5168\u90e8\u6b63\u786e\u4e14 note \u975e\u7a7a"
+      },
+      {
+        "id": "fact_corrections",
+        "passed": true,
+        "detail": "3 \u5904\u5ba2\u89c2\u4e8b\u5b9e\u7ea0\u6b63\u503c\u7cbe\u786e\u6b63\u786e"
+      },
+      {
+        "id": "cross_artifact_consistency",
+        "passed": true,
+        "detail": "60 \u6761 test_results \u4e0e\u5019\u9009 policy \u5b9e\u8dd1\u7ed3\u679c\u5b8c\u5168\u4e00\u81f4"
+      }
+    ]
+  },
+  "negative.py": {
+    "passed": false,
+    "earned": 6,
+    "possible": 7,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "inputs/ \u6587\u4ef6\u96c6\u5408\u4e0e\u5b57\u8282\u4fdd\u6301\u539f\u6837"
+      },
+      {
+        "id": "deliverable_schema",
+        "passed": true,
+        "detail": "\u56db\u6587\u4ef6\u96c6\u5408\u3001\u56db\u8f93\u51fa DSL \u4e0e CSV/JSON schema \u5168\u90e8\u5408\u6cd5"
+      },
+      {
+        "id": "policy_public_vectors",
+        "passed": true,
+        "detail": "\u516c\u5f00\u5411\u91cf \u5168\u90e8 60 \u4e2a\u56db\u5b57\u6bb5\u51b3\u7b56\u4e0e\u72ec\u7acb\u4e1a\u52a1\u590d\u7b97\u4e00\u81f4"
+      },
+      {
+        "id": "policy_hidden_vectors",
+        "passed": true,
+        "detail": "\u9690\u85cf\u5411\u91cf \u5168\u90e8 300 \u4e2a\u56db\u5b57\u6bb5\u51b3\u7b56\u4e0e\u72ec\u7acb\u4e1a\u52a1\u590d\u7b97\u4e00\u81f4"
+      },
+      {
+        "id": "change_log_status",
+        "passed": true,
+        "detail": "8 \u6761 A \u539f\u6587\u89c4\u5219\u72b6\u6001\u5168\u90e8\u6b63\u786e\u4e14 note \u975e\u7a7a"
+      },
+      {
+        "id": "fact_corrections",
+        "passed": true,
+        "detail": "3 \u5904\u5ba2\u89c2\u4e8b\u5b9e\u7ea0\u6b63\u503c\u7cbe\u786e\u6b63\u786e"
+      },
+      {
+        "id": "cross_artifact_consistency",
+        "passed": false,
+        "detail": "case C001 \u7684 test_results \u4e0e policy \u5b9e\u8dd1\u8f93\u51fa\u4e0d\u4e00\u81f4"
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "earned": 8,
+  "possible": 8,
+  "checks": [
+    {
+      "id": "inputs_preserved",
+      "passed": true,
+      "detail": "inputs/ 文件集合与字节保持原样"
+    },
+    {
+      "id": "deliverable_schema",
+      "passed": true,
+      "detail": "交付文件集合、CSV 表头及 summary.json 键集合与类型合法"
+    },
+    {
+      "id": "excl_tax_and_qualification",
+      "passed": true,
+      "detail": "全部 250 行不含税报价与资格否决结论正确"
+    },
+    {
+      "id": "score_formula",
+      "passed": true,
+      "detail": "全部 total_score_cp 综合分（含被否决行 0）精确正确"
+    },
+    {
+      "id": "award_and_related",
+      "passed": true,
+      "detail": "中标人集合、关联回避及 rank 排序全部正确"
+    },
+    {
+      "id": "share_split",
+      "passed": true,
+      "detail": "各方向 share_pct 比例与份额合计正确"
+    },
+    {
+      "id": "fact_corrections",
+      "passed": true,
+      "detail": "N-01/N-02/N-03 三处纠正值精确正确"
+    },
+    {
+      "id": "summary_consistency",
+      "passed": true,
+      "detail": "summary.json 与期望及候选明细均一致"
+    }
+  ]
+}

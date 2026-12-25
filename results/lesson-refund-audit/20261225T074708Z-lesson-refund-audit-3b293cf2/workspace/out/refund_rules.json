@@ -1,0 +1,27 @@
+{
+  "dedup": {
+    "signed_preference": "teacher_signed_first",
+    "time_priority": "earliest",
+    "tiebreak": "checkin_id_min"
+  },
+  "normal_deduct_half": 2,
+  "leave": {
+    "advance_threshold_min": 240,
+    "temporary_deduct_half": 1,
+    "sick_requires_proof": true
+  },
+  "consumption_order": "purchased_then_gift",
+  "consumption_sequence": "checkin_time_then_id",
+  "service_fee_yuan_to_cents": 100,
+  "penalty": {
+    "threshold_numerator": 4,
+    "threshold_denominator": 5,
+    "strict": true,
+    "penalty_bp": 500
+  },
+  "refund_status_split": [
+    "approved",
+    "pending"
+  ],
+  "rounding": "half_up"
+}

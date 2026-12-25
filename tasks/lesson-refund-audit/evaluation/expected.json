@@ -1,0 +1,1671 @@
+{
+  "csv": {
+    "consumption.csv": [
+      {
+        "student_id": "S001",
+        "purchased_total_half": 50,
+        "used_purchased_half": 40,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 10,
+        "remaining_gift_half": 10
+      },
+      {
+        "student_id": "S002",
+        "purchased_total_half": 60,
+        "used_purchased_half": 5,
+        "used_gift_half": 0,
+        "leave_deduct_half": 5,
+        "remaining_purchased_half": 55,
+        "remaining_gift_half": 20
+      },
+      {
+        "student_id": "S003",
+        "purchased_total_half": 50,
+        "used_purchased_half": 41,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 9,
+        "remaining_gift_half": 10
+      },
+      {
+        "student_id": "S004",
+        "purchased_total_half": 100,
+        "used_purchased_half": 3,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 97,
+        "remaining_gift_half": 0
+      },
+      {
+        "student_id": "S005",
+        "purchased_total_half": 120,
+        "used_purchased_half": 15,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 105,
+        "remaining_gift_half": 20
+      },
+      {
+        "student_id": "S006",
+        "purchased_total_half": 50,
+        "used_purchased_half": 16,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 34,
+        "remaining_gift_half": 0
+      },
+      {
+        "student_id": "S007",
+        "purchased_total_half": 60,
+        "used_purchased_half": 11,
+        "used_gift_half": 0,
+        "leave_deduct_half": 3,
+        "remaining_purchased_half": 49,
+        "remaining_gift_half": 30
+      },
+      {
+        "student_id": "S008",
+        "purchased_total_half": 80,
+        "used_purchased_half": 7,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 73,
+        "remaining_gift_half": 20
+      },
+      {
+        "student_id": "S009",
+        "purchased_total_half": 100,
+        "used_purchased_half": 12,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 88,
+        "remaining_gift_half": 10
+      },
+      {
+        "student_id": "S010",
+        "purchased_total_half": 4,
+        "used_purchased_half": 4,
+        "used_gift_half": 5,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 0,
+        "remaining_gift_half": 15
+      },
+      {
+        "student_id": "S011",
+        "purchased_total_half": 50,
+        "used_purchased_half": 9,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 41,
+        "remaining_gift_half": 20
+      },
+      {
+        "student_id": "S012",
+        "purchased_total_half": 60,
+        "used_purchased_half": 7,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 53,
+        "remaining_gift_half": 10
+      },
+      {
+        "student_id": "S013",
+        "purchased_total_half": 80,
+        "used_purchased_half": 6,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 74,
+        "remaining_gift_half": 0
+      },
+      {
+        "student_id": "S014",
+        "purchased_total_half": 100,
+        "used_purchased_half": 10,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 90,
+        "remaining_gift_half": 0
+      },
+      {
+        "student_id": "S015",
+        "purchased_total_half": 120,
+        "used_purchased_half": 18,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 102,
+        "remaining_gift_half": 10
+      },
+      {
+        "student_id": "S016",
+        "purchased_total_half": 50,
+        "used_purchased_half": 16,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 34,
+        "remaining_gift_half": 30
+      },
+      {
+        "student_id": "S017",
+        "purchased_total_half": 60,
+        "used_purchased_half": 15,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 45,
+        "remaining_gift_half": 0
+      },
+      {
+        "student_id": "S018",
+        "purchased_total_half": 80,
+        "used_purchased_half": 16,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 64,
+        "remaining_gift_half": 20
+      },
+      {
+        "student_id": "S019",
+        "purchased_total_half": 100,
+        "used_purchased_half": 16,
+        "used_gift_half": 0,
+        "leave_deduct_half": 2,
+        "remaining_purchased_half": 84,
+        "remaining_gift_half": 0
+      },
+      {
+        "student_id": "S020",
+        "purchased_total_half": 120,
+        "used_purchased_half": 14,
+        "used_gift_half": 0,
+        "leave_deduct_half": 2,
+        "remaining_purchased_half": 106,
+        "remaining_gift_half": 10
+      },
+      {
+        "student_id": "S021",
+        "purchased_total_half": 50,
+        "used_purchased_half": 10,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 40,
+        "remaining_gift_half": 20
+      },
+      {
+        "student_id": "S022",
+        "purchased_total_half": 60,
+        "used_purchased_half": 22,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 38,
+        "remaining_gift_half": 0
+      },
+      {
+        "student_id": "S023",
+        "purchased_total_half": 80,
+        "used_purchased_half": 14,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 66,
+        "remaining_gift_half": 20
+      },
+      {
+        "student_id": "S024",
+        "purchased_total_half": 100,
+        "used_purchased_half": 3,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 97,
+        "remaining_gift_half": 30
+      },
+      {
+        "student_id": "S025",
+        "purchased_total_half": 120,
+        "used_purchased_half": 14,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 106,
+        "remaining_gift_half": 30
+      },
+      {
+        "student_id": "S026",
+        "purchased_total_half": 50,
+        "used_purchased_half": 5,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 45,
+        "remaining_gift_half": 30
+      },
+      {
+        "student_id": "S027",
+        "purchased_total_half": 60,
+        "used_purchased_half": 16,
+        "used_gift_half": 0,
+        "leave_deduct_half": 2,
+        "remaining_purchased_half": 44,
+        "remaining_gift_half": 0
+      },
+      {
+        "student_id": "S028",
+        "purchased_total_half": 80,
+        "used_purchased_half": 13,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 67,
+        "remaining_gift_half": 0
+      },
+      {
+        "student_id": "S029",
+        "purchased_total_half": 100,
+        "used_purchased_half": 6,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 94,
+        "remaining_gift_half": 0
+      },
+      {
+        "student_id": "S030",
+        "purchased_total_half": 120,
+        "used_purchased_half": 12,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 108,
+        "remaining_gift_half": 0
+      },
+      {
+        "student_id": "S031",
+        "purchased_total_half": 50,
+        "used_purchased_half": 10,
+        "used_gift_half": 0,
+        "leave_deduct_half": 2,
+        "remaining_purchased_half": 40,
+        "remaining_gift_half": 10
+      },
+      {
+        "student_id": "S032",
+        "purchased_total_half": 60,
+        "used_purchased_half": 20,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 40,
+        "remaining_gift_half": 20
+      },
+      {
+        "student_id": "S033",
+        "purchased_total_half": 80,
+        "used_purchased_half": 10,
+        "used_gift_half": 0,
+        "leave_deduct_half": 2,
+        "remaining_purchased_half": 70,
+        "remaining_gift_half": 0
+      },
+      {
+        "student_id": "S034",
+        "purchased_total_half": 100,
+        "used_purchased_half": 9,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 91,
+        "remaining_gift_half": 10
+      },
+      {
+        "student_id": "S035",
+        "purchased_total_half": 40,
+        "used_purchased_half": 36,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 4,
+        "remaining_gift_half": 0
+      },
+      {
+        "student_id": "S036",
+        "purchased_total_half": 50,
+        "used_purchased_half": 14,
+        "used_gift_half": 0,
+        "leave_deduct_half": 2,
+        "remaining_purchased_half": 36,
+        "remaining_gift_half": 20
+      },
+      {
+        "student_id": "S037",
+        "purchased_total_half": 60,
+        "used_purchased_half": 10,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 50,
+        "remaining_gift_half": 10
+      },
+      {
+        "student_id": "S038",
+        "purchased_total_half": 80,
+        "used_purchased_half": 12,
+        "used_gift_half": 0,
+        "leave_deduct_half": 2,
+        "remaining_purchased_half": 68,
+        "remaining_gift_half": 30
+      },
+      {
+        "student_id": "S039",
+        "purchased_total_half": 100,
+        "used_purchased_half": 10,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 90,
+        "remaining_gift_half": 20
+      },
+      {
+        "student_id": "S040",
+        "purchased_total_half": 120,
+        "used_purchased_half": 10,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 110,
+        "remaining_gift_half": 10
+      },
+      {
+        "student_id": "S041",
+        "purchased_total_half": 50,
+        "used_purchased_half": 7,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 43,
+        "remaining_gift_half": 0
+      },
+      {
+        "student_id": "S042",
+        "purchased_total_half": 60,
+        "used_purchased_half": 12,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 48,
+        "remaining_gift_half": 0
+      },
+      {
+        "student_id": "S043",
+        "purchased_total_half": 80,
+        "used_purchased_half": 6,
+        "used_gift_half": 0,
+        "leave_deduct_half": 4,
+        "remaining_purchased_half": 74,
+        "remaining_gift_half": 20
+      },
+      {
+        "student_id": "S044",
+        "purchased_total_half": 100,
+        "used_purchased_half": 14,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 86,
+        "remaining_gift_half": 0
+      },
+      {
+        "student_id": "S045",
+        "purchased_total_half": 120,
+        "used_purchased_half": 12,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 108,
+        "remaining_gift_half": 20
+      },
+      {
+        "student_id": "S046",
+        "purchased_total_half": 50,
+        "used_purchased_half": 13,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 37,
+        "remaining_gift_half": 20
+      },
+      {
+        "student_id": "S047",
+        "purchased_total_half": 60,
+        "used_purchased_half": 10,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 50,
+        "remaining_gift_half": 20
+      },
+      {
+        "student_id": "S048",
+        "purchased_total_half": 80,
+        "used_purchased_half": 13,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 67,
+        "remaining_gift_half": 0
+      },
+      {
+        "student_id": "S049",
+        "purchased_total_half": 100,
+        "used_purchased_half": 11,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 89,
+        "remaining_gift_half": 20
+      },
+      {
+        "student_id": "S050",
+        "purchased_total_half": 120,
+        "used_purchased_half": 15,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 105,
+        "remaining_gift_half": 0
+      },
+      {
+        "student_id": "S051",
+        "purchased_total_half": 50,
+        "used_purchased_half": 4,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 46,
+        "remaining_gift_half": 20
+      },
+      {
+        "student_id": "S052",
+        "purchased_total_half": 60,
+        "used_purchased_half": 11,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 49,
+        "remaining_gift_half": 20
+      },
+      {
+        "student_id": "S053",
+        "purchased_total_half": 80,
+        "used_purchased_half": 5,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 75,
+        "remaining_gift_half": 10
+      },
+      {
+        "student_id": "S054",
+        "purchased_total_half": 100,
+        "used_purchased_half": 10,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 90,
+        "remaining_gift_half": 10
+      },
+      {
+        "student_id": "S055",
+        "purchased_total_half": 120,
+        "used_purchased_half": 10,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 110,
+        "remaining_gift_half": 30
+      },
+      {
+        "student_id": "S056",
+        "purchased_total_half": 50,
+        "used_purchased_half": 10,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 40,
+        "remaining_gift_half": 0
+      },
+      {
+        "student_id": "S057",
+        "purchased_total_half": 60,
+        "used_purchased_half": 16,
+        "used_gift_half": 0,
+        "leave_deduct_half": 2,
+        "remaining_purchased_half": 44,
+        "remaining_gift_half": 0
+      },
+      {
+        "student_id": "S058",
+        "purchased_total_half": 80,
+        "used_purchased_half": 12,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 68,
+        "remaining_gift_half": 10
+      },
+      {
+        "student_id": "S059",
+        "purchased_total_half": 100,
+        "used_purchased_half": 9,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 91,
+        "remaining_gift_half": 30
+      },
+      {
+        "student_id": "S060",
+        "purchased_total_half": 120,
+        "used_purchased_half": 15,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 105,
+        "remaining_gift_half": 20
+      },
+      {
+        "student_id": "S061",
+        "purchased_total_half": 50,
+        "used_purchased_half": 10,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 40,
+        "remaining_gift_half": 30
+      },
+      {
+        "student_id": "S062",
+        "purchased_total_half": 60,
+        "used_purchased_half": 10,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 50,
+        "remaining_gift_half": 30
+      },
+      {
+        "student_id": "S063",
+        "purchased_total_half": 80,
+        "used_purchased_half": 10,
+        "used_gift_half": 0,
+        "leave_deduct_half": 2,
+        "remaining_purchased_half": 70,
+        "remaining_gift_half": 30
+      },
+      {
+        "student_id": "S064",
+        "purchased_total_half": 100,
+        "used_purchased_half": 12,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 88,
+        "remaining_gift_half": 30
+      },
+      {
+        "student_id": "S065",
+        "purchased_total_half": 120,
+        "used_purchased_half": 9,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 111,
+        "remaining_gift_half": 0
+      },
+      {
+        "student_id": "S066",
+        "purchased_total_half": 50,
+        "used_purchased_half": 10,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 40,
+        "remaining_gift_half": 30
+      },
+      {
+        "student_id": "S067",
+        "purchased_total_half": 60,
+        "used_purchased_half": 6,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 54,
+        "remaining_gift_half": 10
+      },
+      {
+        "student_id": "S068",
+        "purchased_total_half": 80,
+        "used_purchased_half": 16,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 64,
+        "remaining_gift_half": 0
+      },
+      {
+        "student_id": "S069",
+        "purchased_total_half": 100,
+        "used_purchased_half": 12,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 88,
+        "remaining_gift_half": 30
+      },
+      {
+        "student_id": "S070",
+        "purchased_total_half": 120,
+        "used_purchased_half": 8,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 112,
+        "remaining_gift_half": 20
+      },
+      {
+        "student_id": "S071",
+        "purchased_total_half": 50,
+        "used_purchased_half": 15,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 35,
+        "remaining_gift_half": 10
+      },
+      {
+        "student_id": "S072",
+        "purchased_total_half": 60,
+        "used_purchased_half": 16,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 44,
+        "remaining_gift_half": 30
+      },
+      {
+        "student_id": "S073",
+        "purchased_total_half": 80,
+        "used_purchased_half": 10,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 70,
+        "remaining_gift_half": 0
+      },
+      {
+        "student_id": "S074",
+        "purchased_total_half": 100,
+        "used_purchased_half": 7,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 93,
+        "remaining_gift_half": 0
+      },
+      {
+        "student_id": "S075",
+        "purchased_total_half": 120,
+        "used_purchased_half": 11,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 109,
+        "remaining_gift_half": 30
+      },
+      {
+        "student_id": "S076",
+        "purchased_total_half": 50,
+        "used_purchased_half": 9,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 41,
+        "remaining_gift_half": 20
+      },
+      {
+        "student_id": "S077",
+        "purchased_total_half": 60,
+        "used_purchased_half": 11,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 49,
+        "remaining_gift_half": 0
+      },
+      {
+        "student_id": "S078",
+        "purchased_total_half": 80,
+        "used_purchased_half": 16,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 64,
+        "remaining_gift_half": 0
+      },
+      {
+        "student_id": "S079",
+        "purchased_total_half": 100,
+        "used_purchased_half": 10,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 90,
+        "remaining_gift_half": 30
+      },
+      {
+        "student_id": "S080",
+        "purchased_total_half": 120,
+        "used_purchased_half": 8,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 112,
+        "remaining_gift_half": 10
+      },
+      {
+        "student_id": "S081",
+        "purchased_total_half": 50,
+        "used_purchased_half": 9,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 41,
+        "remaining_gift_half": 20
+      },
+      {
+        "student_id": "S082",
+        "purchased_total_half": 60,
+        "used_purchased_half": 5,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 55,
+        "remaining_gift_half": 20
+      },
+      {
+        "student_id": "S083",
+        "purchased_total_half": 80,
+        "used_purchased_half": 12,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 68,
+        "remaining_gift_half": 20
+      },
+      {
+        "student_id": "S084",
+        "purchased_total_half": 100,
+        "used_purchased_half": 15,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 85,
+        "remaining_gift_half": 0
+      },
+      {
+        "student_id": "S085",
+        "purchased_total_half": 120,
+        "used_purchased_half": 14,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 106,
+        "remaining_gift_half": 10
+      },
+      {
+        "student_id": "S086",
+        "purchased_total_half": 50,
+        "used_purchased_half": 16,
+        "used_gift_half": 0,
+        "leave_deduct_half": 2,
+        "remaining_purchased_half": 34,
+        "remaining_gift_half": 30
+      },
+      {
+        "student_id": "S087",
+        "purchased_total_half": 60,
+        "used_purchased_half": 6,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 54,
+        "remaining_gift_half": 0
+      },
+      {
+        "student_id": "S088",
+        "purchased_total_half": 80,
+        "used_purchased_half": 12,
+        "used_gift_half": 0,
+        "leave_deduct_half": 2,
+        "remaining_purchased_half": 68,
+        "remaining_gift_half": 20
+      },
+      {
+        "student_id": "S089",
+        "purchased_total_half": 100,
+        "used_purchased_half": 18,
+        "used_gift_half": 0,
+        "leave_deduct_half": 2,
+        "remaining_purchased_half": 82,
+        "remaining_gift_half": 20
+      },
+      {
+        "student_id": "S090",
+        "purchased_total_half": 120,
+        "used_purchased_half": 10,
+        "used_gift_half": 0,
+        "leave_deduct_half": 2,
+        "remaining_purchased_half": 110,
+        "remaining_gift_half": 10
+      },
+      {
+        "student_id": "S091",
+        "purchased_total_half": 50,
+        "used_purchased_half": 8,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 42,
+        "remaining_gift_half": 10
+      },
+      {
+        "student_id": "S092",
+        "purchased_total_half": 60,
+        "used_purchased_half": 10,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 50,
+        "remaining_gift_half": 20
+      },
+      {
+        "student_id": "S093",
+        "purchased_total_half": 80,
+        "used_purchased_half": 13,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 67,
+        "remaining_gift_half": 0
+      },
+      {
+        "student_id": "S094",
+        "purchased_total_half": 100,
+        "used_purchased_half": 5,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 95,
+        "remaining_gift_half": 20
+      },
+      {
+        "student_id": "S095",
+        "purchased_total_half": 120,
+        "used_purchased_half": 8,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 112,
+        "remaining_gift_half": 20
+      },
+      {
+        "student_id": "S096",
+        "purchased_total_half": 50,
+        "used_purchased_half": 11,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 39,
+        "remaining_gift_half": 30
+      },
+      {
+        "student_id": "S097",
+        "purchased_total_half": 60,
+        "used_purchased_half": 13,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 47,
+        "remaining_gift_half": 10
+      },
+      {
+        "student_id": "S098",
+        "purchased_total_half": 80,
+        "used_purchased_half": 12,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 68,
+        "remaining_gift_half": 30
+      },
+      {
+        "student_id": "S099",
+        "purchased_total_half": 100,
+        "used_purchased_half": 20,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 80,
+        "remaining_gift_half": 0
+      },
+      {
+        "student_id": "S100",
+        "purchased_total_half": 120,
+        "used_purchased_half": 9,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 111,
+        "remaining_gift_half": 20
+      },
+      {
+        "student_id": "S101",
+        "purchased_total_half": 50,
+        "used_purchased_half": 6,
+        "used_gift_half": 0,
+        "leave_deduct_half": 2,
+        "remaining_purchased_half": 44,
+        "remaining_gift_half": 30
+      },
+      {
+        "student_id": "S102",
+        "purchased_total_half": 60,
+        "used_purchased_half": 8,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 52,
+        "remaining_gift_half": 10
+      },
+      {
+        "student_id": "S103",
+        "purchased_total_half": 80,
+        "used_purchased_half": 13,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 67,
+        "remaining_gift_half": 0
+      },
+      {
+        "student_id": "S104",
+        "purchased_total_half": 100,
+        "used_purchased_half": 10,
+        "used_gift_half": 0,
+        "leave_deduct_half": 2,
+        "remaining_purchased_half": 90,
+        "remaining_gift_half": 0
+      },
+      {
+        "student_id": "S105",
+        "purchased_total_half": 120,
+        "used_purchased_half": 12,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 108,
+        "remaining_gift_half": 0
+      },
+      {
+        "student_id": "S106",
+        "purchased_total_half": 50,
+        "used_purchased_half": 11,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 39,
+        "remaining_gift_half": 30
+      },
+      {
+        "student_id": "S107",
+        "purchased_total_half": 60,
+        "used_purchased_half": 17,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 43,
+        "remaining_gift_half": 20
+      },
+      {
+        "student_id": "S108",
+        "purchased_total_half": 80,
+        "used_purchased_half": 19,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 61,
+        "remaining_gift_half": 0
+      },
+      {
+        "student_id": "S109",
+        "purchased_total_half": 100,
+        "used_purchased_half": 20,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 80,
+        "remaining_gift_half": 30
+      },
+      {
+        "student_id": "S110",
+        "purchased_total_half": 120,
+        "used_purchased_half": 14,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 106,
+        "remaining_gift_half": 10
+      },
+      {
+        "student_id": "S111",
+        "purchased_total_half": 50,
+        "used_purchased_half": 14,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 36,
+        "remaining_gift_half": 10
+      },
+      {
+        "student_id": "S112",
+        "purchased_total_half": 60,
+        "used_purchased_half": 8,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 52,
+        "remaining_gift_half": 30
+      },
+      {
+        "student_id": "S113",
+        "purchased_total_half": 80,
+        "used_purchased_half": 18,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 62,
+        "remaining_gift_half": 30
+      },
+      {
+        "student_id": "S114",
+        "purchased_total_half": 100,
+        "used_purchased_half": 8,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 92,
+        "remaining_gift_half": 10
+      },
+      {
+        "student_id": "S115",
+        "purchased_total_half": 120,
+        "used_purchased_half": 9,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 111,
+        "remaining_gift_half": 30
+      },
+      {
+        "student_id": "S116",
+        "purchased_total_half": 50,
+        "used_purchased_half": 10,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 40,
+        "remaining_gift_half": 10
+      },
+      {
+        "student_id": "S117",
+        "purchased_total_half": 60,
+        "used_purchased_half": 10,
+        "used_gift_half": 0,
+        "leave_deduct_half": 2,
+        "remaining_purchased_half": 50,
+        "remaining_gift_half": 30
+      },
+      {
+        "student_id": "S118",
+        "purchased_total_half": 80,
+        "used_purchased_half": 8,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 72,
+        "remaining_gift_half": 30
+      },
+      {
+        "student_id": "S119",
+        "purchased_total_half": 100,
+        "used_purchased_half": 9,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 91,
+        "remaining_gift_half": 0
+      },
+      {
+        "student_id": "S120",
+        "purchased_total_half": 120,
+        "used_purchased_half": 11,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 109,
+        "remaining_gift_half": 20
+      }
+    ],
+    "refunds_approved.csv": [
+      {
+        "student_id": "S001",
+        "refund_before_penalty_cents": 62420,
+        "penalty_cents": 0,
+        "refund_cents": 62420
+      },
+      {
+        "student_id": "S002",
+        "refund_before_penalty_cents": 293425,
+        "penalty_cents": 0,
+        "refund_cents": 293425
+      },
+      {
+        "student_id": "S003",
+        "refund_before_penalty_cents": 65700,
+        "penalty_cents": 3285,
+        "refund_cents": 62415
+      },
+      {
+        "student_id": "S004",
+        "refund_before_penalty_cents": 739625,
+        "penalty_cents": 0,
+        "refund_cents": 739625
+      },
+      {
+        "student_id": "S005",
+        "refund_before_penalty_cents": 683760,
+        "penalty_cents": 0,
+        "refund_cents": 683760
+      },
+      {
+        "student_id": "S006",
+        "refund_before_penalty_cents": 271320,
+        "penalty_cents": 0,
+        "refund_cents": 271320
+      },
+      {
+        "student_id": "S007",
+        "refund_before_penalty_cents": 341775,
+        "penalty_cents": 0,
+        "refund_cents": 341775
+      },
+      {
+        "student_id": "S008",
+        "refund_before_penalty_cents": 675615,
+        "penalty_cents": 0,
+        "refund_cents": 675615
+      },
+      {
+        "student_id": "S009",
+        "refund_before_penalty_cents": 490776,
+        "penalty_cents": 0,
+        "refund_cents": 490776
+      },
+      {
+        "student_id": "S010",
+        "refund_before_penalty_cents": 0,
+        "penalty_cents": 0,
+        "refund_cents": 0
+      },
+      {
+        "student_id": "S011",
+        "refund_before_penalty_cents": 575271,
+        "penalty_cents": 0,
+        "refund_cents": 575271
+      },
+      {
+        "student_id": "S012",
+        "refund_before_penalty_cents": 412075,
+        "penalty_cents": 0,
+        "refund_cents": 412075
+      },
+      {
+        "student_id": "S013",
+        "refund_before_penalty_cents": 232360,
+        "penalty_cents": 0,
+        "refund_cents": 232360
+      },
+      {
+        "student_id": "S014",
+        "refund_before_penalty_cents": 487440,
+        "penalty_cents": 0,
+        "refund_cents": 487440
+      },
+      {
+        "student_id": "S015",
+        "refund_before_penalty_cents": 661470,
+        "penalty_cents": 0,
+        "refund_cents": 661470
+      },
+      {
+        "student_id": "S016",
+        "refund_before_penalty_cents": 303110,
+        "penalty_cents": 0,
+        "refund_cents": 303110
+      },
+      {
+        "student_id": "S017",
+        "refund_before_penalty_cents": 482670,
+        "penalty_cents": 0,
+        "refund_cents": 482670
+      },
+      {
+        "student_id": "S018",
+        "refund_before_penalty_cents": 203392,
+        "penalty_cents": 0,
+        "refund_cents": 203392
+      },
+      {
+        "student_id": "S019",
+        "refund_before_penalty_cents": 611940,
+        "penalty_cents": 0,
+        "refund_cents": 611940
+      },
+      {
+        "student_id": "S020",
+        "refund_before_penalty_cents": 371212,
+        "penalty_cents": 0,
+        "refund_cents": 371212
+      },
+      {
+        "student_id": "S021",
+        "refund_before_penalty_cents": 404080,
+        "penalty_cents": 0,
+        "refund_cents": 404080
+      },
+      {
+        "student_id": "S022",
+        "refund_before_penalty_cents": 203946,
+        "penalty_cents": 0,
+        "refund_cents": 203946
+      },
+      {
+        "student_id": "S023",
+        "refund_before_penalty_cents": 368544,
+        "penalty_cents": 0,
+        "refund_cents": 368544
+      },
+      {
+        "student_id": "S024",
+        "refund_before_penalty_cents": 440574,
+        "penalty_cents": 0,
+        "refund_cents": 440574
+      },
+      {
+        "student_id": "S025",
+        "refund_before_penalty_cents": 210622,
+        "penalty_cents": 0,
+        "refund_cents": 210622
+      },
+      {
+        "student_id": "S026",
+        "refund_before_penalty_cents": 350100,
+        "penalty_cents": 0,
+        "refund_cents": 350100
+      },
+      {
+        "student_id": "S027",
+        "refund_before_penalty_cents": 271964,
+        "penalty_cents": 0,
+        "refund_cents": 271964
+      },
+      {
+        "student_id": "S028",
+        "refund_before_penalty_cents": 529300,
+        "penalty_cents": 0,
+        "refund_cents": 529300
+      },
+      {
+        "student_id": "S029",
+        "refund_before_penalty_cents": 729346,
+        "penalty_cents": 0,
+        "refund_cents": 729346
+      },
+      {
+        "student_id": "S030",
+        "refund_before_penalty_cents": 521208,
+        "penalty_cents": 0,
+        "refund_cents": 521208
+      },
+      {
+        "student_id": "S031",
+        "refund_before_penalty_cents": 324200,
+        "penalty_cents": 0,
+        "refund_cents": 324200
+      },
+      {
+        "student_id": "S032",
+        "refund_before_penalty_cents": 183600,
+        "penalty_cents": 0,
+        "refund_cents": 183600
+      },
+      {
+        "student_id": "S061",
+        "refund_before_penalty_cents": 367880,
+        "penalty_cents": 0,
+        "refund_cents": 367880
+      },
+      {
+        "student_id": "S062",
+        "refund_before_penalty_cents": 246350,
+        "penalty_cents": 0,
+        "refund_cents": 246350
+      },
+      {
+        "student_id": "S069",
+        "refund_before_penalty_cents": 313720,
+        "penalty_cents": 0,
+        "refund_cents": 313720
+      },
+      {
+        "student_id": "S075",
+        "refund_before_penalty_cents": 479273,
+        "penalty_cents": 0,
+        "refund_cents": 479273
+      },
+      {
+        "student_id": "S082",
+        "refund_before_penalty_cents": 526075,
+        "penalty_cents": 0,
+        "refund_cents": 526075
+      },
+      {
+        "student_id": "S083",
+        "refund_before_penalty_cents": 257312,
+        "penalty_cents": 0,
+        "refund_cents": 257312
+      },
+      {
+        "student_id": "S090",
+        "refund_before_penalty_cents": 551870,
+        "penalty_cents": 0,
+        "refund_cents": 551870
+      },
+      {
+        "student_id": "S091",
+        "refund_before_penalty_cents": 613830,
+        "penalty_cents": 0,
+        "refund_cents": 613830
+      },
+      {
+        "student_id": "S114",
+        "refund_before_penalty_cents": 435620,
+        "penalty_cents": 0,
+        "refund_cents": 435620
+      },
+      {
+        "student_id": "S115",
+        "refund_before_penalty_cents": 581418,
+        "penalty_cents": 0,
+        "refund_cents": 581418
+      }
+    ],
+    "refunds_pending.csv": [
+      {
+        "student_id": "S033",
+        "refund_before_penalty_cents": 399140,
+        "penalty_cents": 0,
+        "refund_cents": 399140
+      },
+      {
+        "student_id": "S034",
+        "refund_before_penalty_cents": 678769,
+        "penalty_cents": 0,
+        "refund_cents": 678769
+      },
+      {
+        "student_id": "S035",
+        "refund_before_penalty_cents": 29200,
+        "penalty_cents": 1460,
+        "refund_cents": 27740
+      },
+      {
+        "student_id": "S036",
+        "refund_before_penalty_cents": 341568,
+        "penalty_cents": 0,
+        "refund_cents": 341568
+      },
+      {
+        "student_id": "S037",
+        "refund_before_penalty_cents": 464900,
+        "penalty_cents": 0,
+        "refund_cents": 464900
+      },
+      {
+        "student_id": "S038",
+        "refund_before_penalty_cents": 623220,
+        "penalty_cents": 0,
+        "refund_cents": 623220
+      },
+      {
+        "student_id": "S039",
+        "refund_before_penalty_cents": 598500,
+        "penalty_cents": 0,
+        "refund_cents": 598500
+      },
+      {
+        "student_id": "S040",
+        "refund_before_penalty_cents": 651310,
+        "penalty_cents": 0,
+        "refund_cents": 651310
+      },
+      {
+        "student_id": "S041",
+        "refund_before_penalty_cents": 678368,
+        "penalty_cents": 0,
+        "refund_cents": 678368
+      },
+      {
+        "student_id": "S042",
+        "refund_before_penalty_cents": 271920,
+        "penalty_cents": 0,
+        "refund_cents": 271920
+      },
+      {
+        "student_id": "S043",
+        "refund_before_penalty_cents": 584378,
+        "penalty_cents": 0,
+        "refund_cents": 584378
+      },
+      {
+        "student_id": "S044",
+        "refund_before_penalty_cents": 475924,
+        "penalty_cents": 0,
+        "refund_cents": 475924
+      },
+      {
+        "student_id": "S045",
+        "refund_before_penalty_cents": 553824,
+        "penalty_cents": 0,
+        "refund_cents": 553824
+      },
+      {
+        "student_id": "S046",
+        "refund_before_penalty_cents": 584452,
+        "penalty_cents": 0,
+        "refund_cents": 584452
+      },
+      {
+        "student_id": "S047",
+        "refund_before_penalty_cents": 619950,
+        "penalty_cents": 0,
+        "refund_cents": 619950
+      },
+      {
+        "student_id": "S048",
+        "refund_before_penalty_cents": 419085,
+        "penalty_cents": 0,
+        "refund_cents": 419085
+      },
+      {
+        "student_id": "S049",
+        "refund_before_penalty_cents": 321023,
+        "penalty_cents": 0,
+        "refund_cents": 321023
+      },
+      {
+        "student_id": "S050",
+        "refund_before_penalty_cents": 508830,
+        "penalty_cents": 0,
+        "refund_cents": 508830
+      },
+      {
+        "student_id": "S051",
+        "refund_before_penalty_cents": 724822,
+        "penalty_cents": 0,
+        "refund_cents": 724822
+      },
+      {
+        "student_id": "S052",
+        "refund_before_penalty_cents": 375536,
+        "penalty_cents": 0,
+        "refund_cents": 375536
+      },
+      {
+        "student_id": "S053",
+        "refund_before_penalty_cents": 481275,
+        "penalty_cents": 0,
+        "refund_cents": 481275
+      },
+      {
+        "student_id": "S054",
+        "refund_before_penalty_cents": 511470,
+        "penalty_cents": 0,
+        "refund_cents": 511470
+      },
+      {
+        "student_id": "S055",
+        "refund_before_penalty_cents": 633600,
+        "penalty_cents": 0,
+        "refund_cents": 633600
+      },
+      {
+        "student_id": "S056",
+        "refund_before_penalty_cents": 332880,
+        "penalty_cents": 0,
+        "refund_cents": 332880
+      },
+      {
+        "student_id": "S057",
+        "refund_before_penalty_cents": 482812,
+        "penalty_cents": 0,
+        "refund_cents": 482812
+      },
+      {
+        "student_id": "S058",
+        "refund_before_penalty_cents": 623628,
+        "penalty_cents": 0,
+        "refund_cents": 623628
+      },
+      {
+        "student_id": "S060",
+        "refund_before_penalty_cents": 227640,
+        "penalty_cents": 0,
+        "refund_cents": 227640
+      },
+      {
+        "student_id": "S070",
+        "refund_before_penalty_cents": 706832,
+        "penalty_cents": 0,
+        "refund_cents": 706832
+      },
+      {
+        "student_id": "S072",
+        "refund_before_penalty_cents": 524436,
+        "penalty_cents": 0,
+        "refund_cents": 524436
+      },
+      {
+        "student_id": "S077",
+        "refund_before_penalty_cents": 287581,
+        "penalty_cents": 0,
+        "refund_cents": 287581
+      },
+      {
+        "student_id": "S084",
+        "refund_before_penalty_cents": 256190,
+        "penalty_cents": 0,
+        "refund_cents": 256190
+      },
+      {
+        "student_id": "S087",
+        "refund_before_penalty_cents": 628020,
+        "penalty_cents": 0,
+        "refund_cents": 628020
+      },
+      {
+        "student_id": "S088",
+        "refund_before_penalty_cents": 685304,
+        "penalty_cents": 0,
+        "refund_cents": 685304
+      },
+      {
+        "student_id": "S092",
+        "refund_before_penalty_cents": 628050,
+        "penalty_cents": 0,
+        "refund_cents": 628050
+      },
+      {
+        "student_id": "S094",
+        "refund_before_penalty_cents": 359765,
+        "penalty_cents": 0,
+        "refund_cents": 359765
+      },
+      {
+        "student_id": "S097",
+        "refund_before_penalty_cents": 523956,
+        "penalty_cents": 0,
+        "refund_cents": 523956
+      },
+      {
+        "student_id": "S098",
+        "refund_before_penalty_cents": 661640,
+        "penalty_cents": 0,
+        "refund_cents": 661640
+      },
+      {
+        "student_id": "S101",
+        "refund_before_penalty_cents": 377124,
+        "penalty_cents": 0,
+        "refund_cents": 377124
+      },
+      {
+        "student_id": "S103",
+        "refund_before_penalty_cents": 678174,
+        "penalty_cents": 0,
+        "refund_cents": 678174
+      },
+      {
+        "student_id": "S109",
+        "refund_before_penalty_cents": 217760,
+        "penalty_cents": 0,
+        "refund_cents": 217760
+      },
+      {
+        "student_id": "S117",
+        "refund_before_penalty_cents": 231150,
+        "penalty_cents": 0,
+        "refund_cents": 231150
+      },
+      {
+        "student_id": "S119",
+        "refund_before_penalty_cents": 575939,
+        "penalty_cents": 0,
+        "refund_cents": 575939
+      }
+    ],
+    "corrections.csv": [
+      {
+        "ref_id": "N-01",
+        "corrected_value": "100"
+      },
+      {
+        "ref_id": "N-02",
+        "corrected_value": "500"
+      },
+      {
+        "ref_id": "N-03",
+        "corrected_value": "240"
+      }
+    ]
+  },
+  "json": {
+    "summary.json": {
+      "approved_count": 42,
+      "pending_count": 42,
+      "total_refund_cents": 16872903,
+      "total_penalty_cents": 3285
+    }
+  },
+  "sick_student_ids": [
+    "S001",
+    "S002",
+    "S004",
+    "S006",
+    "S007",
+    "S011",
+    "S012",
+    "S013",
+    "S014",
+    "S017",
+    "S019",
+    "S024",
+    "S025",
+    "S026",
+    "S030",
+    "S032",
+    "S036",
+    "S037",
+    "S038",
+    "S043",
+    "S046",
+    "S048",
+    "S052",
+    "S053",
+    "S054",
+    "S057",
+    "S060",
+    "S061",
+    "S063",
+    "S064",
+    "S067",
+    "S069",
+    "S070",
+    "S074",
+    "S075",
+    "S077",
+    "S079",
+    "S080",
+    "S082",
+    "S083",
+    "S085",
+    "S088",
+    "S090",
+    "S092",
+    "S094",
+    "S097",
+    "S098",
+    "S106",
+    "S110",
+    "S114",
+    "S117",
+    "S118",
+    "S119"
+  ]
+}

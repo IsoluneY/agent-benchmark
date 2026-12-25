@@ -1,0 +1,8 @@
+{
+  "id": "incident-timeline-reconstruct",
+  "revision": 2,
+  "title": "多时钟偏移对齐与故障时间线还原",
+  "deliverable": "时钟偏移JSON、事故时间线、CSV告警聚合、Markdown复盘报告及事实纠正表",
+  "tags": ["多时钟对齐", "稳健偏移估计", "区间边界", "复盘一致性"],
+  "negative_check": "clock_offsets"
+}

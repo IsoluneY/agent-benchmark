@@ -1,0 +1,11 @@
+{
+  "employee_count": 60,
+  "exception_count": 47,
+  "total_regular_min": 153137,
+  "total_ot15_min": 6935,
+  "total_ot20_min": 2181,
+  "total_ot30_min": 915,
+  "total_comp_used_min": 3570,
+  "total_pay_cents": 41821610,
+  "total_night_allowance_cents": 710000
+}

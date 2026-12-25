@@ -1,0 +1,64 @@
+{
+  "shift_usage": [
+    {
+      "shift_id": "SH-01",
+      "used_ambient": 70,
+      "used_chilled": 35,
+      "used_frozen": 40,
+      "remaining_ambient": 0,
+      "remaining_chilled": 0,
+      "remaining_frozen": 0
+    },
+    {
+      "shift_id": "SH-02",
+      "used_ambient": 70,
+      "used_chilled": 35,
+      "used_frozen": 40,
+      "remaining_ambient": 0,
+      "remaining_chilled": 0,
+      "remaining_frozen": 0
+    },
+    {
+      "shift_id": "SH-03",
+      "used_ambient": 60,
+      "used_chilled": 30,
+      "used_frozen": 40,
+      "remaining_ambient": 0,
+      "remaining_chilled": 0,
+      "remaining_frozen": 0
+    },
+    {
+      "shift_id": "SH-04",
+      "used_ambient": 80,
+      "used_chilled": 45,
+      "used_frozen": 50,
+      "remaining_ambient": 0,
+      "remaining_chilled": 0,
+      "remaining_frozen": 0
+    },
+    {
+      "shift_id": "SH-05",
+      "used_ambient": 80,
+      "used_chilled": 45,
+      "used_frozen": 7,
+      "remaining_ambient": 0,
+      "remaining_chilled": 0,
+      "remaining_frozen": 43
+    },
+    {
+      "shift_id": "SH-06",
+      "used_ambient": 53,
+      "used_chilled": 50,
+      "used_frozen": 0,
+      "remaining_ambient": 37,
+      "remaining_chilled": 0,
+      "remaining_frozen": 50
+    }
+  ],
+  "assigned_count": 830,
+  "unassigned_count": 170,
+  "unassigned_by_reason": {
+    "frozen": 83,
+    "no_capacity": 87
+  }
+}

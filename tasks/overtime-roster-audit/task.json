@@ -1,0 +1,8 @@
+{
+  "id": "overtime-roster-audit",
+  "revision": 2,
+  "title": "工时核算与最小成本补班全局优化",
+  "deliverable": "薪酬CSV、异常CSV、补班CSV、汇总JSON与事实纠错CSV",
+  "tags": ["全局约束优化", "分支限界", "工时核算", "事实纠错"],
+  "negative_check": "backfill_optimal_cost"
+}

@@ -1,0 +1,4 @@
+student_id,package_id,purchased_total_half,gift_total_half,paid_cents
+LA-LEAVE,LP-A,10,4,10000
+LB-UNSIGNED,LP-B,6,2,5000
+LC-TRIAL,LP-A,8,0,7000

@@ -1,0 +1,94 @@
+{
+  "mode": "live",
+  "task": {
+    "id": "arr-bridge-reconciliation",
+    "revision": 1,
+    "title": "SaaS 月度收入桥接报表核对",
+    "deliverable": "CSV桥接汇总与集团明细、JSON汇总、客观事实纠正表",
+    "tags": [
+      "收入桥接",
+      "多源规则合并",
+      "汇率与税额换算",
+      "数据勾稽"
+    ],
+    "negative_check": "category_bridge"
+  },
+  "started_at_utc": "2026-12-25T06:59:04+00:00",
+  "provider": "deepseek",
+  "api_model": "deepseek-flash",
+  "api_endpoint": "https://api.deepseek.com/chat/completions",
+  "model_resolution": "provider_alias",
+  "task_sha256": "c4792485211b007f1fba2b79553df3f6641625c4383bf12fd2c205a16526ad5f",
+  "pi_observed_version": "1.5.0",
+  "node": "v22.23.5",
+  "python": "3.12.16",
+  "platform": "Darwin",
+  "machine_architecture": "arm64",
+  "baseline": {
+    "pi_version": "1.5.0",
+    "model": "deepseek-v4.1-flash-1017",
+    "api_model": "deepseek-flash",
+    "context_window": 1000000,
+    "thinking": "high",
+    "max_output_tokens": 65536,
+    "max_requests": 128,
+    "timeout_seconds": 300,
+    "tools": [
+      "read",
+      "bash",
+      "edit",
+      "write"
+    ],
+    "windows_shell_tool": "powershell"
+  },
+  "cli_flags": [
+    "--print",
+    "--mode",
+    "json",
+    "--no-session",
+    "--no-extensions",
+    "--no-mcp",
+    "--no-skills",
+    "--no-prompt-templates",
+    "--no-context-files",
+    "--no-approve",
+    "--offline",
+    "--model",
+    "hw3/deepseek-v4.1-flash-1017",
+    "--thinking",
+    "high",
+    "--tools",
+    "read,bash,edit,write"
+  ],
+  "revision": {
+    "commit": "8762d797afa464a95a7c06e61e60d1e1e68edf36",
+    "working_tree_changed": false
+  },
+  "pi_model": {
+    "id": "deepseek-v4.1-flash-1017",
+    "name": "deepseek-v4.1-flash-1017",
+    "reasoning": true,
+    "input": [
+      "text"
+    ],
+    "contextWindow": 1000000,
+    "maxTokens": 65536,
+    "compat": {
+      "thinkingFormat": "deepseek",
+      "supportsDeveloperRole": false,
+      "requiresReasoningContentOnAssistantMessages": true,
+      "maxTokensField": "max_tokens",
+      "supportsStore": false,
+      "supportsStrictMode": false
+    }
+  },
+  "settings": {
+    "quietStartup": true,
+    "retry": {
+      "enabled": false
+    },
+    "compaction": {
+      "enabled": false
+    }
+  }
+}

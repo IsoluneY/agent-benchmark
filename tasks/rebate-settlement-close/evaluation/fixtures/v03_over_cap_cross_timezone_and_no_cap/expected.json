@@ -1,0 +1,69 @@
+{
+  "csv": {
+    "settlement.csv": [
+      {
+        "dealer_id": "RG-CAP",
+        "group_id": "RG-G",
+        "tier": "A",
+        "basis_cents": 400000000,
+        "rebate_before_cap_cents": 16000000,
+        "rebate_cents": 10000000,
+        "capped": "true"
+      },
+      {
+        "dealer_id": "RH-HIGH",
+        "group_id": "RG-H",
+        "tier": "C",
+        "basis_cents": 398400000,
+        "rebate_before_cap_cents": 15904000,
+        "rebate_cents": 15904000,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "RI-ZERO",
+        "group_id": "RG-I",
+        "tier": "B",
+        "basis_cents": 0,
+        "rebate_before_cap_cents": 0,
+        "rebate_cents": 0,
+        "capped": "false"
+      }
+    ],
+    "order_audit.csv": [
+      {
+        "order_id": "RG-END-UTC",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "RG-START-UTC",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 400000000
+      },
+      {
+        "order_id": "RH-1",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 400000000
+      },
+      {
+        "order_id": "RI-1",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 100
+      }
+    ]
+  },
+  "json": {
+    "summary.json": {
+      "dealer_count": 3,
+      "total_basis_cents": 798400000,
+      "total_rebate_cents": 25904000,
+      "capped_dealer_ids": [
+        "RG-CAP"
+      ]
+    }
+  }
+}

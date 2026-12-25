@@ -1,0 +1,58 @@
+{
+  "csv": {
+    "sessions.csv": [
+      {
+        "session_id": "SE-TIE-S001",
+        "account_id": "SE-TIE",
+        "start_utc": "2026-11-15T16:00:00Z",
+        "end_utc": "2026-11-15T16:00:00Z",
+        "touch_count": 2,
+        "attributed_channel": "organic",
+        "billing_day": "2026-11-16"
+      },
+      {
+        "session_id": "SF-FIRST-S001",
+        "account_id": "SF-FIRST",
+        "start_utc": "2026-11-15T15:59:59Z",
+        "end_utc": "2026-11-15T16:00:00Z",
+        "touch_count": 2,
+        "attributed_channel": "app",
+        "billing_day": "2026-11-15"
+      },
+      {
+        "session_id": "SG-NEXTDAY-S001",
+        "account_id": "SG-NEXTDAY",
+        "start_utc": "2026-11-15T16:00:00Z",
+        "end_utc": "2026-11-15T16:00:00Z",
+        "touch_count": 1,
+        "attributed_channel": "direct",
+        "billing_day": "2026-11-16"
+      }
+    ],
+    "account_summary.csv": [
+      {
+        "account_id": "SE-TIE",
+        "session_count": 1,
+        "event_count": 2
+      },
+      {
+        "account_id": "SF-FIRST",
+        "session_count": 1,
+        "event_count": 2
+      },
+      {
+        "account_id": "SG-NEXTDAY",
+        "session_count": 1,
+        "event_count": 1
+      }
+    ]
+  },
+  "json": {
+    "summary.json": {
+      "session_count": 3,
+      "account_count": 3,
+      "total_events": 5,
+      "max_session_events": 2
+    }
+  }
+}

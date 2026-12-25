@@ -1,0 +1,63 @@
+{
+  "csv": {
+    "consumption.csv": [
+      {
+        "student_id": "LD-EXACT80",
+        "purchased_total_half": 10,
+        "used_purchased_half": 8,
+        "used_gift_half": 0,
+        "leave_deduct_half": 0,
+        "remaining_purchased_half": 2,
+        "remaining_gift_half": 6
+      },
+      {
+        "student_id": "LE-OVER1",
+        "purchased_total_half": 10,
+        "used_purchased_half": 9,
+        "used_gift_half": 0,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 1,
+        "remaining_gift_half": 6
+      },
+      {
+        "student_id": "LF-MIDPOOL",
+        "purchased_total_half": 4,
+        "used_purchased_half": 4,
+        "used_gift_half": 3,
+        "leave_deduct_half": 1,
+        "remaining_purchased_half": 0,
+        "remaining_gift_half": 3
+      }
+    ],
+    "refunds_approved.csv": [
+      {
+        "student_id": "LD-EXACT80",
+        "refund_before_penalty_cents": 20000,
+        "penalty_cents": 0,
+        "refund_cents": 20000
+      },
+      {
+        "student_id": "LF-MIDPOOL",
+        "refund_before_penalty_cents": 0,
+        "penalty_cents": 0,
+        "refund_cents": 0
+      }
+    ],
+    "refunds_pending.csv": [
+      {
+        "student_id": "LE-OVER1",
+        "refund_before_penalty_cents": 10010,
+        "penalty_cents": 501,
+        "refund_cents": 9509
+      }
+    ]
+  },
+  "json": {
+    "summary.json": {
+      "approved_count": 2,
+      "pending_count": 1,
+      "total_refund_cents": 20000,
+      "total_penalty_cents": 0
+    }
+  }
+}

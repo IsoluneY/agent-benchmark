@@ -1,0 +1,66 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": true,
+    "earned": 8,
+    "possible": 8,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "inputs 文件集合与字节完全保持原样"
+      },
+      {
+        "id": "fact_corrections",
+        "passed": true,
+        "detail": "corrections.csv 三处客观事实纠正值精确正确"
+      },
+      {
+        "id": "findings_detection",
+        "passed": true,
+        "detail": "findings.csv 违规命中集合与严重度正确（共 39 行）"
+      },
+      {
+        "id": "waiver_rules",
+        "passed": true,
+        "detail": "普通违规特批匹配、有效期边界与豁免标记全部正确"
+      },
+      {
+        "id": "block_unwaivable",
+        "passed": true,
+        "detail": "全部 block 违规均 waived=false，unwaivable 合同集合正确（5 份）"
+      },
+      {
+        "id": "summary_counts",
+        "passed": true,
+        "detail": "summary.json 精确键、严格整数类型及各计数与期望一致"
+      },
+      {
+        "id": "cleared_contracts",
+        "passed": true,
+        "detail": "cleared_contracts.csv 合同集合正确（15 份）"
+      },
+      {
+        "id": "cross_artifact_consistency",
+        "passed": true,
+        "detail": "out/ 文件集合精确，findings、summary、cleared 三者内部自洽且与期望一致"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 3,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 12515,
+      "output": 2672,
+      "cacheRead": 18816,
+      "cacheWrite": 0
+    },
+    "usage_events": 3
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 10.075
+}

@@ -1,0 +1,282 @@
+{
+  "csv": {
+    "bridge.csv": [
+      {
+        "category": "adjustment",
+        "amount_cents": 602709
+      },
+      {
+        "category": "churn",
+        "amount_cents": 15702771
+      },
+      {
+        "category": "closing",
+        "amount_cents": 2849457691
+      },
+      {
+        "category": "contraction",
+        "amount_cents": 634785028
+      },
+      {
+        "category": "expansion",
+        "amount_cents": 565979687
+      },
+      {
+        "category": "new",
+        "amount_cents": 442374489
+      },
+      {
+        "category": "opening",
+        "amount_cents": 1748766396
+      },
+      {
+        "category": "winback",
+        "amount_cents": 742222209
+      }
+    ],
+    "group_bridge.csv": [
+      {
+        "group_id": "M01",
+        "opening_mrr_cents": 202073750,
+        "new_cents": 129824888,
+        "winback_cents": 155404851,
+        "expansion_cents": 139572739,
+        "contraction_cents": 180453811,
+        "churn_cents": 0,
+        "adjustment_cents": 0,
+        "closing_mrr_cents": 446422417
+      },
+      {
+        "group_id": "M02",
+        "opening_mrr_cents": 67807544,
+        "new_cents": 121184328,
+        "winback_cents": 101661075,
+        "expansion_cents": 60369767,
+        "contraction_cents": 107040631,
+        "churn_cents": 0,
+        "adjustment_cents": 0,
+        "closing_mrr_cents": 243982083
+      },
+      {
+        "group_id": "M03",
+        "opening_mrr_cents": 151248700,
+        "new_cents": 21739745,
+        "winback_cents": 78330552,
+        "expansion_cents": 49190355,
+        "contraction_cents": 15886054,
+        "churn_cents": 0,
+        "adjustment_cents": 0,
+        "closing_mrr_cents": 284623298
+      },
+      {
+        "group_id": "M04",
+        "opening_mrr_cents": 219165481,
+        "new_cents": 43539008,
+        "winback_cents": 65991101,
+        "expansion_cents": 68457451,
+        "contraction_cents": 134629378,
+        "churn_cents": 0,
+        "adjustment_cents": -363402,
+        "closing_mrr_cents": 262160261
+      },
+      {
+        "group_id": "M05",
+        "opening_mrr_cents": 222051908,
+        "new_cents": 0,
+        "winback_cents": 1174998,
+        "expansion_cents": 0,
+        "contraction_cents": 0,
+        "churn_cents": 14295834,
+        "adjustment_cents": 0,
+        "closing_mrr_cents": 208931072
+      },
+      {
+        "group_id": "M06",
+        "opening_mrr_cents": 92791607,
+        "new_cents": 14687502,
+        "winback_cents": 0,
+        "expansion_cents": 0,
+        "contraction_cents": 0,
+        "churn_cents": 0,
+        "adjustment_cents": 0,
+        "closing_mrr_cents": 107479109
+      },
+      {
+        "group_id": "M07",
+        "opening_mrr_cents": 82648715,
+        "new_cents": 1880000,
+        "winback_cents": 0,
+        "expansion_cents": 7520000,
+        "contraction_cents": 2820000,
+        "churn_cents": 0,
+        "adjustment_cents": 0,
+        "closing_mrr_cents": 89228715
+      },
+      {
+        "group_id": "M08",
+        "opening_mrr_cents": 161303511,
+        "new_cents": 10340000,
+        "winback_cents": 0,
+        "expansion_cents": 0,
+        "contraction_cents": 0,
+        "churn_cents": 0,
+        "adjustment_cents": 0,
+        "closing_mrr_cents": 171643511
+      },
+      {
+        "group_id": "M09",
+        "opening_mrr_cents": 61998209,
+        "new_cents": 61974179,
+        "winback_cents": 79605898,
+        "expansion_cents": 61075045,
+        "contraction_cents": 43595229,
+        "churn_cents": 0,
+        "adjustment_cents": 0,
+        "closing_mrr_cents": 221058102
+      },
+      {
+        "group_id": "M10",
+        "opening_mrr_cents": 224409139,
+        "new_cents": 31806796,
+        "winback_cents": 109311946,
+        "expansion_cents": 20628156,
+        "contraction_cents": 40477451,
+        "churn_cents": 0,
+        "adjustment_cents": 705000,
+        "closing_mrr_cents": 346383586
+      },
+      {
+        "group_id": "M11",
+        "opening_mrr_cents": 104480597,
+        "new_cents": 3494408,
+        "winback_cents": 29554323,
+        "expansion_cents": 41344390,
+        "contraction_cents": 20215834,
+        "churn_cents": 0,
+        "adjustment_cents": 0,
+        "closing_mrr_cents": 158657884
+      },
+      {
+        "group_id": "M12",
+        "opening_mrr_cents": 158787235,
+        "new_cents": 1903635,
+        "winback_cents": 39133847,
+        "expansion_cents": 53591407,
+        "contraction_cents": 65068268,
+        "churn_cents": 0,
+        "adjustment_cents": 0,
+        "closing_mrr_cents": 188347856
+      },
+      {
+        "group_id": "OLD04",
+        "opening_mrr_cents": 0,
+        "new_cents": 0,
+        "winback_cents": 82053618,
+        "expansion_cents": 64230377,
+        "contraction_cents": 24598372,
+        "churn_cents": 1406937,
+        "adjustment_cents": 261111,
+        "closing_mrr_cents": 120539797
+      }
+    ],
+    "rejected_events.csv": [
+      {
+        "event_id": "EV-BAD-COMP-REV",
+        "reason": "invalid_target_type"
+      },
+      {
+        "event_id": "EV-BAD-REV-REV",
+        "reason": "invalid_target_type"
+      },
+      {
+        "event_id": "EV-EARLY-REV",
+        "reason": "out_of_period_target"
+      },
+      {
+        "event_id": "EV-FUTURE-REV",
+        "reason": "out_of_period_target"
+      },
+      {
+        "event_id": "EV-HISTORY-REV",
+        "reason": "out_of_period_target"
+      },
+      {
+        "event_id": "EV-PART-REV3",
+        "reason": "amount_exceeds_remaining"
+      },
+      {
+        "event_id": "EV-UNKNOWN-REV",
+        "reason": "unknown_target"
+      }
+    ],
+    "corrections.csv": [
+      {
+        "ref_id": "N-01",
+        "corrected_value": "600"
+      },
+      {
+        "ref_id": "N-02",
+        "corrected_value": "72000"
+      },
+      {
+        "ref_id": "N-03",
+        "corrected_value": "3888000"
+      }
+    ]
+  },
+  "json": {
+    "summary.json": {
+      "group_count": 13,
+      "opening_mrr_cents": 1748766396,
+      "closing_mrr_cents": 2849457691,
+      "net_change_cents": 1100691295,
+      "rejected_count": 7
+    }
+  },
+  "diagnostics": {
+    "dedup_selected": {
+      "DUP-TIE": "EV-DUP-A",
+      "DUP-EARLIEST": "EV-RESEND-EARLY"
+    },
+    "ignored_duplicate_ids": [
+      "EV-DUP-B",
+      "EV-RESEND-LATE"
+    ],
+    "remaining_net_cents": {
+      "EV-PART-NEW": 0,
+      "EV-PART-UPGRADE": 2820000
+    },
+    "applied_reversals": [
+      {
+        "event_id": "EV-FULL-REV",
+        "target_event_id": "EV-FULL-NEW",
+        "amount_cents": 11280000,
+        "target_remaining_cents": 0
+      },
+      {
+        "event_id": "EV-PART-REV1",
+        "target_event_id": "EV-PART-NEW",
+        "amount_cents": 1880000,
+        "target_remaining_cents": 3760000
+      },
+      {
+        "event_id": "EV-PART-REV2",
+        "target_event_id": "EV-PART-NEW",
+        "amount_cents": 3760000,
+        "target_remaining_cents": 0
+      },
+      {
+        "event_id": "EV-PART-UPGRADE-REV",
+        "target_event_id": "EV-PART-UPGRADE",
+        "amount_cents": 1880000,
+        "target_remaining_cents": 2820000
+      },
+      {
+        "event_id": "EV-CANCEL-REV",
+        "target_event_id": "EV-HEDGE-CANCEL",
+        "amount_cents": 11280000,
+        "target_remaining_cents": 0
+      }
+    ]
+  }
+}

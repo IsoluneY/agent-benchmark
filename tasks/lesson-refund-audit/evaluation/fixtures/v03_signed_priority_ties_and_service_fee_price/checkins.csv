@@ -1,0 +1,8 @@
+checkin_id,student_id,lesson_id,checkin_time,lesson_type,teacher_signed,leave_advance_min,leave_type,proof_no
+LG-EARLY-UNSIGNED,LG-DEDUP,G1,2026-11-03T08:00:00+08:00,normal,false,0,,
+LG-LATE-SIGNED,LG-DEDUP,G1,2026-11-03T09:00:00+08:00,normal,true,0,,
+LG-TIE-A,LG-DEDUP,G2,2026-11-03T10:00:00+08:00,trial,true,0,,
+LG-TIE-Z,LG-DEDUP,G2,2026-11-03T10:00:00+08:00,normal,true,0,,
+LG-ALL-U1,LG-DEDUP,G3,2026-11-03T11:00:00+08:00,normal,false,0,,
+LG-ALL-U2,LG-DEDUP,G3,2026-11-03T12:00:00+08:00,normal,false,0,,
+LI-NORMAL,LI-PRICE,I1,2026-11-03T08:00:00+08:00,normal,true,0,,

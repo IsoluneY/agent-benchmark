@@ -1,0 +1,2305 @@
+{
+  "scores": {
+    "java": {
+      "S001": {
+        "price_excl_tax_cents": 12750000,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 9765,
+        "perf_cp": 9400,
+        "tech_cp": 9830,
+        "group": "GRP-java-CORE"
+      },
+      "S002": {
+        "price_excl_tax_cents": 12750000,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 9715,
+        "perf_cp": 9228,
+        "tech_cp": 9898,
+        "group": "GRP-java-CORE"
+      },
+      "S003": {
+        "price_excl_tax_cents": 12750000,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8985,
+        "perf_cp": 7142,
+        "tech_cp": 9899,
+        "group": "GRP-java-C2"
+      },
+      "S004": {
+        "price_excl_tax_cents": 14250000,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8044,
+        "perf_cp": 7200,
+        "tech_cp": 7000,
+        "group": "G-S004"
+      },
+      "S005": {
+        "price_excl_tax_cents": 13500000,
+        "qualified": "false",
+        "disqualify_reason": "cert_expired",
+        "total_score_cp": 0,
+        "perf_cp": 8000,
+        "tech_cp": 8000,
+        "group": "G-S005"
+      },
+      "S006": {
+        "price_excl_tax_cents": 14400000,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 7592,
+        "perf_cp": 6000,
+        "tech_cp": 7100,
+        "group": "G-S006"
+      },
+      "S007": {
+        "price_excl_tax_cents": 13800000,
+        "qualified": "false",
+        "disqualify_reason": "low_perf",
+        "total_score_cp": 0,
+        "perf_cp": 5999,
+        "tech_cp": 8500,
+        "group": "G-S007"
+      },
+      "S008": {
+        "price_excl_tax_cents": 15000000,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 7750,
+        "perf_cp": 7000,
+        "tech_cp": 7000,
+        "group": "G-S008"
+      },
+      "S009": {
+        "price_excl_tax_cents": 15000001,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7000,
+        "tech_cp": 7000,
+        "group": "G-S009"
+      },
+      "S010": {
+        "price_excl_tax_cents": 15500000,
+        "qualified": "false",
+        "disqualify_reason": "blacklisted",
+        "total_score_cp": 0,
+        "perf_cp": 9000,
+        "tech_cp": 9000,
+        "group": "G-S010"
+      },
+      "S011": {
+        "price_excl_tax_cents": 15500000,
+        "qualified": "false",
+        "disqualify_reason": "cert_expired",
+        "total_score_cp": 0,
+        "perf_cp": 5900,
+        "tech_cp": 9000,
+        "group": "G-S011"
+      },
+      "S012": {
+        "price_excl_tax_cents": 15500000,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 5900,
+        "tech_cp": 9000,
+        "group": "G-S012"
+      },
+      "S013": {
+        "price_excl_tax_cents": 6000000,
+        "qualified": "false",
+        "disqualify_reason": "blacklisted",
+        "total_score_cp": 0,
+        "perf_cp": 9800,
+        "tech_cp": 9900,
+        "group": "G-S013"
+      },
+      "S014": {
+        "price_excl_tax_cents": 13950000,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8090,
+        "perf_cp": 7100,
+        "tech_cp": 6900,
+        "group": "G-S014"
+      },
+      "S015": {
+        "price_excl_tax_cents": 13825013,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8011,
+        "perf_cp": 6800,
+        "tech_cp": 6800,
+        "group": "G-S015"
+      },
+      "S016": {
+        "price_excl_tax_cents": 15538539,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7062,
+        "tech_cp": 6779,
+        "group": "G-S016"
+      },
+      "S017": {
+        "price_excl_tax_cents": 14498787,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8268,
+        "perf_cp": 7804,
+        "tech_cp": 7596,
+        "group": "G-S017"
+      },
+      "S018": {
+        "price_excl_tax_cents": 15650105,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7082,
+        "tech_cp": 6346,
+        "group": "G-S018"
+      },
+      "S019": {
+        "price_excl_tax_cents": 14164812,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8261,
+        "perf_cp": 7905,
+        "tech_cp": 6625,
+        "group": "G-S019"
+      },
+      "S020": {
+        "price_excl_tax_cents": 16120704,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6899,
+        "tech_cp": 7653,
+        "group": "G-S020"
+      },
+      "S021": {
+        "price_excl_tax_cents": 16167269,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6371,
+        "tech_cp": 7334,
+        "group": "G-S021"
+      },
+      "S022": {
+        "price_excl_tax_cents": 13886977,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8084,
+        "perf_cp": 6664,
+        "tech_cp": 7742,
+        "group": "G-S022"
+      },
+      "S023": {
+        "price_excl_tax_cents": 14309515,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8020,
+        "perf_cp": 6870,
+        "tech_cp": 7736,
+        "group": "G-S023"
+      },
+      "S024": {
+        "price_excl_tax_cents": 14525664,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 7992,
+        "perf_cp": 7158,
+        "tech_cp": 7322,
+        "group": "G-S024"
+      },
+      "S025": {
+        "price_excl_tax_cents": 15445565,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7627,
+        "tech_cp": 7279,
+        "group": "G-S025"
+      },
+      "S026": {
+        "price_excl_tax_cents": 15454809,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7811,
+        "tech_cp": 7454,
+        "group": "G-S026"
+      },
+      "S027": {
+        "price_excl_tax_cents": 15602625,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7336,
+        "tech_cp": 7709,
+        "group": "G-S027"
+      },
+      "S028": {
+        "price_excl_tax_cents": 14507650,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 7869,
+        "perf_cp": 6864,
+        "tech_cp": 7149,
+        "group": "G-S028"
+      },
+      "S029": {
+        "price_excl_tax_cents": 13813011,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8156,
+        "perf_cp": 6739,
+        "tech_cp": 7880,
+        "group": "G-S029"
+      },
+      "S030": {
+        "price_excl_tax_cents": 15814247,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6316,
+        "tech_cp": 6649,
+        "group": "G-S030"
+      },
+      "S031": {
+        "price_excl_tax_cents": 15279880,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6948,
+        "tech_cp": 7717,
+        "group": "G-S031"
+      },
+      "S032": {
+        "price_excl_tax_cents": 15568503,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7195,
+        "tech_cp": 7118,
+        "group": "G-S032"
+      },
+      "S033": {
+        "price_excl_tax_cents": 16097693,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7168,
+        "tech_cp": 7805,
+        "group": "G-S033"
+      },
+      "S034": {
+        "price_excl_tax_cents": 15727605,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7105,
+        "tech_cp": 6849,
+        "group": "G-S034"
+      },
+      "S035": {
+        "price_excl_tax_cents": 16042430,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6580,
+        "tech_cp": 7950,
+        "group": "G-S035"
+      },
+      "S036": {
+        "price_excl_tax_cents": 16086560,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7715,
+        "tech_cp": 7363,
+        "group": "G-S036"
+      },
+      "S037": {
+        "price_excl_tax_cents": 13755475,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8173,
+        "perf_cp": 6823,
+        "tech_cp": 7669,
+        "group": "G-S037"
+      },
+      "S038": {
+        "price_excl_tax_cents": 15121845,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6811,
+        "tech_cp": 6593,
+        "group": "G-S038"
+      },
+      "S039": {
+        "price_excl_tax_cents": 14335919,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8251,
+        "perf_cp": 7779,
+        "tech_cp": 7213,
+        "group": "G-S039"
+      },
+      "S040": {
+        "price_excl_tax_cents": 14682362,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 7915,
+        "perf_cp": 7177,
+        "tech_cp": 7072,
+        "group": "G-S040"
+      },
+      "S041": {
+        "price_excl_tax_cents": 14710517,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 7730,
+        "perf_cp": 6380,
+        "tech_cp": 7758,
+        "group": "G-S041"
+      },
+      "S042": {
+        "price_excl_tax_cents": 15087747,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7925,
+        "tech_cp": 7390,
+        "group": "G-S042"
+      },
+      "S043": {
+        "price_excl_tax_cents": 14224777,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 7707,
+        "perf_cp": 6499,
+        "tech_cp": 6336,
+        "group": "G-S043"
+      },
+      "S044": {
+        "price_excl_tax_cents": 13724635,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8156,
+        "perf_cp": 7037,
+        "tech_cp": 6985,
+        "group": "G-S044"
+      },
+      "S045": {
+        "price_excl_tax_cents": 15554876,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6603,
+        "tech_cp": 7657,
+        "group": "G-S045"
+      },
+      "S046": {
+        "price_excl_tax_cents": 14103062,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 7929,
+        "perf_cp": 6537,
+        "tech_cp": 7471,
+        "group": "G-S046"
+      },
+      "S047": {
+        "price_excl_tax_cents": 15172763,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7902,
+        "tech_cp": 6701,
+        "group": "G-S047"
+      },
+      "S048": {
+        "price_excl_tax_cents": 13698835,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 7970,
+        "perf_cp": 6748,
+        "tech_cp": 6365,
+        "group": "G-S048"
+      },
+      "S049": {
+        "price_excl_tax_cents": 15987557,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6803,
+        "tech_cp": 6626,
+        "group": "G-S049"
+      },
+      "S050": {
+        "price_excl_tax_cents": 14178890,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 7861,
+        "perf_cp": 6402,
+        "tech_cp": 7495,
+        "group": "G-S050"
+      },
+      "S051": {
+        "price_excl_tax_cents": 15878392,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6488,
+        "tech_cp": 6345,
+        "group": "G-S051"
+      },
+      "S052": {
+        "price_excl_tax_cents": 14911553,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 7839,
+        "perf_cp": 7369,
+        "tech_cp": 6566,
+        "group": "G-S052"
+      },
+      "S053": {
+        "price_excl_tax_cents": 15704992,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6657,
+        "tech_cp": 7946,
+        "group": "G-S053"
+      },
+      "S054": {
+        "price_excl_tax_cents": 14248698,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8145,
+        "perf_cp": 7451,
+        "tech_cp": 7085,
+        "group": "G-S054"
+      },
+      "S055": {
+        "price_excl_tax_cents": 15209899,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6885,
+        "tech_cp": 7421,
+        "group": "G-S055"
+      }
+    },
+    "frontend": {
+      "S001": {
+        "price_excl_tax_cents": 13351069,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 9400,
+        "tech_cp": 9830,
+        "group": "GRP-java-CORE"
+      },
+      "S002": {
+        "price_excl_tax_cents": 12489833,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 9228,
+        "tech_cp": 9898,
+        "group": "GRP-java-CORE"
+      },
+      "S003": {
+        "price_excl_tax_cents": 13146969,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7142,
+        "tech_cp": 9899,
+        "group": "GRP-java-C2"
+      },
+      "S004": {
+        "price_excl_tax_cents": 12724038,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7200,
+        "tech_cp": 7000,
+        "group": "G-S004"
+      },
+      "S005": {
+        "price_excl_tax_cents": 12776899,
+        "qualified": "false",
+        "disqualify_reason": "cert_expired",
+        "total_score_cp": 0,
+        "perf_cp": 8000,
+        "tech_cp": 8000,
+        "group": "G-S005"
+      },
+      "S006": {
+        "price_excl_tax_cents": 12717291,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6000,
+        "tech_cp": 7100,
+        "group": "G-S006"
+      },
+      "S007": {
+        "price_excl_tax_cents": 12521183,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 5999,
+        "tech_cp": 8500,
+        "group": "G-S007"
+      },
+      "S008": {
+        "price_excl_tax_cents": 13208319,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7000,
+        "tech_cp": 7000,
+        "group": "G-S008"
+      },
+      "S009": {
+        "price_excl_tax_cents": 13012992,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7000,
+        "tech_cp": 7000,
+        "group": "G-S009"
+      },
+      "S010": {
+        "price_excl_tax_cents": 12349847,
+        "qualified": "false",
+        "disqualify_reason": "blacklisted",
+        "total_score_cp": 0,
+        "perf_cp": 9000,
+        "tech_cp": 9000,
+        "group": "G-S010"
+      },
+      "S011": {
+        "price_excl_tax_cents": 13451012,
+        "qualified": "false",
+        "disqualify_reason": "cert_expired",
+        "total_score_cp": 0,
+        "perf_cp": 5900,
+        "tech_cp": 9000,
+        "group": "G-S011"
+      },
+      "S012": {
+        "price_excl_tax_cents": 12689753,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 5900,
+        "tech_cp": 9000,
+        "group": "G-S012"
+      },
+      "S013": {
+        "price_excl_tax_cents": 12300193,
+        "qualified": "false",
+        "disqualify_reason": "blacklisted",
+        "total_score_cp": 0,
+        "perf_cp": 9800,
+        "tech_cp": 9900,
+        "group": "G-S013"
+      },
+      "S014": {
+        "price_excl_tax_cents": 12755201,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7100,
+        "tech_cp": 6900,
+        "group": "G-S014"
+      },
+      "S015": {
+        "price_excl_tax_cents": 12612938,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6800,
+        "tech_cp": 6800,
+        "group": "G-S015"
+      },
+      "S016": {
+        "price_excl_tax_cents": 13337416,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7062,
+        "tech_cp": 6779,
+        "group": "G-S016"
+      },
+      "S017": {
+        "price_excl_tax_cents": 13157648,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7804,
+        "tech_cp": 7596,
+        "group": "G-S017"
+      },
+      "S018": {
+        "price_excl_tax_cents": 12321895,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7082,
+        "tech_cp": 6346,
+        "group": "G-S018"
+      },
+      "S019": {
+        "price_excl_tax_cents": 13090243,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7905,
+        "tech_cp": 6625,
+        "group": "G-S019"
+      },
+      "S020": {
+        "price_excl_tax_cents": 12885390,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6899,
+        "tech_cp": 7653,
+        "group": "G-S020"
+      },
+      "S021": {
+        "price_excl_tax_cents": 12857591,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6371,
+        "tech_cp": 7334,
+        "group": "G-S021"
+      },
+      "S022": {
+        "price_excl_tax_cents": 12416222,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6664,
+        "tech_cp": 7742,
+        "group": "G-S022"
+      },
+      "S023": {
+        "price_excl_tax_cents": 12990098,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6870,
+        "tech_cp": 7736,
+        "group": "G-S023"
+      },
+      "S024": {
+        "price_excl_tax_cents": 13453001,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7158,
+        "tech_cp": 7322,
+        "group": "G-S024"
+      },
+      "S025": {
+        "price_excl_tax_cents": 12500842,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7627,
+        "tech_cp": 7279,
+        "group": "G-S025"
+      },
+      "S026": {
+        "price_excl_tax_cents": 13387603,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7811,
+        "tech_cp": 7454,
+        "group": "G-S026"
+      },
+      "S027": {
+        "price_excl_tax_cents": 12340278,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7336,
+        "tech_cp": 7709,
+        "group": "G-S027"
+      },
+      "S028": {
+        "price_excl_tax_cents": 12880936,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6864,
+        "tech_cp": 7149,
+        "group": "G-S028"
+      },
+      "S029": {
+        "price_excl_tax_cents": 12861131,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6739,
+        "tech_cp": 7880,
+        "group": "G-S029"
+      },
+      "S030": {
+        "price_excl_tax_cents": 12496461,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6316,
+        "tech_cp": 6649,
+        "group": "G-S030"
+      },
+      "S031": {
+        "price_excl_tax_cents": 13283689,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6948,
+        "tech_cp": 7717,
+        "group": "G-S031"
+      },
+      "S032": {
+        "price_excl_tax_cents": 12675372,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7195,
+        "tech_cp": 7118,
+        "group": "G-S032"
+      },
+      "S033": {
+        "price_excl_tax_cents": 12855236,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7168,
+        "tech_cp": 7805,
+        "group": "G-S033"
+      },
+      "S034": {
+        "price_excl_tax_cents": 12500963,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7105,
+        "tech_cp": 6849,
+        "group": "G-S034"
+      },
+      "S035": {
+        "price_excl_tax_cents": 13485573,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6580,
+        "tech_cp": 7950,
+        "group": "G-S035"
+      },
+      "S036": {
+        "price_excl_tax_cents": 12835479,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7715,
+        "tech_cp": 7363,
+        "group": "G-S036"
+      },
+      "S037": {
+        "price_excl_tax_cents": 12432930,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6823,
+        "tech_cp": 7669,
+        "group": "G-S037"
+      },
+      "S038": {
+        "price_excl_tax_cents": 12356247,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6811,
+        "tech_cp": 6593,
+        "group": "G-S038"
+      },
+      "S039": {
+        "price_excl_tax_cents": 12859826,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7779,
+        "tech_cp": 7213,
+        "group": "G-S039"
+      },
+      "S040": {
+        "price_excl_tax_cents": 13400940,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7177,
+        "tech_cp": 7072,
+        "group": "G-S040"
+      },
+      "S056": {
+        "price_excl_tax_cents": 10200000,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 9800,
+        "perf_cp": 9470,
+        "tech_cp": 9900,
+        "group": "GRP-frontend-CORE"
+      },
+      "S057": {
+        "price_excl_tax_cents": 10200000,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 9750,
+        "perf_cp": 9328,
+        "tech_cp": 9898,
+        "group": "GRP-frontend-CORE"
+      },
+      "S058": {
+        "price_excl_tax_cents": 10200000,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 9000,
+        "perf_cp": 7185,
+        "tech_cp": 9899,
+        "group": "GRP-frontend-C2"
+      },
+      "S059": {
+        "price_excl_tax_cents": 11400000,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8044,
+        "perf_cp": 7200,
+        "tech_cp": 7000,
+        "group": "G-S059"
+      },
+      "S060": {
+        "price_excl_tax_cents": 10800000,
+        "qualified": "false",
+        "disqualify_reason": "cert_expired",
+        "total_score_cp": 0,
+        "perf_cp": 8000,
+        "tech_cp": 8000,
+        "group": "G-S060"
+      },
+      "S061": {
+        "price_excl_tax_cents": 11520000,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 7592,
+        "perf_cp": 6000,
+        "tech_cp": 7100,
+        "group": "G-S061"
+      },
+      "S062": {
+        "price_excl_tax_cents": 11040000,
+        "qualified": "false",
+        "disqualify_reason": "low_perf",
+        "total_score_cp": 0,
+        "perf_cp": 5999,
+        "tech_cp": 8500,
+        "group": "G-S062"
+      },
+      "S063": {
+        "price_excl_tax_cents": 12000000,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 7750,
+        "perf_cp": 7000,
+        "tech_cp": 7000,
+        "group": "G-S063"
+      },
+      "S064": {
+        "price_excl_tax_cents": 12000001,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7000,
+        "tech_cp": 7000,
+        "group": "G-S064"
+      },
+      "S065": {
+        "price_excl_tax_cents": 12500000,
+        "qualified": "false",
+        "disqualify_reason": "blacklisted",
+        "total_score_cp": 0,
+        "perf_cp": 9000,
+        "tech_cp": 9000,
+        "group": "G-S065"
+      },
+      "S066": {
+        "price_excl_tax_cents": 12500000,
+        "qualified": "false",
+        "disqualify_reason": "cert_expired",
+        "total_score_cp": 0,
+        "perf_cp": 5900,
+        "tech_cp": 9000,
+        "group": "G-S066"
+      },
+      "S067": {
+        "price_excl_tax_cents": 12500000,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 5900,
+        "tech_cp": 9000,
+        "group": "G-S067"
+      },
+      "S068": {
+        "price_excl_tax_cents": 4800000,
+        "qualified": "false",
+        "disqualify_reason": "blacklisted",
+        "total_score_cp": 0,
+        "perf_cp": 9800,
+        "tech_cp": 9900,
+        "group": "G-S068"
+      },
+      "S069": {
+        "price_excl_tax_cents": 11160000,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8090,
+        "perf_cp": 7100,
+        "tech_cp": 6900,
+        "group": "G-S069"
+      },
+      "S070": {
+        "price_excl_tax_cents": 11035013,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8022,
+        "perf_cp": 6800,
+        "tech_cp": 6800,
+        "group": "G-S070"
+      },
+      "S071": {
+        "price_excl_tax_cents": 11608387,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 7794,
+        "perf_cp": 6974,
+        "tech_cp": 6397,
+        "group": "G-S071"
+      },
+      "S072": {
+        "price_excl_tax_cents": 12719205,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6885,
+        "tech_cp": 7166,
+        "group": "G-S072"
+      },
+      "S073": {
+        "price_excl_tax_cents": 11016797,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8004,
+        "perf_cp": 6714,
+        "tech_cp": 6835,
+        "group": "G-S073"
+      },
+      "S074": {
+        "price_excl_tax_cents": 11673228,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 7850,
+        "perf_cp": 6660,
+        "tech_cp": 7664,
+        "group": "G-S074"
+      },
+      "S075": {
+        "price_excl_tax_cents": 12519249,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7870,
+        "tech_cp": 7973,
+        "group": "G-S075"
+      },
+      "S076": {
+        "price_excl_tax_cents": 10200000,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 9800,
+        "perf_cp": 9470,
+        "tech_cp": 9900,
+        "group": "GRP-frontend-CORE"
+      },
+      "S077": {
+        "price_excl_tax_cents": 11401839,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8356,
+        "perf_cp": 7895,
+        "tech_cp": 7468,
+        "group": "G-S077"
+      },
+      "S078": {
+        "price_excl_tax_cents": 11760039,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 7893,
+        "perf_cp": 6838,
+        "tech_cp": 7752,
+        "group": "G-S078"
+      },
+      "S079": {
+        "price_excl_tax_cents": 11243918,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8318,
+        "perf_cp": 7458,
+        "tech_cp": 7815,
+        "group": "G-S079"
+      },
+      "S080": {
+        "price_excl_tax_cents": 10945906,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8469,
+        "perf_cp": 7942,
+        "tech_cp": 6869,
+        "group": "G-S080"
+      },
+      "S081": {
+        "price_excl_tax_cents": 12028861,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7507,
+        "tech_cp": 7325,
+        "group": "G-S081"
+      },
+      "S082": {
+        "price_excl_tax_cents": 12713501,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7725,
+        "tech_cp": 6578,
+        "group": "G-S082"
+      },
+      "S083": {
+        "price_excl_tax_cents": 11885692,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 7459,
+        "perf_cp": 6349,
+        "tech_cp": 6304,
+        "group": "G-S083"
+      },
+      "S084": {
+        "price_excl_tax_cents": 12875679,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6424,
+        "tech_cp": 7089,
+        "group": "G-S084"
+      },
+      "S085": {
+        "price_excl_tax_cents": 12456542,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7534,
+        "tech_cp": 7508,
+        "group": "G-S085"
+      },
+      "S086": {
+        "price_excl_tax_cents": 12662236,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7002,
+        "tech_cp": 6808,
+        "group": "G-S086"
+      },
+      "S087": {
+        "price_excl_tax_cents": 11526156,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8195,
+        "perf_cp": 7692,
+        "tech_cp": 7188,
+        "group": "G-S087"
+      },
+      "S088": {
+        "price_excl_tax_cents": 12802851,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6834,
+        "tech_cp": 6397,
+        "group": "G-S088"
+      },
+      "S089": {
+        "price_excl_tax_cents": 12418332,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6561,
+        "tech_cp": 7150,
+        "group": "G-S089"
+      },
+      "S090": {
+        "price_excl_tax_cents": 11651953,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 7634,
+        "perf_cp": 6458,
+        "tech_cp": 6645,
+        "group": "G-S090"
+      },
+      "S091": {
+        "price_excl_tax_cents": 11178154,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8069,
+        "perf_cp": 6988,
+        "tech_cp": 7073,
+        "group": "G-S091"
+      },
+      "S092": {
+        "price_excl_tax_cents": 11775250,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 7629,
+        "perf_cp": 6493,
+        "tech_cp": 6835,
+        "group": "G-S092"
+      },
+      "S093": {
+        "price_excl_tax_cents": 12659238,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6457,
+        "tech_cp": 6420,
+        "group": "G-S093"
+      },
+      "S094": {
+        "price_excl_tax_cents": 11924986,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 7678,
+        "perf_cp": 6763,
+        "tech_cp": 6892,
+        "group": "G-S094"
+      },
+      "S095": {
+        "price_excl_tax_cents": 11851686,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8130,
+        "perf_cp": 7748,
+        "tech_cp": 7432,
+        "group": "G-S095"
+      },
+      "S096": {
+        "price_excl_tax_cents": 11438491,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8358,
+        "perf_cp": 7922,
+        "tech_cp": 7508,
+        "group": "G-S096"
+      },
+      "S097": {
+        "price_excl_tax_cents": 12709840,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6344,
+        "tech_cp": 6574,
+        "group": "G-S097"
+      },
+      "S098": {
+        "price_excl_tax_cents": 11409409,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8104,
+        "perf_cp": 7555,
+        "tech_cp": 6598,
+        "group": "G-S098"
+      },
+      "S099": {
+        "price_excl_tax_cents": 11167102,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8252,
+        "perf_cp": 7212,
+        "tech_cp": 7741,
+        "group": "G-S099"
+      },
+      "S100": {
+        "price_excl_tax_cents": 11548674,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 7838,
+        "perf_cp": 6913,
+        "tech_cp": 6685,
+        "group": "G-S100"
+      },
+      "S101": {
+        "price_excl_tax_cents": 11660204,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8173,
+        "perf_cp": 7567,
+        "tech_cp": 7672,
+        "group": "G-S101"
+      },
+      "S102": {
+        "price_excl_tax_cents": 11996419,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 7936,
+        "perf_cp": 7213,
+        "tech_cp": 7735,
+        "group": "G-S102"
+      },
+      "S103": {
+        "price_excl_tax_cents": 12420063,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6435,
+        "tech_cp": 6612,
+        "group": "G-S103"
+      },
+      "S104": {
+        "price_excl_tax_cents": 12257636,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6941,
+        "tech_cp": 7706,
+        "group": "G-S104"
+      },
+      "S105": {
+        "price_excl_tax_cents": 12385618,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6775,
+        "tech_cp": 7037,
+        "group": "G-S105"
+      },
+      "S106": {
+        "price_excl_tax_cents": 12959403,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6360,
+        "tech_cp": 7065,
+        "group": "G-S106"
+      },
+      "S107": {
+        "price_excl_tax_cents": 10981874,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8422,
+        "perf_cp": 7634,
+        "tech_cp": 7373,
+        "group": "G-S107"
+      },
+      "S108": {
+        "price_excl_tax_cents": 12903097,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7723,
+        "tech_cp": 7765,
+        "group": "G-S108"
+      },
+      "S109": {
+        "price_excl_tax_cents": 12363765,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6511,
+        "tech_cp": 7944,
+        "group": "G-S109"
+      },
+      "S110": {
+        "price_excl_tax_cents": 11205281,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8229,
+        "perf_cp": 7417,
+        "tech_cp": 7209,
+        "group": "G-S110"
+      }
+    },
+    "qa": {
+      "S111": {
+        "price_excl_tax_cents": 8500000,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 9812,
+        "perf_cp": 9505,
+        "tech_cp": 9899,
+        "group": "GRP-qa-CORE"
+      },
+      "S112": {
+        "price_excl_tax_cents": 8500000,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 9762,
+        "perf_cp": 9362,
+        "tech_cp": 9899,
+        "group": "GRP-qa-CORE"
+      },
+      "S113": {
+        "price_excl_tax_cents": 8500000,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 9432,
+        "perf_cp": 8419,
+        "tech_cp": 9899,
+        "group": "GRP-qa-C2"
+      },
+      "S114": {
+        "price_excl_tax_cents": 9500000,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8044,
+        "perf_cp": 7200,
+        "tech_cp": 7000,
+        "group": "G-S114"
+      },
+      "S115": {
+        "price_excl_tax_cents": 9000000,
+        "qualified": "false",
+        "disqualify_reason": "cert_expired",
+        "total_score_cp": 0,
+        "perf_cp": 8000,
+        "tech_cp": 8000,
+        "group": "G-S115"
+      },
+      "S116": {
+        "price_excl_tax_cents": 9600000,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 7592,
+        "perf_cp": 6000,
+        "tech_cp": 7100,
+        "group": "G-S116"
+      },
+      "S117": {
+        "price_excl_tax_cents": 9200000,
+        "qualified": "false",
+        "disqualify_reason": "low_perf",
+        "total_score_cp": 0,
+        "perf_cp": 5999,
+        "tech_cp": 8500,
+        "group": "G-S117"
+      },
+      "S118": {
+        "price_excl_tax_cents": 10000000,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 7750,
+        "perf_cp": 7000,
+        "tech_cp": 7000,
+        "group": "G-S118"
+      },
+      "S119": {
+        "price_excl_tax_cents": 10000001,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7000,
+        "tech_cp": 7000,
+        "group": "G-S119"
+      },
+      "S120": {
+        "price_excl_tax_cents": 10500000,
+        "qualified": "false",
+        "disqualify_reason": "blacklisted",
+        "total_score_cp": 0,
+        "perf_cp": 9000,
+        "tech_cp": 9000,
+        "group": "G-S120"
+      },
+      "S121": {
+        "price_excl_tax_cents": 10500000,
+        "qualified": "false",
+        "disqualify_reason": "cert_expired",
+        "total_score_cp": 0,
+        "perf_cp": 5900,
+        "tech_cp": 9000,
+        "group": "G-S121"
+      },
+      "S122": {
+        "price_excl_tax_cents": 10500000,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 5900,
+        "tech_cp": 9000,
+        "group": "G-S122"
+      },
+      "S123": {
+        "price_excl_tax_cents": 4000000,
+        "qualified": "false",
+        "disqualify_reason": "blacklisted",
+        "total_score_cp": 0,
+        "perf_cp": 9800,
+        "tech_cp": 9900,
+        "group": "G-S123"
+      },
+      "S124": {
+        "price_excl_tax_cents": 9300000,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8090,
+        "perf_cp": 7100,
+        "tech_cp": 6900,
+        "group": "G-S124"
+      },
+      "S125": {
+        "price_excl_tax_cents": 9175013,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8032,
+        "perf_cp": 6800,
+        "tech_cp": 6800,
+        "group": "G-S125"
+      },
+      "S126": {
+        "price_excl_tax_cents": 10656634,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7793,
+        "tech_cp": 7030,
+        "group": "G-S126"
+      },
+      "S127": {
+        "price_excl_tax_cents": 9606247,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8047,
+        "perf_cp": 7011,
+        "tech_cp": 7790,
+        "group": "G-S127"
+      },
+      "S128": {
+        "price_excl_tax_cents": 10383835,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6554,
+        "tech_cp": 6583,
+        "group": "G-S128"
+      },
+      "S129": {
+        "price_excl_tax_cents": 10373401,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7931,
+        "tech_cp": 6952,
+        "group": "G-S129"
+      },
+      "S130": {
+        "price_excl_tax_cents": 9555224,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8034,
+        "perf_cp": 7053,
+        "tech_cp": 7451,
+        "group": "G-S130"
+      },
+      "S131": {
+        "price_excl_tax_cents": 10357001,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6848,
+        "tech_cp": 7759,
+        "group": "G-S131"
+      },
+      "S132": {
+        "price_excl_tax_cents": 9636120,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8159,
+        "perf_cp": 7702,
+        "tech_cp": 7022,
+        "group": "G-S132"
+      },
+      "S133": {
+        "price_excl_tax_cents": 9148490,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8290,
+        "perf_cp": 7227,
+        "tech_cp": 7436,
+        "group": "G-S133"
+      },
+      "S134": {
+        "price_excl_tax_cents": 9262330,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8195,
+        "perf_cp": 7180,
+        "tech_cp": 7288,
+        "group": "G-S134"
+      },
+      "S135": {
+        "price_excl_tax_cents": 9842794,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 7945,
+        "perf_cp": 7254,
+        "tech_cp": 7253,
+        "group": "G-S135"
+      },
+      "S136": {
+        "price_excl_tax_cents": 9574304,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8114,
+        "perf_cp": 7355,
+        "tech_cp": 7338,
+        "group": "G-S136"
+      },
+      "S137": {
+        "price_excl_tax_cents": 9474719,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8185,
+        "perf_cp": 7565,
+        "tech_cp": 7008,
+        "group": "G-S137"
+      },
+      "S138": {
+        "price_excl_tax_cents": 9846250,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 7669,
+        "perf_cp": 6752,
+        "tech_cp": 6596,
+        "group": "G-S138"
+      },
+      "S139": {
+        "price_excl_tax_cents": 9938697,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 7613,
+        "perf_cp": 6307,
+        "tech_cp": 7530,
+        "group": "G-S139"
+      },
+      "S140": {
+        "price_excl_tax_cents": 9198301,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8452,
+        "perf_cp": 7677,
+        "tech_cp": 7631,
+        "group": "G-S140"
+      },
+      "S141": {
+        "price_excl_tax_cents": 9885014,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 7482,
+        "perf_cp": 6318,
+        "tech_cp": 6477,
+        "group": "G-S141"
+      },
+      "S142": {
+        "price_excl_tax_cents": 9617134,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 7696,
+        "perf_cp": 6569,
+        "tech_cp": 6516,
+        "group": "G-S142"
+      },
+      "S143": {
+        "price_excl_tax_cents": 9770066,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 7956,
+        "perf_cp": 7090,
+        "tech_cp": 7496,
+        "group": "G-S143"
+      },
+      "S144": {
+        "price_excl_tax_cents": 9872943,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 7614,
+        "perf_cp": 6542,
+        "tech_cp": 6795,
+        "group": "G-S144"
+      },
+      "S145": {
+        "price_excl_tax_cents": 10438667,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7929,
+        "tech_cp": 6601,
+        "group": "G-S145"
+      },
+      "S146": {
+        "price_excl_tax_cents": 10404264,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7342,
+        "tech_cp": 7829,
+        "group": "G-S146"
+      },
+      "S147": {
+        "price_excl_tax_cents": 9315727,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8344,
+        "perf_cp": 7733,
+        "tech_cp": 7167,
+        "group": "G-S147"
+      },
+      "S148": {
+        "price_excl_tax_cents": 9183319,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 7932,
+        "perf_cp": 6422,
+        "tech_cp": 7039,
+        "group": "G-S148"
+      },
+      "S149": {
+        "price_excl_tax_cents": 10367839,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7579,
+        "tech_cp": 6935,
+        "group": "G-S149"
+      },
+      "S150": {
+        "price_excl_tax_cents": 9293600,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8477,
+        "perf_cp": 7965,
+        "tech_cp": 7443,
+        "group": "G-S150"
+      },
+      "S151": {
+        "price_excl_tax_cents": 9132739,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8329,
+        "perf_cp": 7749,
+        "tech_cp": 6422,
+        "group": "G-S151"
+      },
+      "S152": {
+        "price_excl_tax_cents": 10580188,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6360,
+        "tech_cp": 7598,
+        "group": "G-S152"
+      },
+      "S153": {
+        "price_excl_tax_cents": 9723711,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 7903,
+        "perf_cp": 7303,
+        "tech_cp": 6505,
+        "group": "G-S153"
+      },
+      "S154": {
+        "price_excl_tax_cents": 9603641,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8008,
+        "perf_cp": 7483,
+        "tech_cp": 6423,
+        "group": "G-S154"
+      },
+      "S155": {
+        "price_excl_tax_cents": 10621882,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6990,
+        "tech_cp": 7705,
+        "group": "G-S155"
+      },
+      "S156": {
+        "price_excl_tax_cents": 10360041,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7082,
+        "tech_cp": 6331,
+        "group": "G-S156"
+      },
+      "S157": {
+        "price_excl_tax_cents": 10246990,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7410,
+        "tech_cp": 7309,
+        "group": "G-S157"
+      },
+      "S158": {
+        "price_excl_tax_cents": 9271911,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8148,
+        "perf_cp": 7139,
+        "tech_cp": 7106,
+        "group": "G-S158"
+      },
+      "S159": {
+        "price_excl_tax_cents": 10072690,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6639,
+        "tech_cp": 6916,
+        "group": "G-S159"
+      },
+      "S160": {
+        "price_excl_tax_cents": 9479625,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8251,
+        "perf_cp": 7366,
+        "tech_cp": 7934,
+        "group": "G-S160"
+      },
+      "S161": {
+        "price_excl_tax_cents": 10786594,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7730,
+        "tech_cp": 7766,
+        "group": "G-S161"
+      },
+      "S162": {
+        "price_excl_tax_cents": 9742794,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8214,
+        "perf_cp": 7911,
+        "tech_cp": 7219,
+        "group": "G-S162"
+      },
+      "S163": {
+        "price_excl_tax_cents": 9520006,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8222,
+        "perf_cp": 7858,
+        "tech_cp": 6714,
+        "group": "G-S163"
+      },
+      "S164": {
+        "price_excl_tax_cents": 9146389,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8431,
+        "perf_cp": 7749,
+        "tech_cp": 7149,
+        "group": "G-S164"
+      },
+      "S165": {
+        "price_excl_tax_cents": 9236677,
+        "qualified": "true",
+        "disqualify_reason": "",
+        "total_score_cp": 8276,
+        "perf_cp": 7526,
+        "tech_cp": 6940,
+        "group": "G-S165"
+      }
+    },
+    "ops": {
+      "S001": {
+        "price_excl_tax_cents": 8651682,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 9400,
+        "tech_cp": 9830,
+        "group": "GRP-java-CORE"
+      },
+      "S002": {
+        "price_excl_tax_cents": 9771735,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 9228,
+        "tech_cp": 9898,
+        "group": "GRP-java-CORE"
+      },
+      "S003": {
+        "price_excl_tax_cents": 10293206,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7142,
+        "tech_cp": 9899,
+        "group": "GRP-java-C2"
+      },
+      "S004": {
+        "price_excl_tax_cents": 10317322,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7200,
+        "tech_cp": 7000,
+        "group": "G-S004"
+      },
+      "S005": {
+        "price_excl_tax_cents": 9449225,
+        "qualified": "false",
+        "disqualify_reason": "cert_expired",
+        "total_score_cp": 0,
+        "perf_cp": 8000,
+        "tech_cp": 8000,
+        "group": "G-S005"
+      },
+      "S006": {
+        "price_excl_tax_cents": 9005398,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6000,
+        "tech_cp": 7100,
+        "group": "G-S006"
+      },
+      "S007": {
+        "price_excl_tax_cents": 9694211,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 5999,
+        "tech_cp": 8500,
+        "group": "G-S007"
+      },
+      "S008": {
+        "price_excl_tax_cents": 9959689,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7000,
+        "tech_cp": 7000,
+        "group": "G-S008"
+      },
+      "S009": {
+        "price_excl_tax_cents": 8513476,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7000,
+        "tech_cp": 7000,
+        "group": "G-S009"
+      },
+      "S010": {
+        "price_excl_tax_cents": 8693375,
+        "qualified": "false",
+        "disqualify_reason": "blacklisted",
+        "total_score_cp": 0,
+        "perf_cp": 9000,
+        "tech_cp": 9000,
+        "group": "G-S010"
+      },
+      "S011": {
+        "price_excl_tax_cents": 9337650,
+        "qualified": "false",
+        "disqualify_reason": "cert_expired",
+        "total_score_cp": 0,
+        "perf_cp": 5900,
+        "tech_cp": 9000,
+        "group": "G-S011"
+      },
+      "S012": {
+        "price_excl_tax_cents": 10689160,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 5900,
+        "tech_cp": 9000,
+        "group": "G-S012"
+      },
+      "S013": {
+        "price_excl_tax_cents": 10038920,
+        "qualified": "false",
+        "disqualify_reason": "blacklisted",
+        "total_score_cp": 0,
+        "perf_cp": 9800,
+        "tech_cp": 9900,
+        "group": "G-S013"
+      },
+      "S014": {
+        "price_excl_tax_cents": 10552381,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7100,
+        "tech_cp": 6900,
+        "group": "G-S014"
+      },
+      "S015": {
+        "price_excl_tax_cents": 9939042,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6800,
+        "tech_cp": 6800,
+        "group": "G-S015"
+      },
+      "S016": {
+        "price_excl_tax_cents": 10932752,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7062,
+        "tech_cp": 6779,
+        "group": "G-S016"
+      },
+      "S017": {
+        "price_excl_tax_cents": 10099796,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7804,
+        "tech_cp": 7596,
+        "group": "G-S017"
+      },
+      "S018": {
+        "price_excl_tax_cents": 10475313,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7082,
+        "tech_cp": 6346,
+        "group": "G-S018"
+      },
+      "S019": {
+        "price_excl_tax_cents": 10553170,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7905,
+        "tech_cp": 6625,
+        "group": "G-S019"
+      },
+      "S020": {
+        "price_excl_tax_cents": 9751727,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6899,
+        "tech_cp": 7653,
+        "group": "G-S020"
+      },
+      "S021": {
+        "price_excl_tax_cents": 9162878,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6371,
+        "tech_cp": 7334,
+        "group": "G-S021"
+      },
+      "S022": {
+        "price_excl_tax_cents": 9688886,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6664,
+        "tech_cp": 7742,
+        "group": "G-S022"
+      },
+      "S023": {
+        "price_excl_tax_cents": 9120951,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6870,
+        "tech_cp": 7736,
+        "group": "G-S023"
+      },
+      "S024": {
+        "price_excl_tax_cents": 8598553,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7158,
+        "tech_cp": 7322,
+        "group": "G-S024"
+      },
+      "S025": {
+        "price_excl_tax_cents": 8791821,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7627,
+        "tech_cp": 7279,
+        "group": "G-S025"
+      },
+      "S026": {
+        "price_excl_tax_cents": 9693445,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7811,
+        "tech_cp": 7454,
+        "group": "G-S026"
+      },
+      "S027": {
+        "price_excl_tax_cents": 10575455,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7336,
+        "tech_cp": 7709,
+        "group": "G-S027"
+      },
+      "S028": {
+        "price_excl_tax_cents": 9226645,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6864,
+        "tech_cp": 7149,
+        "group": "G-S028"
+      },
+      "S029": {
+        "price_excl_tax_cents": 8903708,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6739,
+        "tech_cp": 7880,
+        "group": "G-S029"
+      },
+      "S030": {
+        "price_excl_tax_cents": 10567651,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6316,
+        "tech_cp": 6649,
+        "group": "G-S030"
+      },
+      "S031": {
+        "price_excl_tax_cents": 10903205,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6948,
+        "tech_cp": 7717,
+        "group": "G-S031"
+      },
+      "S032": {
+        "price_excl_tax_cents": 10818149,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7195,
+        "tech_cp": 7118,
+        "group": "G-S032"
+      },
+      "S033": {
+        "price_excl_tax_cents": 10889828,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7168,
+        "tech_cp": 7805,
+        "group": "G-S033"
+      },
+      "S034": {
+        "price_excl_tax_cents": 8612787,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7105,
+        "tech_cp": 6849,
+        "group": "G-S034"
+      },
+      "S035": {
+        "price_excl_tax_cents": 9587866,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6580,
+        "tech_cp": 7950,
+        "group": "G-S035"
+      },
+      "S036": {
+        "price_excl_tax_cents": 9782067,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7715,
+        "tech_cp": 7363,
+        "group": "G-S036"
+      },
+      "S037": {
+        "price_excl_tax_cents": 9069714,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6823,
+        "tech_cp": 7669,
+        "group": "G-S037"
+      },
+      "S038": {
+        "price_excl_tax_cents": 10586030,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6811,
+        "tech_cp": 6593,
+        "group": "G-S038"
+      },
+      "S039": {
+        "price_excl_tax_cents": 10887066,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7779,
+        "tech_cp": 7213,
+        "group": "G-S039"
+      },
+      "S040": {
+        "price_excl_tax_cents": 9497066,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7177,
+        "tech_cp": 7072,
+        "group": "G-S040"
+      },
+      "S041": {
+        "price_excl_tax_cents": 10913156,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6380,
+        "tech_cp": 7758,
+        "group": "G-S041"
+      },
+      "S042": {
+        "price_excl_tax_cents": 10462437,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7925,
+        "tech_cp": 7390,
+        "group": "G-S042"
+      },
+      "S043": {
+        "price_excl_tax_cents": 9432603,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6499,
+        "tech_cp": 6336,
+        "group": "G-S043"
+      },
+      "S044": {
+        "price_excl_tax_cents": 9975533,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 7037,
+        "tech_cp": 6985,
+        "group": "G-S044"
+      },
+      "S045": {
+        "price_excl_tax_cents": 9771152,
+        "qualified": "false",
+        "disqualify_reason": "over_limit",
+        "total_score_cp": 0,
+        "perf_cp": 6603,
+        "tech_cp": 7657,
+        "group": "G-S045"
+      }
+    }
+  },
+  "award": {
+    "java": {
+      "S001": {
+        "share_pct": 70,
+        "rank": 1
+      },
+      "S003": {
+        "share_pct": 30,
+        "rank": 2
+      }
+    },
+    "frontend": {
+      "S056": {
+        "share_pct": 100,
+        "rank": 1
+      }
+    },
+    "qa": {
+      "S111": {
+        "share_pct": 70,
+        "rank": 1
+      },
+      "S113": {
+        "share_pct": 30,
+        "rank": 2
+      }
+    },
+    "ops": {}
+  },
+  "summary": {
+    "track_count": 4,
+    "awarded_track_count": 3,
+    "failed_tracks": [
+      "ops"
+    ],
+    "total_awardee_rows": 5,
+    "sum_first_rank_score_cp": 29377
+  },
+  "corrections": {
+    "N-01": "600",
+    "N-02": "800",
+    "N-03": "3500"
+  }
+}

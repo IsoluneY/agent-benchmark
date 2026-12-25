@@ -1,0 +1,9 @@
+rule_id,status,note
+R_RISK_80,kept,终态仍保留风险分达到80即拒绝且灰度为0；75的临时提议被否决并恢复到80。
+R_MID_CHALLENGE,kept,终态仍以50至79风险分且金额达到500元作为挑战基础规则；金额门槛按50000分执行。
+R_VIP_UNCONDITIONAL,modified,VIP豁免规则主体保留，但追加金额必须低于200000分的上限限制。
+R_NO_GRAY,repealed,原全量灰度恒0被分地区与员工条件的灰度规则整体替代。
+R_STAFF_SAME_AS_USER,repealed,员工不再与普通用户适用相同灰度规则，员工单独固定为0灰度。
+R_FEE_FLAT_30,repealed,非拒绝固定30费率被基础25并叠加夜间与商户等级增减的分条件费率整体替代。
+R_QUEUE_ALL_STANDARD,repealed,全量standard队列被按退款率、VIP等级和场景区分manual与priority的分条件队列替代。
+R_DEVICE_IGNORE,repealed,设备风险不再被忽略，device_risk为high时直接触发拒绝。

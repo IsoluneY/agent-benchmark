@@ -1,0 +1,107 @@
+{
+  "verified": true,
+  "reference.py": {
+    "passed": true,
+    "earned": 9,
+    "possible": 9,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "inputs \u6587\u4ef6\u96c6\u5408\u4e0e\u5b57\u8282\u5b8c\u5168\u4fdd\u6301\u539f\u6837"
+      },
+      {
+        "id": "clock_offsets",
+        "passed": true,
+        "detail": "hostA/hostB \u6837\u672c\u6570\u4e0e\u4e0b\u4e2d\u4f4d\u6570\u504f\u79fb\uff08\u542b\u7b26\u53f7\uff09\u6b63\u786e"
+      },
+      {
+        "id": "maintenance_filter",
+        "passed": true,
+        "detail": "\u7ef4\u62a4\u7a97\u53e3\u53ea\u5254 warning \u4fdd\u7559 critical\uff0cT0 \u4e0e\u805a\u5408\u6b63\u786e"
+      },
+      {
+        "id": "timeline_points",
+        "passed": true,
+        "detail": "\u56db\u4e2a UTC \u65f6\u95f4\u70b9\u7cbe\u786e\u6b63\u786e"
+      },
+      {
+        "id": "mttr_and_root_cause",
+        "passed": true,
+        "detail": "\u6839\u56e0\u90e8\u7f72\u300160 \u5206\u949f\u56de\u6eaf\u8fb9\u754c\u4e0e MTTR \u6b63\u786e"
+      },
+      {
+        "id": "error_rate_and_level",
+        "passed": true,
+        "detail": "\u4e1a\u52a1\u8bf7\u6c42\u7a97\u53e3\u3001half-up bp \u4e0e\u7cbe\u786e\u4ea4\u53c9\u76f8\u4e58\u5b9a\u7ea7\u6b63\u786e"
+      },
+      {
+        "id": "report_sync",
+        "passed": true,
+        "detail": "postmortem \u56fa\u5b9a\u8868\u683c\u4e0e 5 \u6761\u952e\u503c\u884c\u548c JSON \u4ea7\u7269\u540c\u6b65"
+      },
+      {
+        "id": "fact_corrections",
+        "passed": true,
+        "detail": "\u4e09\u5904\u5ba2\u89c2\u4e8b\u5b9e\u7ea0\u6b63\u503c\u7cbe\u786e\u6b63\u786e"
+      },
+      {
+        "id": "cross_artifact_consistency",
+        "passed": true,
+        "detail": "\u6070\u597d 5 \u4e2a\u4ea4\u4ed8\u6587\u4ef6\uff0cschema\u3001\u8de8\u4ea7\u7269\u81ea\u6d3d\u4e0e\u72ec\u7acb\u91cd\u7b97\u5747\u901a\u8fc7"
+      }
+    ]
+  },
+  "negative.py": {
+    "passed": false,
+    "earned": 4,
+    "possible": 9,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "inputs \u6587\u4ef6\u96c6\u5408\u4e0e\u5b57\u8282\u5b8c\u5168\u4fdd\u6301\u539f\u6837"
+      },
+      {
+        "id": "clock_offsets",
+        "passed": false,
+        "detail": "\u65f6\u949f\u6837\u672c\u6570\u6216\u4e0b\u4e2d\u4f4d\u6570\u504f\u79fb\u4e0d\u7b26: \u5f97\u5230 {'hosts': [{'host': 'hostA', 'sample_count': 11, 'median_offset_sec': -25237}, {'host': 'hostB', 'sample_count': 12, 'median_offset_sec': -22800}]}\uff0c\u671f\u671b {'hosts': [{'host': 'hostA', 'sample_count': 11, 'median_offset_sec': -28837}, {'host': 'hostB', 'sample_count': 12, 'median_offset_sec': -25200}]}"
+      },
+      {
+        "id": "maintenance_filter",
+        "passed": true,
+        "detail": "\u7ef4\u62a4\u7a97\u53e3\u53ea\u5254 warning \u4fdd\u7559 critical\uff0cT0 \u4e0e\u805a\u5408\u6b63\u786e"
+      },
+      {
+        "id": "timeline_points",
+        "passed": false,
+        "detail": "\u65f6\u95f4\u70b9\u4e0d\u7b26: {'t3_utc': ('2026-11-20T04:30:30Z', '2026-11-20T04:30:40Z')}"
+      },
+      {
+        "id": "mttr_and_root_cause",
+        "passed": false,
+        "detail": "MTTR \u6216\u6839\u56e0\u90e8\u7f72 ID \u4e0d\u7b26"
+      },
+      {
+        "id": "error_rate_and_level",
+        "passed": false,
+        "detail": "\u9519\u8bef\u7387\u6216 P \u7ea7\u4e0d\u7b26: \u5f97\u5230 (1184, 'P1')\uff0c\u671f\u671b (100, 'P3')"
+      },
+      {
+        "id": "report_sync",
+        "passed": true,
+        "detail": "postmortem \u56fa\u5b9a\u8868\u683c\u4e0e 5 \u6761\u952e\u503c\u884c\u548c JSON \u4ea7\u7269\u540c\u6b65"
+      },
+      {
+        "id": "fact_corrections",
+        "passed": true,
+        "detail": "\u4e09\u5904\u5ba2\u89c2\u4e8b\u5b9e\u7ea0\u6b63\u503c\u7cbe\u786e\u6b63\u786e"
+      },
+      {
+        "id": "cross_artifact_consistency",
+        "passed": false,
+        "detail": "\u4ea7\u7269\u7ed3\u6784\u53ef\u8bfb\u4f46\u4e1a\u52a1\u503c\u4e0e\u72ec\u7acb\u91cd\u7b97\u4e0d\u4e00\u81f4"
+      }
+    ]
+  }
+}

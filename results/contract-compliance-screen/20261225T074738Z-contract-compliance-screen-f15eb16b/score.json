@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "earned": 9,
+  "possible": 9,
+  "checks": [
+    {
+      "id": "inputs_preserved",
+      "passed": true,
+      "detail": "inputs 文件集合与字节完全保持原样"
+    },
+    {
+      "id": "version_selection",
+      "passed": true,
+      "detail": "36 份合同截止日全字段版本正确，协议排序与 cutoff 过滤通过"
+    },
+    {
+      "id": "findings_detection",
+      "passed": true,
+      "detail": "终版违规命中及严重度正确（30 行）"
+    },
+    {
+      "id": "waiver_rules",
+      "passed": true,
+      "detail": "特批归一匹配、双日期条件、逐合同撤销与 waived 标记全部正确"
+    },
+    {
+      "id": "block_unwaivable",
+      "passed": true,
+      "detail": "全部 block 均不可豁免，3 份合同集合正确"
+    },
+    {
+      "id": "revoked_exemptions",
+      "passed": true,
+      "detail": "截止日撤销记录正确（1 行），晚于 cutoff 的撤销未混入"
+    },
+    {
+      "id": "summary_counts",
+      "passed": true,
+      "detail": "summary 精确 9 键、严格 int 与全部计数/列表正确"
+    },
+    {
+      "id": "fact_corrections",
+      "passed": true,
+      "detail": "3 处客观事实纠正值精确正确"
+    },
+    {
+      "id": "cross_artifact_consistency",
+      "passed": true,
+      "detail": "恰好 6 个交付文件；版本、违规、撤销、汇总与放行清单完全自洽"
+    }
+  ]
+}

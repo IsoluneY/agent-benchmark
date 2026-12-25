@@ -1,0 +1,79 @@
+{
+  "csv": {
+    "settlement.csv": [
+      {
+        "dealer_id": "RA-CAP",
+        "group_id": "RG-NEW",
+        "tier": "A",
+        "basis_cents": 300000000,
+        "rebate_before_cap_cents": 10000000,
+        "rebate_cents": 10000000,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "RB-100",
+        "group_id": "RG-B",
+        "tier": "B",
+        "basis_cents": 100000000,
+        "rebate_before_cap_cents": 2000000,
+        "rebate_cents": 2000000,
+        "capped": "false"
+      },
+      {
+        "dealer_id": "RC-NEG",
+        "group_id": "RG-C",
+        "tier": "C",
+        "basis_cents": 0,
+        "rebate_before_cap_cents": 0,
+        "rebate_cents": 0,
+        "capped": "false"
+      }
+    ],
+    "order_audit.csv": [
+      {
+        "order_id": "RA-1",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 299999999
+      },
+      {
+        "order_id": "RA-2",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 1
+      },
+      {
+        "order_id": "RB-1",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 1
+      },
+      {
+        "order_id": "RB-2",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 99999999
+      },
+      {
+        "order_id": "RB-END",
+        "included": "false",
+        "exclude_reason": "outside_window",
+        "counted_basis_cents": 0
+      },
+      {
+        "order_id": "RC-1",
+        "included": "true",
+        "exclude_reason": "",
+        "counted_basis_cents": 1000000
+      }
+    ]
+  },
+  "json": {
+    "summary.json": {
+      "dealer_count": 3,
+      "total_basis_cents": 400000000,
+      "total_rebate_cents": 12000000,
+      "capped_dealer_ids": []
+    }
+  }
+}

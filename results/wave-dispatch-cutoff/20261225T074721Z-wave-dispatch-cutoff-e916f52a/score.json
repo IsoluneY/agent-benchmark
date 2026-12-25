@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "earned": 7,
+  "possible": 7,
+  "checks": [
+    {
+      "id": "inputs_preserved",
+      "passed": true,
+      "detail": "inputs preserved"
+    },
+    {
+      "id": "deliverable_schema",
+      "passed": true,
+      "detail": "deliverable schemas valid"
+    },
+    {
+      "id": "feasibility",
+      "passed": true,
+      "detail": "all hard assignment constraints satisfied"
+    },
+    {
+      "id": "cost_recompute",
+      "passed": true,
+      "detail": "recomputed cost 142721"
+    },
+    {
+      "id": "optimal_objective",
+      "passed": true,
+      "detail": "candidate equals independent optimum 142721"
+    },
+    {
+      "id": "fact_corrections",
+      "passed": true,
+      "detail": "corrections match"
+    },
+    {
+      "id": "cross_artifact_consistency",
+      "passed": true,
+      "detail": "manifest counts and usage agree with waves.csv"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": true,
+    "earned": 8,
+    "possible": 8,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "inputs file set and bytes match"
+      },
+      {
+        "id": "fact_corrections",
+        "passed": true,
+        "detail": "corrections match"
+      },
+      {
+        "id": "session_partition",
+        "passed": true,
+        "detail": "session boundaries/counts match"
+      },
+      {
+        "id": "last_touch_attribution",
+        "passed": true,
+        "detail": "last-touch channel matches"
+      },
+      {
+        "id": "billing_day",
+        "passed": true,
+        "detail": "billing_day matches"
+      },
+      {
+        "id": "account_summary",
+        "passed": true,
+        "detail": "account summary matches"
+      },
+      {
+        "id": "summary_json",
+        "passed": true,
+        "detail": "summary.json matches"
+      },
+      {
+        "id": "cross_artifact_consistency",
+        "passed": true,
+        "detail": "cross-artifact totals and file set consistent"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 4,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 32845,
+      "output": 2158,
+      "cacheRead": 70144,
+      "cacheWrite": 0
+    },
+    "usage_events": 4
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 8.249
+}

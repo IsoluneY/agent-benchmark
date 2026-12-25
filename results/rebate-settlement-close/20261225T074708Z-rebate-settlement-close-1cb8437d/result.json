@@ -1,0 +1,71 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": true,
+    "earned": 9,
+    "possible": 9,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "原始输入（含 DSL 规范）逐字节保持不变"
+      },
+      {
+        "id": "fact_corrections",
+        "passed": true,
+        "detail": "3 处客观换算纠错精确正确"
+      },
+      {
+        "id": "order_audit",
+        "passed": true,
+        "detail": "公开订单过滤、原因码与贡献金额正确"
+      },
+      {
+        "id": "settlement_basis",
+        "passed": true,
+        "detail": "公开集团归属、退货及区域扣减正确"
+      },
+      {
+        "id": "settlement_rebate",
+        "passed": true,
+        "detail": "公开超额累进与分级封顶正确"
+      },
+      {
+        "id": "cross_artifact_consistency",
+        "passed": true,
+        "detail": "5 个交付文件、跨表汇总与严格 JSON 类型均正确"
+      },
+      {
+        "id": "rules_schema",
+        "passed": true,
+        "detail": "DSL 固定键集合、枚举、整数及 null 类型全部合法"
+      },
+      {
+        "id": "rules_public_consistency",
+        "passed": true,
+        "detail": "DSL 在公开输入上的完整重算与候选 CSV/JSON 完全一致"
+      },
+      {
+        "id": "rules_hidden_variants",
+        "passed": true,
+        "detail": "3 组隐藏输入变体全部通过独立期望比对"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 6,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 11131,
+      "output": 3376,
+      "cacheRead": 41344,
+      "cacheWrite": 0
+    },
+    "usage_events": 5
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 13.208
+}

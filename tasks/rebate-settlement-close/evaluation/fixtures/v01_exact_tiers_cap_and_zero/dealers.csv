@@ -1,0 +1,4 @@
+dealer_id,tier,region,group_id
+RA-CAP,A,west,RG-OLD
+RB-100,B,west,RG-B
+RC-NEG,C,east,RG-C

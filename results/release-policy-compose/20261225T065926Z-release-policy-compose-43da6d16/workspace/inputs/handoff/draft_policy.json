@@ -1,0 +1,60 @@
+{
+  "rules": [
+    {
+      "when": {
+        "field": "risk_score",
+        "op": "gte",
+        "value": 80
+      },
+      "decision": {
+        "action": "reject",
+        "gray_percent": 0
+      }
+    },
+    {
+      "when": {
+        "all": [
+          {
+            "field": "risk_score",
+            "op": "gte",
+            "value": 50
+          },
+          {
+            "field": "risk_score",
+            "op": "lt",
+            "value": 80
+          },
+          {
+            "field": "amount_cents",
+            "op": "gte",
+            "value": 5000
+          }
+        ]
+      },
+      "decision": {
+        "action": "challenge",
+        "gray_percent": 0
+      }
+    },
+    {
+      "when": {
+        "field": "vip_level",
+        "op": "gte",
+        "value": 3
+      },
+      "decision": {
+        "action": "allow",
+        "gray_percent": 0
+      }
+    },
+    {
+      "when": {
+        "all": []
+      },
+      "decision": {
+        "action": "allow",
+        "gray_percent": 0
+      }
+    }
+  ]
+}

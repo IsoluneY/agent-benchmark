@@ -1,0 +1,61 @@
+{
+  "status": "completed",
+  "score": {
+    "passed": true,
+    "earned": 7,
+    "possible": 7,
+    "checks": [
+      {
+        "id": "inputs_preserved",
+        "passed": true,
+        "detail": "原始 inputs 文件集合与字节完全一致"
+      },
+      {
+        "id": "fact_corrections",
+        "passed": true,
+        "detail": "corrections.csv 恰好 3 行且数值精确正确"
+      },
+      {
+        "id": "category_bridge",
+        "passed": true,
+        "detail": "bridge.csv 七类金额汇总正确"
+      },
+      {
+        "id": "group_classification",
+        "passed": true,
+        "detail": "集团维度 new/winback/expansion 分类与折算扣税正确"
+      },
+      {
+        "id": "group_offsets_closing",
+        "passed": true,
+        "detail": "集团期初、互抵后 churn 与期末 MRR 正确"
+      },
+      {
+        "id": "summary_json",
+        "passed": true,
+        "detail": "summary.json 字段与严格类型均正确"
+      },
+      {
+        "id": "cross_artifact_consistency",
+        "passed": true,
+        "detail": "文件集合、集团桥接与类别桥接及 JSON 自洽且符合期望"
+      }
+    ]
+  },
+  "pi_exit_code": 0,
+  "trace": {
+    "agent_end": true,
+    "assistant_stop": "stop",
+    "tool_calls": 3,
+    "invalid_lines": 0,
+    "usage": {
+      "input": 34901,
+      "output": 2944,
+      "cacheRead": 42112,
+      "cacheWrite": 0
+    },
+    "usage_events": 3
+  },
+  "artifacts_omitted": false,
+  "elapsed_seconds": 10.837
+}

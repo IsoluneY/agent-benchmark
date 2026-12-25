@@ -1,0 +1,8 @@
+{
+  "id": "vendor-award-evaluation",
+  "revision": 2,
+  "title": "多标段供应商组合授标全局优化",
+  "deliverable": "评分明细CSV、中标份额CSV、全局目标JSON与事实纠错CSV",
+  "tags": ["全局约束优化", "动态规划", "Decimal精确计算", "事实纠错"],
+  "negative_check": "global_optimum"
+}

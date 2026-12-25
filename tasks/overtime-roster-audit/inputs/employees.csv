@@ -1,0 +1,9 @@
+employee_id,dept,hourly_rate_cents,comp_leave_balance_min
+E001,QC,6000,10
+E002,QC,6120,0
+E003,QC,18000,90
+E004,CS,7200,0
+E005,CS,7320,25
+E006,CS,18000,90
+E007,WH,12000,45
+E008,OPS,13200,800

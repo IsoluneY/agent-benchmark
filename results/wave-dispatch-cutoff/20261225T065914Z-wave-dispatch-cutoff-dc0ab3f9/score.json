@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "earned": 8,
+  "possible": 8,
+  "checks": [
+    {
+      "id": "inputs_preserved",
+      "passed": true,
+      "detail": "inputs file set and bytes match"
+    },
+    {
+      "id": "fact_corrections",
+      "passed": true,
+      "detail": "corrections match"
+    },
+    {
+      "id": "shift_assignment",
+      "passed": true,
+      "detail": "shift assignment matches"
+    },
+    {
+      "id": "merge_scope",
+      "passed": true,
+      "detail": "package_group merge scope matches"
+    },
+    {
+      "id": "unassigned_reasons",
+      "passed": true,
+      "detail": "unassigned orders and reasons match"
+    },
+    {
+      "id": "manifest_shift_usage",
+      "passed": true,
+      "detail": "shift_usage matches"
+    },
+    {
+      "id": "manifest_totals",
+      "passed": true,
+      "detail": "manifest totals match"
+    },
+    {
+      "id": "cross_artifact_consistency",
+      "passed": true,
+      "detail": "all artifacts internally consistent and match expected aggregates"
+    }
+  ]
+}

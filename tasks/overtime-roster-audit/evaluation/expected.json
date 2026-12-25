@@ -1,0 +1,122 @@
+{
+  "payroll": [
+    {
+      "employee_id": "E001",
+      "regular_min": 960,
+      "ot15_min": 60,
+      "ot20_min": 0,
+      "ot30_min": 0,
+      "comp_used_min": 10,
+      "ot15_bill_min": 50,
+      "pay_cents": 103500,
+      "night_allowance_cents": 5000
+    },
+    {
+      "employee_id": "E002",
+      "regular_min": 960,
+      "ot15_min": 20,
+      "ot20_min": 9,
+      "ot30_min": 0,
+      "comp_used_min": 0,
+      "ot15_bill_min": 20,
+      "pay_cents": 102816,
+      "night_allowance_cents": 0
+    },
+    {
+      "employee_id": "E003",
+      "regular_min": 658,
+      "ot15_min": 0,
+      "ot20_min": 0,
+      "ot30_min": 0,
+      "comp_used_min": 0,
+      "ot15_bill_min": 0,
+      "pay_cents": 197400,
+      "night_allowance_cents": 5000
+    },
+    {
+      "employee_id": "E004",
+      "regular_min": 240,
+      "ot15_min": 0,
+      "ot20_min": 0,
+      "ot30_min": 0,
+      "comp_used_min": 0,
+      "ot15_bill_min": 0,
+      "pay_cents": 28800,
+      "night_allowance_cents": 5000
+    },
+    {
+      "employee_id": "E005",
+      "regular_min": 720,
+      "ot15_min": 90,
+      "ot20_min": 0,
+      "ot30_min": 0,
+      "comp_used_min": 25,
+      "ot15_bill_min": 65,
+      "pay_cents": 99735,
+      "night_allowance_cents": 0
+    },
+    {
+      "employee_id": "E006",
+      "regular_min": 480,
+      "ot15_min": 0,
+      "ot20_min": 0,
+      "ot30_min": 120,
+      "comp_used_min": 0,
+      "ot15_bill_min": 0,
+      "pay_cents": 252000,
+      "night_allowance_cents": 0
+    },
+    {
+      "employee_id": "E007",
+      "regular_min": 660,
+      "ot15_min": 120,
+      "ot20_min": 0,
+      "ot30_min": 0,
+      "comp_used_min": 45,
+      "ot15_bill_min": 75,
+      "pay_cents": 154500,
+      "night_allowance_cents": 0
+    },
+    {
+      "employee_id": "E008",
+      "regular_min": 960,
+      "ot15_min": 120,
+      "ot20_min": 0,
+      "ot30_min": 0,
+      "comp_used_min": 120,
+      "ot15_bill_min": 0,
+      "pay_cents": 211200,
+      "night_allowance_cents": 5000
+    }
+  ],
+  "exceptions": [
+    {
+      "employee_id": "E004",
+      "shift_id": "S1007",
+      "reason": "missing_punch"
+    },
+    {
+      "employee_id": "E006",
+      "shift_id": "S1012",
+      "reason": "missing_punch"
+    }
+  ],
+  "summary": {
+    "employee_count": 8,
+    "exception_count": 2,
+    "total_regular_min": 5638,
+    "total_ot15_min": 410,
+    "total_ot20_min": 9,
+    "total_ot30_min": 120,
+    "total_comp_used_min": 200,
+    "total_pay_cents": 1149951,
+    "total_night_allowance_cents": 20000,
+    "backfill_total_cost_cents": 115560,
+    "backfill_gap_count": 6
+  },
+  "corrections": {
+    "N-01": "900",
+    "N-02": "1800",
+    "N-03": "1800"
+  }
+}

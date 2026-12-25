@@ -1,0 +1,8 @@
+{
+  "id": "arr-bridge-reconciliation",
+  "revision": 2,
+  "title": "SaaS 收入桥接事件溯源重放与撤回核对",
+  "deliverable": "CSV桥接汇总与集团明细、无效撤回清单、JSON汇总、客观事实纠正表",
+  "tags": ["事件溯源重放", "幂等与撤回", "多源规则合并", "数据勾稽"],
+  "negative_check": "reversal_effects"
+}

@@ -1,0 +1,38 @@
+{
+  "order_filter": {
+    "status": "delivered",
+    "window_start": "2026-11-01T00:00:00+08:00",
+    "window_end": "2026-12-01T00:00:00+08:00",
+    "window_bounds": "start_inclusive_end_exclusive",
+    "timezone_offset_seconds": 28800
+  },
+  "return_haircut_bp": 8000,
+  "region_deductions": [
+    {
+      "region": "east",
+      "bp": 40
+    }
+  ],
+  "tiers": [
+    {
+      "up_to_cents": 100000000,
+      "rate_bp": 200
+    },
+    {
+      "up_to_cents": 300000000,
+      "rate_bp": 400
+    },
+    {
+      "up_to_cents": null,
+      "rate_bp": 600
+    }
+  ],
+  "caps": [
+    {
+      "tier": "A",
+      "cap_cents": 10000000
+    }
+  ],
+  "group_attribution": "shipped_date",
+  "rounding": "half_up"
+}

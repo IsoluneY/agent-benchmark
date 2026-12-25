@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "earned": 9,
+  "possible": 9,
+  "checks": [
+    {
+      "id": "inputs_preserved",
+      "passed": true,
+      "detail": "inputs 文件集合与字节完全保持原样"
+    },
+    {
+      "id": "clock_offsets",
+      "passed": true,
+      "detail": "hostA/hostB 样本数与下中位数偏移（含符号）正确"
+    },
+    {
+      "id": "maintenance_filter",
+      "passed": true,
+      "detail": "维护窗口只剔 warning 保留 critical，T0 与聚合正确"
+    },
+    {
+      "id": "timeline_points",
+      "passed": true,
+      "detail": "四个 UTC 时间点精确正确"
+    },
+    {
+      "id": "mttr_and_root_cause",
+      "passed": true,
+      "detail": "根因部署、60 分钟回溯边界与 MTTR 正确"
+    },
+    {
+      "id": "error_rate_and_level",
+      "passed": true,
+      "detail": "业务请求窗口、half-up bp 与精确交叉相乘定级正确"
+    },
+    {
+      "id": "report_sync",
+      "passed": true,
+      "detail": "postmortem 固定表格与 5 条键值行和 JSON 产物同步"
+    },
+    {
+      "id": "fact_corrections",
+      "passed": true,
+      "detail": "三处客观事实纠正值精确正确"
+    },
+    {
+      "id": "cross_artifact_consistency",
+      "passed": true,
+      "detail": "恰好 5 个交付文件，schema、跨产物自洽与独立重算均通过"
+    }
+  ]
+}

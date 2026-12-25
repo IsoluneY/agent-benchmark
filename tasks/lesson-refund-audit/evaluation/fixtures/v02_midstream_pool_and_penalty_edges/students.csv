@@ -1,0 +1,4 @@
+student_id,package_id,purchased_total_half,gift_total_half,paid_cents
+LD-EXACT80,LP-0,10,6,100000
+LE-OVER1,LP-1,10,6,100001
+LF-MIDPOOL,LP-2,4,6,40000
